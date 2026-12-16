@@ -1,0 +1,866 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     11
+    ]
+   ],
+   "date-time": "2026-03-11T01:29:48Z",
+   "timestamp": 1773192588563,
+   "version": "3.50.1"
+  },
+  "reference-count": 104,
+  "publisher": "Wiley",
+  "issue": "20",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       14
+      ]
+     ],
+     "date-time": "2025-01-14T00:00:00Z",
+     "timestamp": 1736812800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       14
+      ]
+     ],
+     "date-time": "2025-01-14T00:00:00Z",
+     "timestamp": 1736812800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100000781",
+    "name": "European Research Council",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100000781",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "physoc.onlinelibrary.wiley.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "The Journal of Physiology"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "DOI": "10.1113/jp286651",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     14
+    ]
+   ],
+   "date-time": "2025-01-14T12:28:47Z",
+   "timestamp": 1736857727000
+  },
+  "page": "6107-6134",
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "Independently engaging protein tethers of different length enhance synaptic vesicle trafficking to the plasma membrane"
+  ],
+  "prefix": "10.1113",
+  "volume": "603",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-2998-4202",
+    "authenticated-orcid": false,
+    "given": "Manon M. M.",
+    "family": "Berns",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Neuroscience University of Copenhagen Copenhagen Denmark"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Mirza",
+    "family": "Yildiz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Zuse Institute Berlin Berlin Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0114-7819",
+    "authenticated-orcid": false,
+    "given": "Stefanie",
+    "family": "Winkelmann",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Zuse Institute Berlin Berlin Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5646-4750",
+    "authenticated-orcid": false,
+    "given": "Alexander M.",
+    "family": "Walter",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Neuroscience University of Copenhagen Copenhagen Denmark"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     14
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_5_2_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nature03010"
+   },
+   {
+    "key": "e_1_2_5_3_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nsmb1056"
+   },
+   {
+    "key": "e_1_2_5_4_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.0187-13.2013"
+   },
+   {
+    "key": "e_1_2_5_5_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/14764"
+   },
+   {
+    "key": "e_1_2_5_6_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/22768"
+   },
+   {
+    "key": "e_1_2_5_7_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nsmb709"
+   },
+   {
+    "key": "e_1_2_5_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nsmb1001"
+   },
+   {
+    "key": "e_1_2_5_9_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nn.4364"
+   },
+   {
+    "key": "e_1_2_5_10_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-019-08977-6"
+   },
+   {
+    "key": "e_1_2_5_11_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.1945-21.2022"
+   },
+   {
+    "key": "e_1_2_5_12_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.72030"
+   },
+   {
+    "key": "e_1_2_5_13_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41593-017-0037-5"
+   },
+   {
+    "key": "e_1_2_5_14_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.celrep.2021.108842"
+   },
+   {
+    "key": "e_1_2_5_15_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.2939-15.2016"
+   },
+   {
+    "key": "e_1_2_5_16_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fncel.2022.1074304"
+   },
+   {
+    "key": "e_1_2_5_17_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cell.2009.07.027"
+   },
+   {
+    "key": "e_1_2_5_18_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.5272-05.2006"
+   },
+   {
+    "key": "e_1_2_5_19_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1074/jbc.M211889200"
+   },
+   {
+    "key": "e_1_2_5_20_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1083/jcb.201206063"
+   },
+   {
+    "key": "e_1_2_5_21_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1083/jcb.200908082"
+   },
+   {
+    "key": "e_1_2_5_22_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/35065004"
+   },
+   {
+    "key": "e_1_2_5_23_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/sciadv.add3616"
+   },
+   {
+    "key": "e_1_2_5_24_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0092-8674(94)90556-8"
+   },
+   {
+    "key": "e_1_2_5_25_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1146/annurev.physchem.58.032806.104637"
+   },
+   {
+    "key": "e_1_2_5_26_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.1708492114"
+   },
+   {
+    "key": "e_1_2_5_27_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.2121259119"
+   },
+   {
+    "key": "e_1_2_5_28_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/cne.10310"
+   },
+   {
+    "key": "e_1_2_5_29_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neuron.2010.10.026"
+   },
+   {
+    "key": "e_1_2_5_30_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1371/journal.pone.0069410"
+   },
+   {
+    "key": "e_1_2_5_31_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.1221976"
+   },
+   {
+    "key": "e_1_2_5_32_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nsmb.2570"
+   },
+   {
+    "key": "e_1_2_5_33_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.0500941102"
+   },
+   {
+    "key": "e_1_2_5_34_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neuron.2014.10.009"
+   },
+   {
+    "key": "e_1_2_5_35_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nature16507"
+   },
+   {
+    "key": "e_1_2_5_36_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nature11320"
+   },
+   {
+    "key": "e_1_2_5_37_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-017-00360-z"
+   },
+   {
+    "key": "e_1_2_5_38_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cell.2004.06.029"
+   },
+   {
+    "key": "e_1_2_5_39_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.celrep.2023.112541"
+   },
+   {
+    "key": "e_1_2_5_40_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cell.2007.09.025"
+   },
+   {
+    "key": "e_1_2_5_41_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.51032"
+   },
+   {
+    "key": "e_1_2_5_42_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.74810"
+   },
+   {
+    "key": "e_1_2_5_43_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neuron.2011.01.013"
+   },
+   {
+    "key": "e_1_2_5_44_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41593-020-00716-1"
+   },
+   {
+    "key": "e_1_2_5_45_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.conb.2022.102535"
+   },
+   {
+    "key": "e_1_2_5_46_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/S0033583501003687"
+   },
+   {
+    "key": "e_1_2_5_47_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/1873-3468.14157"
+   },
+   {
+    "key": "e_1_2_5_48_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nsmb1310"
+   },
+   {
+    "key": "e_1_2_5_49_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.1604000113"
+   },
+   {
+    "key": "e_1_2_5_50_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1074/jbc.M600888200"
+   },
+   {
+    "key": "e_1_2_5_51_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/ncomms6859"
+   },
+   {
+    "key": "e_1_2_5_52_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.2207987119"
+   },
+   {
+    "key": "e_1_2_5_53_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.13696"
+   },
+   {
+    "key": "e_1_2_5_54_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nsmb.2047"
+   },
+   {
+    "key": "e_1_2_5_55_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/pro.3844"
+   },
+   {
+    "key": "e_1_2_5_56_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.52137"
+   },
+   {
+    "key": "e_1_2_5_57_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.celrep.2020.02.083"
+   },
+   {
+    "key": "e_1_2_5_58_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neuron.2016.07.033"
+   },
+   {
+    "key": "e_1_2_5_59_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-018-06336-5"
+   },
+   {
+    "key": "e_1_2_5_60_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.1236-13.2013"
+   },
+   {
+    "key": "e_1_2_5_61_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.1193134"
+   },
+   {
+    "key": "e_1_2_5_62_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.1611506114"
+   },
+   {
+    "key": "e_1_2_5_63_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1085/jgp.202313454"
+   },
+   {
+    "key": "e_1_2_5_64_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neuron.2018.11.024"
+   },
+   {
+    "key": "e_1_2_5_65_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.bpj.2019.06.016"
+   },
+   {
+    "key": "e_1_2_5_66_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.2016276118"
+   },
+   {
+    "key": "e_1_2_5_67_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neuron.2009.03.025"
+   },
+   {
+    "key": "e_1_2_5_68_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/sciadv.adf6222"
+   },
+   {
+    "key": "e_1_2_5_69_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.bpj.2020.08.008"
+   },
+   {
+    "key": "e_1_2_5_70_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1085/jgp.201812072"
+   },
+   {
+    "key": "e_1_2_5_71_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.42806"
+   },
+   {
+    "key": "e_1_2_5_72_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.15252/embr.202255719"
+   },
+   {
+    "key": "e_1_2_5_73_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.2024029118"
+   },
+   {
+    "key": "e_1_2_5_74_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-4157(89)90010-5"
+   },
+   {
+    "key": "e_1_2_5_75_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0092-8674(01)00635-3"
+   },
+   {
+    "key": "e_1_2_5_76_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/14755"
+   },
+   {
+    "key": "e_1_2_5_77_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/1873-3468.12874"
+   },
+   {
+    "key": "e_1_2_5_78_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.15133"
+   },
+   {
+    "key": "e_1_2_5_79_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41593-017-0041-9"
+   },
+   {
+    "issue": "34",
+    "key": "e_1_2_5_80_1",
+    "first-page": "E3243",
+    "article-title": "Prevalent mechanism of membrane bridging by synaptotagmin\u20101",
+    "volume": "110",
+    "author": "Seven A. B.",
+    "year": "2013",
+    "journal-title": "Proceedings of the National Academy of Sciences of the United States of America"
+   },
+   {
+    "key": "e_1_2_5_81_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nsmb.1758"
+   },
+   {
+    "key": "e_1_2_5_82_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1460-9568.2009.06811.x"
+   },
+   {
+    "key": "e_1_2_5_83_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.tins.2021.04.003"
+   },
+   {
+    "key": "e_1_2_5_84_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.1101818108"
+   },
+   {
+    "key": "e_1_2_5_85_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/sj.emboj.7601003"
+   },
+   {
+    "key": "e_1_2_5_86_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(03)00432-X"
+   },
+   {
+    "key": "e_1_2_5_87_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neuron.2013.10.022"
+   },
+   {
+    "key": "e_1_2_5_88_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1371/journal.pone.0033333"
+   },
+   {
+    "key": "e_1_2_5_89_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cell.2006.10.030"
+   },
+   {
+    "key": "e_1_2_5_90_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1074/jbc.M112.343418"
+   },
+   {
+    "key": "e_1_2_5_91_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nsmb.2061"
+   },
+   {
+    "key": "e_1_2_5_92_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.122623799"
+   },
+   {
+    "key": "e_1_2_5_93_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1371/journal.pcbi.1003362"
+   },
+   {
+    "key": "e_1_2_5_94_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1083/jcb.200907018"
+   },
+   {
+    "key": "e_1_2_5_95_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-018-08028-6"
+   },
+   {
+    "key": "e_1_2_5_96_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.1518935113"
+   },
+   {
+    "key": "e_1_2_5_97_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41586-022-05337-1"
+   },
+   {
+    "key": "e_1_2_5_98_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.1252884"
+   },
+   {
+    "key": "e_1_2_5_99_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-030-62387-6"
+   },
+   {
+    "key": "e_1_2_5_100_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.22964"
+   },
+   {
+    "key": "e_1_2_5_101_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.90632.3"
+   },
+   {
+    "key": "e_1_2_5_102_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7554/eLife.22567"
+   },
+   {
+    "key": "e_1_2_5_103_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nature14975"
+   },
+   {
+    "key": "e_1_2_5_104_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.2208337119"
+   },
+   {
+    "key": "e_1_2_5_105_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.sbi.2019.01.008"
+   }
+  ],
+  "updated-by": [
+   {
+    "DOI": "10.1113/jp291153",
+    "type": "correction",
+    "label": "Correction",
+    "source": "publisher",
+    "updated": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       2
+      ]
+     ],
+     "date-time": "2026-03-02T00:00:00Z",
+     "timestamp": 1772409600000
+    }
+   }
+  ],
+  "container-title": [
+   "The Journal of Physiology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://physoc.onlinelibrary.wiley.com/doi/pdf/10.1113/JP286651",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://physoc.onlinelibrary.wiley.com/doi/full-xml/10.1113/JP286651",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://physoc.onlinelibrary.wiley.com/doi/pdf/10.1113/JP286651",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ],
+   "date-time": "2026-03-10T05:14:45Z",
+   "timestamp": 1773119685000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://physoc.onlinelibrary.wiley.com/doi/10.1113/JP286651"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     14
+    ]
+   ]
+  },
+  "references-count": 104,
+  "journal-issue": {
+   "issue": "20",
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      10
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1113/JP286651"
+  ],
+  "URL": "https://doi.org/10.1113/jp286651",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0022-3751",
+   "1469-7793"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-3751",
+    "type": "print"
+   },
+   {
+    "value": "1469-7793",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     14
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2024-04-03",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2024-12-18",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-01-14",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

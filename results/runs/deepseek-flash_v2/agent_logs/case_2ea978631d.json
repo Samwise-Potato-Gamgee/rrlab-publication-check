@@ -1,0 +1,515 @@
+{
+ "case_id": "case_2ea978631d",
+ "input": {
+  "problem": "extra",
+  "title": "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation",
+  "first_author": "Hamza Farooq",
+  "lab_year": "",
+  "openalex_year": "2024",
+  "venue": "Artificial Intelligence in Medicine",
+  "doi": "10.1016/j.artmed.2024.103012",
+  "openalex_url": "https://openalex.org/W4404257484",
+  "other_authors": "Hamza Farooq; Zuhair Zafar; Ahsan Saadat; Tariq Mahmood Khan; Shahzaib Iqbal; Imran Razzak",
+  "case_id": "case_2ea978631d"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation\", \"first_author\": \"Hamza Farooq\", \"lab_year\": \"\", \"openalex_year\": \"2024\", \"venue\": \"Artificial Intelligence in Medicine\", \"doi\": \"10.1016/j.artmed.2024.103012\", \"openalex_url\": \"https://openalex.org/W4404257484\", \"other_authors\": \"Hamza Farooq; Zuhair Zafar; Ahsan Saadat; Tariq Mahmood Khan; Shahzaib Iqbal; Imran Razzak\", \"case_id\": \"case_2ea978631d\"}}\nFACTS:\n[C1] Crossref title: LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation\n[C2] Crossref author 1: Hamza Farooq (no affiliation)\n[C3] Crossref author 2: Zuhair Zafar (no affiliation)\n[C4] Crossref author 3: Ahsan Saadat (no affiliation)\n[C5] Crossref author 6: Imran Razzak (no affiliation)\n[C6] Nobody named Berns is among the Crossref authors (6 authors)\n[C7] Crossref issued year: 2024\n[C8] Crossref print year: 2024\n[C9] Crossref container: Artificial Intelligence in Medicine; type: journal-article\n[O1] OpenAlex title: LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation\n[O2] OpenAlex year: 2024; publication date: 2024-11-12\n[O3] OpenAlex author 1: Hamza Farooq (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: none\n[O4] OpenAlex author 2: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250\n[O5] OpenAlex author 3: Ahsan Saadat (Western Sydney University (https://ror.org/03t52dk35), National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5077119614\n[O6] OpenAlex author 6: Imran Razzak (UNSW Sydney (https://ror.org/03r8z3t63)); author ID: A5033585021\n[O7] Nobody named Berns is among the OpenAlex authors (6 authors)\n[O8] OpenAlex location: Artificial Intelligence in Medicine; version: publishedVersion; DOI: 10.1016/j.artmed.2024.103012; landing page: https://doi.org/10.1016/j.artmed.2024.103012; primary: False\n[O9] OpenAlex location: PubMed; version: publishedVersion; DOI: none; landing page: https://pubmed.ncbi.nlm.nih.gov/39547075; primary: False\n[O10] OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.2409.01572; landing page: http://arxiv.org/abs/2409.01572; primary: False\n[O11] OpenAlex location: Figshare; version: submittedVersion; DOI: none; landing page: https://figshare.com/articles/journal_contribution/LSSF-Net_Lightweight_segmentation_with_self-awareness_spatial_attention_and_focal_modulation/27957852; primary: False\n[S1] OpenAlex search result 1 (default): LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation; year: 2024; DOI: 10.1016/j.artmed.2024.103012; authors: Hamza Farooq, Zuhair Zafar, Ahsan Saadat, Imran Razzak (6 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): A novel approach to skin lesion segmentation using transformer attention and focal modulation; year: 2025; DOI: 10.1016/j.engappai.2025.112603; authors: Tariq Mehmood Khan, Dawn S. Y. Lin, Shahzaib Iqbal, Erik H. W. Meijering (4 authors); similarity: 0.616\n[S3] OpenAlex search result 3 (default): Lvs-Net: A Lightweight Vessels Segmentation Network for Retinal Image Analysis; year: 2025; DOI: 10.2139/ssrn.5288261; authors: Mehwish Mehmood, Shahzaib Iqbal, Tariq Mahmood Khan, Muhammad Fahim (5 authors); similarity: 0.604\n[S4] OpenAlex search result 4 (default): Artifact-aware lightweight dermoscopic lesion segmentation with reproducible corruption robustness evaluation; year: 2026; DOI: 10.1038/s41598-026-74096-0; authors: Haixiao Gong, Cuijiao Yin, Jie He, Chengchen Gong (7 authors); similarity: 0.488\n[S5] OpenAlex search result 5 (default): LFA-Net: A Lightweight Network with LiteFusion Attention for Retinal Vessel Segmentation; year: 2025; DOI: 10.1109/iccvdm66874.2025.11290271; authors: Mehwish Mehmood, Ivor T. A. Spence, Muhammad Fahim (3 authors); similarity: 0.346\n[L1] Lab list match 1 (golden): Excavation pits - progress estimation and cause of delay identification.; first author: Vierling; year: 2023; venue: Construction Robotics; similarity: 0.472\n[L2] Lab list match 2 (golden): Evaluating the Robustness of Off-Road Autonomous Driving Segmentation against Adversarial Attacks. A Dataset-Centric analysis.; first author: Deoli; year: 2024; venue: arXiv; similarity: 0.426\n[L3] Lab list match 3 (golden): Social Perception and Scene Awareness in Human-Robot Interaction.; first author: Paplu; year: 2023; venue: Proceedings of the 15th International Conference on Social Robotics (ICSR2023); similarity: 0.41"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1016/j.artmed.2024.103012",
+    "title": "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation",
+    "author_count": 6,
+    "authors": [
+     {
+      "name": "Hamza Farooq",
+      "given": "Hamza",
+      "family": "Farooq",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Zuhair Zafar",
+      "given": "Zuhair",
+      "family": "Zafar",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "Ahsan Saadat",
+      "given": "Ahsan",
+      "family": "Saadat",
+      "position": 3,
+      "affiliations": []
+     },
+     {
+      "name": "Imran Razzak",
+      "given": "Imran",
+      "family": "Razzak",
+      "position": 6,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2024,
+     "print": 2024,
+     "online": null
+    },
+    "conference_name": "",
+    "conference_year": null,
+    "container_title": "Artificial Intelligence in Medicine",
+    "type": "journal-article"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4404257484",
+    "title": "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation",
+    "year": 2024,
+    "date": "2024-11-12",
+    "type": "article",
+    "author_count": 6,
+    "authors": [
+     {
+      "name": "Hamza Farooq",
+      "family": "Farooq",
+      "position": 1,
+      "author_id": "",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Zuhair Zafar",
+      "family": "Zafar",
+      "position": 2,
+      "author_id": "A5057145250",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Ahsan Saadat",
+      "family": "Saadat",
+      "position": 3,
+      "author_id": "A5077119614",
+      "affiliations": [
+       {
+        "name": "Western Sydney University",
+        "ror": "https://ror.org/03t52dk35"
+       },
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Imran Razzak",
+      "family": "Razzak",
+      "position": 6,
+      "author_id": "A5033585021",
+      "affiliations": [
+       {
+        "name": "UNSW Sydney",
+        "ror": "https://ror.org/03r8z3t63"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Artificial Intelligence in Medicine",
+      "landing_page_url": "https://doi.org/10.1016/j.artmed.2024.103012",
+      "doi": "10.1016/j.artmed.2024.103012",
+      "version": "publishedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "PubMed",
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39547075",
+      "doi": "",
+      "version": "publishedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "arXiv",
+      "landing_page_url": "http://arxiv.org/abs/2409.01572",
+      "doi": "10.48550/arxiv.2409.01572",
+      "version": "submittedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "Figshare",
+      "landing_page_url": "https://figshare.com/articles/journal_contribution/LSSF-Net_Lightweight_segmentation_with_self-awareness_spatial_attention_and_focal_modulation/27957852",
+      "doi": "",
+      "version": "submittedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "O9",
+    "O10",
+    "O11"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4404257484",
+     "title": "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation",
+     "year": 2024,
+     "doi": "10.1016/j.artmed.2024.103012",
+     "source": "default",
+     "similarity": 1.0,
+     "author_count": 6,
+     "authors": [
+      "Hamza Farooq",
+      "Zuhair Zafar",
+      "Ahsan Saadat",
+      "Imran Razzak"
+     ]
+    },
+    {
+     "openalex_id": "W4404988841",
+     "title": "A novel approach to skin lesion segmentation using transformer attention and focal modulation",
+     "year": 2025,
+     "doi": "10.1016/j.engappai.2025.112603",
+     "source": "default",
+     "similarity": 0.616,
+     "author_count": 4,
+     "authors": [
+      "Tariq Mehmood Khan",
+      "Dawn S. Y. Lin",
+      "Shahzaib Iqbal",
+      "Erik H. W. Meijering"
+     ]
+    },
+    {
+     "openalex_id": "W4411238872",
+     "title": "Lvs-Net: A Lightweight Vessels Segmentation Network for Retinal Image Analysis",
+     "year": 2025,
+     "doi": "10.2139/ssrn.5288261",
+     "source": "default",
+     "similarity": 0.604,
+     "author_count": 5,
+     "authors": [
+      "Mehwish Mehmood",
+      "Shahzaib Iqbal",
+      "Tariq Mahmood Khan",
+      "Muhammad Fahim"
+     ]
+    },
+    {
+     "openalex_id": "W7168420479",
+     "title": "Artifact-aware lightweight dermoscopic lesion segmentation with reproducible corruption robustness evaluation",
+     "year": 2026,
+     "doi": "10.1038/s41598-026-74096-0",
+     "source": "default",
+     "similarity": 0.488,
+     "author_count": 7,
+     "authors": [
+      "Haixiao Gong",
+      "Cuijiao Yin",
+      "Jie He",
+      "Chengchen Gong"
+     ]
+    },
+    {
+     "openalex_id": "W4417471197",
+     "title": "LFA-Net: A Lightweight Network with LiteFusion Attention for Retinal Vessel Segmentation",
+     "year": 2025,
+     "doi": "10.1109/iccvdm66874.2025.11290271",
+     "source": "default",
+     "similarity": 0.346,
+     "author_count": 3,
+     "authors": [
+      "Mehwish Mehmood",
+      "Ivor T. A. Spence",
+      "Muhammad Fahim"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Excavation pits - progress estimation and cause of delay identification.",
+     "first_author": "Vierling",
+     "year": "2023",
+     "venue": "Construction Robotics",
+     "similarity": 0.472
+    },
+    {
+     "source": "golden",
+     "title": "Evaluating the Robustness of Off-Road Autonomous Driving Segmentation against Adversarial Attacks. A Dataset-Centric analysis.",
+     "first_author": "Deoli",
+     "year": "2024",
+     "venue": "arXiv",
+     "similarity": 0.426
+    },
+    {
+     "source": "golden",
+     "title": "Social Perception and Scene Awareness in Human-Robot Interaction.",
+     "first_author": "Paplu",
+     "year": "2023",
+     "venue": "Proceedings of the 15th International Conference on Social Robotics (ICSR2023)",
+     "similarity": 0.41
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Hamza Farooq (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Zuhair Zafar (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Ahsan Saadat (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 6: Imran Razzak (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C6",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Nobody named Berns is among the Crossref authors (6 authors)",
+   "absence": true
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2024"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2024"
+  },
+  {
+   "id": "C9",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Artificial Intelligence in Medicine; type: journal-article"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2024; publication date: 2024-11-12"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Hamza Farooq (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: none",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Ahsan Saadat (Western Sydney University (https://ror.org/03t52dk35), National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5077119614",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 6: Imran Razzak (UNSW Sydney (https://ror.org/03r8z3t63)); author ID: A5033585021",
+   "names_karsten": false
+  },
+  {
+   "id": "O7",
+   "kind": "author",
+   "source": "openalex",
+   "text": "Nobody named Berns is among the OpenAlex authors (6 authors)",
+   "absence": true
+  },
+  {
+   "id": "O8",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Artificial Intelligence in Medicine; version: publishedVersion; DOI: 10.1016/j.artmed.2024.103012; landing page: https://doi.org/10.1016/j.artmed.2024.103012; primary: False"
+  },
+  {
+   "id": "O9",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: PubMed; version: publishedVersion; DOI: none; landing page: https://pubmed.ncbi.nlm.nih.gov/39547075; primary: False"
+  },
+  {
+   "id": "O10",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.2409.01572; landing page: http://arxiv.org/abs/2409.01572; primary: False"
+  },
+  {
+   "id": "O11",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Figshare; version: submittedVersion; DOI: none; landing page: https://figshare.com/articles/journal_contribution/LSSF-Net_Lightweight_segmentation_with_self-awareness_spatial_attention_and_focal_modulation/27957852; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (default): LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation; year: 2024; DOI: 10.1016/j.artmed.2024.103012; authors: Hamza Farooq, Zuhair Zafar, Ahsan Saadat, Imran Razzak (6 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (default): A novel approach to skin lesion segmentation using transformer attention and focal modulation; year: 2025; DOI: 10.1016/j.engappai.2025.112603; authors: Tariq Mehmood Khan, Dawn S. Y. Lin, Shahzaib Iqbal, Erik H. W. Meijering (4 authors); similarity: 0.616"
+  },
+  {
+   "id": "S3",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 3 (default): Lvs-Net: A Lightweight Vessels Segmentation Network for Retinal Image Analysis; year: 2025; DOI: 10.2139/ssrn.5288261; authors: Mehwish Mehmood, Shahzaib Iqbal, Tariq Mahmood Khan, Muhammad Fahim (5 authors); similarity: 0.604"
+  },
+  {
+   "id": "S4",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 4 (default): Artifact-aware lightweight dermoscopic lesion segmentation with reproducible corruption robustness evaluation; year: 2026; DOI: 10.1038/s41598-026-74096-0; authors: Haixiao Gong, Cuijiao Yin, Jie He, Chengchen Gong (7 authors); similarity: 0.488"
+  },
+  {
+   "id": "S5",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 5 (default): LFA-Net: A Lightweight Network with LiteFusion Attention for Retinal Vessel Segmentation; year: 2025; DOI: 10.1109/iccvdm66874.2025.11290271; authors: Mehwish Mehmood, Ivor T. A. Spence, Muhammad Fahim (3 authors); similarity: 0.346"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Excavation pits - progress estimation and cause of delay identification.; first author: Vierling; year: 2023; venue: Construction Robotics; similarity: 0.472"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Evaluating the Robustness of Off-Road Autonomous Driving Segmentation against Adversarial Attacks. A Dataset-Centric analysis.; first author: Deoli; year: 2024; venue: arXiv; similarity: 0.426"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Social Perception and Scene Awareness in Human-Robot Interaction.; first author: Paplu; year: 2023; venue: Proceedings of the 15th International Conference on Social Robotics (ICSR2023); similarity: 0.41"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"wrong_author\", \"reason\": \"No author named Karsten Berns appears among the Crossref or OpenAlex authors, so this paper is not his.\", \"evidence\": [\"C6\", \"O7\"]}"
+ ],
+ "answer": {
+  "verdict": "wrong_author",
+  "reason": "No author named Karsten Berns appears among the Crossref or OpenAlex authors, so this paper is not his.",
+  "evidence": [
+   "C6",
+   "O7"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 2262,
+ "completion_tokens": 215,
+ "cost_usd": 0.0009366,
+ "elapsed_seconds": 1.553,
+ "completed": true,
+ "source": "trap",
+ "source_case_id": "trap_07"
+}

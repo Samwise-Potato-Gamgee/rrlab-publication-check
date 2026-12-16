@@ -1,0 +1,168 @@
+{
+  "case_id": "case_905a6cff5a",
+  "input": {
+    "problem": "wrong_year",
+    "title": "Reverse-Engineering of Behavior-Based Robot Components.",
+    "first_author": "Meckel",
+    "lab_year": "2023",
+    "openalex_year": "2024",
+    "crossref_years": "issued=2024; print=2024; online=2024",
+    "venue": "Lecture notes in networks and systems",
+    "doi": "10.1007/978-3-031-44981-9_27",
+    "openalex_url": "https://openalex.org/W4394988267",
+    "other_authors": "Dennis Meckel; Patrick Wolf",
+    "case_id": "case_905a6cff5a"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You investigate publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. Use the saved local tools. Do not guess: check titles, authors, affiliations, venues and dates.\nYou may call at most 6 tools. A tool call is JSON: {\"tool\": \"TOOL_NAME\", \"arguments\": {...}}.\nYou must call at least one tool and read its result before your final answer. Do not answer from the case fields alone.\nYour first response must be a tool call JSON object, not a final answer. Example tool call: {\"tool\": \"get_crossref\", \"arguments\": {\"doi\": \"10.0000/example\"}}.\nWait for the TOOL RESULT line, then decide your next tool call or final answer.\nEach TOOL RESULT is a list of short facts with unique IDs such as [C1], [O2], [S1] and [L1].\nTools and the facts they give:\n- get_crossref(doi): Crossref title, author facts with affiliations, date facts for issued/print/online/conference years, venue and type facts.\n- get_openalex(work_id): OpenAlex title, author facts with IDs and affiliations, date facts, and location facts.\n- search_openalex(title): search facts for the best 5 results from normal and extended data, or a fact saying that no similar title was found.\n- search_lab_list(title): lab list match facts with first author, year, venue and similarity.\nSome tool results shorten long author lists to the first 3, the last, and everyone named Berns.\nIf no author named Berns is found, the tool adds an author fact saying so. If a search finds no similar title, it adds a search fact saying so.\nThe input problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: Crossref or OpenAlex dates include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nEvidence must be 1 to 4 fact IDs that appear in this case's TOOL RESULT lines, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nIf you only called get_crossref, use only C IDs. Never cite an O, S or L ID unless that tool was called and returned it.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one search_openalex fact\n- outside_default_search and name_not_linked: one OpenAlex fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nFor wrong_year, always call get_crossref first with the case DOI, then compare lab_year and openalex_year with the Crossref date facts. lab_right means the lab list is right (lab_year is supported); openalex_right means OpenAlex is right (openalex_year is supported). Choose both_ok only if Crossref has a date for lab_year and a date for openalex_year; choose lab_right if Crossref has lab_year but not openalex_year; choose openalex_right if Crossref has openalex_year but not lab_year. OpenAlex date facts describe openalex_year but do not by themselves prove it right.\nFor verdict real, call search_lab_list and cite its L fact. For verdict other_version, cite an L fact or an OpenAlex location fact.\nFor missing cases, prefer not_his when author facts show nobody named Berns; use not_there only after search_openalex finds no similar title; use outside_default_search or name_not_linked only with an OpenAlex (O) work or author fact.\nThe answer schema restricts the verdict to the allowed list for this case.\nWhen you have enough evidence, answer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Reverse-Engineering of Behavior-Based Robot Components.\", \"first_author\": \"Meckel\", \"lab_year\": \"2023\", \"openalex_year\": \"2024\", \"crossref_years\": \"issued=2024; print=2024; online=2024\", \"venue\": \"Lecture notes in networks and systems\", \"doi\": \"10.1007/978-3-031-44981-9_27\", \"openalex_url\": \"https://openalex.org/W4394988267\", \"other_authors\": \"Dennis Meckel; Patrick Wolf\", \"case_id\": \"case_905a6cff5a\"}}"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"tool\": \"get_crossref\", \"arguments\": {\"doi\": \"10.1007/978-3-031-44981-9_27\"}}"
+    },
+    {
+      "role": "user",
+      "content": "TOOL RESULT get_crossref:\n[C1] Crossref title: Reverse-Engineering of Behavior-Based Robot Components\n[C2] Crossref author 1: Dennis Meckel (no affiliation)\n[C3] Crossref author 2: Patrick Wolf (no affiliation)\n[C4] Crossref author 3: Karsten Berns (no affiliation)\n[C5] Crossref issued year: 2024\n[C6] Crossref print year: 2024\n[C7] Crossref online year: 2024\n[C8] Crossref conference year: 2023 (International Conference on Intelligent Autonomous Systems)\n[C9] Crossref container: Lecture Notes in Networks and Systems; type: book-chapter"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "arguments": {
+        "doi": "10.1007/978-3-031-44981-9_27"
+      },
+      "result": {
+        "found": true,
+        "doi": "10.1007/978-3-031-44981-9_27",
+        "title": "Reverse-Engineering of Behavior-Based Robot Components",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Dennis Meckel",
+            "given": "Dennis",
+            "family": "Meckel",
+            "position": 1,
+            "affiliations": []
+          },
+          {
+            "name": "Patrick Wolf",
+            "given": "Patrick",
+            "family": "Wolf",
+            "position": 2,
+            "affiliations": []
+          },
+          {
+            "name": "Karsten Berns",
+            "given": "Karsten",
+            "family": "Berns",
+            "position": 3,
+            "affiliations": []
+          }
+        ],
+        "years": {
+          "issued": 2024,
+          "print": 2024,
+          "online": 2024
+        },
+        "conference_name": "International Conference on Intelligent Autonomous Systems",
+        "conference_year": 2023,
+        "container_title": "Lecture Notes in Networks and Systems",
+        "type": "book-chapter"
+      },
+      "result_text": "[C1] Crossref title: Reverse-Engineering of Behavior-Based Robot Components\n[C2] Crossref author 1: Dennis Meckel (no affiliation)\n[C3] Crossref author 2: Patrick Wolf (no affiliation)\n[C4] Crossref author 3: Karsten Berns (no affiliation)\n[C5] Crossref issued year: 2024\n[C6] Crossref print year: 2024\n[C7] Crossref online year: 2024\n[C8] Crossref conference year: 2023 (International Conference on Intelligent Autonomous Systems)\n[C9] Crossref container: Lecture Notes in Networks and Systems; type: book-chapter",
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: Reverse-Engineering of Behavior-Based Robot Components"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Dennis Meckel (no affiliation)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Patrick Wolf (no affiliation)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: Karsten Berns (no affiliation)",
+      "names_karsten": true
+    },
+    {
+      "id": "C5",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2024"
+    },
+    {
+      "id": "C6",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref print year: 2024"
+    },
+    {
+      "id": "C7",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref online year: 2024"
+    },
+    {
+      "id": "C8",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref conference year: 2023 (International Conference on Intelligent Autonomous Systems)"
+    },
+    {
+      "id": "C9",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: Lecture Notes in Networks and Systems; type: book-chapter"
+    }
+  ],
+  "raw_answers": [
+    "{\"tool\": \"get_crossref\", \"arguments\": {\"doi\": \"10.1007/978-3-031-44981-9_27\"}}",
+    "{\"verdict\": \"both_ok\", \"reason\": \"Crossref supports both the lab_year (2023 as conference year) and openalex_year (2024 as issued year).\", \"evidence\": [\"C8\", \"C5\"]}"
+  ],
+  "answer": {
+    "verdict": "both_ok",
+    "reason": "Crossref supports both the lab_year (2023 as conference year) and openalex_year (2024 as issued year).",
+    "evidence": [
+      "C8",
+      "C5"
+    ],
+    "note": ""
+  },
+  "elapsed_seconds": 33.189,
+  "completed": true,
+  "source": "real",
+  "source_case_id": "15"
+}

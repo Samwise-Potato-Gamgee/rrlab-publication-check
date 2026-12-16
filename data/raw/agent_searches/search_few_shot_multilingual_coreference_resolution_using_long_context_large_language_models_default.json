@@ -1,0 +1,4669 @@
+{
+ "query": "Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models",
+ "corpus": "default",
+ "response": {
+  "meta": {
+   "count": 2222,
+   "db_response_time_ms": 186,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models) in the title, abstract, or full text",
+    "x_new_oql": "get works with (Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4416037547",
+    "doi": "https://doi.org/10.18653/v1/2025.crac-1.14",
+    "title": "Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models",
+    "display_name": "Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models",
+    "alternate_titles": [],
+    "relevance_score": 431.30923,
+    "publication_year": 2025,
+    "publication_date": "2025-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W4416037547",
+     "doi": "https://doi.org/10.18653/v1/2025.crac-1.14"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.18653/v1/2025.crac-1.14",
+     "doi": "https://doi.org/10.18653/v1/2025.crac-1.14",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2025.crac-1.14",
+     "pdf_url": "https://aclanthology.org/2025.crac-1.14.pdf",
+     "source": {
+      "id": "https://openalex.org/S7407105395",
+      "display_name": "Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_name": "Association for Computational Linguistics",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4416037564",
+      "display_name": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4416037547",
+     "https://openalex.org/W4416037564"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "diamond",
+     "oa_url": "https://aclanthology.org/2025.crac-1.14.pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5077031944",
+       "display_name": "Moiz Sajid",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Moiz Sajid",
+      "raw_affiliation_strings": [
+       "National University of Science and Technology , Islamabad , Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Science and Technology , Islamabad , Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5017459474",
+       "display_name": "Muhammad Moazam Fraz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0495-463X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0495-463X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Muhammad Fraz",
+      "raw_affiliation_strings": [
+       "National University of Science and Technology , Islamabad , Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Science and Technology , Islamabad , Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5024120099",
+       "display_name": "Seemab Latif",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5801-1568",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5801-1568"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Seemab Latif",
+      "raw_affiliation_strings": [
+       "National University of Science and Technology , Islamabad , Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Science and Technology , Islamabad , Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5057145250",
+       "display_name": "Zuhair Zafar",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2330-4384",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2330-4384"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Zuhair Zafar",
+      "raw_affiliation_strings": [
+       "National University of Science and Technology , Islamabad , Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Science and Technology , Islamabad , Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I929597975"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.2604,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 2,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.56437751,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 78,
+     "max": 83
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "154",
+     "last_page": "162"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10181",
+     "display_name": "Natural Language Processing Techniques",
+     "score": 0.8945000171661377,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10181",
+      "display_name": "Natural Language Processing Techniques",
+      "score": 0.8945000171661377,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.0982000008225441,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12031",
+      "display_name": "Speech and dialogue systems",
+      "score": 0.0010999999940395355,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/few-shot-learning",
+      "display_name": "few-shot learning",
+      "score": 0.8880000114440918
+     },
+     {
+      "id": "https://openalex.org/keywords/in-context-learning",
+      "display_name": "in-context learning",
+      "score": 0.8610000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/long-context-large-language-models",
+      "display_name": "long-context large language models",
+      "score": 0.9700000286102295
+     },
+     {
+      "id": "https://openalex.org/keywords/few-shot-prompting",
+      "display_name": "few-shot prompting",
+      "score": 0.7919999957084656
+     },
+     {
+      "id": "https://openalex.org/keywords/gemini-2-5-pro",
+      "display_name": "Gemini 2.5 Pro",
+      "score": 0.9330000281333923
+     },
+     {
+      "id": "https://openalex.org/keywords/low-resource-languages",
+      "display_name": "low-resource languages",
+      "score": 0.7080000042915344
+     },
+     {
+      "id": "https://openalex.org/keywords/inference-cost",
+      "display_name": "inference cost",
+      "score": 0.6729999780654907
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C28076734",
+      "wikidata": "https://www.wikidata.org/wiki/Q63087",
+      "display_name": "Coreference",
+      "level": 3,
+      "score": 0.7297000288963318
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7139999866485596
+     },
+     {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.61080002784729
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.6097000241279602
+     },
+     {
+      "id": "https://openalex.org/C138268822",
+      "wikidata": "https://www.wikidata.org/wiki/Q1051925",
+      "display_name": "Resolution (logic)",
+      "level": 2,
+      "score": 0.4948999881744385
+     },
+     {
+      "id": "https://openalex.org/C137293760",
+      "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+      "display_name": "Language model",
+      "level": 2,
+      "score": 0.36230000853538513
+     },
+     {
+      "id": "https://openalex.org/C155092808",
+      "wikidata": "https://www.wikidata.org/wiki/Q182557",
+      "display_name": "Computational linguistics",
+      "level": 2,
+      "score": 0.32989999651908875
+     },
+     {
+      "id": "https://openalex.org/C41895202",
+      "wikidata": "https://www.wikidata.org/wiki/Q8162",
+      "display_name": "Linguistics",
+      "level": 1,
+      "score": 0.3061999976634979
+     },
+     {
+      "id": "https://openalex.org/C2983448237",
+      "wikidata": "https://www.wikidata.org/wiki/Q1078276",
+      "display_name": "Language understanding",
+      "level": 2,
+      "score": 0.30000001192092896
+     },
+     {
+      "id": "https://openalex.org/C195324797",
+      "wikidata": "https://www.wikidata.org/wiki/Q33742",
+      "display_name": "Natural language",
+      "level": 2,
+      "score": 0.28529998660087585
+     },
+     {
+      "id": "https://openalex.org/C2776401178",
+      "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+      "display_name": "Feature (linguistics)",
+      "level": 2,
+      "score": 0.2842000126838684
+     },
+     {
+      "id": "https://openalex.org/C67186912",
+      "wikidata": "https://www.wikidata.org/wiki/Q367664",
+      "display_name": "Data modeling",
+      "level": 2,
+      "score": 0.2556999921798706
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.18653/v1/2025.crac-1.14",
+      "doi": "https://doi.org/10.18653/v1/2025.crac-1.14",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.18653/v1/2025.crac-1.14",
+      "pdf_url": "https://aclanthology.org/2025.crac-1.14.pdf",
+      "source": {
+       "id": "https://openalex.org/S7407105395",
+       "display_name": "Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310320244",
+       "host_organization_name": "Association for Computational Linguistics",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320244"
+       ],
+       "host_organization_lineage_names": [
+        "Association for Computational Linguistics"
+       ],
+       "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.18653/v1/2025.crac-1.14",
+     "doi": "https://doi.org/10.18653/v1/2025.crac-1.14",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2025.crac-1.14",
+     "pdf_url": "https://aclanthology.org/2025.crac-1.14.pdf",
+     "source": {
+      "id": "https://openalex.org/S7407105395",
+      "display_name": "Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_name": "Association for Computational Linguistics",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference",
+     "raw_type": "proceedings-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4416037547.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4416037547.grobid-xml"
+    },
+    "referenced_works_count": 14,
+    "referenced_works": [
+     "https://openalex.org/W2103076621",
+     "https://openalex.org/W2738152205",
+     "https://openalex.org/W2797051334",
+     "https://openalex.org/W2962753370",
+     "https://openalex.org/W2969605360",
+     "https://openalex.org/W4327656139",
+     "https://openalex.org/W4378469572",
+     "https://openalex.org/W4385573907",
+     "https://openalex.org/W4389519312",
+     "https://openalex.org/W4404783365",
+     "https://openalex.org/W4404783871",
+     "https://openalex.org/W4404784120",
+     "https://openalex.org/W6948369276",
+     "https://openalex.org/W7131799499"
+    ],
+    "related_works": [
+     "https://openalex.org/W4416037869",
+     "https://openalex.org/W7118648461",
+     "https://openalex.org/W4416037941",
+     "https://openalex.org/W7166822215",
+     "https://openalex.org/W4416037876",
+     "https://openalex.org/W4416037871",
+     "https://openalex.org/W4297847400",
+     "https://openalex.org/W4404783475",
+     "https://openalex.org/W4389523866",
+     "https://openalex.org/W4297433895"
+    ],
+    "abstract_inverted_index": {
+     "In": [
+      0
+     ],
+     "this": [
+      1,
+      128
+     ],
+     "work,": [
+      2,
+      175
+     ],
+     "we": [
+      3,
+      45
+     ],
+     "present": [
+      4
+     ],
+     "our": [
+      5,
+      26,
+      165
+     ],
+     "system,": [
+      6
+     ],
+     "which": [
+      7
+     ],
+     "ranked": [
+      8
+     ],
+     "second": [
+      9
+     ],
+     "in": [
+      10,
+      35,
+      133,
+      177
+     ],
+     "the": [
+      11,
+      42,
+      52,
+      58,
+      61,
+      64,
+      76,
+      85,
+      92,
+      106,
+      114,
+      122,
+      143
+     ],
+     "CRAC": [
+      12
+     ],
+     "2025": [
+      13
+     ],
+     "Shared": [
+      14
+     ],
+     "Task": [
+      15
+     ],
+     "on": [
+      16,
+      105
+     ],
+     "Multilingual": [
+      17
+     ],
+     "Coreference": [
+      18
+     ],
+     "Resolution": [
+      19
+     ],
+     "(LLM": [
+      20
+     ],
+     "Track).": [
+      21
+     ],
+     "For": [
+      22
+     ],
+     "multilingual": [
+      23,
+      150
+     ],
+     "coreference": [
+      24,
+      151
+     ],
+     "resolution,": [
+      25
+     ],
+     "system": [
+      27,
+      97
+     ],
+     "mainly": [
+      28
+     ],
+     "uses": [
+      29
+     ],
+     "long-context": [
+      30,
+      89,
+      146
+     ],
+     "large": [
+      31
+     ],
+     "language": [
+      32
+     ],
+     "models": [
+      33
+     ],
+     "(LLMs)": [
+      34
+     ],
+     "a": [
+      36,
+      99
+     ],
+     "few-shot": [
+      37,
+      47,
+      117
+     ],
+     "in-context": [
+      38
+     ],
+     "learning": [
+      39
+     ],
+     "setting.": [
+      40
+     ],
+     "Among": [
+      41
+     ],
+     "various": [
+      43
+     ],
+     "approaches": [
+      44
+     ],
+     "explored,": [
+      46
+     ],
+     "prompting": [
+      48
+     ],
+     "proved": [
+      49
+     ],
+     "to": [
+      50,
+      57,
+      121
+     ],
+     "be": [
+      51
+     ],
+     "most": [
+      53
+     ],
+     "effective,": [
+      54
+     ],
+     "particularly": [
+      55,
+      176
+     ],
+     "due": [
+      56
+     ],
+     "complexity": [
+      59
+     ],
+     "of": [
+      60,
+      66,
+      75,
+      84,
+      94,
+      103,
+      116,
+      135,
+      145
+     ],
+     "task": [
+      62
+     ],
+     "and": [
+      63,
+      138,
+      170
+     ],
+     "availability": [
+      65
+     ],
+     "high-quality": [
+      67
+     ],
+     "data": [
+      68
+     ],
+     "with": [
+      69,
+      113,
+      131,
+      158
+     ],
+     "referential": [
+      70
+     ],
+     "relationships": [
+      71
+     ],
+     "provided": [
+      72
+     ],
+     "as": [
+      73
+     ],
+     "part": [
+      74
+     ],
+     "competition.": [
+      77
+     ],
+     "We": [
+      78
+     ],
+     "employed": [
+      79
+     ],
+     "Gemini": [
+      80
+     ],
+     "2.5": [
+      81
+     ],
+     "Pro,": [
+      82
+     ],
+     "one": [
+      83
+     ],
+     "best": [
+      86
+     ],
+     "available": [
+      87
+     ],
+     "closed-source": [
+      88
+     ],
+     "LLMs": [
+      90,
+      147
+     ],
+     "at": [
+      91
+     ],
+     "time": [
+      93
+     ],
+     "submission.": [
+      95
+     ],
+     "Our": [
+      96
+     ],
+     "achieved": [
+      98
+     ],
+     "CoNLL": [
+      100
+     ],
+     "F1": [
+      101
+     ],
+     "score": [
+      102
+     ],
+     "61.74": [
+      104
+     ],
+     "mini-testset,": [
+      107
+     ],
+     "demonstrating": [
+      108
+     ],
+     "that": [
+      109
+     ],
+     "performance": [
+      110
+     ],
+     "improves": [
+      111
+     ],
+     "significantly": [
+      112
+     ],
+     "number": [
+      115
+     ],
+     "examples": [
+      118
+     ],
+     "provided,": [
+      119
+     ],
+     "thanks": [
+      120
+     ],
+     "model’s": [
+      123
+     ],
+     "extended": [
+      124
+     ],
+     "context": [
+      125
+     ],
+     "window.": [
+      126
+     ],
+     "While": [
+      127
+     ],
+     "approach": [
+      129
+     ],
+     "comes": [
+      130
+     ],
+     "trade-offs": [
+      132
+     ],
+     "terms": [
+      134
+     ],
+     "inference": [
+      136
+     ],
+     "cost": [
+      137
+     ],
+     "response": [
+      139
+     ],
+     "latency,": [
+      140
+     ],
+     "it": [
+      141
+     ],
+     "highlights": [
+      142
+     ],
+     "potential": [
+      144
+     ],
+     "for": [
+      148,
+      173,
+      180
+     ],
+     "tackling": [
+      149
+     ],
+     "without": [
+      152
+     ],
+     "task-specific": [
+      153
+     ],
+     "fine-tuning.": [
+      154
+     ],
+     "Although": [
+      155
+     ],
+     "direct": [
+      156
+     ],
+     "comparisons": [
+      157
+     ],
+     "traditional": [
+      159
+     ],
+     "supervised": [
+      160
+     ],
+     "systems": [
+      161
+     ],
+     "are": [
+      162
+     ],
+     "not": [
+      163
+     ],
+     "straightforward,": [
+      164
+     ],
+     "findings": [
+      166
+     ],
+     "provide": [
+      167
+     ],
+     "valuable": [
+      168
+     ],
+     "insights": [
+      169
+     ],
+     "open": [
+      171
+     ],
+     "avenues": [
+      172
+     ],
+     "future": [
+      174
+     ],
+     "expanding": [
+      178
+     ],
+     "support": [
+      179
+     ],
+     "low-resource": [
+      181
+     ],
+     "languages.": [
+      182
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416037547",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-07T08:38:52.554165",
+    "created_date": "2025-11-08T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7106805704",
+    "doi": "https://doi.org/10.48448/r8e2-7k92",
+    "title": "Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models",
+    "display_name": "Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models",
+    "alternate_titles": [],
+    "relevance_score": 424.70886,
+    "publication_year": 2025,
+    "publication_date": "2025-10-25",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7106805704",
+     "doi": "https://doi.org/10.48448/r8e2-7k92"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.48448/r8e2-7k92",
+     "doi": "https://doi.org/10.48448/r8e2-7k92",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.48448/r8e2-7k92",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S7407053148",
+      "display_name": "Underline Science Inc.",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "Audiovisual"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7106805704"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "other",
+    "is_traditional": false,
+    "indexed_in": [
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://doi.org/10.48448/r8e2-7k92",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Association for Computational Linguistics 2025",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Association for Computational Linguistics 2025",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": null,
+       "display_name": "Sajid, Moiz",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Sajid, Moiz",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10181",
+     "display_name": "Natural Language Processing Techniques",
+     "score": 0.8740000128746033,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10181",
+      "display_name": "Natural Language Processing Techniques",
+      "score": 0.8740000128746033,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.11659999936819077,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12031",
+      "display_name": "Speech and dialogue systems",
+      "score": 0.00139999995008111,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/few-shot-learning",
+      "display_name": "few-shot learning",
+      "score": 0.9020000100135803
+     },
+     {
+      "id": "https://openalex.org/keywords/in-context-learning",
+      "display_name": "in-context learning",
+      "score": 0.8550000190734863
+     },
+     {
+      "id": "https://openalex.org/keywords/long-context-large-language-models",
+      "display_name": "long-context large language models",
+      "score": 0.972000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/few-shot-prompting",
+      "display_name": "few-shot prompting",
+      "score": 0.8199999928474426
+     },
+     {
+      "id": "https://openalex.org/keywords/gemini-2-5-pro",
+      "display_name": "Gemini 2.5 Pro",
+      "score": 0.9409999847412109
+     },
+     {
+      "id": "https://openalex.org/keywords/low-resource-languages",
+      "display_name": "low-resource languages",
+      "score": 0.718999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/inference-cost",
+      "display_name": "inference cost",
+      "score": 0.6449999809265137
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C28076734",
+      "wikidata": "https://www.wikidata.org/wiki/Q63087",
+      "display_name": "Coreference",
+      "level": 3,
+      "score": 0.9764999747276306
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.8245999813079834
+     },
+     {
+      "id": "https://openalex.org/C2780451532",
+      "wikidata": "https://www.wikidata.org/wiki/Q759676",
+      "display_name": "Task (project management)",
+      "level": 2,
+      "score": 0.7050999999046326
+     },
+     {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.6862999796867371
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.6517999768257141
+     },
+     {
+      "id": "https://openalex.org/C2776214188",
+      "wikidata": "https://www.wikidata.org/wiki/Q408386",
+      "display_name": "Inference",
+      "level": 2,
+      "score": 0.6450999975204468
+     },
+     {
+      "id": "https://openalex.org/C2779343474",
+      "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+      "display_name": "Context (archaeology)",
+      "level": 2,
+      "score": 0.6391000151634216
+     },
+     {
+      "id": "https://openalex.org/C138268822",
+      "wikidata": "https://www.wikidata.org/wiki/Q1051925",
+      "display_name": "Resolution (logic)",
+      "level": 2,
+      "score": 0.6158999800682068
+     },
+     {
+      "id": "https://openalex.org/C51632099",
+      "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+      "display_name": "Training set",
+      "level": 2,
+      "score": 0.44769999384880066
+     },
+     {
+      "id": "https://openalex.org/C137293760",
+      "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+      "display_name": "Language model",
+      "level": 2,
+      "score": 0.4230000078678131
+     },
+     {
+      "id": "https://openalex.org/C155092808",
+      "wikidata": "https://www.wikidata.org/wiki/Q182557",
+      "display_name": "Computational linguistics",
+      "level": 2,
+      "score": 0.3749000132083893
+     },
+     {
+      "id": "https://openalex.org/C2983448237",
+      "wikidata": "https://www.wikidata.org/wiki/Q1078276",
+      "display_name": "Language understanding",
+      "level": 2,
+      "score": 0.3596000075340271
+     },
+     {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.3513999879360199
+     },
+     {
+      "id": "https://openalex.org/C2776145971",
+      "wikidata": "https://www.wikidata.org/wiki/Q30673951",
+      "display_name": "Labeled data",
+      "level": 2,
+      "score": 0.3407999873161316
+     },
+     {
+      "id": "https://openalex.org/C108583219",
+      "wikidata": "https://www.wikidata.org/wiki/Q197536",
+      "display_name": "Deep learning",
+      "level": 2,
+      "score": 0.2581000030040741
+     },
+     {
+      "id": "https://openalex.org/C175154964",
+      "wikidata": "https://www.wikidata.org/wiki/Q380077",
+      "display_name": "Task analysis",
+      "level": 3,
+      "score": 0.25450000166893005
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.48448/r8e2-7k92",
+      "doi": "https://doi.org/10.48448/r8e2-7k92",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.48448/r8e2-7k92",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S7407053148",
+       "display_name": "Underline Science Inc.",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Audiovisual"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.48448/r8e2-7k92",
+     "doi": "https://doi.org/10.48448/r8e2-7k92",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.48448/r8e2-7k92",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S7407053148",
+      "display_name": "Underline Science Inc.",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "Audiovisual"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W7170062033",
+     "https://openalex.org/W7118648461",
+     "https://openalex.org/W7106789766",
+     "https://openalex.org/W7106847480",
+     "https://openalex.org/W4416037871",
+     "https://openalex.org/W4297847400",
+     "https://openalex.org/W4404783475",
+     "https://openalex.org/W4297433895",
+     "https://openalex.org/W4403751213",
+     "https://openalex.org/W4389523866"
+    ],
+    "abstract_inverted_index": {
+     "In": [
+      0
+     ],
+     "this": [
+      1,
+      128
+     ],
+     "work,": [
+      2,
+      175
+     ],
+     "we": [
+      3,
+      45
+     ],
+     "present": [
+      4
+     ],
+     "our": [
+      5,
+      26,
+      165
+     ],
+     "system,": [
+      6
+     ],
+     "which": [
+      7
+     ],
+     "ranked": [
+      8
+     ],
+     "second": [
+      9
+     ],
+     "in": [
+      10,
+      35,
+      133,
+      177
+     ],
+     "the": [
+      11,
+      42,
+      52,
+      58,
+      61,
+      64,
+      76,
+      85,
+      92,
+      106,
+      114,
+      122,
+      143
+     ],
+     "CRAC": [
+      12
+     ],
+     "2025": [
+      13
+     ],
+     "Shared": [
+      14
+     ],
+     "Task": [
+      15
+     ],
+     "on": [
+      16,
+      105
+     ],
+     "Multilingual": [
+      17
+     ],
+     "Coreference": [
+      18
+     ],
+     "Resolution": [
+      19
+     ],
+     "(LLM": [
+      20
+     ],
+     "Track).": [
+      21
+     ],
+     "For": [
+      22
+     ],
+     "multilingual": [
+      23,
+      150
+     ],
+     "coreference": [
+      24,
+      151
+     ],
+     "resolution,": [
+      25
+     ],
+     "system": [
+      27,
+      97
+     ],
+     "mainly": [
+      28
+     ],
+     "uses": [
+      29
+     ],
+     "long-context": [
+      30,
+      89,
+      146
+     ],
+     "large": [
+      31
+     ],
+     "language": [
+      32
+     ],
+     "models": [
+      33
+     ],
+     "(LLMs)": [
+      34
+     ],
+     "a": [
+      36,
+      99
+     ],
+     "few-shot": [
+      37,
+      47,
+      117
+     ],
+     "in-context": [
+      38
+     ],
+     "learning": [
+      39
+     ],
+     "setting.": [
+      40
+     ],
+     "Among": [
+      41
+     ],
+     "various": [
+      43
+     ],
+     "approaches": [
+      44
+     ],
+     "explored,": [
+      46
+     ],
+     "prompting": [
+      48
+     ],
+     "proved": [
+      49
+     ],
+     "to": [
+      50,
+      57,
+      121
+     ],
+     "be": [
+      51
+     ],
+     "most": [
+      53
+     ],
+     "effective,": [
+      54
+     ],
+     "particularly": [
+      55,
+      176
+     ],
+     "due": [
+      56
+     ],
+     "complexity": [
+      59
+     ],
+     "of": [
+      60,
+      66,
+      75,
+      84,
+      94,
+      103,
+      116,
+      135,
+      145
+     ],
+     "task": [
+      62
+     ],
+     "and": [
+      63,
+      138,
+      170
+     ],
+     "availability": [
+      65
+     ],
+     "high-quality": [
+      67
+     ],
+     "data": [
+      68
+     ],
+     "with": [
+      69,
+      113,
+      131,
+      158
+     ],
+     "referential": [
+      70
+     ],
+     "relationships": [
+      71
+     ],
+     "provided": [
+      72
+     ],
+     "as": [
+      73
+     ],
+     "part": [
+      74
+     ],
+     "competition.": [
+      77
+     ],
+     "We": [
+      78
+     ],
+     "employed": [
+      79
+     ],
+     "Gemini": [
+      80
+     ],
+     "2.5": [
+      81
+     ],
+     "Pro,": [
+      82
+     ],
+     "one": [
+      83
+     ],
+     "best": [
+      86
+     ],
+     "available": [
+      87
+     ],
+     "closed-source": [
+      88
+     ],
+     "LLMs": [
+      90,
+      147
+     ],
+     "at": [
+      91
+     ],
+     "time": [
+      93
+     ],
+     "submission.": [
+      95
+     ],
+     "Our": [
+      96
+     ],
+     "achieved": [
+      98
+     ],
+     "CoNLL": [
+      100
+     ],
+     "F1": [
+      101
+     ],
+     "score": [
+      102
+     ],
+     "61.74": [
+      104
+     ],
+     "mini-testset,": [
+      107
+     ],
+     "demonstrating": [
+      108
+     ],
+     "that": [
+      109
+     ],
+     "performance": [
+      110
+     ],
+     "improves": [
+      111
+     ],
+     "significantly": [
+      112
+     ],
+     "number": [
+      115
+     ],
+     "examples": [
+      118
+     ],
+     "provided,": [
+      119
+     ],
+     "thanks": [
+      120
+     ],
+     "model's": [
+      123
+     ],
+     "extended": [
+      124
+     ],
+     "context": [
+      125
+     ],
+     "window.": [
+      126
+     ],
+     "While": [
+      127
+     ],
+     "approach": [
+      129
+     ],
+     "comes": [
+      130
+     ],
+     "trade-offs": [
+      132
+     ],
+     "terms": [
+      134
+     ],
+     "inference": [
+      136
+     ],
+     "cost": [
+      137
+     ],
+     "response": [
+      139
+     ],
+     "latency,": [
+      140
+     ],
+     "it": [
+      141
+     ],
+     "highlights": [
+      142
+     ],
+     "potential": [
+      144
+     ],
+     "for": [
+      148,
+      173,
+      180
+     ],
+     "tackling": [
+      149
+     ],
+     "without": [
+      152
+     ],
+     "task-specific": [
+      153
+     ],
+     "fine-tuning.": [
+      154
+     ],
+     "Although": [
+      155
+     ],
+     "direct": [
+      156
+     ],
+     "comparisons": [
+      157
+     ],
+     "traditional": [
+      159
+     ],
+     "supervised": [
+      160
+     ],
+     "systems": [
+      161
+     ],
+     "are": [
+      162
+     ],
+     "not": [
+      163
+     ],
+     "straightforward,": [
+      164
+     ],
+     "findings": [
+      166
+     ],
+     "provide": [
+      167
+     ],
+     "valuable": [
+      168
+     ],
+     "insights": [
+      169
+     ],
+     "open": [
+      171
+     ],
+     "avenues": [
+      172
+     ],
+     "future": [
+      174
+     ],
+     "expanding": [
+      178
+     ],
+     "support": [
+      179
+     ],
+     "low-resource": [
+      181
+     ],
+     "languages.": [
+      182
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7106805704",
+    "counts_by_year": [],
+    "updated_date": "2026-11-14T11:04:58.165337",
+    "created_date": "2025-11-28T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4416037869",
+    "doi": "https://doi.org/10.18653/v1/2025.crac-1.13",
+    "title": "Few-Shot Coreference Resolution with Semantic Difficulty Metrics and In-Context Learning",
+    "display_name": "Few-Shot Coreference Resolution with Semantic Difficulty Metrics and In-Context Learning",
+    "alternate_titles": [],
+    "relevance_score": 70.78524,
+    "publication_year": 2025,
+    "publication_date": "2025-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W4416037869",
+     "doi": "https://doi.org/10.18653/v1/2025.crac-1.13"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.18653/v1/2025.crac-1.13",
+     "doi": "https://doi.org/10.18653/v1/2025.crac-1.13",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2025.crac-1.13",
+     "pdf_url": "https://aclanthology.org/2025.crac-1.13.pdf",
+     "source": {
+      "id": "https://openalex.org/S7407105395",
+      "display_name": "Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_name": "Association for Computational Linguistics",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4416037564",
+      "display_name": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4416037869",
+     "https://openalex.org/W4416037564"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "diamond",
+     "oa_url": "https://aclanthology.org/2025.crac-1.13.pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Nguyen Xuan Phuc",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nguyen Xuan Phuc",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5050764993",
+       "display_name": "Dang Van Thin",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8340-1405",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8340-1405"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Dang Van Thin",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.2604,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 2,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.56437751,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 78,
+     "max": 83
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "149",
+     "last_page": "153"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10181",
+     "display_name": "Natural Language Processing Techniques",
+     "score": 0.9169999957084656,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10181",
+      "display_name": "Natural Language Processing Techniques",
+      "score": 0.9169999957084656,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.07440000027418137,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12031",
+      "display_name": "Speech and dialogue systems",
+      "score": 0.0015999999595806003,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/coreference-resolution",
+      "display_name": "coreference resolution",
+      "score": 0.9739999771118164
+     },
+     {
+      "id": "https://openalex.org/keywords/few-shot-learning",
+      "display_name": "few-shot learning",
+      "score": 0.9340000152587891
+     },
+     {
+      "id": "https://openalex.org/keywords/in-context-learning",
+      "display_name": "in-context learning",
+      "score": 0.859000027179718
+     },
+     {
+      "id": "https://openalex.org/keywords/sample-selection",
+      "display_name": "sample selection",
+      "score": 0.7590000033378601
+     },
+     {
+      "id": "https://openalex.org/keywords/pronoun-ambiguity",
+      "display_name": "pronoun ambiguity",
+      "score": 0.7250000238418579
+     },
+     {
+      "id": "https://openalex.org/keywords/prompt-engineering",
+      "display_name": "prompt engineering",
+      "score": 0.5490000247955322
+     },
+     {
+      "id": "https://openalex.org/keywords/grok-3",
+      "display_name": "Grok 3",
+      "score": 0.8880000114440918
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7150999903678894
+     },
+     {
+      "id": "https://openalex.org/C28076734",
+      "wikidata": "https://www.wikidata.org/wiki/Q63087",
+      "display_name": "Coreference",
+      "level": 3,
+      "score": 0.6636000275611877
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.6539999842643738
+     },
+     {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.5412999987602234
+     },
+     {
+      "id": "https://openalex.org/C138268822",
+      "wikidata": "https://www.wikidata.org/wiki/Q1051925",
+      "display_name": "Resolution (logic)",
+      "level": 2,
+      "score": 0.5099999904632568
+     },
+     {
+      "id": "https://openalex.org/C184337299",
+      "wikidata": "https://www.wikidata.org/wiki/Q1437428",
+      "display_name": "Semantics (computer science)",
+      "level": 2,
+      "score": 0.36489999294281006
+     },
+     {
+      "id": "https://openalex.org/C51632099",
+      "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+      "display_name": "Training set",
+      "level": 2,
+      "score": 0.31839999556541443
+     },
+     {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.2915000021457672
+     },
+     {
+      "id": "https://openalex.org/C153180895",
+      "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+      "display_name": "Pattern recognition (psychology)",
+      "level": 2,
+      "score": 0.27900001406669617
+     },
+     {
+      "id": "https://openalex.org/C2776401178",
+      "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+      "display_name": "Feature (linguistics)",
+      "level": 2,
+      "score": 0.27459999918937683
+     },
+     {
+      "id": "https://openalex.org/C177264268",
+      "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+      "display_name": "Set (abstract data type)",
+      "level": 2,
+      "score": 0.25099998712539673
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.18653/v1/2025.crac-1.13",
+      "doi": "https://doi.org/10.18653/v1/2025.crac-1.13",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.18653/v1/2025.crac-1.13",
+      "pdf_url": "https://aclanthology.org/2025.crac-1.13.pdf",
+      "source": {
+       "id": "https://openalex.org/S7407105395",
+       "display_name": "Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310320244",
+       "host_organization_name": "Association for Computational Linguistics",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320244"
+       ],
+       "host_organization_lineage_names": [
+        "Association for Computational Linguistics"
+       ],
+       "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.18653/v1/2025.crac-1.13",
+     "doi": "https://doi.org/10.18653/v1/2025.crac-1.13",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.18653/v1/2025.crac-1.13",
+     "pdf_url": "https://aclanthology.org/2025.crac-1.13.pdf",
+     "source": {
+      "id": "https://openalex.org/S7407105395",
+      "display_name": "Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_name": "Association for Computational Linguistics",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference",
+     "raw_type": "proceedings-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4416037869.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4416037869.grobid-xml"
+    },
+    "referenced_works_count": 11,
+    "referenced_works": [
+     "https://openalex.org/W2102366626",
+     "https://openalex.org/W2757254625",
+     "https://openalex.org/W2962753370",
+     "https://openalex.org/W2963341956",
+     "https://openalex.org/W3030163527",
+     "https://openalex.org/W4296413744",
+     "https://openalex.org/W4310829078",
+     "https://openalex.org/W4385570870",
+     "https://openalex.org/W4404782964",
+     "https://openalex.org/W4404783365",
+     "https://openalex.org/W7208939476"
+    ],
+    "related_works": [
+     "https://openalex.org/W7220566620",
+     "https://openalex.org/W4416037547",
+     "https://openalex.org/W4416037941",
+     "https://openalex.org/W7166822215",
+     "https://openalex.org/W7166802051",
+     "https://openalex.org/W4389523866",
+     "https://openalex.org/W4404783475",
+     "https://openalex.org/W7166865462",
+     "https://openalex.org/W7118648461",
+     "https://openalex.org/W4415088432"
+    ],
+    "abstract_inverted_index": {
+     "This": [
+      0
+     ],
+     "paper": [
+      1
+     ],
+     "presents": [
+      2
+     ],
+     "our": [
+      3,
+      41
+     ],
+     "submission": [
+      4
+     ],
+     "to": [
+      5,
+      55,
+      83
+     ],
+     "the": [
+      6,
+      16,
+      28,
+      70,
+      100
+     ],
+     "CRAC": [
+      7,
+      101
+     ],
+     "2025": [
+      8,
+      102
+     ],
+     "Shared": [
+      9
+     ],
+     "Task": [
+      10
+     ],
+     "on": [
+      11
+     ],
+     "Multilingual": [
+      12
+     ],
+     "Coreference": [
+      13
+     ],
+     "Resolution": [
+      14
+     ],
+     "in": [
+      15,
+      86,
+      99
+     ],
+     "LLM": [
+      17
+     ],
+     "track.": [
+      18
+     ],
+     "We": [
+      19
+     ],
+     "propose": [
+      20
+     ],
+     "a": [
+      21,
+      44
+     ],
+     "prompt-based": [
+      22
+     ],
+     "few-shot": [
+      23
+     ],
+     "coreference": [
+      24,
+      88
+     ],
+     "resolution": [
+      25
+     ],
+     "system": [
+      26
+     ],
+     "where": [
+      27
+     ],
+     "final": [
+      29
+     ],
+     "inference": [
+      30
+     ],
+     "is": [
+      31,
+      43
+     ],
+     "performed": [
+      32
+     ],
+     "by": [
+      33
+     ],
+     "Grok-3": [
+      34,
+      85
+     ],
+     "using": [
+      35
+     ],
+     "in-context": [
+      36
+     ],
+     "learning.": [
+      37
+     ],
+     "The": [
+      38
+     ],
+     "core": [
+      39
+     ],
+     "of": [
+      40
+     ],
+     "methodology": [
+      42
+     ],
+     "difficulty-": [
+      45
+     ],
+     "aware": [
+      46
+     ],
+     "sample": [
+      47
+     ],
+     "selection": [
+      48
+     ],
+     "pipeline": [
+      49
+     ],
+     "that": [
+      50
+     ],
+     "leverages": [
+      51
+     ],
+     "Gemini": [
+      52
+     ],
+     "Flash": [
+      53
+     ],
+     "2.0": [
+      54
+     ],
+     "compute": [
+      56
+     ],
+     "semantic": [
+      57
+     ],
+     "difficulty": [
+      58
+     ],
+     "metrics,": [
+      59
+     ],
+     "including": [
+      60
+     ],
+     "mention": [
+      61
+     ],
+     "dissimilarity": [
+      62
+     ],
+     "and": [
+      63,
+      68,
+      90
+     ],
+     "pronoun": [
+      64
+     ],
+     "ambiguity.": [
+      65
+     ],
+     "By": [
+      66
+     ],
+     "identifying": [
+      67
+     ],
+     "selecting": [
+      69
+     ],
+     "most": [
+      71
+     ],
+     "challenging": [
+      72
+     ],
+     "training": [
+      73
+     ],
+     "samples": [
+      74
+     ],
+     "for": [
+      75
+     ],
+     "each": [
+      76
+     ],
+     "language,": [
+      77
+     ],
+     "we": [
+      78
+     ],
+     "construct": [
+      79
+     ],
+     "highly": [
+      80
+     ],
+     "informative": [
+      81
+     ],
+     "prompts": [
+      82
+     ],
+     "guide": [
+      84
+     ],
+     "predicting": [
+      87
+     ],
+     "chains": [
+      89
+     ],
+     "reconstructing": [
+      91
+     ],
+     "zero": [
+      92
+     ],
+     "anaphora.": [
+      93
+     ],
+     "Our": [
+      94
+     ],
+     "approach": [
+      95
+     ],
+     "secured": [
+      96
+     ],
+     "3rd": [
+      97
+     ],
+     "place": [
+      98
+     ],
+     "shared": [
+      103
+     ],
+     "task.": [
+      104
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416037869",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2025-11-08T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4385689081",
+    "doi": "https://doi.org/10.1162/tacl_a_00581",
+    "title": "Multilingual Coreference Resolution in Multiparty Dialogue",
+    "display_name": "Multilingual Coreference Resolution in Multiparty Dialogue",
+    "alternate_titles": [],
+    "relevance_score": 70.765724,
+    "publication_year": 2023,
+    "publication_date": "2023-08-07",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4385689081",
+     "doi": "https://doi.org/10.1162/tacl_a_00581",
+     "arxiv": "https://arxiv.org/abs/2208.01307"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1162/tacl_a_00581",
+     "doi": "https://doi.org/10.1162/tacl_a_00581",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1162/tacl_a_00581",
+     "pdf_url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00581/2153191/tacl_a_00581.pdf",
+     "source": {
+      "id": "https://openalex.org/S2729999759",
+      "display_name": "Transactions of the Association for Computational Linguistics",
+      "issn_l": "2307-387X",
+      "issn": [
+       "2307-387X"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "ccf-b",
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "jufo-1",
+       "norway-2",
+       "poland-20",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_name": "Association for Computational Linguistics",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Transactions of the Association for Computational Linguistics",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4385689081"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite",
+     "doaj"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "diamond",
+     "oa_url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00581/2153191/tacl_a_00581.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5101882088",
+       "display_name": "Boyuan Zheng",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1223-9230",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1223-9230"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I145311948",
+        "display_name": "Johns Hopkins University",
+        "ror": "https://ror.org/00za53h95",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Boyuan Zheng",
+      "raw_affiliation_strings": [
+       "Johns Hopkins University, USA. bzheng12@jhu.edu"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Johns Hopkins University, USA. bzheng12@jhu.edu",
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5018805044",
+       "display_name": "Patrick Xia",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1290206253",
+        "display_name": "Microsoft (United States)",
+        "ror": "https://ror.org/00d0nc645",
+        "country_code": "US",
+        "type": "company",
+        "lineage": [
+         "https://openalex.org/I1290206253"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Patrick Xia",
+      "raw_affiliation_strings": [
+       "Microsoft Semantic Machines, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Microsoft Semantic Machines, USA",
+        "institution_ids": [
+         "https://openalex.org/I1290206253"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5067578148",
+       "display_name": "Mahsa Yarmohammadi",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0003-0846-1186",
+       "observed_orcids": [
+        "https://orcid.org/0009-0003-0846-1186"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I145311948",
+        "display_name": "Johns Hopkins University",
+        "ror": "https://ror.org/00za53h95",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Mahsa Yarmohammadi",
+      "raw_affiliation_strings": [
+       "Johns Hopkins University, USA. mahsa@jhu.edu"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Johns Hopkins University, USA. mahsa@jhu.edu",
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5075825791",
+       "display_name": "Benjamin Van Durme",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4328-4288",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4328-4288"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I145311948",
+        "display_name": "Johns Hopkins University",
+        "ror": "https://ror.org/00za53h95",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Benjamin Van Durme",
+      "raw_affiliation_strings": [
+       "Johns Hopkins University, USA. vandurme@jhu.edu"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Johns Hopkins University, USA. vandurme@jhu.edu",
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5067578148",
+     "https://openalex.org/A5075825791",
+     "https://openalex.org/A5101882088"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I145311948"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.6947,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 13,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.68520887,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 88,
+     "max": 89
+    },
+    "biblio": {
+     "volume": "11",
+     "issue": null,
+     "first_page": "922",
+     "last_page": "940"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10181",
+     "display_name": "Natural Language Processing Techniques",
+     "score": 0.6240000128746033,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10181",
+      "display_name": "Natural Language Processing Techniques",
+      "score": 0.6240000128746033,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12031",
+      "display_name": "Speech and dialogue systems",
+      "score": 0.2379000037908554,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.10849999636411667,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/multiparty-conversation",
+      "display_name": "multi-party conversation",
+      "score": 0.9919999837875366
+     },
+     {
+      "id": "https://openalex.org/keywords/annotation-projection",
+      "display_name": "annotation projection",
+      "score": 0.6290000081062317
+     },
+     {
+      "id": "https://openalex.org/keywords/subtitles",
+      "display_name": "subtitles",
+      "score": 0.8019999861717224
+     },
+     {
+      "id": "https://openalex.org/keywords/chinese",
+      "display_name": "Chinese",
+      "score": 0.6460000276565552
+     },
+     {
+      "id": "https://openalex.org/keywords/persian-language",
+      "display_name": "Persian language",
+      "score": 0.9950000047683716
+     },
+     {
+      "id": "https://openalex.org/keywords/data-augmentation",
+      "display_name": "data augmentation",
+      "score": 0.906000018119812
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C28076734",
+      "wikidata": "https://www.wikidata.org/wiki/Q63087",
+      "display_name": "Coreference",
+      "level": 3,
+      "score": 0.9846064448356628
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.9075431823730469
+     },
+     {
+      "id": "https://openalex.org/C2776321320",
+      "wikidata": "https://www.wikidata.org/wiki/Q857525",
+      "display_name": "Annotation",
+      "level": 2,
+      "score": 0.6303465366363525
+     },
+     {
+      "id": "https://openalex.org/C138268822",
+      "wikidata": "https://www.wikidata.org/wiki/Q1051925",
+      "display_name": "Resolution (logic)",
+      "level": 2,
+      "score": 0.5672491788864136
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.5559930205345154
+     },
+     {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.5530319809913635
+     },
+     {
+      "id": "https://openalex.org/C2780451532",
+      "wikidata": "https://www.wikidata.org/wiki/Q759676",
+      "display_name": "Task (project management)",
+      "level": 2,
+      "score": 0.5361565947532654
+     },
+     {
+      "id": "https://openalex.org/C2781235140",
+      "wikidata": "https://www.wikidata.org/wiki/Q275131",
+      "display_name": "Scratch",
+      "level": 2,
+      "score": 0.4778323173522949
+     },
+     {
+      "id": "https://openalex.org/C137293760",
+      "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+      "display_name": "Language model",
+      "level": 2,
+      "score": 0.4488051235675812
+     },
+     {
+      "id": "https://openalex.org/C57493831",
+      "wikidata": "https://www.wikidata.org/wiki/Q3134666",
+      "display_name": "Projection (relational algebra)",
+      "level": 2,
+      "score": 0.4254569709300995
+     },
+     {
+      "id": "https://openalex.org/C23123220",
+      "wikidata": "https://www.wikidata.org/wiki/Q816826",
+      "display_name": "Information retrieval",
+      "level": 1,
+      "score": 0.3323533535003662
+     },
+     {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.13443365693092346
+     },
+     {
+      "id": "https://openalex.org/C11413529",
+      "wikidata": "https://www.wikidata.org/wiki/Q8366",
+      "display_name": "Algorithm",
+      "level": 1,
+      "score": 0.07109162211418152
+     },
+     {
+      "id": "https://openalex.org/C187736073",
+      "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+      "display_name": "Management",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C162324750",
+      "wikidata": "https://www.wikidata.org/wiki/Q8134",
+      "display_name": "Economics",
+      "level": 0,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.1162/tacl_a_00581",
+      "doi": "https://doi.org/10.1162/tacl_a_00581",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1162/tacl_a_00581",
+      "pdf_url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00581/2153191/tacl_a_00581.pdf",
+      "source": {
+       "id": "https://openalex.org/S2729999759",
+       "display_name": "Transactions of the Association for Computational Linguistics",
+       "issn_l": "2307-387X",
+       "issn": [
+        "2307-387X"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "ccf-b",
+        "cwts-core",
+        "doaj",
+        "dongbi-b",
+        "jufo-1",
+        "norway-2",
+        "poland-20",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310320244",
+       "host_organization_name": "Association for Computational Linguistics",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320244"
+       ],
+       "host_organization_lineage_names": [
+        "Association for Computational Linguistics"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Transactions of the Association for Computational Linguistics",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:2208.01307",
+      "doi": "https://doi.org/10.48550/arxiv.2208.01307",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2208.01307",
+      "pdf_url": "https://arxiv.org/pdf/2208.01307",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:5a61e0d5a860485e8fdc6ba1d9ccba94",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/5a61e0d5a860485e8fdc6ba1d9ccba94",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Transactions of the Association for Computational Linguistics, Vol 11 (2023)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1162/tacl_a_00581",
+     "doi": "https://doi.org/10.1162/tacl_a_00581",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1162/tacl_a_00581",
+     "pdf_url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00581/2153191/tacl_a_00581.pdf",
+     "source": {
+      "id": "https://openalex.org/S2729999759",
+      "display_name": "Transactions of the Association for Computational Linguistics",
+      "issn_l": "2307-387X",
+      "issn": [
+       "2307-387X"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "ccf-b",
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "jufo-1",
+       "norway-2",
+       "poland-20",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320244",
+      "host_organization_name": "Association for Computational Linguistics",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320244"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computational Linguistics"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Transactions of the Association for Computational Linguistics",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G4713059963",
+      "display_name": null,
+      "funder_award_id": "FA8750",
+      "funder_id": "https://openalex.org/F4320332180",
+      "funder_display_name": "Defense Advanced Research Projects Agency"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320332180",
+      "display_name": "Defense Advanced Research Projects Agency",
+      "ror": "https://ror.org/02caytj08"
+     },
+     {
+      "id": "https://openalex.org/F4320333051",
+      "display_name": "Intelligence Advanced Research Projects Activity",
+      "ror": "https://ror.org/04hm2xn53"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4385689081.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4385689081.grobid-xml"
+    },
+    "referenced_works_count": 78,
+    "referenced_works": [
+     "https://openalex.org/W127242857",
+     "https://openalex.org/W630532510",
+     "https://openalex.org/W1569447338",
+     "https://openalex.org/W1965693266",
+     "https://openalex.org/W2079442239",
+     "https://openalex.org/W2098345921",
+     "https://openalex.org/W2103895799",
+     "https://openalex.org/W2128970689",
+     "https://openalex.org/W2155069789",
+     "https://openalex.org/W2164705687",
+     "https://openalex.org/W2170565092",
+     "https://openalex.org/W2172125983",
+     "https://openalex.org/W2172167844",
+     "https://openalex.org/W2250310930",
+     "https://openalex.org/W2250436159",
+     "https://openalex.org/W2250702579",
+     "https://openalex.org/W2250862915",
+     "https://openalex.org/W2251483872",
+     "https://openalex.org/W2300691323",
+     "https://openalex.org/W2419539795",
+     "https://openalex.org/W2566645459",
+     "https://openalex.org/W2574762171",
+     "https://openalex.org/W2578817604",
+     "https://openalex.org/W2579198228",
+     "https://openalex.org/W2607106700",
+     "https://openalex.org/W2612330648",
+     "https://openalex.org/W2738152205",
+     "https://openalex.org/W2797051334",
+     "https://openalex.org/W2805589998",
+     "https://openalex.org/W2805807693",
+     "https://openalex.org/W2820779948",
+     "https://openalex.org/W2922424071",
+     "https://openalex.org/W2932508248",
+     "https://openalex.org/W2951464228",
+     "https://openalex.org/W2952607215",
+     "https://openalex.org/W2962753370",
+     "https://openalex.org/W2963084773",
+     "https://openalex.org/W2963643701",
+     "https://openalex.org/W2964027319",
+     "https://openalex.org/W2965373594",
+     "https://openalex.org/W2970757000",
+     "https://openalex.org/W2981852735",
+     "https://openalex.org/W2983040767",
+     "https://openalex.org/W2992300109",
+     "https://openalex.org/W3015360426",
+     "https://openalex.org/W3015871652",
+     "https://openalex.org/W3018895856",
+     "https://openalex.org/W3021636956",
+     "https://openalex.org/W3023783150",
+     "https://openalex.org/W3034797437",
+     "https://openalex.org/W3035259249",
+     "https://openalex.org/W3035380217",
+     "https://openalex.org/W3037575487",
+     "https://openalex.org/W3092075664",
+     "https://openalex.org/W3095562999",
+     "https://openalex.org/W3098264558",
+     "https://openalex.org/W3101263512",
+     "https://openalex.org/W3139377003",
+     "https://openalex.org/W3152723424",
+     "https://openalex.org/W3155609600",
+     "https://openalex.org/W3155862291",
+     "https://openalex.org/W3169117666",
+     "https://openalex.org/W3184814969",
+     "https://openalex.org/W3197773006",
+     "https://openalex.org/W3199609108",
+     "https://openalex.org/W3201132578",
+     "https://openalex.org/W3206379359",
+     "https://openalex.org/W3207344745",
+     "https://openalex.org/W3212412177",
+     "https://openalex.org/W3212614617",
+     "https://openalex.org/W3213186189",
+     "https://openalex.org/W4221165895",
+     "https://openalex.org/W4224245429",
+     "https://openalex.org/W4285216319",
+     "https://openalex.org/W4287854529",
+     "https://openalex.org/W4327656139",
+     "https://openalex.org/W7100926688",
+     "https://openalex.org/W7160280901"
+    ],
+    "related_works": [
+     "https://openalex.org/W3214178729",
+     "https://openalex.org/W4389520289",
+     "https://openalex.org/W1961722061",
+     "https://openalex.org/W4385570082",
+     "https://openalex.org/W4403751213",
+     "https://openalex.org/W4385572330",
+     "https://openalex.org/W2093719614",
+     "https://openalex.org/W4404783561",
+     "https://openalex.org/W7131822416",
+     "https://openalex.org/W4296413744"
+    ],
+    "abstract_inverted_index": {
+     "Existing": [
+      0
+     ],
+     "multiparty": [
+      1,
+      81
+     ],
+     "dialogue": [
+      2
+     ],
+     "datasets": [
+      3
+     ],
+     "for": [
+      4,
+      25,
+      96
+     ],
+     "entity": [
+      5
+     ],
+     "coreference": [
+      6,
+      50,
+      82
+     ],
+     "resolution": [
+      7,
+      51
+     ],
+     "are": [
+      8,
+      13
+     ],
+     "nascent,": [
+      9
+     ],
+     "and": [
+      10,
+      57,
+      99
+     ],
+     "many": [
+      11
+     ],
+     "challenges": [
+      12
+     ],
+     "still": [
+      14
+     ],
+     "unaddressed.": [
+      15
+     ],
+     "We": [
+      16
+     ],
+     "create": [
+      17,
+      48
+     ],
+     "a": [
+      18
+     ],
+     "large-scale": [
+      19
+     ],
+     "dataset,": [
+      20
+     ],
+     "Multilingual": [
+      21
+     ],
+     "Multiparty": [
+      22
+     ],
+     "Coref": [
+      23
+     ],
+     "(MMC),": [
+      24
+     ],
+     "this": [
+      26
+     ],
+     "task": [
+      27
+     ],
+     "based": [
+      28
+     ],
+     "on": [
+      29,
+      72
+     ],
+     "TV": [
+      30
+     ],
+     "transcripts.": [
+      31
+     ],
+     "Due": [
+      32
+     ],
+     "to": [
+      33,
+      47
+     ],
+     "the": [
+      34,
+      45,
+      63,
+      87,
+      106
+     ],
+     "availability": [
+      35
+     ],
+     "of": [
+      36,
+      80
+     ],
+     "gold-quality": [
+      37
+     ],
+     "subtitles": [
+      38
+     ],
+     "in": [
+      39,
+      53
+     ],
+     "multiple": [
+      40
+     ],
+     "languages,": [
+      41
+     ],
+     "we": [
+      42,
+      90
+     ],
+     "propose": [
+      43
+     ],
+     "reusing": [
+      44
+     ],
+     "annotations": [
+      46
+     ],
+     "silver": [
+      49,
+      88
+     ],
+     "data": [
+      52,
+      97
+     ],
+     "other": [
+      54
+     ],
+     "languages": [
+      55
+     ],
+     "(Chinese": [
+      56
+     ],
+     "Farsi)": [
+      58
+     ],
+     "via": [
+      59
+     ],
+     "annotation": [
+      60
+     ],
+     "projection.": [
+      61
+     ],
+     "On": [
+      62,
+      86
+     ],
+     "gold": [
+      64
+     ],
+     "(English)": [
+      65
+     ],
+     "data,": [
+      66,
+      89
+     ],
+     "off-the-shelf": [
+      67
+     ],
+     "models": [
+      68
+     ],
+     "perform": [
+      69
+     ],
+     "relatively": [
+      70
+     ],
+     "poorly": [
+      71
+     ],
+     "MMC,": [
+      73
+     ],
+     "suggesting": [
+      74
+     ],
+     "that": [
+      75
+     ],
+     "MMC": [
+      76
+     ],
+     "has": [
+      77
+     ],
+     "broader": [
+      78
+     ],
+     "coverage": [
+      79
+     ],
+     "than": [
+      83
+     ],
+     "prior": [
+      84
+     ],
+     "datasets.": [
+      85
+     ],
+     "find": [
+      91
+     ],
+     "success": [
+      92
+     ],
+     "both": [
+      93
+     ],
+     "using": [
+      94
+     ],
+     "it": [
+      95
+     ],
+     "augmentation": [
+      98
+     ],
+     "training": [
+      100
+     ],
+     "from": [
+      101
+     ],
+     "scratch,": [
+      102
+     ],
+     "which": [
+      103
+     ],
+     "effectively": [
+      104
+     ],
+     "simulates": [
+      105
+     ],
+     "zero-shot": [
+      107
+     ],
+     "cross-lingual": [
+      108
+     ],
+     "setting.": [
+      109
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4385689081",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 6
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 4
+     }
+    ],
+    "updated_date": "2026-12-12T07:42:16.572039",
+    "created_date": "2023-08-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4378469572",
+    "doi": "https://doi.org/10.52202/087200-0017",
+    "title": "Are Language Models Robust Coreference Resolvers?",
+    "display_name": "Are Language Models Robust Coreference Resolvers?",
+    "alternate_titles": [],
+    "relevance_score": 68.978874,
+    "publication_year": 2024,
+    "publication_date": "2024-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W4378469572",
+     "doi": "https://doi.org/10.52202/087200-0017",
+     "arxiv": "https://arxiv.org/abs/2305.14489"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.52202/087200-0017",
+     "doi": "https://doi.org/10.52202/087200-0017",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.52202/087200-0017",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "First Annual Conference on Language Modeling (COLM 2024)",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W7252490634",
+      "display_name": "First Annual Conference on Language Modeling (COLM 2024)",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4378469572",
+     "https://openalex.org/W7252490634"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/2305.14489",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5084535349",
+       "display_name": "Trong Nghia Le",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4337-7014",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4337-7014"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nghia T Le",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5039096905",
+       "display_name": "Alan Ritter",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-4602-138X",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-4602-138X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Alan Ritter",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 3.3928,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 57,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.94745077,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 98,
+     "max": 99
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "416",
+     "last_page": "434"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10181",
+     "display_name": "Natural Language Processing Techniques",
+     "score": 0.7997999787330627,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10181",
+      "display_name": "Natural Language Processing Techniques",
+      "score": 0.7997999787330627,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10028",
+      "display_name": "Topic Modeling",
+      "score": 0.19030000269412994,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12031",
+      "display_name": "Speech and dialogue systems",
+      "score": 0.0019000000320374966,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/coreference-resolution",
+      "display_name": "coreference resolution",
+      "score": 0.9980000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.9959999918937683
+     },
+     {
+      "id": "https://openalex.org/keywords/instruction-tuned-language-models",
+      "display_name": "instruction-tuned language models",
+      "score": 0.8100000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/zero-shot-learning",
+      "display_name": "zero-shot learning",
+      "score": 0.7289999723434448
+     },
+     {
+      "id": "https://openalex.org/keywords/few-shot-learning",
+      "display_name": "few-shot learning",
+      "score": 0.9629999995231628
+     },
+     {
+      "id": "https://openalex.org/keywords/domain-generalization",
+      "display_name": "domain generalization",
+      "score": 0.6830000281333923
+     },
+     {
+      "id": "https://openalex.org/keywords/cross-lingual-generalization",
+      "display_name": "cross-lingual generalization",
+      "score": 0.9520000219345093
+     },
+     {
+      "id": "https://openalex.org/keywords/mention-detection",
+      "display_name": "mention detection",
+      "score": 0.8270000219345093
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C28076734",
+      "wikidata": "https://www.wikidata.org/wiki/Q63087",
+      "display_name": "Coreference",
+      "level": 3,
+      "score": 0.9740698933601379
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.8400040864944458
+     },
+     {
+      "id": "https://openalex.org/C2777530160",
+      "wikidata": "https://www.wikidata.org/wiki/Q41796",
+      "display_name": "Sentence",
+      "level": 2,
+      "score": 0.6294979453086853
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.6110928058624268
+     },
+     {
+      "id": "https://openalex.org/C137293760",
+      "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+      "display_name": "Language model",
+      "level": 2,
+      "score": 0.6081925630569458
+     },
+     {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.5778171420097351
+     },
+     {
+      "id": "https://openalex.org/C138268822",
+      "wikidata": "https://www.wikidata.org/wiki/Q1051925",
+      "display_name": "Resolution (logic)",
+      "level": 2,
+      "score": 0.49876999855041504
+     },
+     {
+      "id": "https://openalex.org/C2983448237",
+      "wikidata": "https://www.wikidata.org/wiki/Q1078276",
+      "display_name": "Language understanding",
+      "level": 2,
+      "score": 0.47403478622436523
+     },
+     {
+      "id": "https://openalex.org/C52146309",
+      "wikidata": "https://www.wikidata.org/wiki/Q7431116",
+      "display_name": "Schema (genetic algorithms)",
+      "level": 2,
+      "score": 0.456463485956192
+     },
+     {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.24362224340438843
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.52202/087200-0017",
+      "doi": "https://doi.org/10.52202/087200-0017",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.52202/087200-0017",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "First Annual Conference on Language Modeling (COLM 2024)",
+      "raw_type": "proceedings-article"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:2305.14489",
+      "doi": "https://doi.org/10.48550/arxiv.2305.14489",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2305.14489",
+      "pdf_url": "https://arxiv.org/pdf/2305.14489",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:2305.14489",
+     "doi": "https://doi.org/10.48550/arxiv.2305.14489",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2305.14489",
+     "pdf_url": "https://arxiv.org/pdf/2305.14489",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4378469572.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4378469572.grobid-xml"
+    },
+    "referenced_works_count": 32,
+    "referenced_works": [
+     "https://openalex.org/W772343327",
+     "https://openalex.org/W1579838312",
+     "https://openalex.org/W1789782362",
+     "https://openalex.org/W2147218300",
+     "https://openalex.org/W2155069789",
+     "https://openalex.org/W2250862915",
+     "https://openalex.org/W2609608256",
+     "https://openalex.org/W2738152205",
+     "https://openalex.org/W2947813521",
+     "https://openalex.org/W2962753370",
+     "https://openalex.org/W2964027319",
+     "https://openalex.org/W2983040767",
+     "https://openalex.org/W3030163527",
+     "https://openalex.org/W3031914912",
+     "https://openalex.org/W3034797437",
+     "https://openalex.org/W3099116244",
+     "https://openalex.org/W3152723424",
+     "https://openalex.org/W3199609108",
+     "https://openalex.org/W3213044322",
+     "https://openalex.org/W3217756080",
+     "https://openalex.org/W4280574137",
+     "https://openalex.org/W4287854994",
+     "https://openalex.org/W4303648559",
+     "https://openalex.org/W4322718191",
+     "https://openalex.org/W4327656139",
+     "https://openalex.org/W4327810158",
+     "https://openalex.org/W4385571365",
+     "https://openalex.org/W4385572404",
+     "https://openalex.org/W4385573087",
+     "https://openalex.org/W4385573688",
+     "https://openalex.org/W4386185625",
+     "https://openalex.org/W7133211372"
+    ],
+    "related_works": [
+     "https://openalex.org/W7131799499",
+     "https://openalex.org/W7118648461",
+     "https://openalex.org/W4304755969",
+     "https://openalex.org/W7166844272",
+     "https://openalex.org/W4404783259",
+     "https://openalex.org/W7220566620",
+     "https://openalex.org/W4280574137",
+     "https://openalex.org/W4416034258",
+     "https://openalex.org/W4416037869",
+     "https://openalex.org/W4416529741"
+    ],
+    "abstract_inverted_index": {
+     "Recent": [
+      0
+     ],
+     "work": [
+      1,
+      50
+     ],
+     "on": [
+      2,
+      11,
+      81,
+      107
+     ],
+     "extending": [
+      3
+     ],
+     "coreference": [
+      4,
+      74,
+      84,
+      93,
+      98
+     ],
+     "resolution": [
+      5,
+      75
+     ],
+     "across": [
+      6,
+      41,
+      120
+     ],
+     "domains": [
+      7
+     ],
+     "and": [
+      8,
+      19,
+      37,
+      123
+     ],
+     "languages": [
+      9
+     ],
+     "relies": [
+      10
+     ],
+     "annotated": [
+      12,
+      140
+     ],
+     "data": [
+      13
+     ],
+     "in": [
+      14
+     ],
+     "both": [
+      15
+     ],
+     "the": [
+      16,
+      22,
+      61,
+      70
+     ],
+     "target": [
+      17
+     ],
+     "domain": [
+      18
+     ],
+     "language.": [
+      20
+     ],
+     "At": [
+      21
+     ],
+     "same": [
+      23
+     ],
+     "time,": [
+      24
+     ],
+     "pre-trained": [
+      25
+     ],
+     "large": [
+      26
+     ],
+     "language": [
+      27,
+      79
+     ],
+     "models": [
+      28,
+      80,
+      131
+     ],
+     "(LMs)": [
+      29
+     ],
+     "have": [
+      30
+     ],
+     "been": [
+      31
+     ],
+     "reported": [
+      32
+     ],
+     "to": [
+      33,
+      104
+     ],
+     "exhibit": [
+      34
+     ],
+     "strong": [
+      35
+     ],
+     "zero-": [
+      36
+     ],
+     "few-shot": [
+      38
+     ],
+     "learning": [
+      39
+     ],
+     "abilities": [
+      40
+     ],
+     "a": [
+      42
+     ],
+     "wide": [
+      43
+     ],
+     "range": [
+      44
+     ],
+     "of": [
+      45,
+      72,
+      129,
+      139
+     ],
+     "NLP": [
+      46
+     ],
+     "tasks.": [
+      47
+     ],
+     "However,": [
+      48
+     ],
+     "prior": [
+      49
+     ],
+     "mostly": [
+      51
+     ],
+     "studied": [
+      52
+     ],
+     "this": [
+      53,
+      66,
+      101
+     ],
+     "ability": [
+      54
+     ],
+     "using": [
+      55
+     ],
+     "artificial": [
+      56
+     ],
+     "sentence-level": [
+      57
+     ],
+     "datasets": [
+      58
+     ],
+     "such": [
+      59
+     ],
+     "as": [
+      60
+     ],
+     "Winograd": [
+      62
+     ],
+     "Schema": [
+      63
+     ],
+     "Challenge.": [
+      64
+     ],
+     "In": [
+      65
+     ],
+     "paper,": [
+      67
+     ],
+     "we": [
+      68
+     ],
+     "assess": [
+      69
+     ],
+     "feasibility": [
+      71
+     ],
+     "prompt-based": [
+      73
+     ],
+     "by": [
+      76
+     ],
+     "evaluating": [
+      77
+     ],
+     "instruction-tuned": [
+      78,
+      115
+     ],
+     "difficult,": [
+      82
+     ],
+     "linguistically-complex": [
+      83
+     ],
+     "benchmarks": [
+      85
+     ],
+     "(e.g.,": [
+      86
+     ],
+     "CoNLL-2012).": [
+      87
+     ],
+     "We": [
+      88
+     ],
+     "show": [
+      89
+     ],
+     "that": [
+      90,
+      114
+     ],
+     "prompting": [
+      91
+     ],
+     "for": [
+      92
+     ],
+     "can": [
+      94
+     ],
+     "outperform": [
+      95
+     ],
+     "current": [
+      96
+     ],
+     "unsupervised": [
+      97
+     ],
+     "systems,": [
+      99
+     ],
+     "although": [
+      100
+     ],
+     "approach": [
+      102
+     ],
+     "appears": [
+      103
+     ],
+     "be": [
+      105,
+      134
+     ],
+     "reliant": [
+      106
+     ],
+     "high-quality": [
+      108
+     ],
+     "mention": [
+      109
+     ],
+     "detectors.": [
+      110
+     ],
+     "Further": [
+      111
+     ],
+     "investigations": [
+      112
+     ],
+     "reveal": [
+      113
+     ],
+     "LMs": [
+      116
+     ],
+     "generalize": [
+      117
+     ],
+     "surprisingly": [
+      118
+     ],
+     "well": [
+      119
+     ],
+     "domains,": [
+      121
+     ],
+     "languages,": [
+      122
+     ],
+     "time": [
+      124
+     ],
+     "periods;": [
+      125
+     ],
+     "yet": [
+      126
+     ],
+     "continued": [
+      127
+     ],
+     "fine-tuning": [
+      128
+     ],
+     "neural": [
+      130
+     ],
+     "should": [
+      132
+     ],
+     "still": [
+      133
+     ],
+     "preferred": [
+      135
+     ],
+     "if": [
+      136
+     ],
+     "small": [
+      137
+     ],
+     "amounts": [
+      138
+     ],
+     "examples": [
+      141
+     ],
+     "are": [
+      142
+     ],
+     "available.": [
+      143
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4378469572",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 16
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 24
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 16
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-16T07:09:27.436939",
+    "created_date": "2023-05-27T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

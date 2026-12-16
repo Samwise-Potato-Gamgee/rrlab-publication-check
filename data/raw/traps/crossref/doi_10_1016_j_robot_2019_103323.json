@@ -1,0 +1,553 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T21:07:27Z",
+   "timestamp": 1792789647186,
+   "version": "4.5.0"
+  },
+  "reference-count": 32,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2020-01-01T00:00:00Z",
+     "timestamp": 1577836800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2020-01-01T00:00:00Z",
+     "timestamp": 1577836800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Robotics and Autonomous Systems"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.robot.2019.103323",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     18
+    ]
+   ],
+   "date-time": "2019-10-18T11:44:55Z",
+   "timestamp": 1571399095000
+  },
+  "page": "103323",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 27,
+  "special_numbering": "C",
+  "title": [
+   "Crop edge detection based on stereo vision"
+  ],
+  "prefix": "10.1016",
+  "volume": "123",
+  "author": [
+   {
+    "given": "Johannes",
+    "family": "Kneip",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrick",
+    "family": "Fleischmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.robot.2019.103323_b1",
+    "series-title": "World agriculture towards 2030/2050: the 2012 revision",
+    "author": "Alexandratos",
+    "year": "2012"
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b2",
+    "series-title": "Agricultural Automation: Fundamentals and Practices",
+    "author": "Zhang",
+    "year": "2016"
+   },
+   {
+    "issue": "1–3",
+    "key": "10.1016/j.robot.2019.103323_b3",
+    "doi-asserted-by": "crossref",
+    "first-page": "237",
+    "DOI": "10.1016/S0168-1699(00)00167-8",
+    "article-title": "Agricultural automation in the new millennium",
+    "volume": "30",
+    "author": "Kassler",
+    "year": "2001",
+    "journal-title": "Comput. Electron. Agric."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.robot.2019.103323_b4",
+    "doi-asserted-by": "crossref",
+    "first-page": "13994",
+    "DOI": "10.3390/s150613994",
+    "article-title": "Vis-nir, swir and lwir imagery for estimation of ground bearing capacity",
+    "volume": "15",
+    "author": "Fernández",
+    "year": "2015",
+    "journal-title": "Sensors"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.robot.2019.103323_b5",
+    "doi-asserted-by": "crossref",
+    "first-page": "342",
+    "DOI": "10.1108/01439919710177137",
+    "article-title": "Robot windrower is first unmanned harvester",
+    "volume": "24",
+    "author": "Fitzpatrick",
+    "year": "1997",
+    "journal-title": "Ind. Robot.: Int. J."
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b6",
+    "series-title": "GNSS in Precision Agricultural Operations",
+    "author": "Pérez Ruiz",
+    "year": "2012"
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b7",
+    "series-title": "Robotics and Automation (ICRA), 2014 IEEE International Conference on",
+    "first-page": "1693",
+    "article-title": "Vision based guidance for robot navigation in agriculture",
+    "author": "English",
+    "year": "2014"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.robot.2019.103323_b8",
+    "doi-asserted-by": "crossref",
+    "first-page": "389",
+    "DOI": "10.1016/j.biosystemseng.2003.07.002",
+    "article-title": "Machine vision-based guidance system for agricultural grain harvesters using cut-edge detection",
+    "volume": "86",
+    "author": "Benson",
+    "year": "2003",
+    "journal-title": "Biosyst. Eng."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.robot.2019.103323_b9",
+    "first-page": "21",
+    "article-title": "Development of uncut crop edge detection system based on laser rangefinder for combine harvesters",
+    "volume": "9",
+    "author": "Teng",
+    "year": "2016",
+    "journal-title": "Int. J. Agric. Biol. Eng."
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b10",
+    "series-title": "International Conference on Computer and Computing Technologies in Agriculture",
+    "first-page": "351",
+    "article-title": "Walking goal line detection based on dm6437 on harvesting robot",
+    "author": "Wu",
+    "year": "2011"
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b11",
+    "series-title": "Simplified vision based automatic navigation for wheat harvesting in low income economies",
+    "author": "Ahmad",
+    "year": "2015"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.robot.2019.103323_b12",
+    "first-page": "115",
+    "article-title": "Using multiple sensors to detect uncut crop edges for autonomous guidance systems of head-feeding combine harvesters",
+    "volume": "7",
+    "author": "Cho",
+    "year": "2014",
+    "journal-title": "Eng. Agric. Environ. Food"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.robot.2019.103323_b13",
+    "first-page": "29",
+    "article-title": "Automatic navigation path detection method for tillage machines working on high crop stubble fields based on machine vision",
+    "volume": "7",
+    "author": "Tian",
+    "year": "2014",
+    "journal-title": "Int. J. Agric. Biol. Eng."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.robot.2019.103323_b14",
+    "first-page": "7",
+    "article-title": "Development of a laser scanner-based navigation system for a combine harvester",
+    "volume": "7",
+    "author": "Choi",
+    "year": "2014",
+    "journal-title": "Eng. Agric. Environ. Food"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.robot.2019.103323_b15",
+    "first-page": "2609",
+    "article-title": "The mature wheat cut and uncut edge detection method based on wavelet image rotation and projection",
+    "volume": "6",
+    "author": "Ding",
+    "year": "2011",
+    "journal-title": "Afr. J. Agric. Res."
+   },
+   {
+    "issue": "26",
+    "key": "10.1016/j.robot.2019.103323_b16",
+    "doi-asserted-by": "crossref",
+    "first-page": "145",
+    "DOI": "10.3182/20101206-3-JP-3009.00025",
+    "article-title": "Cut-edge and stubble detection for auto-steering system of combine harvester using machine vision",
+    "volume": "43",
+    "author": "Iida",
+    "year": "2010",
+    "journal-title": "IFAC Proc. Vol."
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b17",
+    "article-title": "Autonomous guidance of a corn harvester using stereo vision",
+    "author": "Rovira-Más",
+    "year": "2007",
+    "journal-title": "Agric. Eng. Int.: CIGR J."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.robot.2019.103323_b18",
+    "doi-asserted-by": "crossref",
+    "first-page": "1367",
+    "DOI": "10.1080/00288230709510424",
+    "article-title": "Crop-edge detection based on machine vision",
+    "volume": "50",
+    "author": "Lei",
+    "year": "2007",
+    "journal-title": "N. Z. J. Agric. Res."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.robot.2019.103323_b19",
+    "doi-asserted-by": "crossref",
+    "first-page": "1255",
+    "DOI": "10.13031/2013.13945",
+    "article-title": "Machine vision–based guidance system for an agricultural small–grain harvester",
+    "volume": "46",
+    "author": "Benson",
+    "year": "2003",
+    "journal-title": "Trans. ASAE"
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b20",
+    "first-page": "1",
+    "article-title": "Development of an automated combine guidance system.",
+    "author": "Benson",
+    "year": "2000",
+    "journal-title": "Dev. Automat. Comb. Guid. Syst."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.robot.2019.103323_b21",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1023/A:1015622020131",
+    "article-title": "The demeter system for automated harvesting",
+    "volume": "13",
+    "author": "Pilarski",
+    "year": "2002",
+    "journal-title": "Auton. Robots"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.robot.2019.103323_b22",
+    "doi-asserted-by": "crossref",
+    "first-page": "243",
+    "DOI": "10.1016/S0168-1699(00)00130-7",
+    "article-title": "Automatic guidance of agricultural vehicles using a laser sensor",
+    "volume": "28",
+    "author": "Chateau",
+    "year": "2000",
+    "journal-title": "Comput. Electron. Agric."
+   },
+   {
+    "issue": "1–2",
+    "key": "10.1016/j.robot.2019.103323_b23",
+    "doi-asserted-by": "crossref",
+    "first-page": "29",
+    "DOI": "10.1016/S0168-1699(99)00054-X",
+    "article-title": "A guidance-assistance system for agricultural vehicles",
+    "volume": "25",
+    "author": "Debain",
+    "year": "2000",
+    "journal-title": "Comput. Electron. Agric."
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b24",
+    "series-title": "Proceedings of the 1997 IEEE/RSJ International Conference on Intelligent Robot and Systems. Innovative Robotics for Real-World Applications",
+    "first-page": "1838",
+    "article-title": "Vision-based perception for an automated harvester",
+    "volume": "vol. 3",
+    "author": "Ollis",
+    "year": "1997"
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b25",
+    "series-title": "Proceedings of IEEE International Conference on Robotics and Automation, Vol. 1",
+    "first-page": "951",
+    "article-title": "First results in vision-based crop line tracking",
+    "author": "Ollis",
+    "year": "1996"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.robot.2019.103323_b26",
+    "doi-asserted-by": "crossref",
+    "first-page": "610",
+    "DOI": "10.1109/TSMC.1973.4309314",
+    "article-title": "Textural features for image classification",
+    "volume": "3",
+    "author": "Haralick",
+    "year": "1973",
+    "journal-title": "IEEE Trans. Syst. Man Cybern."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.robot.2019.103323_b27",
+    "doi-asserted-by": "crossref",
+    "first-page": "328",
+    "DOI": "10.1109/TPAMI.2007.1166",
+    "article-title": "Stereo processing by semiglobal matching and mutual information",
+    "volume": "30",
+    "author": "Hirschmüller",
+    "year": "2008",
+    "journal-title": "IEEE Trans. Pattern Anal. Mach. Intell.",
+    "ISSN": "https://id.crossref.org/issn/0162-8828",
+    "issn-type": "print"
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b28",
+    "series-title": "Field and Service Robotics: Results of the 10th International Conference",
+    "first-page": "217",
+    "article-title": "A stereo vision based obstacle detection system for agricultural applications",
+    "author": "Fleischmann",
+    "year": "2016"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.robot.2019.103323_b29",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1111/j.2517-6161.1977.tb01600.x",
+    "article-title": "Maximum likelihood from incomplete data via the em algorithm",
+    "volume": "39",
+    "author": "Dempster",
+    "year": "1977",
+    "journal-title": "J. R. Stat. Soc. Ser. B Stat. Methodol."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.robot.2019.103323_b30",
+    "doi-asserted-by": "crossref",
+    "first-page": "62",
+    "DOI": "10.1109/TSMC.1979.4310076",
+    "article-title": "A threshold selection method from gray-level histograms",
+    "volume": "9",
+    "author": "Otsu",
+    "year": "1979",
+    "journal-title": "IEEE Trans. Syst. Man Cybern."
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b31",
+    "series-title": "Wiley Series in Probability and Statistics",
+    "article-title": "Robust Statistics",
+    "author": "Huber",
+    "year": "2005"
+   },
+   {
+    "key": "10.1016/j.robot.2019.103323_b32",
+    "series-title": "Introducing FINROC: A Convenient Real-time Framework for Robotics based on a Systematic Design Approach",
+    "author": "Reichardt",
+    "year": "2012"
+   }
+  ],
+  "container-title": [
+   "Robotics and Autonomous Systems"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0921889019303410?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0921889019303410?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     13
+    ]
+   ],
+   "date-time": "2025-10-13T04:27:16Z",
+   "timestamp": 1760329636000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0921889019303410"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     1
+    ]
+   ]
+  },
+  "references-count": 32,
+  "alternative-id": [
+   "S0921889019303410"
+  ],
+  "URL": "https://doi.org/10.1016/j.robot.2019.103323",
+  "relation": {},
+  "ISSN": [
+   "0921-8890"
+  ],
+  "issn-type": [
+   {
+    "value": "0921-8890",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Crop edge detection based on stereo vision",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Robotics and Autonomous Systems",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.robot.2019.103323",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2019 Elsevier B.V. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103323"
+ }
+}

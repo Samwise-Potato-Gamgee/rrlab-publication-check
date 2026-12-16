@@ -1,0 +1,412 @@
+{
+  "case_id": "case_1e078714d9",
+  "input": {
+    "problem": "wrong_year",
+    "title": "Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.",
+    "first_author": "Jan",
+    "lab_year": "2024",
+    "openalex_year": "2025",
+    "venue": "SN Computer Science",
+    "doi": "10.1007/s42979-023-02476-8",
+    "openalex_url": "https://openalex.org/W4391278512",
+    "other_authors": "Qazi Hamza Jan; Yogitha Baddela",
+    "case_id": "case_1e078714d9"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.\", \"first_author\": \"Jan\", \"lab_year\": \"2024\", \"openalex_year\": \"2025\", \"venue\": \"SN Computer Science\", \"doi\": \"10.1007/s42979-023-02476-8\", \"openalex_url\": \"https://openalex.org/W4391278512\", \"other_authors\": \"Qazi Hamza Jan; Yogitha Baddela\", \"case_id\": \"case_1e078714d9\"}}\nFACTS:\n[C1] Crossref title: Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM\n[C2] Crossref author 1: Qazi Hamza Jan (no affiliation)\n[C3] Crossref author 2: Yogitha Sai Badella (no affiliation)\n[C4] Crossref author 3: Karsten Berns (no affiliation)\n[C5] Crossref issued year: 2024\n[C6] Crossref online year: 2024\n[C7] Crossref container: SN Computer Science; type: journal-article\n[O1] OpenAlex title: Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM\n[O2] OpenAlex year: 2025; publication date: 2025-01-27\n[O3] OpenAlex author 1: Qazi Hamza Jan (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5002339804\n[O4] OpenAlex author 2: Yogitha Baddela (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5092295198\n[O5] OpenAlex author 3: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O6] OpenAlex location: SN Computer Science; version: publishedVersion; DOI: 10.1007/s42979-023-02476-8; landing page: https://doi.org/10.1007/s42979-023-02476-8; primary: False\n[S1] OpenAlex search result 1 (default): Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM; year: 2025; DOI: 10.1007/s42979-023-02476-8; authors: Qazi Hamza Jan, Yogitha Baddela, Karsten Berns (3 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Recognition and Prediction of Pedestrian Hazardous Crossing Intentions in Visual Field Obstruction Areas Based on IPVO-LSTM; year: 2023; DOI: 10.3390/app13052999; authors: Jincao Zhou, Xin Bai, Wenjie Hu (3 authors); similarity: 0.424\n[S3] OpenAlex search result 3 (default): Context-aware pedestrian behavior agentification using innovative deep learning methods on video and 3D data; year: 2024; DOI: 10.70675/ee87bea2z8f86z484bz9ce6z0a61e051a7c4; authors: Mayssa Zaier (1 authors); similarity: 0.407\n[S4] OpenAlex search result 4 (default): PIP-Net: Pedestrian Intention Prediction in the Wild; year: 2025; DOI: 10.1109/tits.2025.3570794; authors: Mohsen Azarmi, Mahdi Rezaei, He Wang (3 authors); similarity: 0.377\n[S5] OpenAlex search result 5 (default): Joint Attention in Driver-Pedestrian Interaction: from Theory to Practice; year: 2018; DOI: 10.48550/arxiv.1802.02522; authors: Amir Rasouli, John K. Tsotsos (2 authors); similarity: 0.311\n[L1] Lab list match 1 (golden): Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.; first author: Jan; year: 2024; venue: SN Computer Science; similarity: 1.0\n[L2] Lab list match 2 (neighbour): Pedestrian Activity Recognition from 3D Skeleton Data using Long Short Term Memory Units.; first author: Jan; year: 2022; venue: ; similarity: 0.602\n[L3] Lab list match 3 (golden): Thorough Analysis and Reasoning of Environmental Factors on End-to-End Driving in Pedestrian Zones.; first author: Jan; year: 2023; venue: Proceedings of the 20th International Conference on Informatics in Control, Automation and Robotics; similarity: 0.447"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.1007/s42979-023-02476-8",
+        "title": "Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Qazi Hamza Jan",
+            "given": "Qazi Hamza",
+            "family": "Jan",
+            "position": 1,
+            "affiliations": []
+          },
+          {
+            "name": "Yogitha Sai Badella",
+            "given": "Yogitha Sai",
+            "family": "Badella",
+            "position": 2,
+            "affiliations": []
+          },
+          {
+            "name": "Karsten Berns",
+            "given": "Karsten",
+            "family": "Berns",
+            "position": 3,
+            "affiliations": []
+          }
+        ],
+        "years": {
+          "issued": 2024,
+          "print": null,
+          "online": 2024
+        },
+        "conference_name": "",
+        "conference_year": null,
+        "container_title": "SN Computer Science",
+        "type": "journal-article"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W4391278512",
+        "title": "Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM",
+        "year": 2025,
+        "date": "2025-01-27",
+        "type": "article",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Qazi Hamza Jan",
+            "family": "Jan",
+            "position": 1,
+            "author_id": "A5002339804",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Yogitha Baddela",
+            "family": "Baddela",
+            "position": 2,
+            "author_id": "A5092295198",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "family": "Berns",
+            "position": 3,
+            "author_id": "A5027711778",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "SN Computer Science",
+            "landing_page_url": "https://doi.org/10.1007/s42979-023-02476-8",
+            "doi": "10.1007/s42979-023-02476-8",
+            "version": "publishedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W4391278512",
+          "title": "Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM",
+          "year": 2025,
+          "doi": "10.1007/s42979-023-02476-8",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 3,
+          "authors": [
+            "Qazi Hamza Jan",
+            "Yogitha Baddela",
+            "Karsten Berns"
+          ]
+        },
+        {
+          "openalex_id": "W4322503895",
+          "title": "Recognition and Prediction of Pedestrian Hazardous Crossing Intentions in Visual Field Obstruction Areas Based on IPVO-LSTM",
+          "year": 2023,
+          "doi": "10.3390/app13052999",
+          "source": "default",
+          "similarity": 0.424,
+          "author_count": 3,
+          "authors": [
+            "Jincao Zhou",
+            "Xin Bai",
+            "Wenjie Hu"
+          ]
+        },
+        {
+          "openalex_id": "W7152504085",
+          "title": "Context-aware pedestrian behavior agentification using innovative deep learning methods on video and 3D data",
+          "year": 2024,
+          "doi": "10.70675/ee87bea2z8f86z484bz9ce6z0a61e051a7c4",
+          "source": "default",
+          "similarity": 0.407,
+          "author_count": 1,
+          "authors": [
+            "Mayssa Zaier"
+          ]
+        },
+        {
+          "openalex_id": "W4410949610",
+          "title": "PIP-Net: Pedestrian Intention Prediction in the Wild",
+          "year": 2025,
+          "doi": "10.1109/tits.2025.3570794",
+          "source": "default",
+          "similarity": 0.377,
+          "author_count": 3,
+          "authors": [
+            "Mohsen Azarmi",
+            "Mahdi Rezaei",
+            "He Wang"
+          ]
+        },
+        {
+          "openalex_id": "W2786890432",
+          "title": "Joint Attention in Driver-Pedestrian Interaction: from Theory to Practice",
+          "year": 2018,
+          "doi": "10.48550/arxiv.1802.02522",
+          "source": "default",
+          "similarity": 0.311,
+          "author_count": 2,
+          "authors": [
+            "Amir Rasouli",
+            "John K. Tsotsos"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "golden",
+          "title": "Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.",
+          "first_author": "Jan",
+          "year": "2024",
+          "venue": "SN Computer Science",
+          "similarity": 1.0
+        },
+        {
+          "source": "neighbour",
+          "title": "Pedestrian Activity Recognition from 3D Skeleton Data using Long Short Term Memory Units.",
+          "first_author": "Jan",
+          "year": "2022",
+          "venue": "",
+          "similarity": 0.602
+        },
+        {
+          "source": "golden",
+          "title": "Thorough Analysis and Reasoning of Environmental Factors on End-to-End Driving in Pedestrian Zones.",
+          "first_author": "Jan",
+          "year": "2023",
+          "venue": "Proceedings of the 20th International Conference on Informatics in Control, Automation and Robotics",
+          "similarity": 0.447
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Qazi Hamza Jan (no affiliation)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Yogitha Sai Badella (no affiliation)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: Karsten Berns (no affiliation)",
+      "names_karsten": true
+    },
+    {
+      "id": "C5",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2024"
+    },
+    {
+      "id": "C6",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref online year: 2024"
+    },
+    {
+      "id": "C7",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: SN Computer Science; type: journal-article"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2025; publication date: 2025-01-27"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Qazi Hamza Jan (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5002339804",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Yogitha Baddela (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5092295198",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+      "names_karsten": true
+    },
+    {
+      "id": "O6",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: SN Computer Science; version: publishedVersion; DOI: 10.1007/s42979-023-02476-8; landing page: https://doi.org/10.1007/s42979-023-02476-8; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM; year: 2025; DOI: 10.1007/s42979-023-02476-8; authors: Qazi Hamza Jan, Yogitha Baddela, Karsten Berns (3 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): Recognition and Prediction of Pedestrian Hazardous Crossing Intentions in Visual Field Obstruction Areas Based on IPVO-LSTM; year: 2023; DOI: 10.3390/app13052999; authors: Jincao Zhou, Xin Bai, Wenjie Hu (3 authors); similarity: 0.424"
+    },
+    {
+      "id": "S3",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 3 (default): Context-aware pedestrian behavior agentification using innovative deep learning methods on video and 3D data; year: 2024; DOI: 10.70675/ee87bea2z8f86z484bz9ce6z0a61e051a7c4; authors: Mayssa Zaier (1 authors); similarity: 0.407"
+    },
+    {
+      "id": "S4",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 4 (default): PIP-Net: Pedestrian Intention Prediction in the Wild; year: 2025; DOI: 10.1109/tits.2025.3570794; authors: Mohsen Azarmi, Mahdi Rezaei, He Wang (3 authors); similarity: 0.377"
+    },
+    {
+      "id": "S5",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 5 (default): Joint Attention in Driver-Pedestrian Interaction: from Theory to Practice; year: 2018; DOI: 10.48550/arxiv.1802.02522; authors: Amir Rasouli, John K. Tsotsos (2 authors); similarity: 0.311"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (golden): Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.; first author: Jan; year: 2024; venue: SN Computer Science; similarity: 1.0"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (neighbour): Pedestrian Activity Recognition from 3D Skeleton Data using Long Short Term Memory Units.; first author: Jan; year: 2022; venue: ; similarity: 0.602"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (golden): Thorough Analysis and Reasoning of Environmental Factors on End-to-End Driving in Pedestrian Zones.; first author: Jan; year: 2023; venue: Proceedings of the 20th International Conference on Informatics in Control, Automation and Robotics; similarity: 0.447"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\": \"lab_right\", \"reason\": \"Crossref lists the issued and online years as 2024, supporting the lab year. The OpenAlex 2025 date is contradicted by the Crossref 2024 publication dates.\", \"evidence\": [\"C5\", \"C6\", \"O2\"]}"
+  ],
+  "answer": {
+    "verdict": "lab_right",
+    "reason": "Crossref lists the issued and online years as 2024, supporting the lab year. The OpenAlex 2025 date is contradicted by the Crossref 2024 publication dates.",
+    "evidence": [
+      "C5",
+      "C6",
+      "O2"
+    ],
+    "note": ""
+  },
+  "model": "deepseek-flash",
+  "prompt_tokens": 1986,
+  "completion_tokens": 309,
+  "cost_usd": 0.0009666,
+  "elapsed_seconds": 1.41,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_06"
+}

@@ -1,0 +1,398 @@
+{
+  "case_id": "case_4e7f016856",
+  "input": {
+    "problem": "wrong_year",
+    "title": "“You Scare Me”. The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon.",
+    "first_author": "Berns",
+    "lab_year": "2024",
+    "openalex_year": "2025",
+    "venue": "Actuators",
+    "doi": "10.3390/act13100419",
+    "openalex_url": "https://openalex.org/W4403458927",
+    "other_authors": "Ashita Ashok",
+    "case_id": "case_4e7f016856"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"“You Scare Me”. The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon.\", \"first_author\": \"Berns\", \"lab_year\": \"2024\", \"openalex_year\": \"2025\", \"venue\": \"Actuators\", \"doi\": \"10.3390/act13100419\", \"openalex_url\": \"https://openalex.org/W4403458927\", \"other_authors\": \"Ashita Ashok\", \"case_id\": \"case_4e7f016856\"}}\nFACTS:\n[C1] Crossref title: “You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon\n[C2] Crossref author 1: Karsten Berns (Department of Computer Science, University of Kaiserlautern-Landau, 67663 Kaiserslautern, Germany)\n[C3] Crossref author 2: Ashita Ashok (Department of Computer Science, University of Kaiserlautern-Landau, 67663 Kaiserslautern, Germany)\n[C4] Crossref issued year: 2024\n[C5] Crossref online year: 2024\n[C6] Crossref container: Actuators; type: journal-article\n[O1] OpenAlex title: “You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon\n[O2] OpenAlex year: 2025; publication date: 2025-10-16\n[O3] OpenAlex author 1: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O4] OpenAlex author 2: Ashita Ashok (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5029298396\n[O5] OpenAlex location: Actuators; version: publishedVersion; DOI: 10.3390/act13100419; landing page: https://doi.org/10.3390/act13100419; primary: False\n[O6] OpenAlex location: DOAJ (DOAJ: Directory of Open Access Journals); version: publishedVersion; DOI: none; landing page: https://doaj.org/article/747c5b5d909747d99115c82621cbb4e8; primary: False\n[S1] OpenAlex search result 1 (default): “You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon; year: 2025; DOI: 10.3390/act13100419; authors: Karsten Berns, Ashita Ashok (2 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Development of a Humanoid Robot Prototype for Multimodal Human-Robot Interaction; year: 2025; DOI: 10.1109/rivf68649.2025.11364526; authors: Thang Tran Viet, Thanh Nguyen Canh, Huy Uong Gia, Xiem HoangVan (8 authors); similarity: 0.456\n[S3] OpenAlex search result 3 (default): Exploring Social Cues and Engagement in Humanoid Robots: A Robosen K1 Case Study; year: 2025; DOI: 10.1109/ictbig68706.2025.11323596; authors: Negin Aboutorabi, Adedeji Edward Adesola, Celestine Iwendi, Vandana Sharma (6 authors); similarity: 0.354\n[S4] OpenAlex search result 4 (default): Movement Predictability Outweighs Robot Appearance in Fear-Relevant Responding During First Encounters Between Older Adults and Social Robots; year: 2026; DOI: 10.21203/rs.3.rs-10239656/v1; authors: Ahmed A. Elsheikh, Dena Al‐Thani, Achraf Othman (3 authors); similarity: 0.291\n[S5] OpenAlex search result 5 (default): Towards Hyper-realistic Robot Heads: A Review; year: 2026; DOI: 10.1007/s10846-026-02417-6; authors: Naoya Itatani, Melissa Zavaglia (2 authors); similarity: 0.28\n[L1] Lab list match 1 (golden): “You Scare Me”. The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon.; first author: Berns; year: 2024; venue: Actuators; similarity: 1.0\n[L2] Lab list match 2 (neighbour): A modular control architecture for safe and robust robot operation and inspection in steep slope vineyards.; first author: Gassen; year: 2022; venue: ; similarity: 0.447\n[L3] Lab list match 3 (neighbour): When Imagination Meets Reality. Embodiment Order Effects in Human-Robot Interaction.; first author: Majumder; year: 2026; venue: ; similarity: 0.41"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.3390/act13100419",
+        "title": "“You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon",
+        "author_count": 2,
+        "authors": [
+          {
+            "name": "Karsten Berns",
+            "given": "Karsten",
+            "family": "Berns",
+            "position": 1,
+            "affiliations": [
+              "Department of Computer Science, University of Kaiserlautern-Landau, 67663 Kaiserslautern, Germany"
+            ]
+          },
+          {
+            "name": "Ashita Ashok",
+            "given": "Ashita",
+            "family": "Ashok",
+            "position": 2,
+            "affiliations": [
+              "Department of Computer Science, University of Kaiserlautern-Landau, 67663 Kaiserslautern, Germany"
+            ]
+          }
+        ],
+        "years": {
+          "issued": 2024,
+          "print": null,
+          "online": 2024
+        },
+        "conference_name": "",
+        "conference_year": null,
+        "container_title": "Actuators",
+        "type": "journal-article"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W4403458927",
+        "title": "“You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon",
+        "year": 2025,
+        "date": "2025-10-16",
+        "type": "article",
+        "author_count": 2,
+        "authors": [
+          {
+            "name": "Karsten Berns",
+            "family": "Berns",
+            "position": 1,
+            "author_id": "A5027711778",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Ashita Ashok",
+            "family": "Ashok",
+            "position": 2,
+            "author_id": "A5029298396",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "Actuators",
+            "landing_page_url": "https://doi.org/10.3390/act13100419",
+            "doi": "10.3390/act13100419",
+            "version": "publishedVersion",
+            "is_primary": false
+          },
+          {
+            "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "landing_page_url": "https://doaj.org/article/747c5b5d909747d99115c82621cbb4e8",
+            "doi": "",
+            "version": "publishedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W4403458927",
+          "title": "“You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon",
+          "year": 2025,
+          "doi": "10.3390/act13100419",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 2,
+          "authors": [
+            "Karsten Berns",
+            "Ashita Ashok"
+          ]
+        },
+        {
+          "openalex_id": "W7135093282",
+          "title": "Development of a Humanoid Robot Prototype for Multimodal Human-Robot Interaction",
+          "year": 2025,
+          "doi": "10.1109/rivf68649.2025.11364526",
+          "source": "default",
+          "similarity": 0.456,
+          "author_count": 8,
+          "authors": [
+            "Thang Tran Viet",
+            "Thanh Nguyen Canh",
+            "Huy Uong Gia",
+            "Xiem HoangVan"
+          ]
+        },
+        {
+          "openalex_id": "W7123457635",
+          "title": "Exploring Social Cues and Engagement in Humanoid Robots: A Robosen K1 Case Study",
+          "year": 2025,
+          "doi": "10.1109/ictbig68706.2025.11323596",
+          "source": "default",
+          "similarity": 0.354,
+          "author_count": 6,
+          "authors": [
+            "Negin Aboutorabi",
+            "Adedeji Edward Adesola",
+            "Celestine Iwendi",
+            "Vandana Sharma"
+          ]
+        },
+        {
+          "openalex_id": "W7171623126",
+          "title": "Movement Predictability Outweighs Robot Appearance in Fear-Relevant Responding During First Encounters Between Older Adults and Social Robots",
+          "year": 2026,
+          "doi": "10.21203/rs.3.rs-10239656/v1",
+          "source": "default",
+          "similarity": 0.291,
+          "author_count": 3,
+          "authors": [
+            "Ahmed A. Elsheikh",
+            "Dena Al‐Thani",
+            "Achraf Othman"
+          ]
+        },
+        {
+          "openalex_id": "W7165146592",
+          "title": "Towards Hyper-realistic Robot Heads: A Review",
+          "year": 2026,
+          "doi": "10.1007/s10846-026-02417-6",
+          "source": "default",
+          "similarity": 0.28,
+          "author_count": 2,
+          "authors": [
+            "Naoya Itatani",
+            "Melissa Zavaglia"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "golden",
+          "title": "“You Scare Me”. The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon.",
+          "first_author": "Berns",
+          "year": "2024",
+          "venue": "Actuators",
+          "similarity": 1.0
+        },
+        {
+          "source": "neighbour",
+          "title": "A modular control architecture for safe and robust robot operation and inspection in steep slope vineyards.",
+          "first_author": "Gassen",
+          "year": "2022",
+          "venue": "",
+          "similarity": 0.447
+        },
+        {
+          "source": "neighbour",
+          "title": "When Imagination Meets Reality. Embodiment Order Effects in Human-Robot Interaction.",
+          "first_author": "Majumder",
+          "year": "2026",
+          "venue": "",
+          "similarity": 0.41
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: “You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Karsten Berns (Department of Computer Science, University of Kaiserlautern-Landau, 67663 Kaiserslautern, Germany)",
+      "names_karsten": true
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Ashita Ashok (Department of Computer Science, University of Kaiserlautern-Landau, 67663 Kaiserslautern, Germany)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2024"
+    },
+    {
+      "id": "C5",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref online year: 2024"
+    },
+    {
+      "id": "C6",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: Actuators; type: journal-article"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: “You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2025; publication date: 2025-10-16"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+      "names_karsten": true
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Ashita Ashok (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5029298396",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: Actuators; version: publishedVersion; DOI: 10.3390/act13100419; landing page: https://doi.org/10.3390/act13100419; primary: False"
+    },
+    {
+      "id": "O6",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: DOAJ (DOAJ: Directory of Open Access Journals); version: publishedVersion; DOI: none; landing page: https://doaj.org/article/747c5b5d909747d99115c82621cbb4e8; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): “You Scare Me”: The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon; year: 2025; DOI: 10.3390/act13100419; authors: Karsten Berns, Ashita Ashok (2 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): Development of a Humanoid Robot Prototype for Multimodal Human-Robot Interaction; year: 2025; DOI: 10.1109/rivf68649.2025.11364526; authors: Thang Tran Viet, Thanh Nguyen Canh, Huy Uong Gia, Xiem HoangVan (8 authors); similarity: 0.456"
+    },
+    {
+      "id": "S3",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 3 (default): Exploring Social Cues and Engagement in Humanoid Robots: A Robosen K1 Case Study; year: 2025; DOI: 10.1109/ictbig68706.2025.11323596; authors: Negin Aboutorabi, Adedeji Edward Adesola, Celestine Iwendi, Vandana Sharma (6 authors); similarity: 0.354"
+    },
+    {
+      "id": "S4",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 4 (default): Movement Predictability Outweighs Robot Appearance in Fear-Relevant Responding During First Encounters Between Older Adults and Social Robots; year: 2026; DOI: 10.21203/rs.3.rs-10239656/v1; authors: Ahmed A. Elsheikh, Dena Al‐Thani, Achraf Othman (3 authors); similarity: 0.291"
+    },
+    {
+      "id": "S5",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 5 (default): Towards Hyper-realistic Robot Heads: A Review; year: 2026; DOI: 10.1007/s10846-026-02417-6; authors: Naoya Itatani, Melissa Zavaglia (2 authors); similarity: 0.28"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (golden): “You Scare Me”. The Effects of Humanoid Robot Appearance, Emotion, and Interaction Skills on Uncanny Valley Phenomenon.; first author: Berns; year: 2024; venue: Actuators; similarity: 1.0"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (neighbour): A modular control architecture for safe and robust robot operation and inspection in steep slope vineyards.; first author: Gassen; year: 2022; venue: ; similarity: 0.447"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (neighbour): When Imagination Meets Reality. Embodiment Order Effects in Human-Robot Interaction.; first author: Majumder; year: 2026; venue: ; similarity: 0.41"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\":\"lab_right\",\"reason\":\"Crossref lists both the issued and online year as 2024, supporting lab_year 2024. The only 2025 date is OpenAlex's own date, which does not by itself establish that openalex_year is correct.\",\"evidence\":[\"C4\",\"C5\",\"O2\"]}"
+  ],
+  "answer": {
+    "verdict": "lab_right",
+    "reason": "Crossref lists both the issued and online year as 2024, supporting lab_year 2024. The only 2025 date is OpenAlex's own date, which does not by itself establish that openalex_year is correct.",
+    "evidence": [
+      "C4",
+      "C5",
+      "O2"
+    ],
+    "note": ""
+  },
+  "model": "deepseek-flash",
+  "prompt_tokens": 2026,
+  "completion_tokens": 422,
+  "cost_usd": 0.0011142,
+  "elapsed_seconds": 1.765,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_08"
+}

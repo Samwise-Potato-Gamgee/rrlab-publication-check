@@ -1,0 +1,375 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     18
+    ]
+   ],
+   "date-time": "2026-01-18T02:01:38Z",
+   "timestamp": 1768701698519,
+   "version": "3.49.0"
+  },
+  "reference-count": 25,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       11,
+       4
+      ]
+     ],
+     "date-time": "2020-11-04T00:00:00Z",
+     "timestamp": 1604448000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       11,
+       4
+      ]
+     ],
+     "date-time": "2020-11-04T00:00:00Z",
+     "timestamp": 1604448000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       11,
+       4
+      ]
+     ],
+     "date-time": "2020-11-04T00:00:00Z",
+     "timestamp": 1604448000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     4
+    ]
+   ]
+  },
+  "DOI": "10.1109/ssrr50563.2020.9292608",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     1
+    ]
+   ],
+   "date-time": "2022-02-01T21:54:06Z",
+   "timestamp": 1643752446000
+  },
+  "page": "354-359",
+  "source": "Crossref",
+  "is-referenced-by-count": 10,
+  "title": [
+   "Multi-Modal Depth Estimation Using Convolutional Neural Networks"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Sadique Adnan",
+    "family": "Siddiqui",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Axel",
+    "family": "Vierling",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref10",
+    "article-title": "High quality monocular depth estimation via transfer learning",
+    "author": "alhashim",
+    "year": "2018",
+    "journal-title": "ArXiv e-prints"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2009.5206848"
+   },
+   {
+    "key": "ref12",
+    "first-page": "234",
+    "article-title": "U-net: Convolutional networks for biomedical image segmentation",
+    "volume": "9351",
+    "author": "ronneberger",
+    "year": "2015",
+    "journal-title": "Medical Image Computing and Computer-Assisted Intervention (MICCAI) ser LNCS"
+   },
+   {
+    "key": "ref13",
+    "article-title": "Depth map prediction from a single image using a multi-scale deep network",
+    "author": "eigen",
+    "year": "2014",
+    "journal-title": "CoRR vol abs/1406 2283"
+   },
+   {
+    "key": "ref14",
+    "author": "zwald",
+    "year": "2012",
+    "journal-title": "The berhu penalty and the grouped effect"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TIP.2003.819861"
+   },
+   {
+    "key": "ref16",
+    "author": "david",
+    "year": "2005",
+    "journal-title": "Image Gradients"
+   },
+   {
+    "key": "ref17",
+    "author": "caesar",
+    "year": "2019",
+    "journal-title": "nuscenes A multimodal dataset for autonomous driving"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1015706.1015780"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2012.6248074"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/3DV.2016.32"
+   },
+   {
+    "key": "ref3",
+    "article-title": "Predicting depth, surface normals and semantic labels with a common multi-scale convolutional architecture",
+    "author": "eigen",
+    "year": "2014",
+    "journal-title": "CoRR vol abs/1411 4734"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2017.699"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2018.00214"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICRA.2018.8460184"
+   },
+   {
+    "key": "ref7",
+    "article-title": "Unsupervised CNN for single view depth estimation: Geometry to the rescue",
+    "author": "garg",
+    "year": "2016",
+    "journal-title": "CoRR"
+   },
+   {
+    "key": "ref2",
+    "author": "saxena",
+    "year": "2005",
+    "journal-title": "Learning Depth from Single Monocular Images"
+   },
+   {
+    "key": "ref9",
+    "author": "ma",
+    "year": "2018",
+    "journal-title": "Self-supervised sparse-to-dense self-supervised depth completion from lidar and monocular camera"
+   },
+   {
+    "key": "ref1",
+    "author": "eitel",
+    "year": "2015",
+    "journal-title": "Multimodal deep learning for robust rgb-d object recognition"
+   },
+   {
+    "key": "ref20",
+    "first-page": "1",
+    "article-title": "CARLA: An open urban driving simulator",
+    "author": "dosovitskiy",
+    "year": "0",
+    "journal-title": "Proceedings of the 1st Annual Conference on Robot Learning"
+   },
+   {
+    "key": "ref22",
+    "first-page": "882",
+    "article-title": "Crane safety system with monocular and controlled zoom cameras",
+    "author": "vierling",
+    "year": "2018",
+    "journal-title": "Proceedings of the 35th International Symposium on Automation and Robotics in Construction (ISARC)"
+   },
+   {
+    "key": "ref21",
+    "year": "0",
+    "journal-title": "Unreal Engine"
+   },
+   {
+    "key": "ref24",
+    "article-title": "Adam: A method for stochastic optimization",
+    "author": "kingma",
+    "year": "2014",
+    "journal-title": "CoRR"
+   },
+   {
+    "key": "ref23",
+    "article-title": "Tensorflow: Large-scale machine learning on heterogeneous distributed systems",
+    "author": "abadi",
+    "year": "2016",
+    "journal-title": "CoRR vol abs/1603 04467"
+   },
+   {
+    "key": "ref25",
+    "author": "liao",
+    "year": "2016",
+    "journal-title": "Parse geometry from a line Monocular depth estimation with partial laser observation"
+   }
+  ],
+  "event": {
+   "name": "2020 IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR)",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "start": {
+    "date-parts": [
+     [
+      2020,
+      11,
+      4
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2020,
+      11,
+      6
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2020 IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/9292568/9292569/09292608.pdf?arnumber=9292608",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     1
+    ]
+   ],
+   "date-time": "2022-07-01T01:05:34Z",
+   "timestamp": 1656637534000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/9292608/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     4
+    ]
+   ]
+  },
+  "references-count": 25,
+  "URL": "https://doi.org/10.1109/ssrr50563.2020.9292608",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     4
+    ]
+   ]
+  }
+ }
+}

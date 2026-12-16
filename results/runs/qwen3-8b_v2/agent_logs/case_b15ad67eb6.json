@@ -1,0 +1,291 @@
+{
+ "case_id": "case_b15ad67eb6",
+ "input": {
+  "problem": "extra",
+  "title": "Human-Like Bipedal Locomotion",
+  "first_author": "Karsten Berns",
+  "lab_year": "",
+  "openalex_year": "2024",
+  "venue": "Lecture notes in networks and systems",
+  "doi": "10.1007/978-3-031-47269-5_3",
+  "openalex_url": "https://openalex.org/W4391619479",
+  "other_authors": "",
+  "case_id": "case_b15ad67eb6"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Human-Like Bipedal Locomotion\", \"first_author\": \"Karsten Berns\", \"lab_year\": \"\", \"openalex_year\": \"2024\", \"venue\": \"Lecture notes in networks and systems\", \"doi\": \"10.1007/978-3-031-47269-5_3\", \"openalex_url\": \"https://openalex.org/W4391619479\", \"other_authors\": \"\", \"case_id\": \"case_b15ad67eb6\"}}\nFACTS:\n[C1] Crossref title: Human-Like Bipedal Locomotion\n[C2] Crossref author 1: Karsten Berns (no affiliation)\n[C3] Crossref issued year: 2024\n[C4] Crossref print year: 2024\n[C5] Crossref online year: 2024\n[C6] Crossref conference year: 2023 (Climbing and Walking Robots Conference)\n[C7] Crossref container: Lecture Notes in Networks and Systems; type: book-chapter\n[O1] OpenAlex title: Human-Like Bipedal Locomotion\n[O2] OpenAlex year: 2024; publication date: 2024-02-08\n[O3] OpenAlex author 1: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O4] OpenAlex location: Lecture notes in networks and systems; version: publishedVersion; DOI: 10.1007/978-3-031-47269-5_3; landing page: https://doi.org/10.1007/978-3-031-47269-5_3; primary: False\n[S1] OpenAlex search result 1 (local): Human-Like Bipedal Locomotion; year: 2024; DOI: 10.1007/978-3-031-47269-5_3; authors: Karsten Berns (1 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (local): CARL – A Compliant Robotic Leg Designed for Human-Like Bipedal Locomotion; year: 2020; DOI: none; authors: Steffen Schütz (1 authors); similarity: 0.58\n[L1] Lab list match 1 (golden): Lightweight Human-Like Robotic Leg with Four-Bar Mechanism Joints.; first author: Sivak; year: 2024; venue: Walking Robots into Real World; similarity: 0.362\n[L2] Lab list match 2 (golden): Behavior-Based Vehicle and Implement Control with Minimal Communication.; first author: Gassen; year: 2024; venue: 2024 4th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.36\n[L3] Lab list match 3 (neighbour): Learning Vision-Based Control for Autonomous Roadside Mowing.; first author: Li; year: 2026; venue: ; similarity: 0.337"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1007/978-3-031-47269-5_3",
+    "title": "Human-Like Bipedal Locomotion",
+    "author_count": 1,
+    "authors": [
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 1,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2024,
+     "print": 2024,
+     "online": 2024
+    },
+    "conference_name": "Climbing and Walking Robots Conference",
+    "conference_year": 2023,
+    "container_title": "Lecture Notes in Networks and Systems",
+    "type": "book-chapter"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4391619479",
+    "title": "Human-Like Bipedal Locomotion",
+    "year": 2024,
+    "date": "2024-02-08",
+    "type": "conference-paper",
+    "author_count": 1,
+    "authors": [
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 1,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Lecture notes in networks and systems",
+      "landing_page_url": "https://doi.org/10.1007/978-3-031-47269-5_3",
+      "doi": "10.1007/978-3-031-47269-5_3",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4391619479",
+     "title": "Human-Like Bipedal Locomotion",
+     "year": 2024,
+     "doi": "10.1007/978-3-031-47269-5_3",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 1,
+     "authors": [
+      "Karsten Berns"
+     ]
+    },
+    {
+     "openalex_id": "W3033251493",
+     "title": "CARL – A Compliant Robotic Leg Designed for Human-Like Bipedal Locomotion",
+     "year": 2020,
+     "doi": "",
+     "source": "local",
+     "similarity": 0.58,
+     "author_count": 1,
+     "authors": [
+      "Steffen Schütz"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Lightweight Human-Like Robotic Leg with Four-Bar Mechanism Joints.",
+     "first_author": "Sivak",
+     "year": "2024",
+     "venue": "Walking Robots into Real World",
+     "similarity": 0.362
+    },
+    {
+     "source": "golden",
+     "title": "Behavior-Based Vehicle and Implement Control with Minimal Communication.",
+     "first_author": "Gassen",
+     "year": "2024",
+     "venue": "2024 4th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)",
+     "similarity": 0.36
+    },
+    {
+     "source": "neighbour",
+     "title": "Learning Vision-Based Control for Autonomous Roadside Mowing.",
+     "first_author": "Li",
+     "year": "2026",
+     "venue": "",
+     "similarity": 0.337
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Human-Like Bipedal Locomotion"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Karsten Berns (no affiliation)",
+   "names_karsten": true
+  },
+  {
+   "id": "C3",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2024"
+  },
+  {
+   "id": "C4",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2024"
+  },
+  {
+   "id": "C5",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2024"
+  },
+  {
+   "id": "C6",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref conference year: 2023 (Climbing and Walking Robots Conference)"
+  },
+  {
+   "id": "C7",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Lecture Notes in Networks and Systems; type: book-chapter"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Human-Like Bipedal Locomotion"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2024; publication date: 2024-02-08"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O4",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Lecture notes in networks and systems; version: publishedVersion; DOI: 10.1007/978-3-031-47269-5_3; landing page: https://doi.org/10.1007/978-3-031-47269-5_3; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Human-Like Bipedal Locomotion; year: 2024; DOI: 10.1007/978-3-031-47269-5_3; authors: Karsten Berns (1 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (local): CARL – A Compliant Robotic Leg Designed for Human-Like Bipedal Locomotion; year: 2020; DOI: none; authors: Steffen Schütz (1 authors); similarity: 0.58"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Lightweight Human-Like Robotic Leg with Four-Bar Mechanism Joints.; first author: Sivak; year: 2024; venue: Walking Robots into Real World; similarity: 0.362"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Behavior-Based Vehicle and Implement Control with Minimal Communication.; first author: Gassen; year: 2024; venue: 2024 4th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.36"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (neighbour): Learning Vision-Based Control for Autonomous Roadside Mowing.; first author: Li; year: 2026; venue: ; similarity: 0.337"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"real\", \"reason\": \"Karsten Berns is listed as an author with RPTU Kaiserslautern-Landau in OpenAlex, matching the lab affiliation, but the lab list has no entry for this exact paper.\", \"evidence\": [\"O3\", \"L1\"]}"
+ ],
+ "answer": {
+  "verdict": "real",
+  "reason": "Karsten Berns is listed as an author with RPTU Kaiserslautern-Landau in OpenAlex, matching the lab affiliation, but the lab list has no entry for this exact paper.",
+  "evidence": [
+   "O3",
+   "L1"
+  ],
+  "note": ""
+ },
+ "model": "qwen3:8b",
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "cost_usd": 0.0,
+ "elapsed_seconds": 9.286,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "19"
+}

@@ -1,0 +1,1579 @@
+{
+ "query": "Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 1,
+   "db_response_time_ms": 147,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:R%C3%A9habilitation d%27une friche industrielle par Miscanthus x giganteus en association culturale&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W7151741689",
+    "doi": "https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+    "title": "Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale",
+    "display_name": "Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale",
+    "alternate_titles": [],
+    "relevance_score": 682.51807,
+    "publication_year": 2024,
+    "publication_date": "2024-09-24",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7151741689",
+     "doi": "https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08"
+    },
+    "language": "fr",
+    "primary_location": {
+     "id": "doi:10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+     "doi": "https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4406923047",
+      "display_name": "theses.fr (ABES)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Université de Lorraine",
+     "raw_type": "dissertation"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7151741689"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://hal.univ-lorraine.fr/tel-04929480v1/file/DDOC_T_2024_0142_BERNS.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5093460336",
+       "display_name": "Sarah Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5508-0568",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5508-0568"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I90183372",
+        "display_name": "Université de Lorraine",
+        "ror": "https://ror.org/04vfs2w97",
+        "country_code": "FR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I90183372"
+        ]
+       }
+      ],
+      "countries": [
+       "FR"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Sarah Berns",
+      "raw_affiliation_strings": [
+       "Université de Lorraine"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-5508-0568",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Université de Lorraine",
+        "institution_ids": [
+         "https://openalex.org/I90183372"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5093460336"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I90183372"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10139",
+     "display_name": "Heavy metals in environment",
+     "score": 0.7124000191688538,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2310",
+      "display_name": "Pollution"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10139",
+      "display_name": "Heavy metals in environment",
+      "score": 0.7124000191688538,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2310",
+       "display_name": "Pollution"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/23",
+       "display_name": "Environmental Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12003",
+      "display_name": "Bioenergy crop production and management",
+      "score": 0.1459999978542328,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1102",
+       "display_name": "Agronomy and Crop Science"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/11",
+       "display_name": "Agricultural and Biological Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10324",
+      "display_name": "Microbial bioremediation and biosurfactants",
+      "score": 0.12070000171661377,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2310",
+       "display_name": "Pollution"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/23",
+       "display_name": "Environmental Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/miscanthus-giganteus",
+      "display_name": "Miscanthus × giganteus",
+      "score": 0.9599999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/phytoremediation",
+      "display_name": "phytoremediation",
+      "score": 0.9120000004768372
+     },
+     {
+      "id": "https://openalex.org/keywords/lead-contamination",
+      "display_name": "lead contamination",
+      "score": 0.8460000157356262
+     },
+     {
+      "id": "https://openalex.org/keywords/polychlorinated-biphenyls",
+      "display_name": "polychlorinated biphenyls",
+      "score": 0.9959999918937683
+     },
+     {
+      "id": "https://openalex.org/keywords/co-culture",
+      "display_name": "co-culture",
+      "score": 0.6579999923706055
+     },
+     {
+      "id": "https://openalex.org/keywords/pelargonium-x-hortorum",
+      "display_name": "Pelargonium hortorum",
+      "score": 0.9900000095367432
+     },
+     {
+      "id": "https://openalex.org/keywords/soil-quality",
+      "display_name": "soil quality",
+      "score": 0.32100000977516174
+     },
+     {
+      "id": "https://openalex.org/keywords/plant-biomass",
+      "display_name": "plant biomass",
+      "score": 0.40400001406669617
+     },
+     {
+      "id": "https://openalex.org/keywords/plant-hormones",
+      "display_name": "plant hormones",
+      "score": 0.8389999866485596
+     },
+     {
+      "id": "https://openalex.org/keywords/plant-defense",
+      "display_name": "plant defense",
+      "score": 0.8579999804496765
+     },
+     {
+      "id": "https://openalex.org/keywords/metal-tolerance",
+      "display_name": "metal tolerance",
+      "score": 0.43299999833106995
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C97137747",
+      "wikidata": "https://www.wikidata.org/wiki/Q38112",
+      "display_name": "Forestry",
+      "level": 1,
+      "score": 0.46619999408721924
+     },
+     {
+      "id": "https://openalex.org/C15708023",
+      "wikidata": "https://www.wikidata.org/wiki/Q80083",
+      "display_name": "Humanities",
+      "level": 1,
+      "score": 0.45910000801086426
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.42800000309944153
+     },
+     {
+      "id": "https://openalex.org/C2993940100",
+      "wikidata": "https://www.wikidata.org/wiki/Q756",
+      "display_name": "Plant production",
+      "level": 2,
+      "score": 0.29660001397132874
+     },
+     {
+      "id": "https://openalex.org/C142362112",
+      "wikidata": "https://www.wikidata.org/wiki/Q735",
+      "display_name": "Art",
+      "level": 0,
+      "score": 0.26980000734329224
+     },
+     {
+      "id": "https://openalex.org/C2993531722",
+      "wikidata": "https://www.wikidata.org/wiki/Q11575",
+      "display_name": "Zea mays",
+      "level": 2,
+      "score": 0.24969999492168427
+     },
+     {
+      "id": "https://openalex.org/C2779669290",
+      "wikidata": "https://www.wikidata.org/wiki/Q1220207",
+      "display_name": "Mildew",
+      "level": 2,
+      "score": 0.22200000286102295
+     },
+     {
+      "id": "https://openalex.org/C2992730755",
+      "wikidata": "https://www.wikidata.org/wiki/Q55603353",
+      "display_name": "Agricultural development",
+      "level": 3,
+      "score": 0.20100000500679016
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.18930000066757202
+     },
+     {
+      "id": "https://openalex.org/C2992244235",
+      "wikidata": "https://www.wikidata.org/wiki/Q756",
+      "display_name": "Plant cultivation",
+      "level": 2,
+      "score": 0.18050000071525574
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+      "doi": "https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4406923047",
+       "display_name": "theses.fr (ABES)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Université de Lorraine",
+      "raw_type": "dissertation"
+     },
+     {
+      "id": "pmh:oai:HAL:tel-04929480v1",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://hal.univ-lorraine.fr/tel-04929480",
+      "pdf_url": "https://hal.univ-lorraine.fr/tel-04929480v1/file/DDOC_T_2024_0142_BERNS.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306402512",
+       "display_name": "HAL",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4405252976",
+       "host_organization_name": "Centre pour la Communication Scientifique Directe",
+       "host_organization_lineage": [
+        "https://openalex.org/I4405252976"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Sciences de l'environnement. Université de Lorraine, 2024. Français. &#x27E8;NNT : 2024LORR0142&#x27E9;",
+      "raw_type": "info:eu-repo/semantics/doctoralThesis"
+     },
+     {
+      "id": "pmh:2024LORR0142",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://www.theses.fr/2024LORR0142/document",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4406923047",
+       "display_name": "theses.fr (ABES)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Electronic Thesis or Dissertation"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:HAL:tel-04929480v1",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://hal.univ-lorraine.fr/tel-04929480",
+     "pdf_url": "https://hal.univ-lorraine.fr/tel-04929480v1/file/DDOC_T_2024_0142_BERNS.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306402512",
+      "display_name": "HAL",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4405252976",
+      "host_organization_name": "Centre pour la Communication Scientifique Directe",
+      "host_organization_lineage": [
+       "https://openalex.org/I4405252976"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Sciences de l'environnement. Université de Lorraine, 2024. Français. &#x27E8;NNT : 2024LORR0142&#x27E9;",
+     "raw_type": "info:eu-repo/semantics/doctoralThesis"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Life on land",
+      "score": 0.8125,
+      "id": "https://metadata.un.org/sdg/15"
+     },
+     {
+      "display_name": "Responsible consumption and production",
+      "score": 0.6000000238418579,
+      "id": "https://metadata.un.org/sdg/12"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 344,
+    "referenced_works": [
+     "https://openalex.org/W20101651",
+     "https://openalex.org/W32872513",
+     "https://openalex.org/W76352369",
+     "https://openalex.org/W86569204",
+     "https://openalex.org/W148231887",
+     "https://openalex.org/W151064474",
+     "https://openalex.org/W158344450",
+     "https://openalex.org/W174332939",
+     "https://openalex.org/W184155436",
+     "https://openalex.org/W212282845",
+     "https://openalex.org/W262869635",
+     "https://openalex.org/W278709392",
+     "https://openalex.org/W657744354",
+     "https://openalex.org/W1037069719",
+     "https://openalex.org/W1490259059",
+     "https://openalex.org/W1495137042",
+     "https://openalex.org/W1507082667",
+     "https://openalex.org/W1523197628",
+     "https://openalex.org/W1538865925",
+     "https://openalex.org/W1584201864",
+     "https://openalex.org/W1593195052",
+     "https://openalex.org/W1597448433",
+     "https://openalex.org/W1624311838",
+     "https://openalex.org/W1678641761",
+     "https://openalex.org/W1684709410",
+     "https://openalex.org/W1714655073",
+     "https://openalex.org/W1772021621",
+     "https://openalex.org/W1778601407",
+     "https://openalex.org/W1784695961",
+     "https://openalex.org/W1954843124",
+     "https://openalex.org/W1965161741",
+     "https://openalex.org/W1965891060",
+     "https://openalex.org/W1965956832",
+     "https://openalex.org/W1966652663",
+     "https://openalex.org/W1968161006",
+     "https://openalex.org/W1968481291",
+     "https://openalex.org/W1969174361",
+     "https://openalex.org/W1969789360",
+     "https://openalex.org/W1971332048",
+     "https://openalex.org/W1974168147",
+     "https://openalex.org/W1977138583",
+     "https://openalex.org/W1978596272",
+     "https://openalex.org/W1979752330",
+     "https://openalex.org/W1980737187",
+     "https://openalex.org/W1981391553",
+     "https://openalex.org/W1981519221",
+     "https://openalex.org/W1982145764",
+     "https://openalex.org/W1982958162",
+     "https://openalex.org/W1984391011",
+     "https://openalex.org/W1984865044",
+     "https://openalex.org/W1985139545",
+     "https://openalex.org/W1986841863",
+     "https://openalex.org/W1987355153",
+     "https://openalex.org/W1990517873",
+     "https://openalex.org/W1990831369",
+     "https://openalex.org/W1991291742",
+     "https://openalex.org/W1992294454",
+     "https://openalex.org/W1992696857",
+     "https://openalex.org/W1996452383",
+     "https://openalex.org/W1997459439",
+     "https://openalex.org/W1997817921",
+     "https://openalex.org/W1997931624",
+     "https://openalex.org/W1998384995",
+     "https://openalex.org/W2000854540",
+     "https://openalex.org/W2001768718",
+     "https://openalex.org/W2003808104",
+     "https://openalex.org/W2004212002",
+     "https://openalex.org/W2004252644",
+     "https://openalex.org/W2005005839",
+     "https://openalex.org/W2005471445",
+     "https://openalex.org/W2008642796",
+     "https://openalex.org/W2010018173",
+     "https://openalex.org/W2011007405",
+     "https://openalex.org/W2013513098",
+     "https://openalex.org/W2013874115",
+     "https://openalex.org/W2016444261",
+     "https://openalex.org/W2016910196",
+     "https://openalex.org/W2016918317",
+     "https://openalex.org/W2018113598",
+     "https://openalex.org/W2020113179",
+     "https://openalex.org/W2020346248",
+     "https://openalex.org/W2020723831",
+     "https://openalex.org/W2021070427",
+     "https://openalex.org/W2021874967",
+     "https://openalex.org/W2023099428",
+     "https://openalex.org/W2023248304",
+     "https://openalex.org/W2023918170",
+     "https://openalex.org/W2025264945",
+     "https://openalex.org/W2025447648",
+     "https://openalex.org/W2026571897",
+     "https://openalex.org/W2027553165",
+     "https://openalex.org/W2027997630",
+     "https://openalex.org/W2028415401",
+     "https://openalex.org/W2030276088",
+     "https://openalex.org/W2031199055",
+     "https://openalex.org/W2032086472",
+     "https://openalex.org/W2032568034",
+     "https://openalex.org/W2033489877",
+     "https://openalex.org/W2033584807",
+     "https://openalex.org/W2034767689",
+     "https://openalex.org/W2034771515",
+     "https://openalex.org/W2038071969",
+     "https://openalex.org/W2038365773",
+     "https://openalex.org/W2039473082",
+     "https://openalex.org/W2040337079",
+     "https://openalex.org/W2040794990",
+     "https://openalex.org/W2042886699",
+     "https://openalex.org/W2043102942",
+     "https://openalex.org/W2043388935",
+     "https://openalex.org/W2043667959",
+     "https://openalex.org/W2044163673",
+     "https://openalex.org/W2044573147",
+     "https://openalex.org/W2045228806",
+     "https://openalex.org/W2045735606",
+     "https://openalex.org/W2045806975",
+     "https://openalex.org/W2047339466",
+     "https://openalex.org/W2048027684",
+     "https://openalex.org/W2048452199",
+     "https://openalex.org/W2050516508",
+     "https://openalex.org/W2050588165",
+     "https://openalex.org/W2051622945",
+     "https://openalex.org/W2051918334",
+     "https://openalex.org/W2055286532",
+     "https://openalex.org/W2056084590",
+     "https://openalex.org/W2056527788",
+     "https://openalex.org/W2056566320",
+     "https://openalex.org/W2057029503",
+     "https://openalex.org/W2057174800",
+     "https://openalex.org/W2058420200",
+     "https://openalex.org/W2058774793",
+     "https://openalex.org/W2058871790",
+     "https://openalex.org/W2060041263",
+     "https://openalex.org/W2061356894",
+     "https://openalex.org/W2061679504",
+     "https://openalex.org/W2063794514",
+     "https://openalex.org/W2064355672",
+     "https://openalex.org/W2067114889",
+     "https://openalex.org/W2067372010",
+     "https://openalex.org/W2067469140",
+     "https://openalex.org/W2069259502",
+     "https://openalex.org/W2069627561",
+     "https://openalex.org/W2070373353",
+     "https://openalex.org/W2072215777",
+     "https://openalex.org/W2072448366",
+     "https://openalex.org/W2073029070",
+     "https://openalex.org/W2073227157",
+     "https://openalex.org/W2076139573",
+     "https://openalex.org/W2076970788",
+     "https://openalex.org/W2077665324",
+     "https://openalex.org/W2079089883",
+     "https://openalex.org/W2079328565",
+     "https://openalex.org/W2079550758",
+     "https://openalex.org/W2079933229",
+     "https://openalex.org/W2080468669",
+     "https://openalex.org/W2080714776",
+     "https://openalex.org/W2081568677",
+     "https://openalex.org/W2081659639",
+     "https://openalex.org/W2083387116",
+     "https://openalex.org/W2083955773",
+     "https://openalex.org/W2086186081",
+     "https://openalex.org/W2087966814",
+     "https://openalex.org/W2088944985",
+     "https://openalex.org/W2089871476",
+     "https://openalex.org/W2090050044",
+     "https://openalex.org/W2090505542",
+     "https://openalex.org/W2090923217",
+     "https://openalex.org/W2091748984",
+     "https://openalex.org/W2093022181",
+     "https://openalex.org/W2093208156",
+     "https://openalex.org/W2093392819",
+     "https://openalex.org/W2093873148",
+     "https://openalex.org/W2094805886",
+     "https://openalex.org/W2095574453",
+     "https://openalex.org/W2096793773",
+     "https://openalex.org/W2099434134",
+     "https://openalex.org/W2100750361",
+     "https://openalex.org/W2104003804",
+     "https://openalex.org/W2105212662",
+     "https://openalex.org/W2105499677",
+     "https://openalex.org/W2107272769",
+     "https://openalex.org/W2107826851",
+     "https://openalex.org/W2107957559",
+     "https://openalex.org/W2109313969",
+     "https://openalex.org/W2110080986",
+     "https://openalex.org/W2110150856",
+     "https://openalex.org/W2113266537",
+     "https://openalex.org/W2114443210",
+     "https://openalex.org/W2114766384",
+     "https://openalex.org/W2115529853",
+     "https://openalex.org/W2116058802",
+     "https://openalex.org/W2116097534",
+     "https://openalex.org/W2116257237",
+     "https://openalex.org/W2117540793",
+     "https://openalex.org/W2117709191",
+     "https://openalex.org/W2118939434",
+     "https://openalex.org/W2120184956",
+     "https://openalex.org/W2120373571",
+     "https://openalex.org/W2120932319",
+     "https://openalex.org/W2122204003",
+     "https://openalex.org/W2123779560",
+     "https://openalex.org/W2124605579",
+     "https://openalex.org/W2125317555",
+     "https://openalex.org/W2126496026",
+     "https://openalex.org/W2126539295",
+     "https://openalex.org/W2128652882",
+     "https://openalex.org/W2128855891",
+     "https://openalex.org/W2129415717",
+     "https://openalex.org/W2130860673",
+     "https://openalex.org/W2131010400",
+     "https://openalex.org/W2131170038",
+     "https://openalex.org/W2131451804",
+     "https://openalex.org/W2131877613",
+     "https://openalex.org/W2135100484",
+     "https://openalex.org/W2138026076",
+     "https://openalex.org/W2139079204",
+     "https://openalex.org/W2139328007",
+     "https://openalex.org/W2140826596",
+     "https://openalex.org/W2141102916",
+     "https://openalex.org/W2144512002",
+     "https://openalex.org/W2144878156",
+     "https://openalex.org/W2145587960",
+     "https://openalex.org/W2146642725",
+     "https://openalex.org/W2147248848",
+     "https://openalex.org/W2148717014",
+     "https://openalex.org/W2149904139",
+     "https://openalex.org/W2150539008",
+     "https://openalex.org/W2151831386",
+     "https://openalex.org/W2153799099",
+     "https://openalex.org/W2156101963",
+     "https://openalex.org/W2157649205",
+     "https://openalex.org/W2159245874",
+     "https://openalex.org/W2160532484",
+     "https://openalex.org/W2161251566",
+     "https://openalex.org/W2161279241",
+     "https://openalex.org/W2163111748",
+     "https://openalex.org/W2163413977",
+     "https://openalex.org/W2164072362",
+     "https://openalex.org/W2165773776",
+     "https://openalex.org/W2167311872",
+     "https://openalex.org/W2167855388",
+     "https://openalex.org/W2169944934",
+     "https://openalex.org/W2170288917",
+     "https://openalex.org/W2170402252",
+     "https://openalex.org/W2171751101",
+     "https://openalex.org/W2189959146",
+     "https://openalex.org/W2208079969",
+     "https://openalex.org/W2223960805",
+     "https://openalex.org/W2228338508",
+     "https://openalex.org/W2231020782",
+     "https://openalex.org/W2262598963",
+     "https://openalex.org/W2264160634",
+     "https://openalex.org/W2278593120",
+     "https://openalex.org/W2281941011",
+     "https://openalex.org/W2284012793",
+     "https://openalex.org/W2289813125",
+     "https://openalex.org/W2298858649",
+     "https://openalex.org/W2299520152",
+     "https://openalex.org/W2300069730",
+     "https://openalex.org/W2307374643",
+     "https://openalex.org/W2341532654",
+     "https://openalex.org/W2396532355",
+     "https://openalex.org/W2416240743",
+     "https://openalex.org/W2472273550",
+     "https://openalex.org/W2472281235",
+     "https://openalex.org/W2476524825",
+     "https://openalex.org/W2477752146",
+     "https://openalex.org/W2484968833",
+     "https://openalex.org/W2501544268",
+     "https://openalex.org/W2507139393",
+     "https://openalex.org/W2509703410",
+     "https://openalex.org/W2531672500",
+     "https://openalex.org/W2554179687",
+     "https://openalex.org/W2570179445",
+     "https://openalex.org/W2586787759",
+     "https://openalex.org/W2591904409",
+     "https://openalex.org/W2605052214",
+     "https://openalex.org/W2611286341",
+     "https://openalex.org/W2617552254",
+     "https://openalex.org/W2621895999",
+     "https://openalex.org/W2625992864",
+     "https://openalex.org/W2773042103",
+     "https://openalex.org/W2790221254",
+     "https://openalex.org/W2797328401",
+     "https://openalex.org/W2805405522",
+     "https://openalex.org/W2887977524",
+     "https://openalex.org/W2891785595",
+     "https://openalex.org/W2911004897",
+     "https://openalex.org/W2911774694",
+     "https://openalex.org/W2921491037",
+     "https://openalex.org/W2923317642",
+     "https://openalex.org/W2935691186",
+     "https://openalex.org/W2942547232",
+     "https://openalex.org/W2945820884",
+     "https://openalex.org/W2950849384",
+     "https://openalex.org/W2969082618",
+     "https://openalex.org/W2971556449",
+     "https://openalex.org/W2980746070",
+     "https://openalex.org/W2998176769",
+     "https://openalex.org/W3003337720",
+     "https://openalex.org/W3006653210",
+     "https://openalex.org/W3009470360",
+     "https://openalex.org/W3009655194",
+     "https://openalex.org/W3015349034",
+     "https://openalex.org/W3016383530",
+     "https://openalex.org/W3021387426",
+     "https://openalex.org/W3033406579",
+     "https://openalex.org/W3035372019",
+     "https://openalex.org/W3047186980",
+     "https://openalex.org/W3111475925",
+     "https://openalex.org/W3114450051",
+     "https://openalex.org/W3120778462",
+     "https://openalex.org/W3127127128",
+     "https://openalex.org/W3154146286",
+     "https://openalex.org/W3175898879",
+     "https://openalex.org/W3202750189",
+     "https://openalex.org/W4221138015",
+     "https://openalex.org/W4231102875",
+     "https://openalex.org/W4232336787",
+     "https://openalex.org/W4233817182",
+     "https://openalex.org/W4238581030",
+     "https://openalex.org/W4240392906",
+     "https://openalex.org/W4243314524",
+     "https://openalex.org/W4255904355",
+     "https://openalex.org/W4283460638",
+     "https://openalex.org/W4283836299",
+     "https://openalex.org/W4287877504",
+     "https://openalex.org/W4289856149",
+     "https://openalex.org/W4291497527",
+     "https://openalex.org/W4302317235",
+     "https://openalex.org/W4307303424",
+     "https://openalex.org/W4362611938",
+     "https://openalex.org/W4385728332",
+     "https://openalex.org/W4386026621",
+     "https://openalex.org/W4387326729",
+     "https://openalex.org/W4387947757",
+     "https://openalex.org/W4402186404",
+     "https://openalex.org/W4403812001",
+     "https://openalex.org/W7140714003",
+     "https://openalex.org/W7143408237",
+     "https://openalex.org/W7143523108",
+     "https://openalex.org/W7147467069",
+     "https://openalex.org/W7148549458",
+     "https://openalex.org/W7149598600",
+     "https://openalex.org/W7206136502"
+    ],
+    "related_works": [
+     "https://openalex.org/W7143475200",
+     "https://openalex.org/W602138933",
+     "https://openalex.org/W118876747",
+     "https://openalex.org/W7147086094",
+     "https://openalex.org/W7149616457",
+     "https://openalex.org/W7143523108",
+     "https://openalex.org/W7148371612"
+    ],
+    "abstract_inverted_index": {
+     "Cette": [
+      0
+     ],
+     "thèse": [
+      1
+     ],
+     "s'inscrit": [
+      2
+     ],
+     "dans": [
+      3,
+      14,
+      137,
+      164,
+      263
+     ],
+     "le": [
+      4,
+      126,
+      128,
+      138,
+      165,
+      246,
+      264,
+      268,
+      289,
+      291
+     ],
+     "cadre": [
+      5
+     ],
+     "de": [
+      6,
+      17,
+      26,
+      38,
+      50,
+      72,
+      76,
+      87,
+      91,
+      98,
+      124,
+      140,
+      167,
+      170,
+      204,
+      210,
+      234,
+      236,
+      261,
+      271,
+      274,
+      300
+     ],
+     "la": [
+      7,
+      15,
+      32,
+      35,
+      59,
+      70,
+      73,
+      80,
+      83,
+      171,
+      188,
+      194,
+      208,
+      232,
+      259,
+      296,
+      301
+     ],
+     "réhabilitation": [
+      8
+     ],
+     "d'un": [
+      9
+     ],
+     "ancien": [
+      10
+     ],
+     "site": [
+      11
+     ],
+     "sidérurgique": [
+      12
+     ],
+     "situé": [
+      13
+     ],
+     "vallée": [
+      16
+     ],
+     "l'Orne": [
+      18
+     ],
+     "et": [
+      19,
+      45,
+      97,
+      114,
+      179,
+      317
+     ],
+     "plus": [
+      20,
+      129,
+      292
+     ],
+     "précisément": [
+      21
+     ],
+     "à": [
+      22,
+      30,
+      34,
+      48,
+      174,
+      192,
+      212,
+      321
+     ],
+     "Rombas": [
+      23
+     ],
+     "(57).": [
+      24
+     ],
+     "L'objectif": [
+      25
+     ],
+     "ce": [
+      27,
+      88
+     ],
+     "travail": [
+      28,
+      89
+     ],
+     "consistait": [
+      29
+     ],
+     "adapter": [
+      31
+     ],
+     "phytoremédiation": [
+      33
+     ],
+     "friche": [
+      36,
+      302
+     ],
+     "industrielle": [
+      37,
+      303
+     ],
+     "Rombas,": [
+      39
+     ],
+     "majoritairement": [
+      40
+     ],
+     "contaminée": [
+      41
+     ],
+     "par": [
+      42,
+      82,
+      252
+     ],
+     "du": [
+      43,
+      61,
+      65,
+      196,
+      298
+     ],
+     "plomb": [
+      44
+     ],
+     "des": [
+      46,
+      100,
+      111,
+      190,
+      242
+     ],
+     "polychlorobiphényles,": [
+      47
+     ],
+     "l'aide": [
+      49
+     ],
+     "Miscanthus": [
+      51,
+      314
+     ],
+     "x": [
+      52,
+      154,
+      315,
+      319
+     ],
+     "giganteus": [
+      53,
+      316
+     ],
+     "(MxG).": [
+      54
+     ],
+     "Le": [
+      55,
+      144
+     ],
+     "but": [
+      56,
+      139,
+      166
+     ],
+     "était": [
+      57,
+      90
+     ],
+     "d'améliorer": [
+      58
+     ],
+     "qualité": [
+      60,
+      297
+     ],
+     "sol": [
+      62,
+      215,
+      299
+     ],
+     "en": [
+      63,
+      102,
+      120,
+      186,
+      199,
+      250,
+      312
+     ],
+     "vue": [
+      64
+     ],
+     "réaménagement": [
+      66
+     ],
+     "prévu,": [
+      67
+     ],
+     "sans": [
+      68,
+      216
+     ],
+     "impacter": [
+      69
+     ],
+     "production": [
+      71
+     ],
+     "biomasse": [
+      74
+     ],
+     "aérienne": [
+      75
+     ],
+     "MxG": [
+      77,
+      136,
+      211
+     ],
+     "pour": [
+      78,
+      131,
+      255,
+      294
+     ],
+     "pouvoir": [
+      79
+     ],
+     "valoriser": [
+      81
+     ],
+     "suite.": [
+      84
+     ],
+     "Aussi": [
+      85
+     ],
+     "l'objectif": [
+      86
+     ],
+     "mieux": [
+      92
+     ],
+     "comprendre": [
+      93
+     ],
+     "les": [
+      94,
+      105,
+      218,
+      253,
+      277
+     ],
+     "mécanismes": [
+      95
+     ],
+     "métaboliques": [
+      96
+     ],
+     "défense": [
+      99
+     ],
+     "végétaux,": [
+      101
+     ],
+     "particulier": [
+      103
+     ],
+     "chez": [
+      104
+     ],
+     "plantes": [
+      106
+     ],
+     "classées": [
+      107
+     ],
+     "comme": [
+      108,
+      287
+     ],
+     "tolérantes": [
+      109
+     ],
+     "vis-à-vis": [
+      110,
+      273
+     ],
+     "pollutions": [
+      112
+     ],
+     "organiques": [
+      113
+     ],
+     "minérales.": [
+      115
+     ],
+     "Une": [
+      116
+     ],
+     "première": [
+      117
+     ],
+     "expérimentation": [
+      118,
+      160
+     ],
+     "réalisée": [
+      119,
+      163
+     ],
+     "mésocosme": [
+      121
+     ],
+     "a": [
+      122,
+      161,
+      223
+     ],
+     "permis": [
+      123
+     ],
+     "déterminer": [
+      125
+     ],
+     "végétal": [
+      127
+     ],
+     "adapté": [
+      130
+     ],
+     "une": [
+      132,
+      149,
+      158,
+      175,
+      201,
+      280
+     ],
+     "association": [
+      133
+     ],
+     "culturale": [
+      134
+     ],
+     "avec": [
+      135
+     ],
+     "faciliter": [
+      141
+     ],
+     "son": [
+      142
+     ],
+     "implantation.": [
+      143
+     ],
+     "choix": [
+      145,
+      290
+     ],
+     "s'est": [
+      146
+     ],
+     "tourné": [
+      147
+     ],
+     "vers": [
+      148,
+      220
+     ],
+     "plante": [
+      150
+     ],
+     "ornementale": [
+      151
+     ],
+     ":": [
+      152
+     ],
+     "Pelargonium": [
+      153,
+      318
+     ],
+     "hortorum": [
+      155,
+      320
+     ],
+     "(PxH).": [
+      156
+     ],
+     "Puis,": [
+      157
+     ],
+     "seconde": [
+      159
+     ],
+     "été": [
+      162,
+      224
+     ],
+     "tester": [
+      168
+     ],
+     "l'efficacité": [
+      169
+     ],
+     "co-culture": [
+      172,
+      281
+     ],
+     "face": [
+      173
+     ],
+     "contamination": [
+      176
+     ],
+     "multiple": [
+      177
+     ],
+     "(Pb": [
+      178
+     ],
+     "PCB138).": [
+      180
+     ],
+     "Les": [
+      181,
+      240
+     ],
+     "résultats": [
+      182,
+      229,
+      278,
+      306
+     ],
+     "obtenus": [
+      183
+     ],
+     "ont": [
+      184,
+      244
+     ],
+     "mis": [
+      185,
+      249
+     ],
+     "évidence": [
+      187
+     ],
+     "capacité": [
+      189,
+      209
+     ],
+     "végétaux": [
+      191,
+      254,
+      285
+     ],
+     "diminuer": [
+      193
+     ],
+     "toxicité": [
+      195
+     ],
+     "sol,": [
+      197,
+      265
+     ],
+     "tout": [
+      198
+     ],
+     "produisant": [
+      200
+     ],
+     "quantité": [
+      202
+     ],
+     "importante": [
+      203
+     ],
+     "biomasse.": [
+      205
+     ],
+     "De": [
+      206
+     ],
+     "plus,": [
+      207
+     ],
+     "décontaminer": [
+      213
+     ],
+     "un": [
+      214
+     ],
+     "transloquer": [
+      217
+     ],
+     "contaminants": [
+      219,
+      262
+     ],
+     "ses": [
+      221,
+      237
+     ],
+     "feuilles": [
+      222
+     ],
+     "confirmée.": [
+      225
+     ],
+     "Par": [
+      226
+     ],
+     "conséquent,": [
+      227
+     ],
+     "ces": [
+      228,
+      283
+     ],
+     "confirment": [
+      230
+     ],
+     "également": [
+      231
+     ],
+     "possibilité": [
+      233
+     ],
+     "valorisation": [
+      235
+     ],
+     "parties": [
+      238
+     ],
+     "aériennes.": [
+      239
+     ],
+     "dosages": [
+      241
+     ],
+     "phytohormones": [
+      243
+     ],
+     "révélé": [
+      245
+     ],
+     "réseau": [
+      247
+     ],
+     "complexe": [
+      248
+     ],
+     "place": [
+      251
+     ],
+     "se": [
+      256
+     ],
+     "développer": [
+      257
+     ],
+     "malgré": [
+      258
+     ],
+     "présence": [
+      260
+     ],
+     "mais": [
+      266
+     ],
+     "aussi": [
+      267
+     ],
+     "rôle": [
+      269
+     ],
+     "protecteur": [
+      270
+     ],
+     "PxH": [
+      272
+     ],
+     "MxG.": [
+      275
+     ],
+     "D'après": [
+      276
+     ],
+     "obtenus,": [
+      279
+     ],
+     "entre": [
+      282
+     ],
+     "deux": [
+      284
+     ],
+     "apparait": [
+      286
+     ],
+     "étant": [
+      288
+     ],
+     "judicieux": [
+      293
+     ],
+     "améliorer": [
+      295
+     ],
+     "étudiée.": [
+      304
+     ],
+     "Ces": [
+      305
+     ],
+     "devront": [
+      307
+     ],
+     "être": [
+      308
+     ],
+     "confirmés": [
+      309
+     ],
+     "in": [
+      310
+     ],
+     "situ": [
+      311
+     ],
+     "implantant": [
+      313
+     ],
+     "Rombas.": [
+      322
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7151741689",
+    "counts_by_year": [],
+    "updated_date": "2026-12-09T08:50:49.936800",
+    "created_date": "2026-04-09T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

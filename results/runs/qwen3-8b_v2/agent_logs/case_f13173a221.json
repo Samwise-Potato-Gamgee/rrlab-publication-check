@@ -1,0 +1,407 @@
+{
+ "case_id": "case_f13173a221",
+ "input": {
+  "problem": "extra",
+  "title": "Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights",
+  "first_author": "Muhammad Salman Akhtar",
+  "lab_year": "",
+  "openalex_year": "2025",
+  "venue": "Communications in computer and information science",
+  "doi": "10.1007/978-3-031-89813-6_1",
+  "openalex_url": "https://openalex.org/W4409815446",
+  "other_authors": "Muhammad Salman Akhtar; Zahid Mahmood; Muhammad Fayyaz; Usama Aleem Shami; Zuhair Zafar; Muhammad Moazam Fraz",
+  "case_id": "case_f13173a221"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights\", \"first_author\": \"Muhammad Salman Akhtar\", \"lab_year\": \"\", \"openalex_year\": \"2025\", \"venue\": \"Communications in computer and information science\", \"doi\": \"10.1007/978-3-031-89813-6_1\", \"openalex_url\": \"https://openalex.org/W4409815446\", \"other_authors\": \"Muhammad Salman Akhtar; Zahid Mahmood; Muhammad Fayyaz; Usama Aleem Shami; Zuhair Zafar; Muhammad Moazam Fraz\", \"case_id\": \"case_f13173a221\"}}\nFACTS:\n[C1] Crossref title: Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights\n[C2] Crossref author 1: Muhammad Salman Akhtar (no affiliation)\n[C3] Crossref author 2: Z. Mahmood (no affiliation)\n[C4] Crossref author 3: M. Fayyaz (no affiliation)\n[C5] Crossref author 6: Karsten Berns (no affiliation)\n[C6] Crossref author 7: Muhammad Moazam Fraz (no affiliation)\n[C7] Crossref issued year: 2025\n[C8] Crossref print year: 2025\n[C9] Crossref online year: 2025\n[C10] Crossref conference year: 2024 (International Conference on Asia Pacific Advanced Network)\n[C11] Crossref container: Communications in Computer and Information Science; type: book-chapter\n[O1] OpenAlex title: Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights\n[O2] OpenAlex year: 2025; publication date: 2025-04-26\n[O3] OpenAlex author 1: Muhammad Salman Akhtar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5103077095\n[O4] OpenAlex author 2: Zahid Mahmood (no affiliation); author ID: A5075825509\n[O5] OpenAlex author 3: Muhammad Fayyaz (no affiliation); author ID: A5035844341\n[O6] OpenAlex author 6: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O7] OpenAlex author 7: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474\n[O8] OpenAlex location: Communications in computer and information science; version: publishedVersion; DOI: 10.1007/978-3-031-89813-6_1; landing page: https://doi.org/10.1007/978-3-031-89813-6_1; primary: False\n[S1] OpenAlex search result 1 (local): Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights; year: 2025; DOI: 10.1007/978-3-031-89813-6_1; authors: Muhammad Salman Akhtar, Zahid Mahmood, Muhammad Fayyaz, Karsten Berns, Muhammad Moazam Fraz (7 authors); similarity: 1.0\n[L1] Lab list match 1 (golden): Preliminary analysis of RGB-NIR Image registration techniques for off-road forestry environments.; first author: Deoli; year: 2025; venue: Proceddings of the 1st German Robotics Conference (To appear); similarity: 0.4\n[L2] Lab list match 2 (golden): Navigating Off-roads. Using Deep neural Networks for Rock detection in off-road Autonomous Driving with Unimog.; first author: Deoli; year: 2023; venue: 20th International Conference on Ubiquitous Robots (UR 2023); similarity: 0.394\n[L3] Lab list match 3 (golden): Deep Driving with Additional Guided Inputs for Crossings in Pedestrian Zones.; first author: Jan; year: 2023; venue: Proceedings of the 9th International Conference on Vehicle Technology and Intelligent Transport Systems; similarity: 0.389"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1007/978-3-031-89813-6_1",
+    "title": "Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights",
+    "author_count": 7,
+    "authors": [
+     {
+      "name": "Muhammad Salman Akhtar",
+      "given": "Muhammad Salman",
+      "family": "Akhtar",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Z. Mahmood",
+      "given": "Z.",
+      "family": "Mahmood",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "M. Fayyaz",
+      "given": "M.",
+      "family": "Fayyaz",
+      "position": 3,
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 6,
+      "affiliations": []
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "given": "Muhammad Moazam",
+      "family": "Fraz",
+      "position": 7,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2025,
+     "print": 2025,
+     "online": 2025
+    },
+    "conference_name": "International Conference on Asia Pacific Advanced Network",
+    "conference_year": 2024,
+    "container_title": "Communications in Computer and Information Science",
+    "type": "book-chapter"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4409815446",
+    "title": "Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights",
+    "year": 2025,
+    "date": "2025-04-26",
+    "type": "conference-paper",
+    "author_count": 7,
+    "authors": [
+     {
+      "name": "Muhammad Salman Akhtar",
+      "family": "Akhtar",
+      "position": 1,
+      "author_id": "A5103077095",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Zahid Mahmood",
+      "family": "Mahmood",
+      "position": 2,
+      "author_id": "A5075825509",
+      "affiliations": []
+     },
+     {
+      "name": "Muhammad Fayyaz",
+      "family": "Fayyaz",
+      "position": 3,
+      "author_id": "A5035844341",
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 6,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "family": "Fraz",
+      "position": 7,
+      "author_id": "A5017459474",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Communications in computer and information science",
+      "landing_page_url": "https://doi.org/10.1007/978-3-031-89813-6_1",
+      "doi": "10.1007/978-3-031-89813-6_1",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4409815446",
+     "title": "Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights",
+     "year": 2025,
+     "doi": "10.1007/978-3-031-89813-6_1",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 7,
+     "authors": [
+      "Muhammad Salman Akhtar",
+      "Zahid Mahmood",
+      "Muhammad Fayyaz",
+      "Karsten Berns",
+      "Muhammad Moazam Fraz"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Preliminary analysis of RGB-NIR Image registration techniques for off-road forestry environments.",
+     "first_author": "Deoli",
+     "year": "2025",
+     "venue": "Proceddings of the 1st German Robotics Conference (To appear)",
+     "similarity": 0.4
+    },
+    {
+     "source": "golden",
+     "title": "Navigating Off-roads. Using Deep neural Networks for Rock detection in off-road Autonomous Driving with Unimog.",
+     "first_author": "Deoli",
+     "year": "2023",
+     "venue": "20th International Conference on Ubiquitous Robots (UR 2023)",
+     "similarity": 0.394
+    },
+    {
+     "source": "golden",
+     "title": "Deep Driving with Additional Guided Inputs for Crossings in Pedestrian Zones.",
+     "first_author": "Jan",
+     "year": "2023",
+     "venue": "Proceedings of the 9th International Conference on Vehicle Technology and Intelligent Transport Systems",
+     "similarity": 0.389
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Muhammad Salman Akhtar (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Z. Mahmood (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: M. Fayyaz (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 6: Karsten Berns (no affiliation)",
+   "names_karsten": true
+  },
+  {
+   "id": "C6",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 7: Muhammad Moazam Fraz (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2025"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2025"
+  },
+  {
+   "id": "C9",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2025"
+  },
+  {
+   "id": "C10",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref conference year: 2024 (International Conference on Asia Pacific Advanced Network)"
+  },
+  {
+   "id": "C11",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Communications in Computer and Information Science; type: book-chapter"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2025; publication date: 2025-04-26"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Muhammad Salman Akhtar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5103077095",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Zahid Mahmood (no affiliation); author ID: A5075825509",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Muhammad Fayyaz (no affiliation); author ID: A5035844341",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 6: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 7: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474",
+   "names_karsten": false
+  },
+  {
+   "id": "O8",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Communications in computer and information science; version: publishedVersion; DOI: 10.1007/978-3-031-89813-6_1; landing page: https://doi.org/10.1007/978-3-031-89813-6_1; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Deciphering Crop Dynamics: Leveraging Field Geometry for Precise Image Registration and Enhanced Insights; year: 2025; DOI: 10.1007/978-3-031-89813-6_1; authors: Muhammad Salman Akhtar, Zahid Mahmood, Muhammad Fayyaz, Karsten Berns, Muhammad Moazam Fraz (7 authors); similarity: 1.0"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Preliminary analysis of RGB-NIR Image registration techniques for off-road forestry environments.; first author: Deoli; year: 2025; venue: Proceddings of the 1st German Robotics Conference (To appear); similarity: 0.4"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Navigating Off-roads. Using Deep neural Networks for Rock detection in off-road Autonomous Driving with Unimog.; first author: Deoli; year: 2023; venue: 20th International Conference on Ubiquitous Robots (UR 2023); similarity: 0.394"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Deep Driving with Additional Guided Inputs for Crossings in Pedestrian Zones.; first author: Jan; year: 2023; venue: Proceedings of the 9th International Conference on Vehicle Technology and Intelligent Transport Systems; similarity: 0.389"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"real\", \"reason\": \"Karsten Berns is listed as an author in both Crossref and OpenAlex with RPTU affiliation, but the lab list has no matching entry for this paper.\", \"evidence\": [\"C5\", \"O6\", \"L1\"]}"
+ ],
+ "answer": {
+  "verdict": "real",
+  "reason": "Karsten Berns is listed as an author in both Crossref and OpenAlex with RPTU affiliation, but the lab list has no matching entry for this paper.",
+  "evidence": [
+   "C5",
+   "O6",
+   "L1"
+  ],
+  "note": ""
+ },
+ "model": "qwen3:8b",
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "cost_usd": 0.0,
+ "elapsed_seconds": 9.237,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "30"
+}

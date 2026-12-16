@@ -1,0 +1,461 @@
+{
+ "case_id": "case_2854de609e",
+ "input": {
+  "problem": "wrong_year",
+  "title": "Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction",
+  "first_author": "Sarwar Hussain Paplu",
+  "lab_year": "2022",
+  "openalex_year": "2023",
+  "venue": "Mechanisms and machine science",
+  "doi": "10.1007/978-3-031-25655-4_29",
+  "openalex_url": "https://openalex.org/W4365791312",
+  "other_authors": "Sarwar Hussain Paplu; H. Ahmed; Ashita Ashok; S. Akkus",
+  "case_id": "case_2854de609e"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction\", \"first_author\": \"Sarwar Hussain Paplu\", \"lab_year\": \"2022\", \"openalex_year\": \"2023\", \"venue\": \"Mechanisms and machine science\", \"doi\": \"10.1007/978-3-031-25655-4_29\", \"openalex_url\": \"https://openalex.org/W4365791312\", \"other_authors\": \"Sarwar Hussain Paplu; H. Ahmed; Ashita Ashok; S. Akkus\", \"case_id\": \"case_2854de609e\"}}\nFACTS:\n[C1] Crossref title: Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction\n[C2] Crossref author 1: S. Paplu (no affiliation)\n[C3] Crossref author 2: H. Ahmed (no affiliation)\n[C4] Crossref author 3: A. Ashok (no affiliation)\n[C5] Crossref author 5: K. Berns (no affiliation)\n[C6] Crossref issued year: 2023\n[C7] Crossref print year: 2023\n[C8] Crossref online year: 2023\n[C9] Crossref conference year: 2022 (IFToMM International Symposium on Science of Mechanisms and Machines (SYROM))\n[C10] Crossref container: Mechanisms and Machine Science; type: book-chapter\n[O1] OpenAlex title: Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction\n[O2] OpenAlex year: 2023; publication date: 2023-04-14\n[O3] OpenAlex author 1: Sarwar Hussain Paplu (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5084036802\n[O4] OpenAlex author 2: H. Ahmed (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5075132589\n[O5] OpenAlex author 3: Ashita Ashok (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5029298396\n[O6] OpenAlex author 5: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778\n[O7] OpenAlex location: Mechanisms and machine science; version: publishedVersion; DOI: 10.1007/978-3-031-25655-4_29; landing page: https://doi.org/10.1007/978-3-031-25655-4_29; primary: False\n[S1] OpenAlex search result 1 (local): Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction; year: 2023; DOI: 10.1007/978-3-031-25655-4_29; authors: Sarwar Hussain Paplu, H. Ahmed, Ashita Ashok, Karsten Berns (5 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (local): Social Perception and Scene Awareness in Human-Robot Interaction; year: 2023; DOI: 10.1007/978-981-99-8718-4_11; authors: Sarwar Hussain Paplu, Prabesh Khadka, Bhalachandra Gajanana Bhat, Karsten Berns (4 authors); similarity: 0.667\n[S3] OpenAlex search result 3 (local): Recognizing Hand Gesture for Human-Robot Interaction; year: 2016; DOI: none; authors: Zuhair Zafar, Karsten Berns (2 authors); similarity: 0.583\n[S4] OpenAlex search result 4 (local): Emotion based human-robot interaction; year: 2018; DOI: 10.1051/matecconf/201816101001; authors: Karsten Berns, Zuhair Zafar (2 authors); similarity: 0.571\n[S5] OpenAlex search result 5 (local): Mutlimodal Fusion of Human Behavioural Traits: A Step Towards Emotionally Intelligent Human-Robot Interaction; year: 2020; DOI: none; authors: Zuhair Zafar (1 authors); similarity: 0.557\n[L1] Lab list match 1 (neighbour): Multimodal Perceptual Cues for Context-aware Human-Robot Interaction.; first author: Paplu; year: 2022; venue: ; similarity: 1.0\n[L2] Lab list match 2 (golden): Social Perception and Scene Awareness in Human-Robot Interaction.; first author: Paplu; year: 2023; venue: Proceedings of the 15th International Conference on Social Robotics (ICSR2023); similarity: 0.667\n[L3] Lab list match 3 (neighbour): Harnessing Long-term Memory for Personalized Human-Robot Interactions.; first author: Paplu; year: 2022; venue: ; similarity: 0.526"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1007/978-3-031-25655-4_29",
+    "title": "Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction",
+    "author_count": 5,
+    "authors": [
+     {
+      "name": "S. Paplu",
+      "given": "S.",
+      "family": "Paplu",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "H. Ahmed",
+      "given": "H.",
+      "family": "Ahmed",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "A. Ashok",
+      "given": "A.",
+      "family": "Ashok",
+      "position": 3,
+      "affiliations": []
+     },
+     {
+      "name": "K. Berns",
+      "given": "K.",
+      "family": "Berns",
+      "position": 5,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2023,
+     "print": 2023,
+     "online": 2023
+    },
+    "conference_name": "IFToMM International Symposium on Science of Mechanisms and Machines (SYROM)",
+    "conference_year": 2022,
+    "container_title": "Mechanisms and Machine Science",
+    "type": "book-chapter"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4365791312",
+    "title": "Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction",
+    "year": 2023,
+    "date": "2023-04-14",
+    "type": "conference-paper",
+    "author_count": 5,
+    "authors": [
+     {
+      "name": "Sarwar Hussain Paplu",
+      "family": "Paplu",
+      "position": 1,
+      "author_id": "A5084036802",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "H. Ahmed",
+      "family": "Ahmed",
+      "position": 2,
+      "author_id": "A5075132589",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "Ashita Ashok",
+      "family": "Ashok",
+      "position": 3,
+      "author_id": "A5029298396",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 5,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Mechanisms and machine science",
+      "landing_page_url": "https://doi.org/10.1007/978-3-031-25655-4_29",
+      "doi": "10.1007/978-3-031-25655-4_29",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4365791312",
+     "title": "Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction",
+     "year": 2023,
+     "doi": "10.1007/978-3-031-25655-4_29",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 5,
+     "authors": [
+      "Sarwar Hussain Paplu",
+      "H. Ahmed",
+      "Ashita Ashok",
+      "Karsten Berns"
+     ]
+    },
+    {
+     "openalex_id": "W4389264159",
+     "title": "Social Perception and Scene Awareness in Human-Robot Interaction",
+     "year": 2023,
+     "doi": "10.1007/978-981-99-8718-4_11",
+     "source": "local",
+     "similarity": 0.667,
+     "author_count": 4,
+     "authors": [
+      "Sarwar Hussain Paplu",
+      "Prabesh Khadka",
+      "Bhalachandra Gajanana Bhat",
+      "Karsten Berns"
+     ]
+    },
+    {
+     "openalex_id": "W2551643658",
+     "title": "Recognizing Hand Gesture for Human-Robot Interaction",
+     "year": 2016,
+     "doi": "",
+     "source": "local",
+     "similarity": 0.583,
+     "author_count": 2,
+     "authors": [
+      "Zuhair Zafar",
+      "Karsten Berns"
+     ]
+    },
+    {
+     "openalex_id": "W2802511003",
+     "title": "Emotion based human-robot interaction",
+     "year": 2018,
+     "doi": "10.1051/matecconf/201816101001",
+     "source": "local",
+     "similarity": 0.571,
+     "author_count": 2,
+     "authors": [
+      "Karsten Berns",
+      "Zuhair Zafar"
+     ]
+    },
+    {
+     "openalex_id": "W3033989996",
+     "title": "Mutlimodal Fusion of Human Behavioural Traits: A Step Towards Emotionally Intelligent Human-Robot Interaction",
+     "year": 2020,
+     "doi": "",
+     "source": "local",
+     "similarity": 0.557,
+     "author_count": 1,
+     "authors": [
+      "Zuhair Zafar"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "neighbour",
+     "title": "Multimodal Perceptual Cues for Context-aware Human-Robot Interaction.",
+     "first_author": "Paplu",
+     "year": "2022",
+     "venue": "",
+     "similarity": 1.0
+    },
+    {
+     "source": "golden",
+     "title": "Social Perception and Scene Awareness in Human-Robot Interaction.",
+     "first_author": "Paplu",
+     "year": "2023",
+     "venue": "Proceedings of the 15th International Conference on Social Robotics (ICSR2023)",
+     "similarity": 0.667
+    },
+    {
+     "source": "neighbour",
+     "title": "Harnessing Long-term Memory for Personalized Human-Robot Interactions.",
+     "first_author": "Paplu",
+     "year": "2022",
+     "venue": "",
+     "similarity": 0.526
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: S. Paplu (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: H. Ahmed (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: A. Ashok (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 5: K. Berns (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C6",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2023"
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2023"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2023"
+  },
+  {
+   "id": "C9",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref conference year: 2022 (IFToMM International Symposium on Science of Mechanisms and Machines (SYROM))"
+  },
+  {
+   "id": "C10",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Mechanisms and Machine Science; type: book-chapter"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2023; publication date: 2023-04-14"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Sarwar Hussain Paplu (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5084036802",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: H. Ahmed (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5075132589",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Ashita Ashok (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5029298396",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 5: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Mechanisms and machine science; version: publishedVersion; DOI: 10.1007/978-3-031-25655-4_29; landing page: https://doi.org/10.1007/978-3-031-25655-4_29; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Multimodal Perceptual Cues for Context-Aware Human-Robot Interaction; year: 2023; DOI: 10.1007/978-3-031-25655-4_29; authors: Sarwar Hussain Paplu, H. Ahmed, Ashita Ashok, Karsten Berns (5 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (local): Social Perception and Scene Awareness in Human-Robot Interaction; year: 2023; DOI: 10.1007/978-981-99-8718-4_11; authors: Sarwar Hussain Paplu, Prabesh Khadka, Bhalachandra Gajanana Bhat, Karsten Berns (4 authors); similarity: 0.667"
+  },
+  {
+   "id": "S3",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 3 (local): Recognizing Hand Gesture for Human-Robot Interaction; year: 2016; DOI: none; authors: Zuhair Zafar, Karsten Berns (2 authors); similarity: 0.583"
+  },
+  {
+   "id": "S4",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 4 (local): Emotion based human-robot interaction; year: 2018; DOI: 10.1051/matecconf/201816101001; authors: Karsten Berns, Zuhair Zafar (2 authors); similarity: 0.571"
+  },
+  {
+   "id": "S5",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 5 (local): Mutlimodal Fusion of Human Behavioural Traits: A Step Towards Emotionally Intelligent Human-Robot Interaction; year: 2020; DOI: none; authors: Zuhair Zafar (1 authors); similarity: 0.557"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (neighbour): Multimodal Perceptual Cues for Context-aware Human-Robot Interaction.; first author: Paplu; year: 2022; venue: ; similarity: 1.0"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Social Perception and Scene Awareness in Human-Robot Interaction.; first author: Paplu; year: 2023; venue: Proceedings of the 15th International Conference on Social Robotics (ICSR2023); similarity: 0.667"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (neighbour): Harnessing Long-term Memory for Personalized Human-Robot Interactions.; first author: Paplu; year: 2022; venue: ; similarity: 0.526"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"openalex_right\", \"reason\": \"Crossref online year (2023) and OpenAlex publication date (2023-04-14) align, supporting OpenAlex's year. Lab list's 2022 likely refers to a conference version, not the published year.\", \"evidence\": [\"C8\", \"O2\"]}"
+ ],
+ "answer": {
+  "verdict": "openalex_right",
+  "reason": "Crossref online year (2023) and OpenAlex publication date (2023-04-14) align, supporting OpenAlex's year. Lab list's 2022 likely refers to a conference version, not the published year.",
+  "evidence": [
+   "C8",
+   "O2"
+  ],
+  "note": ""
+ },
+ "model": "qwen3:8b",
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "cost_usd": 0.0,
+ "elapsed_seconds": 20.569,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "11"
+}

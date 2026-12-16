@@ -1,0 +1,5870 @@
+{
+ "meta": {
+  "count": 8,
+  "db_response_time_ms": 30,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get (A5057145250)'s works from 2015–2017",
+   "x_new_oql": "get (A5057145250)'s works from 2015–2017",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "authorships.author.id",
+      "value": "A5057145250"
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2015,
+      "operator": ">="
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2017,
+      "operator": "<="
+     }
+    ]
+   },
+   "url": "/works?filter=authorships.author.id:A5057145250,publication_year:2015-2017&per_page=50",
+   "order": "most cited (age-adjusted) first",
+   "order_default": true
+  },
+  "cost_usd": 0.0001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W2527941046",
+   "doi": "https://doi.org/10.1007/978-3-319-49058-8_48",
+   "title": "Embodiment of Human Personality with EI-Robots by Mapping Behaviour Traits from Live-Model",
+   "display_name": "Embodiment of Human Personality with EI-Robots by Mapping Behaviour Traits from Live-Model",
+   "alternate_titles": [],
+   "publication_year": 2016,
+   "publication_date": "2016-11-29",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W2527941046",
+    "doi": "https://doi.org/10.1007/978-3-319-49058-8_48",
+    "mag": "2527941046"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1007/978-3-319-49058-8_48",
+    "doi": "https://doi.org/10.1007/978-3-319-49058-8_48",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-3-319-49058-8_48",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764905038",
+     "display_name": "Advances in intelligent systems and computing",
+     "issn_l": "2194-5365",
+     "issn": [
+      "2194-5365",
+      "2194-5357"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Advances in Intelligent Systems and Computing",
+    "raw_type": "book-chapter"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W2557746466",
+     "display_name": "Advances in Robot Design and Intelligent Control: Proceedings of the 25th Conference on Robotics in Alpe-Adria-Danube Region (RAAD16)",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2527941046",
+    "https://openalex.org/W2557746466"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5069527664",
+      "display_name": "Aleksandar D. Rodic",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5595-9724",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5595-9724"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Aleksandar Rodić",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5033809712",
+      "display_name": "Djordje Urukalo",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5177-4386",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5177-4386"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Djordje Urukalo",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5075146838",
+      "display_name": "Milica Vujović",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0963-7182",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0963-7182"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Milica Vujović",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5047727230",
+      "display_name": "Sofija S. Spasojevic",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-8111-4197",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8111-4197"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Sofija Spasojević",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5113816763",
+      "display_name": "Marija Tomić",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Marija Tomić",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Robotics Research Laboratory, Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Laboratory, Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Salah Al-Darraji",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Salah Al-Darraji",
+     "raw_affiliation_strings": [
+      "Robotics Research Laboratory, Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Laboratory, Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Robotics Research Laboratory, Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Laboratory, Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 2,
+   "institutions_distinct_count": 3,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5069527664"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I10572248",
+    "https://openalex.org/I4068193"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 1.2074,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 7,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.76923077,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 78,
+    "max": 79
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "438",
+    "last_page": "448"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10709",
+    "display_name": "Social Robot Interaction and HRI",
+    "score": 0.9878000020980835,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9878000020980835,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T14381",
+     "display_name": "Psychiatry, Mental Health, Neuroscience",
+     "score": 0.00800000037997961,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.002300000051036477,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/humanoid-robots",
+     "display_name": "humanoid robots",
+     "score": 0.7260000109672546
+    },
+    {
+     "id": "https://openalex.org/keywords/temperament",
+     "display_name": "temperament",
+     "score": 0.6729999780654907
+    },
+    {
+     "id": "https://openalex.org/keywords/personality-traits",
+     "display_name": "personality traits",
+     "score": 0.6119999885559082
+    },
+    {
+     "id": "https://openalex.org/keywords/facial-expressions",
+     "display_name": "facial expressions",
+     "score": 0.8519999980926514
+    },
+    {
+     "id": "https://openalex.org/keywords/affective-states",
+     "display_name": "affective states",
+     "score": 0.8059999942779541
+    },
+    {
+     "id": "https://openalex.org/keywords/data-fusion",
+     "display_name": "data fusion",
+     "score": 0.7739999890327454
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C187288502",
+     "wikidata": "https://www.wikidata.org/wiki/Q641118",
+     "display_name": "Personality",
+     "level": 2,
+     "score": 0.7823521494865417
+    },
+    {
+     "id": "https://openalex.org/C61644593",
+     "wikidata": "https://www.wikidata.org/wiki/Q80157",
+     "display_name": "Temperament",
+     "level": 3,
+     "score": 0.7071617841720581
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.5898144245147705
+    },
+    {
+     "id": "https://openalex.org/C169900460",
+     "wikidata": "https://www.wikidata.org/wiki/Q2200417",
+     "display_name": "Cognition",
+     "level": 2,
+     "score": 0.5617403388023376
+    },
+    {
+     "id": "https://openalex.org/C180747234",
+     "wikidata": "https://www.wikidata.org/wiki/Q23373",
+     "display_name": "Cognitive psychology",
+     "level": 1,
+     "score": 0.5316525101661682
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.464762806892395
+    },
+    {
+     "id": "https://openalex.org/C2865642",
+     "wikidata": "https://www.wikidata.org/wiki/Q378132",
+     "display_name": "Big Five personality traits",
+     "level": 3,
+     "score": 0.4623362720012665
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.4208369255065918
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.3836020827293396
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.3565821051597595
+    },
+    {
+     "id": "https://openalex.org/C77805123",
+     "wikidata": "https://www.wikidata.org/wiki/Q161272",
+     "display_name": "Social psychology",
+     "level": 1,
+     "score": 0.23530584573745728
+    },
+    {
+     "id": "https://openalex.org/C169760540",
+     "wikidata": "https://www.wikidata.org/wiki/Q207011",
+     "display_name": "Neuroscience",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1007/978-3-319-49058-8_48",
+     "doi": "https://doi.org/10.1007/978-3-319-49058-8_48",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/978-3-319-49058-8_48",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764905038",
+      "display_name": "Advances in intelligent systems and computing",
+      "issn_l": "2194-5365",
+      "issn": [
+       "2194-5365",
+       "2194-5357"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "book series"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Advances in Intelligent Systems and Computing",
+     "raw_type": "book-chapter"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [
+    {
+     "id": "https://openalex.org/G8182593921",
+     "display_name": null,
+     "funder_award_id": "3.4-IP-DEU/112623",
+     "funder_id": "https://openalex.org/F4320308269",
+     "funder_display_name": "Alexander von Humboldt-Stiftung"
+    },
+    {
+     "id": "https://openalex.org/G955942938",
+     "display_name": null,
+     "funder_award_id": "2015-2017",
+     "funder_id": "https://openalex.org/F4320308269",
+     "funder_display_name": "Alexander von Humboldt-Stiftung"
+    }
+   ],
+   "funders": [
+    {
+     "id": "https://openalex.org/F4320308269",
+     "display_name": "Alexander von Humboldt-Stiftung",
+     "ror": "https://ror.org/012kf4317"
+    }
+   ],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 7,
+   "referenced_works": [
+    "https://openalex.org/W177318028",
+    "https://openalex.org/W1992322710",
+    "https://openalex.org/W2013996424",
+    "https://openalex.org/W2041094000",
+    "https://openalex.org/W2074500385",
+    "https://openalex.org/W2083803218",
+    "https://openalex.org/W2091504446"
+   ],
+   "related_works": [
+    "https://openalex.org/W2174051267",
+    "https://openalex.org/W4320156204",
+    "https://openalex.org/W2126642912",
+    "https://openalex.org/W177318028",
+    "https://openalex.org/W2171170689",
+    "https://openalex.org/W2637185114",
+    "https://openalex.org/W2077124340",
+    "https://openalex.org/W4310722324",
+    "https://openalex.org/W1989988721",
+    "https://openalex.org/W2137627455"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2527941046",
+   "counts_by_year": [
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2017,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-11T08:11:17.765722",
+   "created_date": "2016-10-14T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2551643658",
+   "doi": null,
+   "title": "Recognizing Hand Gesture for Human-Robot Interaction",
+   "display_name": "Recognizing Hand Gesture for Human-Robot Interaction",
+   "alternate_titles": [],
+   "publication_year": 2016,
+   "publication_date": "2016-01-01",
+   "publication_date_precision": null,
+   "ids": {
+    "openalex": "https://openalex.org/W2551643658",
+    "mag": "2551643658"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "mag:2551643658",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://agrosy.informatik.uni-kl.de/fileadmin/Literatur/Zafar16.pdf",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306417619",
+     "display_name": "Advances in Computer-Human Interaction",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Advances in Computer-Human Interaction",
+    "raw_type": null
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2551643658"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 1.3381,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 7,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.818388,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 78,
+    "max": 79
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "333",
+    "last_page": "338"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T11398",
+    "display_name": "Hand Gesture Recognition Systems",
+    "score": 0.9994999766349792,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1709",
+     "display_name": "Human-Computer Interaction"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T11398",
+     "display_name": "Hand Gesture Recognition Systems",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1709",
+      "display_name": "Human-Computer Interaction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10653",
+     "display_name": "Robot Manipulation and Learning",
+     "score": 0.00019999999494757503,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/hand-gesture-recognition",
+     "display_name": "hand gesture recognition",
+     "score": 0.9940000176429749
+    },
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.9819999933242798
+    },
+    {
+     "id": "https://openalex.org/keywords/gesture-interaction",
+     "display_name": "gesture-based interaction",
+     "score": 0.5619999766349792
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C207347870",
+     "wikidata": "https://www.wikidata.org/wiki/Q371174",
+     "display_name": "Gesture",
+     "level": 2,
+     "score": 0.8263716101646423
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.6262853145599365
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.5905564427375793
+    },
+    {
+     "id": "https://openalex.org/C107457646",
+     "wikidata": "https://www.wikidata.org/wiki/Q207434",
+     "display_name": "Human–computer interaction",
+     "level": 1,
+     "score": 0.5561085939407349
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.52396559715271
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.4053940176963806
+    },
+    {
+     "id": "https://openalex.org/C31972630",
+     "wikidata": "https://www.wikidata.org/wiki/Q844240",
+     "display_name": "Computer vision",
+     "level": 1,
+     "score": 0.35359713435173035
+    }
+   ],
+   "mesh": [],
+   "locations_count": 2,
+   "locations": [
+    {
+     "id": "mag:2551643658",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://agrosy.informatik.uni-kl.de/fileadmin/Literatur/Zafar16.pdf",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306417619",
+      "display_name": "Advances in Computer-Human Interaction",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Advances in Computer-Human Interaction",
+     "raw_type": null
+    },
+    {
+     "id": "mag:2731388153",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://www.thinkmind.org/articles/achi_2016_16_30_20321.pdf",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306417619",
+      "display_name": "Advances in Computer-Human Interaction",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Advances in Computer-Human Interaction",
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 6,
+   "referenced_works": [
+    "https://openalex.org/W2081088111",
+    "https://openalex.org/W2090668852",
+    "https://openalex.org/W2105018998",
+    "https://openalex.org/W2137067420",
+    "https://openalex.org/W2146985641",
+    "https://openalex.org/W2282078507"
+   ],
+   "related_works": [
+    "https://openalex.org/W1525223916",
+    "https://openalex.org/W1541042054",
+    "https://openalex.org/W2550718015",
+    "https://openalex.org/W1599872328",
+    "https://openalex.org/W2057712347",
+    "https://openalex.org/W3140524165",
+    "https://openalex.org/W2593327964",
+    "https://openalex.org/W3192488226"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2551643658",
+   "counts_by_year": [
+    {
+     "year": 2020,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2018,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2017,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2016,
+     "cited_by_count": 2
+    }
+   ],
+   "updated_date": "2026-12-14T07:07:11.269271",
+   "created_date": "2016-11-30T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2247283962",
+   "doi": null,
+   "title": "A Multimodal Nonverbal Human-Robot Communication System",
+   "display_name": "A Multimodal Nonverbal Human-Robot Communication System",
+   "alternate_titles": [],
+   "publication_year": 2015,
+   "publication_date": "2015-01-01",
+   "publication_date_precision": null,
+   "ids": {
+    "openalex": "https://openalex.org/W2247283962",
+    "mag": "2247283962"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "mag:2247283962",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://congress.cimne.com/ICCB2015/admin/files/FilePaper/p90.pdf",
+    "pdf_url": "https://congress.cimne.com/ICCB2015/admin/files/FilePaper/p90.pdf",
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2247283962"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://congress.cimne.com/ICCB2015/admin/files/FilePaper/p90.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Salah Saleh",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Salah Saleh",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5103266334",
+      "display_name": "Manish Kumar Sahu",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-7849-5723",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7849-5723"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Manish Kumar Sahu",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "University of Kaiserslautern"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Kaiserslautern",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.2816,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 4,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.60231214,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 72,
+    "max": 75
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10709",
+    "display_name": "Social Robot Interaction and HRI",
+    "score": 0.6528000235557556,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.6528000235557556,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.32350000739097595,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11448",
+     "display_name": "Face recognition and analysis",
+     "score": 0.00860000029206276,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.996999979019165
+    },
+    {
+     "id": "https://openalex.org/keywords/nonverbal-communication",
+     "display_name": "nonverbal communication",
+     "score": 0.9629999995231628
+    },
+    {
+     "id": "https://openalex.org/keywords/facial-expression-recognition",
+     "display_name": "facial expression recognition",
+     "score": 0.9950000047683716
+    },
+    {
+     "id": "https://openalex.org/keywords/multimodal-communication",
+     "display_name": "multimodal communication",
+     "score": 0.7239999771118164
+    },
+    {
+     "id": "https://openalex.org/keywords/support-vector-machine",
+     "display_name": "support vector machine",
+     "score": 0.6940000057220459
+    },
+    {
+     "id": "https://openalex.org/keywords/depth-sensing",
+     "display_name": "depth sensing",
+     "score": 0.4569999873638153
+    },
+    {
+     "id": "https://openalex.org/keywords/kinect",
+     "display_name": "Kinect sensor",
+     "score": 0.9670000076293945
+    },
+    {
+     "id": "https://openalex.org/keywords/basic-emotions",
+     "display_name": "basic emotions",
+     "score": 0.6499999761581421
+    },
+    {
+     "id": "https://openalex.org/keywords/socially-interactive-robots",
+     "display_name": "socially interactive robots",
+     "score": 0.7170000076293945
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C145633318",
+     "wikidata": "https://www.wikidata.org/wiki/Q207125",
+     "display_name": "Nonverbal communication",
+     "level": 2,
+     "score": 0.8783100843429565
+    },
+    {
+     "id": "https://openalex.org/C195704467",
+     "wikidata": "https://www.wikidata.org/wiki/Q327968",
+     "display_name": "Facial expression",
+     "level": 2,
+     "score": 0.7621625661849976
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.7019661068916321
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.677126944065094
+    },
+    {
+     "id": "https://openalex.org/C107457646",
+     "wikidata": "https://www.wikidata.org/wiki/Q207434",
+     "display_name": "Human–computer interaction",
+     "level": 1,
+     "score": 0.5903366804122925
+    },
+    {
+     "id": "https://openalex.org/C90559484",
+     "wikidata": "https://www.wikidata.org/wiki/Q778379",
+     "display_name": "Expression (computer science)",
+     "level": 2,
+     "score": 0.5719127655029297
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.5653889775276184
+    },
+    {
+     "id": "https://openalex.org/C207347870",
+     "wikidata": "https://www.wikidata.org/wiki/Q371174",
+     "display_name": "Gesture",
+     "level": 2,
+     "score": 0.47168901562690735
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.4638535976409912
+    },
+    {
+     "id": "https://openalex.org/C30539005",
+     "wikidata": "https://www.wikidata.org/wiki/Q1066689",
+     "display_name": "Human communication",
+     "level": 2,
+     "score": 0.4280134439468384
+    },
+    {
+     "id": "https://openalex.org/C162947575",
+     "wikidata": "https://www.wikidata.org/wiki/Q2005645",
+     "display_name": "Social robot",
+     "level": 5,
+     "score": 0.4172821640968323
+    },
+    {
+     "id": "https://openalex.org/C46312422",
+     "wikidata": "https://www.wikidata.org/wiki/Q11024",
+     "display_name": "Communication",
+     "level": 1,
+     "score": 0.37890517711639404
+    },
+    {
+     "id": "https://openalex.org/C31972630",
+     "wikidata": "https://www.wikidata.org/wiki/Q844240",
+     "display_name": "Computer vision",
+     "level": 1,
+     "score": 0.3260582685470581
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.32122790813446045
+    },
+    {
+     "id": "https://openalex.org/C65401140",
+     "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+     "display_name": "Robot control",
+     "level": 4,
+     "score": 0.19940721988677979
+    },
+    {
+     "id": "https://openalex.org/C19966478",
+     "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+     "display_name": "Mobile robot",
+     "level": 3,
+     "score": 0.1546764373779297
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "mag:2247283962",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://congress.cimne.com/ICCB2015/admin/files/FilePaper/p90.pdf",
+     "pdf_url": "https://congress.cimne.com/ICCB2015/admin/files/FilePaper/p90.pdf",
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": {
+    "id": "mag:2247283962",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://congress.cimne.com/ICCB2015/admin/files/FilePaper/p90.pdf",
+    "pdf_url": "https://congress.cimne.com/ICCB2015/admin/files/FilePaper/p90.pdf",
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2247283962.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2247283962.grobid-xml"
+   },
+   "referenced_works_count": 18,
+   "referenced_works": [
+    "https://openalex.org/W1596088243",
+    "https://openalex.org/W1936940688",
+    "https://openalex.org/W1982867232",
+    "https://openalex.org/W1992755066",
+    "https://openalex.org/W2053432263",
+    "https://openalex.org/W2095869646",
+    "https://openalex.org/W2102570318",
+    "https://openalex.org/W2110885456",
+    "https://openalex.org/W2121601095",
+    "https://openalex.org/W2124079640",
+    "https://openalex.org/W2127462305",
+    "https://openalex.org/W2130571344",
+    "https://openalex.org/W2131462465",
+    "https://openalex.org/W2150889185",
+    "https://openalex.org/W2163965432",
+    "https://openalex.org/W2166835339",
+    "https://openalex.org/W2169965057",
+    "https://openalex.org/W2591567997"
+   ],
+   "related_works": [
+    "https://openalex.org/W2072934017",
+    "https://openalex.org/W2120301421",
+    "https://openalex.org/W2157000503",
+    "https://openalex.org/W2138671395",
+    "https://openalex.org/W2613393316",
+    "https://openalex.org/W2126296638",
+    "https://openalex.org/W3000205162",
+    "https://openalex.org/W2754021867",
+    "https://openalex.org/W7095217815",
+    "https://openalex.org/W2755146009"
+   ],
+   "abstract_inverted_index": {
+    "Socially": [
+     0
+    ],
+    "interactive": [
+     1,
+     92
+    ],
+    "robot": [
+     2,
+     25,
+     104,
+     123
+    ],
+    "needs": [
+     3
+    ],
+    "the": [
+     4,
+     29,
+     91,
+     103,
+     116,
+     122,
+     129,
+     132,
+     146,
+     169,
+     176,
+     183
+    ],
+    "same": [
+     5,
+     117
+    ],
+    "behaviors": [
+     6
+    ],
+    "and": [
+     7,
+     55,
+     63,
+     105,
+     112
+    ],
+    "capabilities": [
+     8,
+     35
+    ],
+    "of": [
+     9,
+     36,
+     53,
+     69,
+     94,
+     131,
+     149,
+     189
+    ],
+    "human": [
+     10,
+     18,
+     30,
+     133,
+     190
+    ],
+    "to": [
+     11,
+     43,
+     167,
+     175
+    ],
+    "be": [
+     12,
+     110
+    ],
+    "accepted": [
+     13
+    ],
+    "as": [
+     14
+    ],
+    "a": [
+     15,
+     78
+    ],
+    "member": [
+     16
+    ],
+    "in": [
+     17,
+     22,
+     58,
+     73,
+     173
+    ],
+    "society.": [
+     19
+    ],
+    "The": [
+     20,
+     33,
+     151
+    ],
+    "environment,": [
+     21
+    ],
+    "which": [
+     23
+    ],
+    "this": [
+     24,
+     101,
+     139
+    ],
+    "should": [
+     26
+    ],
+    "operate,": [
+     27
+    ],
+    "is": [
+     28,
+     88,
+     124,
+     157
+    ],
+    "daily": [
+     31
+    ],
+    "life.": [
+     32
+    ],
+    "interaction": [
+     34,
+     46,
+     107
+    ],
+    "current": [
+     37
+    ],
+    "robots": [
+     38
+    ],
+    "are": [
+     39,
+     66,
+     142
+    ],
+    "still": [
+     40
+    ],
+    "limited": [
+     41
+    ],
+    "due": [
+     42
+    ],
+    "complex": [
+     44
+    ],
+    "inter-human": [
+     45,
+     95
+    ],
+    "system.": [
+     47
+    ],
+    "Humans": [
+     48
+    ],
+    "usually": [
+     49
+    ],
+    "use": [
+     50
+    ],
+    "different": [
+     51
+    ],
+    "types": [
+     52
+    ],
+    "verbal": [
+     54
+    ],
+    "nonverbal": [
+     56,
+     70,
+     136
+    ],
+    "cues": [
+     57,
+     71
+    ],
+    "their": [
+     59
+    ],
+    "communication.": [
+     60
+    ],
+    "Facial": [
+     61
+    ],
+    "expression": [
+     62,
+     148,
+     154
+    ],
+    "head": [
+     64
+    ],
+    "movement": [
+     65
+    ],
+    "good": [
+     67
+    ],
+    "examples": [
+     68
+    ],
+    "used": [
+     72,
+     166
+    ],
+    "feedback.": [
+     74
+    ],
+    "This": [
+     75,
+     86,
+     179
+    ],
+    "paper": [
+     76
+    ],
+    "presents": [
+     77
+    ],
+    "biological": [
+     79
+    ],
+    "inspired": [
+     80
+    ],
+    "system": [
+     81,
+     87
+    ],
+    "for": [
+     82
+    ],
+    "Human-Robot": [
+     83
+    ],
+    "Interaction": [
+     84
+    ],
+    "(HRI).": [
+     85
+    ],
+    "based": [
+     89,
+     158
+    ],
+    "on": [
+     90,
+     144,
+     159
+    ],
+    "model": [
+     93
+    ],
+    "communication": [
+     96
+    ],
+    "proposed": [
+     97,
+     152
+    ],
+    "by": [
+     98,
+     187
+    ],
+    "Schramm.": [
+     99
+    ],
+    "In": [
+     100,
+     138
+    ],
+    "model,": [
+     102
+    ],
+    "its": [
+     106
+    ],
+    "partner": [
+     108
+    ],
+    "can": [
+     109
+    ],
+    "send": [
+     111
+    ],
+    "receive": [
+     113
+    ],
+    "information": [
+     114
+    ],
+    "at": [
+     115
+    ],
+    "time.": [
+     118
+    ],
+    "For": [
+     119
+    ],
+    "example,": [
+     120
+    ],
+    "if": [
+     121
+    ],
+    "talking,": [
+     125
+    ],
+    "it": [
+     126
+    ],
+    "also": [
+     127
+    ],
+    "perceive": [
+     128
+    ],
+    "feedback": [
+     130
+    ],
+    "via": [
+     134
+    ],
+    "his/her": [
+     135
+    ],
+    "cues.": [
+     137
+    ],
+    "work,": [
+     140
+    ],
+    "we": [
+     141
+    ],
+    "focusing": [
+     143
+    ],
+    "recognizing": [
+     145
+    ],
+    "facial": [
+     147,
+     153
+    ],
+    "human.": [
+     150
+    ],
+    "recognition": [
+     155
+    ],
+    "technique": [
+     156,
+     180
+    ],
+    "machine": [
+     160
+    ],
+    "learning.": [
+     161
+    ],
+    "Multi": [
+     162
+    ],
+    "SVMs": [
+     163
+    ],
+    "have": [
+     164
+    ],
+    "been": [
+     165
+    ],
+    "recognize": [
+     168
+    ],
+    "six": [
+     170
+    ],
+    "basic": [
+     171
+    ],
+    "emotions": [
+     172
+    ],
+    "addition": [
+     174
+    ],
+    "neutral": [
+     177
+    ],
+    "expression.": [
+     178
+    ],
+    "uses": [
+     181
+    ],
+    "only": [
+     182
+    ],
+    "depth": [
+     184
+    ],
+    "information,": [
+     185
+    ],
+    "acquired": [
+     186
+    ],
+    "Kinect,": [
+     188
+    ],
+    "face.": [
+     191
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2247283962",
+   "counts_by_year": [
+    {
+     "year": 2023,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2016,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-15T07:48:57.085620",
+   "created_date": "2016-06-24T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2565712934",
+   "doi": "https://doi.org/10.14236/ewic/hci2016.27",
+   "title": "Real-time Perception of Non-verbal Human Feedback in a Gaming Scenario",
+   "display_name": "Real-time Perception of Non-verbal Human Feedback in a Gaming Scenario",
+   "alternate_titles": [],
+   "publication_year": 2016,
+   "publication_date": "2016-07-01",
+   "publication_date_precision": "month",
+   "ids": {
+    "openalex": "https://openalex.org/W2565712934",
+    "doi": "https://doi.org/10.14236/ewic/hci2016.27",
+    "mag": "2565712934"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.14236/ewic/hci2016.27",
+    "doi": "https://doi.org/10.14236/ewic/hci2016.27",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.14236/ewic/hci2016.27",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4220651901",
+     "display_name": "Electronic workshops in computing",
+     "issn_l": "1477-9358",
+     "issn": [
+      "1477-9358"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310311871",
+     "host_organization_name": "British Computer Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311871"
+     ],
+     "host_organization_lineage_names": [
+      "British Computer Society"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Electronic Workshops in Computing",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2565712934"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.14236/ewic/hci2016.27",
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Salah Al-Darraji",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Salah Al-Darraji",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab. Department of Computer Science University of Kaiserslautern Gottlieb-Daimler-Str. 48 67663 Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab. Department of Computer Science University of Kaiserslautern Gottlieb-Daimler-Str. 48 67663 Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zafar Zuhair",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab. Department of Computer Science University of Kaiserslautern Gottlieb-Daimler-Str. 48 67663 Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab. Department of Computer Science University of Kaiserslautern Gottlieb-Daimler-Str. 48 67663 Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab. Department of Computer Science University of Kaiserslautern Gottlieb-Daimler-Str. 48 67663 Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab. Department of Computer Science University of Kaiserslautern Gottlieb-Daimler-Str. 48 67663 Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.4023,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 4,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.61635833,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 72,
+    "max": 74
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10709",
+    "display_name": "Social Robot Interaction and HRI",
+    "score": 0.9721999764442444,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9721999764442444,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12031",
+     "display_name": "Speech and dialogue systems",
+     "score": 0.025299999862909317,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.0012000000569969416,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.781000018119812
+    },
+    {
+     "id": "https://openalex.org/keywords/real-time-perception",
+     "display_name": "real-time perception",
+     "score": 0.8029999732971191
+    },
+    {
+     "id": "https://openalex.org/keywords/nonverbal-cues",
+     "display_name": "nonverbal cues",
+     "score": 0.7699999809265137
+    },
+    {
+     "id": "https://openalex.org/keywords/communicative-functions",
+     "display_name": "communicative functions",
+     "score": 0.6159999966621399
+    },
+    {
+     "id": "https://openalex.org/keywords/conversational-behavior",
+     "display_name": "conversational behavior",
+     "score": 0.33500000834465027
+    },
+    {
+     "id": "https://openalex.org/keywords/feedback-interpretation",
+     "display_name": "feedback interpretation",
+     "score": 0.33399999141693115
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C26760741",
+     "wikidata": "https://www.wikidata.org/wiki/Q160402",
+     "display_name": "Perception",
+     "level": 2,
+     "score": 0.7876582741737366
+    },
+    {
+     "id": "https://openalex.org/C2777200299",
+     "wikidata": "https://www.wikidata.org/wiki/Q52943",
+     "display_name": "Conversation",
+     "level": 2,
+     "score": 0.739371120929718
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.6152079701423645
+    },
+    {
+     "id": "https://openalex.org/C10090317",
+     "wikidata": "https://www.wikidata.org/wiki/Q7551030",
+     "display_name": "Social cue",
+     "level": 2,
+     "score": 0.5704327821731567
+    },
+    {
+     "id": "https://openalex.org/C107457646",
+     "wikidata": "https://www.wikidata.org/wiki/Q207434",
+     "display_name": "Human–computer interaction",
+     "level": 1,
+     "score": 0.5236810445785522
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.5223808884620667
+    },
+    {
+     "id": "https://openalex.org/C2776608160",
+     "wikidata": "https://www.wikidata.org/wiki/Q4785462",
+     "display_name": "Natural (archaeology)",
+     "level": 2,
+     "score": 0.49915456771850586
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.462516188621521
+    },
+    {
+     "id": "https://openalex.org/C527412718",
+     "wikidata": "https://www.wikidata.org/wiki/Q855395",
+     "display_name": "Interpretation (philosophy)",
+     "level": 2,
+     "score": 0.46124711632728577
+    },
+    {
+     "id": "https://openalex.org/C169900460",
+     "wikidata": "https://www.wikidata.org/wiki/Q2200417",
+     "display_name": "Cognition",
+     "level": 2,
+     "score": 0.413546085357666
+    },
+    {
+     "id": "https://openalex.org/C180747234",
+     "wikidata": "https://www.wikidata.org/wiki/Q23373",
+     "display_name": "Cognitive psychology",
+     "level": 1,
+     "score": 0.41192060708999634
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.3940574824810028
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.2231435477733612
+    },
+    {
+     "id": "https://openalex.org/C46312422",
+     "wikidata": "https://www.wikidata.org/wiki/Q11024",
+     "display_name": "Communication",
+     "level": 1,
+     "score": 0.2182028889656067
+    },
+    {
+     "id": "https://openalex.org/C166957645",
+     "wikidata": "https://www.wikidata.org/wiki/Q23498",
+     "display_name": "Archaeology",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C95457728",
+     "wikidata": "https://www.wikidata.org/wiki/Q309",
+     "display_name": "History",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C169760540",
+     "wikidata": "https://www.wikidata.org/wiki/Q207011",
+     "display_name": "Neuroscience",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.14236/ewic/hci2016.27",
+     "doi": "https://doi.org/10.14236/ewic/hci2016.27",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.14236/ewic/hci2016.27",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4220651901",
+      "display_name": "Electronic workshops in computing",
+      "issn_l": "1477-9358",
+      "issn": [
+       "1477-9358"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310311871",
+      "host_organization_name": "British Computer Society",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311871"
+      ],
+      "host_organization_lineage_names": [
+       "British Computer Society"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Electronic Workshops in Computing",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.14236/ewic/hci2016.27",
+    "doi": "https://doi.org/10.14236/ewic/hci2016.27",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.14236/ewic/hci2016.27",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4220651901",
+     "display_name": "Electronic workshops in computing",
+     "issn_l": "1477-9358",
+     "issn": [
+      "1477-9358"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310311871",
+     "host_organization_name": "British Computer Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311871"
+     ],
+     "host_organization_lineage_names": [
+      "British Computer Society"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Electronic Workshops in Computing",
+    "raw_type": "proceedings-article"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 13,
+   "referenced_works": [
+    "https://openalex.org/W117395805",
+    "https://openalex.org/W2003400137",
+    "https://openalex.org/W2011276890",
+    "https://openalex.org/W2033899946",
+    "https://openalex.org/W2111125608",
+    "https://openalex.org/W2116906536",
+    "https://openalex.org/W2140338891",
+    "https://openalex.org/W2150889185",
+    "https://openalex.org/W2166336217",
+    "https://openalex.org/W2181937613",
+    "https://openalex.org/W2551643658",
+    "https://openalex.org/W2591567997",
+    "https://openalex.org/W7001337404"
+   ],
+   "related_works": [
+    "https://openalex.org/W2738384715",
+    "https://openalex.org/W2059949914",
+    "https://openalex.org/W99699946",
+    "https://openalex.org/W2608296387",
+    "https://openalex.org/W4396746611",
+    "https://openalex.org/W2023767948",
+    "https://openalex.org/W2802511003",
+    "https://openalex.org/W2801089914",
+    "https://openalex.org/W7116918525",
+    "https://openalex.org/W2736991427"
+   ],
+   "abstract_inverted_index": {
+    "Social": [
+     0
+    ],
+    "interactive": [
+     1
+    ],
+    "robots": [
+     2
+    ],
+    "require": [
+     3
+    ],
+    "sophisticated": [
+     4
+    ],
+    "perception": [
+     5,
+     20,
+     104
+    ],
+    "and": [
+     6,
+     11,
+     72,
+     105,
+     130
+    ],
+    "cognition": [
+     7
+    ],
+    "abilities": [
+     8
+    ],
+    "to": [
+     9,
+     55
+    ],
+    "behave": [
+     10
+    ],
+    "interact": [
+     12
+    ],
+    "in": [
+     13,
+     31,
+     121,
+     127
+    ],
+    "a": [
+     14,
+     28,
+     50,
+     101,
+     122
+    ],
+    "natural": [
+     15
+    ],
+    "human-like": [
+     16
+    ],
+    "way.": [
+     17
+    ],
+    "The": [
+     18,
+     115
+    ],
+    "precise": [
+     19
+    ],
+    "of": [
+     21,
+     23,
+     38,
+     44,
+     74,
+     82,
+     93,
+     107
+    ],
+    "behaviour": [
+     22
+    ],
+    "an": [
+     24
+    ],
+    "interaction": [
+     25,
+     94,
+     109
+    ],
+    "partner": [
+     26,
+     110
+    ],
+    "plays": [
+     27
+    ],
+    "crucial": [
+     29
+    ],
+    "role": [
+     30
+    ],
+    "social": [
+     32
+    ],
+    "robotics.": [
+     33
+    ],
+    "Human": [
+     34
+    ],
+    "feedback": [
+     35,
+     96,
+     111
+    ],
+    "is": [
+     36,
+     49
+    ],
+    "one": [
+     37
+    ],
+    "the": [
+     39,
+     56,
+     75,
+     89,
+     108
+    ],
+    "most": [
+     40
+    ],
+    "important": [
+     41
+    ],
+    "behavioural": [
+     42
+    ],
+    "cues": [
+     43
+    ],
+    "human": [
+     45,
+     53
+    ],
+    "during": [
+     46
+    ],
+    "conversation.": [
+     47
+    ],
+    "Feedback": [
+     48
+    ],
+    "signal": [
+     51
+    ],
+    "that": [
+     52,
+     61
+    ],
+    "sends": [
+     54
+    ],
+    "interlocutor,": [
+     57
+    ],
+    "consciously": [
+     58
+    ],
+    "or": [
+     59,
+     78
+    ],
+    "unconsciously,": [
+     60
+    ],
+    "can": [
+     62
+    ],
+    "convey": [
+     63
+    ],
+    "four": [
+     64
+    ],
+    "communicative": [
+     65
+    ],
+    "functions.": [
+     66
+    ],
+    "These": [
+     67
+    ],
+    "functions:": [
+     68
+    ],
+    "continuation,": [
+     69
+    ],
+    "perception,": [
+     70
+    ],
+    "understanding,": [
+     71
+    ],
+    "acceptance": [
+     73
+    ],
+    "message,": [
+     76
+    ],
+    "activate": [
+     77
+    ],
+    "inhibits": [
+     79
+    ],
+    "different": [
+     80
+    ],
+    "behaviours": [
+     81
+    ],
+    "human.": [
+     83
+    ],
+    "Past": [
+     84
+    ],
+    "systems": [
+     85
+    ],
+    "focused": [
+     86
+    ],
+    "mainly": [
+     87
+    ],
+    "on": [
+     88
+    ],
+    "scripted": [
+     90
+    ],
+    "scenarios": [
+     91
+    ],
+    "irrespective": [
+     92
+    ],
+    "partners": [
+     95
+    ],
+    "behaviour.": [
+     97
+    ],
+    "This": [
+     98
+    ],
+    "paper": [
+     99
+    ],
+    "proposes": [
+     100
+    ],
+    "system": [
+     102
+    ],
+    "for": [
+     103
+    ],
+    "interpretation": [
+     106
+    ],
+    "from": [
+     112
+    ],
+    "non-verbal": [
+     113
+    ],
+    "cues.": [
+     114
+    ],
+    "proposed": [
+     116
+    ],
+    "work": [
+     117
+    ],
+    "has": [
+     118,
+     132
+    ],
+    "been": [
+     119
+    ],
+    "tested": [
+     120
+    ],
+    "20": [
+     123
+    ],
+    "question": [
+     124
+    ],
+    "gaming": [
+     125
+    ],
+    "scenario": [
+     126
+    ],
+    "real": [
+     128
+    ],
+    "time": [
+     129
+    ],
+    "it": [
+     131
+    ],
+    "shown": [
+     133
+    ],
+    "promising": [
+     134
+    ],
+    "results.": [
+     135
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2565712934",
+   "counts_by_year": [
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2017,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-14T07:07:11.269271",
+   "created_date": "2017-01-06T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2538499711",
+   "doi": "https://doi.org/10.1007/978-3-319-49058-8_43",
+   "title": "Recognizing Hand Gestures Using Local Features: A Comparison Study",
+   "display_name": "Recognizing Hand Gestures Using Local Features: A Comparison Study",
+   "alternate_titles": [],
+   "publication_year": 2016,
+   "publication_date": "2016-11-29",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W2538499711",
+    "doi": "https://doi.org/10.1007/978-3-319-49058-8_43",
+    "mag": "2538499711"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1007/978-3-319-49058-8_43",
+    "doi": "https://doi.org/10.1007/978-3-319-49058-8_43",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-3-319-49058-8_43",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764905038",
+     "display_name": "Advances in intelligent systems and computing",
+     "issn_l": "2194-5365",
+     "issn": [
+      "2194-5365",
+      "2194-5357"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Advances in Intelligent Systems and Computing",
+    "raw_type": "book-chapter"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W2557746466",
+     "display_name": "Advances in Robot Design and Intelligent Control: Proceedings of the 25th Conference on Robotics in Alpe-Adria-Danube Region (RAAD16)",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2538499711",
+    "https://openalex.org/W2557746466"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserlsautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserlsautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserlsautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserlsautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5069527664",
+      "display_name": "Aleksandar D. Rodic",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5595-9724",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5595-9724"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Aleksandar Rodić",
+     "raw_affiliation_strings": [
+      "Mihailo Pupin Institute, University of Belgrade, 11060, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Mihailo Pupin Institute, University of Belgrade, 11060, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 2,
+   "institutions_distinct_count": 3,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5057145250"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.0,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 2,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.0,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 64,
+    "max": 69
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "394",
+    "last_page": "401"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T11398",
+    "display_name": "Hand Gesture Recognition Systems",
+    "score": 0.9434000253677368,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1709",
+     "display_name": "Human-Computer Interaction"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T11398",
+     "display_name": "Hand Gesture Recognition Systems",
+     "score": 0.9434000253677368,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1709",
+      "display_name": "Human-Computer Interaction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10627",
+     "display_name": "Advanced Image and Video Retrieval Techniques",
+     "score": 0.03779999911785126,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10812",
+     "display_name": "Human Pose and Action Recognition",
+     "score": 0.012299999594688416,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/hand-gesture-recognition",
+     "display_name": "hand gesture recognition",
+     "score": 0.9950000047683716
+    },
+    {
+     "id": "https://openalex.org/keywords/local-features",
+     "display_name": "local features",
+     "score": 0.7799999713897705
+    },
+    {
+     "id": "https://openalex.org/keywords/keypoint-detection",
+     "display_name": "keypoint detection",
+     "score": 0.7379999756813049
+    },
+    {
+     "id": "https://openalex.org/keywords/feature-point-extraction",
+     "display_name": "feature point extraction",
+     "score": 0.6710000038146973
+    },
+    {
+     "id": "https://openalex.org/keywords/sift",
+     "display_name": "SIFT",
+     "score": 0.9729999899864197
+    },
+    {
+     "id": "https://openalex.org/keywords/surf",
+     "display_name": "SURF",
+     "score": 0.9990000128746033
+    },
+    {
+     "id": "https://openalex.org/keywords/maximally-stable-extremal-regions",
+     "display_name": "MSER",
+     "score": 0.8709999918937683
+    },
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.9150000214576721
+    },
+    {
+     "id": "https://openalex.org/keywords/recognition-rate",
+     "display_name": "recognition rate",
+     "score": 0.8309999704360962
+    },
+    {
+     "id": "https://openalex.org/keywords/computational-efficiency",
+     "display_name": "computational efficiency",
+     "score": 0.9549999833106995
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C61265191",
+     "wikidata": "https://www.wikidata.org/wiki/Q767770",
+     "display_name": "Scale-invariant feature transform",
+     "level": 3,
+     "score": 0.8171006441116333
+    },
+    {
+     "id": "https://openalex.org/C63479239",
+     "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+     "display_name": "Robustness (evolution)",
+     "level": 3,
+     "score": 0.7497598528862
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7328113317489624
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.7036623954772949
+    },
+    {
+     "id": "https://openalex.org/C207347870",
+     "wikidata": "https://www.wikidata.org/wiki/Q371174",
+     "display_name": "Gesture",
+     "level": 2,
+     "score": 0.6029310822486877
+    },
+    {
+     "id": "https://openalex.org/C2987834672",
+     "wikidata": "https://www.wikidata.org/wiki/Q4677630",
+     "display_name": "Action recognition",
+     "level": 3,
+     "score": 0.5773810744285583
+    },
+    {
+     "id": "https://openalex.org/C153180895",
+     "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+     "display_name": "Pattern recognition (psychology)",
+     "level": 2,
+     "score": 0.5278976559638977
+    },
+    {
+     "id": "https://openalex.org/C190470478",
+     "wikidata": "https://www.wikidata.org/wiki/Q2370229",
+     "display_name": "Invariant (physics)",
+     "level": 2,
+     "score": 0.5087133049964905
+    },
+    {
+     "id": "https://openalex.org/C159437735",
+     "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+     "display_name": "Gesture recognition",
+     "level": 3,
+     "score": 0.47689154744148254
+    },
+    {
+     "id": "https://openalex.org/C31972630",
+     "wikidata": "https://www.wikidata.org/wiki/Q844240",
+     "display_name": "Computer vision",
+     "level": 1,
+     "score": 0.4337252080440521
+    },
+    {
+     "id": "https://openalex.org/C52622490",
+     "wikidata": "https://www.wikidata.org/wiki/Q1026626",
+     "display_name": "Feature extraction",
+     "level": 2,
+     "score": 0.3826986849308014
+    },
+    {
+     "id": "https://openalex.org/C33923547",
+     "wikidata": "https://www.wikidata.org/wiki/Q395",
+     "display_name": "Mathematics",
+     "level": 0,
+     "score": 0.211062490940094
+    },
+    {
+     "id": "https://openalex.org/C104317684",
+     "wikidata": "https://www.wikidata.org/wiki/Q7187",
+     "display_name": "Gene",
+     "level": 2,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C2777212361",
+     "wikidata": "https://www.wikidata.org/wiki/Q5127848",
+     "display_name": "Class (philosophy)",
+     "level": 2,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C185592680",
+     "wikidata": "https://www.wikidata.org/wiki/Q2329",
+     "display_name": "Chemistry",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C55493867",
+     "wikidata": "https://www.wikidata.org/wiki/Q7094",
+     "display_name": "Biochemistry",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C37914503",
+     "wikidata": "https://www.wikidata.org/wiki/Q156495",
+     "display_name": "Mathematical physics",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1007/978-3-319-49058-8_43",
+     "doi": "https://doi.org/10.1007/978-3-319-49058-8_43",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/978-3-319-49058-8_43",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764905038",
+      "display_name": "Advances in intelligent systems and computing",
+      "issn_l": "2194-5365",
+      "issn": [
+       "2194-5365",
+       "2194-5357"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "book series"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Advances in Intelligent Systems and Computing",
+     "raw_type": "book-chapter"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 12,
+   "referenced_works": [
+    "https://openalex.org/W1608376408",
+    "https://openalex.org/W1729962065",
+    "https://openalex.org/W1857636847",
+    "https://openalex.org/W2111589119",
+    "https://openalex.org/W2114538296",
+    "https://openalex.org/W2124386111",
+    "https://openalex.org/W2126698653",
+    "https://openalex.org/W2147237076",
+    "https://openalex.org/W2155717512",
+    "https://openalex.org/W2165690018",
+    "https://openalex.org/W2551643658",
+    "https://openalex.org/W4239510810"
+   ],
+   "related_works": [
+    "https://openalex.org/W2024756487",
+    "https://openalex.org/W1531891819",
+    "https://openalex.org/W2886960402",
+    "https://openalex.org/W2539454823",
+    "https://openalex.org/W71995907",
+    "https://openalex.org/W2964206580",
+    "https://openalex.org/W4416164439",
+    "https://openalex.org/W2533885840",
+    "https://openalex.org/W2082642851",
+    "https://openalex.org/W2917819557"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2538499711",
+   "counts_by_year": [
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-14T07:07:11.269271",
+   "created_date": "2016-10-28T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2737168273",
+   "doi": "https://doi.org/10.1007/978-3-319-61276-8_68",
+   "title": "Human Robot Interaction Using Dynamic Hand Gestures",
+   "display_name": "Human Robot Interaction Using Dynamic Hand Gestures",
+   "alternate_titles": [],
+   "publication_year": 2017,
+   "publication_date": "2017-07-27",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W2737168273",
+    "doi": "https://doi.org/10.1007/978-3-319-61276-8_68",
+    "mag": "2737168273"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1007/978-3-319-61276-8_68",
+    "doi": "https://doi.org/10.1007/978-3-319-61276-8_68",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-3-319-61276-8_68",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210194614",
+     "display_name": "Mechanisms and machine science",
+     "issn_l": "2211-0984",
+     "issn": [
+      "2211-0984",
+      "2211-0992"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320108",
+     "host_organization_name": "Springer Nature (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320108",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature (Netherlands)",
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Mechanisms and Machine Science",
+    "raw_type": "book-chapter"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W2737078764",
+     "display_name": "Advances in Service and Industrial Robotics: Proceedings of the 26th International Conference on Robotics in Alpe-Adria-Danube Region, RAAD 2017",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2737168273",
+    "https://openalex.org/W2737078764"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Daniel Alejandro Salazar",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Daniel Alejandro Salazar",
+     "raw_affiliation_strings": [
+      "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Salah Al-Darraji",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I126633494",
+       "display_name": "University of Basrah",
+       "ror": "https://ror.org/00840ea57",
+       "country_code": "IQ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I126633494"
+       ]
+      }
+     ],
+     "countries": [
+      "IQ"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Salah Al-Darraji",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, University of Basrah, Basrah, Iraq"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, University of Basrah, Basrah, Iraq",
+       "institution_ids": [
+        "https://openalex.org/I126633494"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5033809712",
+      "display_name": "Djordje Urukalo",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5177-4386",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5177-4386"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Djordje Urukalo",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, 11060, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, 11060, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "RRLAB, Department of Computer Science, University of Kaiserslautern, 67663, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5069527664",
+      "display_name": "Aleksandar D. Rodic",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5595-9724",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5595-9724"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Aleksandar Rodić",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, 11060, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, 11060, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 3,
+   "institutions_distinct_count": 4,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.1771,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 2,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.30705321,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 62,
+    "max": 67
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "649",
+    "last_page": "656"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T11398",
+    "display_name": "Hand Gesture Recognition Systems",
+    "score": 1.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1709",
+     "display_name": "Human-Computer Interaction"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T11398",
+     "display_name": "Hand Gesture Recognition Systems",
+     "score": 1.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1709",
+      "display_name": "Human-Computer Interaction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10653",
+     "display_name": "Robot Manipulation and Learning",
+     "score": 0.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10812",
+     "display_name": "Human Pose and Action Recognition",
+     "score": 0.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.8690000176429749
+    },
+    {
+     "id": "https://openalex.org/keywords/dynamic-hand-gesture-recognition",
+     "display_name": "dynamic hand gesture recognition",
+     "score": 0.8849999904632568
+    },
+    {
+     "id": "https://openalex.org/keywords/depth-sensors",
+     "display_name": "depth sensors",
+     "score": 0.7919999957084656
+    },
+    {
+     "id": "https://openalex.org/keywords/hand-tracking",
+     "display_name": "hand tracking",
+     "score": 0.7860000133514404
+    },
+    {
+     "id": "https://openalex.org/keywords/feature-vectors",
+     "display_name": "feature vectors",
+     "score": 0.7459999918937683
+    },
+    {
+     "id": "https://openalex.org/keywords/statistical-classifiers",
+     "display_name": "statistical classifiers",
+     "score": 0.8880000114440918
+    },
+    {
+     "id": "https://openalex.org/keywords/noise-discrimination",
+     "display_name": "noise discrimination",
+     "score": 0.5429999828338623
+    },
+    {
+     "id": "https://openalex.org/keywords/humanoid-robots",
+     "display_name": "humanoid robots",
+     "score": 0.7599999904632568
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7882658243179321
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.7601591348648071
+    },
+    {
+     "id": "https://openalex.org/C207347870",
+     "wikidata": "https://www.wikidata.org/wiki/Q371174",
+     "display_name": "Gesture",
+     "level": 2,
+     "score": 0.713384211063385
+    },
+    {
+     "id": "https://openalex.org/C95623464",
+     "wikidata": "https://www.wikidata.org/wiki/Q1096149",
+     "display_name": "Classifier (UML)",
+     "level": 2,
+     "score": 0.6903411746025085
+    },
+    {
+     "id": "https://openalex.org/C31972630",
+     "wikidata": "https://www.wikidata.org/wiki/Q844240",
+     "display_name": "Computer vision",
+     "level": 1,
+     "score": 0.6096192598342896
+    },
+    {
+     "id": "https://openalex.org/C83665646",
+     "wikidata": "https://www.wikidata.org/wiki/Q42139305",
+     "display_name": "Feature vector",
+     "level": 2,
+     "score": 0.6048794984817505
+    },
+    {
+     "id": "https://openalex.org/C159437735",
+     "wikidata": "https://www.wikidata.org/wiki/Q1519524",
+     "display_name": "Gesture recognition",
+     "level": 3,
+     "score": 0.5709720253944397
+    },
+    {
+     "id": "https://openalex.org/C126042441",
+     "wikidata": "https://www.wikidata.org/wiki/Q1324888",
+     "display_name": "Frame (networking)",
+     "level": 2,
+     "score": 0.5090510249137878
+    },
+    {
+     "id": "https://openalex.org/C153180895",
+     "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+     "display_name": "Pattern recognition (psychology)",
+     "level": 2,
+     "score": 0.5081279277801514
+    },
+    {
+     "id": "https://openalex.org/C2776401178",
+     "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+     "display_name": "Feature (linguistics)",
+     "level": 2,
+     "score": 0.4922138750553131
+    },
+    {
+     "id": "https://openalex.org/C60692881",
+     "wikidata": "https://www.wikidata.org/wiki/Q584529",
+     "display_name": "Humanoid robot",
+     "level": 3,
+     "score": 0.4808274507522583
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.4685191810131073
+    },
+    {
+     "id": "https://openalex.org/C12267149",
+     "wikidata": "https://www.wikidata.org/wiki/Q282453",
+     "display_name": "Support vector machine",
+     "level": 2,
+     "score": 0.44774797558784485
+    },
+    {
+     "id": "https://openalex.org/C28490314",
+     "wikidata": "https://www.wikidata.org/wiki/Q189436",
+     "display_name": "Speech recognition",
+     "level": 1,
+     "score": 0.35685038566589355
+    },
+    {
+     "id": "https://openalex.org/C138885662",
+     "wikidata": "https://www.wikidata.org/wiki/Q5891",
+     "display_name": "Philosophy",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C41895202",
+     "wikidata": "https://www.wikidata.org/wiki/Q8162",
+     "display_name": "Linguistics",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C76155785",
+     "wikidata": "https://www.wikidata.org/wiki/Q418",
+     "display_name": "Telecommunications",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1007/978-3-319-61276-8_68",
+     "doi": "https://doi.org/10.1007/978-3-319-61276-8_68",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/978-3-319-61276-8_68",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210194614",
+      "display_name": "Mechanisms and machine science",
+      "issn_l": "2211-0984",
+      "issn": [
+       "2211-0984",
+       "2211-0992"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320108",
+      "host_organization_name": "Springer Nature (Netherlands)",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320108",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature (Netherlands)",
+       "Springer Nature"
+      ],
+      "type": "book series"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Mechanisms and Machine Science",
+     "raw_type": "book-chapter"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 6,
+   "referenced_works": [
+    "https://openalex.org/W1550277507",
+    "https://openalex.org/W1986582693",
+    "https://openalex.org/W2110812473",
+    "https://openalex.org/W2206068090",
+    "https://openalex.org/W2296711042",
+    "https://openalex.org/W2787894218"
+   ],
+   "related_works": [
+    "https://openalex.org/W2535011030",
+    "https://openalex.org/W2068841257",
+    "https://openalex.org/W2559073731",
+    "https://openalex.org/W2029705953",
+    "https://openalex.org/W2084810260",
+    "https://openalex.org/W2751268583",
+    "https://openalex.org/W1568859037",
+    "https://openalex.org/W3133995976",
+    "https://openalex.org/W2188333315",
+    "https://openalex.org/W2886574382"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2737168273",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-14T07:07:11.269271",
+   "created_date": "2017-07-31T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2738384715",
+   "doi": "https://doi.org/10.1007/978-3-319-61276-8_71",
+   "title": "Interactive Communication Between Human and Robot Using Nonverbal Cues",
+   "display_name": "Interactive Communication Between Human and Robot Using Nonverbal Cues",
+   "alternate_titles": [],
+   "publication_year": 2017,
+   "publication_date": "2017-07-27",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W2738384715",
+    "doi": "https://doi.org/10.1007/978-3-319-61276-8_71",
+    "mag": "2738384715"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1007/978-3-319-61276-8_71",
+    "doi": "https://doi.org/10.1007/978-3-319-61276-8_71",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-3-319-61276-8_71",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210194614",
+     "display_name": "Mechanisms and machine science",
+     "issn_l": "2211-0984",
+     "issn": [
+      "2211-0984",
+      "2211-0992"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320108",
+     "host_organization_name": "Springer Nature (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320108",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature (Netherlands)",
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Mechanisms and Machine Science",
+    "raw_type": "book-chapter"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W2737078764",
+     "display_name": "Advances in Service and Industrial Robotics: Proceedings of the 26th International Conference on Robotics in Alpe-Adria-Danube Region, RAAD 2017",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2738384715",
+    "https://openalex.org/W2737078764"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Salah Al-Darraji",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I126633494",
+       "display_name": "University of Basrah",
+       "ror": "https://ror.org/00840ea57",
+       "country_code": "IQ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I126633494"
+       ]
+      }
+     ],
+     "countries": [
+      "IQ"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Salah Al-Darraji",
+     "raw_affiliation_strings": [
+      "Computer Science Department, University of Basrah, Basra, Iraq"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Computer Science Department, University of Basrah, Basra, Iraq",
+       "institution_ids": [
+        "https://openalex.org/I126633494"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab., Computer Science Department, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab., Computer Science Department, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab., Computer Science Department, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab., Computer Science Department, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5033809712",
+      "display_name": "Djordje Urukalo",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5177-4386",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5177-4386"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Djordje Urukalo",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5069527664",
+      "display_name": "Aleksandar D. Rodic",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5595-9724",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5595-9724"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Aleksandar Rodić",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 3,
+   "institutions_distinct_count": 4,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I126633494"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.0,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 2,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.0,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 63,
+    "max": 67
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "673",
+    "last_page": "680"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10709",
+    "display_name": "Social Robot Interaction and HRI",
+    "score": 0.9990000128746033,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9990000128746033,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12031",
+     "display_name": "Speech and dialogue systems",
+     "score": 0.0003000000142492354,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.906000018119812
+    },
+    {
+     "id": "https://openalex.org/keywords/nonverbal-cues",
+     "display_name": "nonverbal cues",
+     "score": 0.9810000061988831
+    },
+    {
+     "id": "https://openalex.org/keywords/social-robots",
+     "display_name": "social robots",
+     "score": 0.824999988079071
+    },
+    {
+     "id": "https://openalex.org/keywords/schemas",
+     "display_name": "schemas",
+     "score": 0.800000011920929
+    },
+    {
+     "id": "https://openalex.org/keywords/exploration",
+     "display_name": "exploration",
+     "score": 0.7429999709129333
+    },
+    {
+     "id": "https://openalex.org/keywords/top-down-and-bottom-up-processing",
+     "display_name": "top-down and bottom-up processing",
+     "score": 0.8140000104904175
+    },
+    {
+     "id": "https://openalex.org/keywords/humanoid-robots",
+     "display_name": "humanoid robots",
+     "score": 0.8149999976158142
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C145633318",
+     "wikidata": "https://www.wikidata.org/wiki/Q207125",
+     "display_name": "Nonverbal communication",
+     "level": 2,
+     "score": 0.8074902892112732
+    },
+    {
+     "id": "https://openalex.org/C46312422",
+     "wikidata": "https://www.wikidata.org/wiki/Q11024",
+     "display_name": "Communication",
+     "level": 1,
+     "score": 0.5770419836044312
+    },
+    {
+     "id": "https://openalex.org/C107457646",
+     "wikidata": "https://www.wikidata.org/wiki/Q207434",
+     "display_name": "Human–computer interaction",
+     "level": 1,
+     "score": 0.5337166786193848
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.5327872037887573
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.5304883122444153
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.4552239179611206
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.44078800082206726
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.31071239709854126
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1007/978-3-319-61276-8_71",
+     "doi": "https://doi.org/10.1007/978-3-319-61276-8_71",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/978-3-319-61276-8_71",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210194614",
+      "display_name": "Mechanisms and machine science",
+      "issn_l": "2211-0984",
+      "issn": [
+       "2211-0984",
+       "2211-0992"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320108",
+      "host_organization_name": "Springer Nature (Netherlands)",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320108",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature (Netherlands)",
+       "Springer Nature"
+      ],
+      "type": "book series"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Mechanisms and Machine Science",
+     "raw_type": "book-chapter"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 9,
+   "referenced_works": [
+    "https://openalex.org/W1684415682",
+    "https://openalex.org/W2057239299",
+    "https://openalex.org/W2116702827",
+    "https://openalex.org/W2140338891",
+    "https://openalex.org/W2150889185",
+    "https://openalex.org/W2204896732",
+    "https://openalex.org/W2402536654",
+    "https://openalex.org/W2565712934",
+    "https://openalex.org/W3109704197"
+   ],
+   "related_works": [
+    "https://openalex.org/W2608296387",
+    "https://openalex.org/W2565712934",
+    "https://openalex.org/W2059949914",
+    "https://openalex.org/W2802511003",
+    "https://openalex.org/W2011276890",
+    "https://openalex.org/W2095651203",
+    "https://openalex.org/W2945282113",
+    "https://openalex.org/W2056266247",
+    "https://openalex.org/W4245464210",
+    "https://openalex.org/W2742749721"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2738384715",
+   "counts_by_year": [
+    {
+     "year": 2023,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-07T08:38:52.554165",
+   "created_date": "2017-07-31T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2738104804",
+   "doi": "https://doi.org/10.1007/978-3-319-61276-8_69",
+   "title": "Ability of Humanoid Robot to Perform Emotional Body Gestures",
+   "display_name": "Ability of Humanoid Robot to Perform Emotional Body Gestures",
+   "alternate_titles": [],
+   "publication_year": 2017,
+   "publication_date": "2017-07-27",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W2738104804",
+    "doi": "https://doi.org/10.1007/978-3-319-61276-8_69",
+    "mag": "2738104804"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1007/978-3-319-61276-8_69",
+    "doi": "https://doi.org/10.1007/978-3-319-61276-8_69",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-3-319-61276-8_69",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210194614",
+     "display_name": "Mechanisms and machine science",
+     "issn_l": "2211-0984",
+     "issn": [
+      "2211-0984",
+      "2211-0992"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320108",
+     "host_organization_name": "Springer Nature (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320108",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature (Netherlands)",
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Mechanisms and Machine Science",
+    "raw_type": "book-chapter"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W2737078764",
+     "display_name": "Advances in Service and Industrial Robotics: Proceedings of the 26th International Conference on Robotics in Alpe-Adria-Danube Region, RAAD 2017",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2738104804",
+    "https://openalex.org/W2737078764"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5033809712",
+      "display_name": "Djordje Urukalo",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5177-4386",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5177-4386"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Djordje Urukalo",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5055798150",
+      "display_name": "Ljubinko B. Kevac",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ljubinko Kevac",
+     "raw_affiliation_strings": [
+      "Innovation Center of School of Electrical Engineering, University of Belgrade, Belgrade, Serbia",
+      "School of Electrical Engineering, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Innovation Center of School of Electrical Engineering, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Electrical Engineering, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab, Department of Computer Sciences, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab, Department of Computer Sciences, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Salah Al-Darraji",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I126633494",
+       "display_name": "University of Basrah",
+       "ror": "https://ror.org/00840ea57",
+       "country_code": "IQ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I126633494"
+       ]
+      }
+     ],
+     "countries": [
+      "IQ"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Salah Al-Darraji",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, University of Basrah, Basrah, Iraq"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, University of Basrah, Basrah, Iraq",
+       "institution_ids": [
+        "https://openalex.org/I126633494"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5069527664",
+      "display_name": "Aleksandar D. Rodic",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5595-9724",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5595-9724"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I10572248",
+       "display_name": "Institut Mihajlo Pupin",
+       "ror": "https://ror.org/00jk2b778",
+       "country_code": "RS",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Aleksandar Rodić",
+     "raw_affiliation_strings": [
+      "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Laboratory, Mihajlo Pupin Institute, University of Belgrade, Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I10572248",
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab, Department of Computer Sciences, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab, Department of Computer Sciences, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 3,
+   "institutions_distinct_count": 4,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5033809712"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I10572248",
+    "https://openalex.org/I4068193"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.0,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 1,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.0,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 53,
+    "max": 63
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "657",
+    "last_page": "664"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10709",
+    "display_name": "Social Robot Interaction and HRI",
+    "score": 0.9789999723434448,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9789999723434448,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12290",
+     "display_name": "Human Motion and Animation",
+     "score": 0.010999999940395355,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1704",
+      "display_name": "Computer Graphics and Computer-Aided Design"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.00139999995008111,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/humanoid-robots",
+     "display_name": "humanoid robots",
+     "score": 0.972000002861023
+    },
+    {
+     "id": "https://openalex.org/keywords/affective-states",
+     "display_name": "affective states",
+     "score": 0.7429999709129333
+    },
+    {
+     "id": "https://openalex.org/keywords/robot-dynamics",
+     "display_name": "robot dynamics",
+     "score": 0.5770000219345093
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C60692881",
+     "wikidata": "https://www.wikidata.org/wiki/Q584529",
+     "display_name": "Humanoid robot",
+     "level": 3,
+     "score": 0.8478111028671265
+    },
+    {
+     "id": "https://openalex.org/C207347870",
+     "wikidata": "https://www.wikidata.org/wiki/Q371174",
+     "display_name": "Gesture",
+     "level": 2,
+     "score": 0.748365581035614
+    },
+    {
+     "id": "https://openalex.org/C20253421",
+     "wikidata": "https://www.wikidata.org/wiki/Q477298",
+     "display_name": "Body language",
+     "level": 2,
+     "score": 0.6242669224739075
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.6218907833099365
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.5384981036186218
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.4662190079689026
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.4271785020828247
+    },
+    {
+     "id": "https://openalex.org/C107457646",
+     "wikidata": "https://www.wikidata.org/wiki/Q207434",
+     "display_name": "Human–computer interaction",
+     "level": 1,
+     "score": 0.4241424798965454
+    },
+    {
+     "id": "https://openalex.org/C208081375",
+     "wikidata": "https://www.wikidata.org/wiki/Q274502",
+     "display_name": "Degrees of freedom (physics and chemistry)",
+     "level": 2,
+     "score": 0.41609811782836914
+    },
+    {
+     "id": "https://openalex.org/C31972630",
+     "wikidata": "https://www.wikidata.org/wiki/Q844240",
+     "display_name": "Computer vision",
+     "level": 1,
+     "score": 0.4033515751361847
+    },
+    {
+     "id": "https://openalex.org/C180747234",
+     "wikidata": "https://www.wikidata.org/wiki/Q23373",
+     "display_name": "Cognitive psychology",
+     "level": 1,
+     "score": 0.371520459651947
+    },
+    {
+     "id": "https://openalex.org/C46312422",
+     "wikidata": "https://www.wikidata.org/wiki/Q11024",
+     "display_name": "Communication",
+     "level": 1,
+     "score": 0.34112948179244995
+    },
+    {
+     "id": "https://openalex.org/C62520636",
+     "wikidata": "https://www.wikidata.org/wiki/Q944",
+     "display_name": "Quantum mechanics",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C121332964",
+     "wikidata": "https://www.wikidata.org/wiki/Q413",
+     "display_name": "Physics",
+     "level": 0,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1007/978-3-319-61276-8_69",
+     "doi": "https://doi.org/10.1007/978-3-319-61276-8_69",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/978-3-319-61276-8_69",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210194614",
+      "display_name": "Mechanisms and machine science",
+      "issn_l": "2211-0984",
+      "issn": [
+       "2211-0984",
+       "2211-0992"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320108",
+      "host_organization_name": "Springer Nature (Netherlands)",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320108",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature (Netherlands)",
+       "Springer Nature"
+      ],
+      "type": "book series"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Mechanisms and Machine Science",
+     "raw_type": "book-chapter"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [
+    {
+     "id": "https://openalex.org/G8182593921",
+     "display_name": null,
+     "funder_award_id": "3.4-IP-DEU/112623",
+     "funder_id": "https://openalex.org/F4320308269",
+     "funder_display_name": "Alexander von Humboldt-Stiftung"
+    }
+   ],
+   "funders": [
+    {
+     "id": "https://openalex.org/F4320308269",
+     "display_name": "Alexander von Humboldt-Stiftung",
+     "ror": "https://ror.org/012kf4317"
+    }
+   ],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 13,
+   "referenced_works": [
+    "https://openalex.org/W65169882",
+    "https://openalex.org/W1771254125",
+    "https://openalex.org/W1989104072",
+    "https://openalex.org/W2009375902",
+    "https://openalex.org/W2021631361",
+    "https://openalex.org/W2056803222",
+    "https://openalex.org/W2131123711",
+    "https://openalex.org/W2150623968",
+    "https://openalex.org/W2150854643",
+    "https://openalex.org/W2224602945",
+    "https://openalex.org/W2527941046",
+    "https://openalex.org/W2544803199",
+    "https://openalex.org/W3136897086"
+   ],
+   "related_works": [
+    "https://openalex.org/W2803227703",
+    "https://openalex.org/W2043091971",
+    "https://openalex.org/W4378976668",
+    "https://openalex.org/W3134629729",
+    "https://openalex.org/W2024279097",
+    "https://openalex.org/W4404282088",
+    "https://openalex.org/W2133320009",
+    "https://openalex.org/W2808066131",
+    "https://openalex.org/W6888805064",
+    "https://openalex.org/W2020232642"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2738104804",
+   "counts_by_year": [
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-07T08:38:52.554165",
+   "created_date": "2017-07-31T00:00:00"
+  }
+ ],
+ "group_by": []
+}

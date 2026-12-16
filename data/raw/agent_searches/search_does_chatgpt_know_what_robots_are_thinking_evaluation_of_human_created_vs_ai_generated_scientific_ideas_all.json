@@ -1,0 +1,6410 @@
+{
+ "query": "Does ChatGPT know what robots are thinking?-Evaluation of human-created vs. AI-generated scientific ideas.",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 8902,
+   "db_response_time_ms": 208,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Does ChatGPT know what robots are thinking-Evaluation of human-created vs. AI-generated scientific ideas.) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Does ChatGPT know what robots are thinking-Evaluation of human-created vs. AI-generated scientific ideas.) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Does ChatGPT know what robots are thinking-Evaluation of human-created vs. AI-generated scientific ideas.",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Does ChatGPT know what robots are thinking-Evaluation of human-created vs. AI-generated scientific ideas.&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4414855707",
+    "doi": "https://doi.org/10.1145/3746175.3746208",
+    "title": "Does ChatGPT know what robots are thinking? - Evaluation of human-created vs. AI-generated scientific ideas",
+    "display_name": "Does ChatGPT know what robots are thinking? - Evaluation of human-created vs. AI-generated scientific ideas",
+    "alternate_titles": [],
+    "relevance_score": 441.91675,
+    "publication_year": 2025,
+    "publication_date": "2025-10-06",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4414855707",
+     "doi": "https://doi.org/10.1145/3746175.3746208"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1145/3746175.3746208",
+     "doi": "https://doi.org/10.1145/3746175.3746208",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3746175.3746208",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3746175.3746208",
+     "source": {
+      "id": "https://openalex.org/S4306418311",
+      "display_name": "European Conference on Cognitive Ergonomics",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 36th Annual Conference of the European Association of Cognitive Ergonomics",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4414855812",
+      "display_name": "Proceedings of the 36th Annual Conference of the European Association of Cognitive Ergonomics",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4414855707",
+     "https://openalex.org/W4414855812"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3746175.3746208",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5015564836",
+       "display_name": "Vera Eymann",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0008-9636-9342",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-9636-9342"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Vera Eymann",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0008-9636-9342",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5071164290",
+       "display_name": "Thomas Lachmann",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-6901-5935",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6901-5935"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Thomas Lachmann",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-6901-5935",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5085098435",
+       "display_name": "Felix Hekele",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0000-5166-5318",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-5166-5318"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I3019415892",
+        "display_name": "Fraunhofer Institute for Industrial Mathematics",
+        "ror": "https://ror.org/019hjw009",
+        "country_code": "DE",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I3019415892",
+         "https://openalex.org/I4923324"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Felix Hekele",
+      "raw_affiliation_strings": [
+       "Fraunhofer Institute for Industrial Mathematics ITWM Kaiserslautern, Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0000-5166-5318",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Fraunhofer Institute for Industrial Mathematics ITWM Kaiserslautern, Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I3019415892"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5029298396",
+       "display_name": "Ashita Ashok",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0000-1346-0629",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-1346-0629"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ashita Ashok",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0000-1346-0629",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5027711778",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karsten Berns",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-9080-1404",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5059520772",
+       "display_name": "Daniela Czernochowski",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0922-9920",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0922-9920"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Daniela Czernochowski",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-0922-9920",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau (RPTU), Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5015564836"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4387152675"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "1",
+     "last_page": "5"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T13904",
+     "display_name": "Artificial Intelligence Applications",
+     "score": 0.22280000150203705,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T13904",
+      "display_name": "Artificial Intelligence Applications",
+      "score": 0.22280000150203705,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11079",
+      "display_name": "Creativity in Education and Neuroscience",
+      "score": 0.12479999661445618,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3205",
+       "display_name": "Experimental and Cognitive Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10883",
+      "display_name": "Ethics and Social Impacts of AI",
+      "score": 0.11670000106096268,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/chatgpt",
+      "display_name": "ChatGPT",
+      "score": 0.9440000057220459
+     },
+     {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.9599999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/scientific-creativity",
+      "display_name": "scientific creativity",
+      "score": 0.9559999704360962
+     },
+     {
+      "id": "https://openalex.org/keywords/human-ai-comparison",
+      "display_name": "human-AI comparison",
+      "score": 0.7929999828338623
+     },
+     {
+      "id": "https://openalex.org/keywords/idea-originality",
+      "display_name": "idea originality",
+      "score": 0.6840000152587891
+     },
+     {
+      "id": "https://openalex.org/keywords/peer-review",
+      "display_name": "peer review",
+      "score": 0.5460000038146973
+     },
+     {
+      "id": "https://openalex.org/keywords/rater-bias",
+      "display_name": "rater bias",
+      "score": 0.6759999990463257
+     },
+     {
+      "id": "https://openalex.org/keywords/generative-ai-detection",
+      "display_name": "generative AI detection",
+      "score": 0.7649999856948853
+     },
+     {
+      "id": "https://openalex.org/keywords/metacognitive-ability",
+      "display_name": "metacognitive skills",
+      "score": 0.7770000100135803
+     },
+     {
+      "id": "https://openalex.org/keywords/robotics",
+      "display_name": "robotics",
+      "score": 0.4749999940395355
+     },
+     {
+      "id": "https://openalex.org/keywords/hypothesis-generation",
+      "display_name": "hypothesis generation",
+      "score": 0.671999990940094
+     },
+     {
+      "id": "https://openalex.org/keywords/experimental-design",
+      "display_name": "experimental design",
+      "score": 0.6830000281333923
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.6087999939918518
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.4880000054836273
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.350600004196167
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.34470000863075256
+     },
+     {
+      "id": "https://openalex.org/C34413123",
+      "wikidata": "https://www.wikidata.org/wiki/Q170978",
+      "display_name": "Robotics",
+      "level": 3,
+      "score": 0.3068999946117401
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.2800999879837036
+     },
+     {
+      "id": "https://openalex.org/C9652623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190109",
+      "display_name": "Field (mathematics)",
+      "level": 2,
+      "score": 0.26570001244544983
+     },
+     {
+      "id": "https://openalex.org/C539667460",
+      "wikidata": "https://www.wikidata.org/wiki/Q2414942",
+      "display_name": "Management science",
+      "level": 1,
+      "score": 0.25619998574256897
+     },
+     {
+      "id": "https://openalex.org/C26517878",
+      "wikidata": "https://www.wikidata.org/wiki/Q228039",
+      "display_name": "Key (lock)",
+      "level": 2,
+      "score": 0.24560000002384186
+     },
+     {
+      "id": "https://openalex.org/C18762648",
+      "wikidata": "https://www.wikidata.org/wiki/Q42213",
+      "display_name": "Work (physics)",
+      "level": 2,
+      "score": 0.23829999566078186
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.1145/3746175.3746208",
+      "doi": "https://doi.org/10.1145/3746175.3746208",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3746175.3746208",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3746175.3746208",
+      "source": {
+       "id": "https://openalex.org/S4306418311",
+       "display_name": "European Conference on Cognitive Ergonomics",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319798",
+       "host_organization_name": "Association for Computing Machinery",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319798"
+       ],
+       "host_organization_lineage_names": [
+        "Association for Computing Machinery"
+       ],
+       "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 36th Annual Conference of the European Association of Cognitive Ergonomics",
+      "raw_type": "proceedings-article"
+     },
+     {
+      "id": "pmh:oai:publica.fraunhofer.de:publica/514267",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://publica.fraunhofer.de/handle/publica/514267",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306400318",
+       "display_name": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4923324",
+       "host_organization_name": "Fraunhofer-Gesellschaft",
+       "host_organization_lineage": [
+        "https://openalex.org/I4923324"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "conference paper"
+     },
+     {
+      "id": "doi:10.24406/publica-8299",
+      "doi": "https://doi.org/10.24406/publica-8299",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.24406/publica-8299",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306400318",
+       "display_name": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4923324",
+       "host_organization_name": "Fraunhofer-Gesellschaft",
+       "host_organization_lineage": [
+        "https://openalex.org/I4923324"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Other"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1145/3746175.3746208",
+     "doi": "https://doi.org/10.1145/3746175.3746208",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3746175.3746208",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3746175.3746208",
+     "source": {
+      "id": "https://openalex.org/S4306418311",
+      "display_name": "European Conference on Cognitive Ergonomics",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 36th Annual Conference of the European Association of Cognitive Ergonomics",
+     "raw_type": "proceedings-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4414855707.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4414855707.grobid-xml"
+    },
+    "referenced_works_count": 21,
+    "referenced_works": [
+     "https://openalex.org/W48479683",
+     "https://openalex.org/W2063085086",
+     "https://openalex.org/W2079317344",
+     "https://openalex.org/W2912175139",
+     "https://openalex.org/W3146361359",
+     "https://openalex.org/W3170949898",
+     "https://openalex.org/W3192166840",
+     "https://openalex.org/W4327810158",
+     "https://openalex.org/W4376224599",
+     "https://openalex.org/W4385490607",
+     "https://openalex.org/W4386052615",
+     "https://openalex.org/W4390740352",
+     "https://openalex.org/W4391713912",
+     "https://openalex.org/W4400812267",
+     "https://openalex.org/W4402999774",
+     "https://openalex.org/W4403586302",
+     "https://openalex.org/W4405107858",
+     "https://openalex.org/W4405599065",
+     "https://openalex.org/W7133019048",
+     "https://openalex.org/W7134896826",
+     "https://openalex.org/W7170184151"
+    ],
+    "related_works": [
+     "https://openalex.org/W7112477340",
+     "https://openalex.org/W4410445470",
+     "https://openalex.org/W4387453630",
+     "https://openalex.org/W4386827094",
+     "https://openalex.org/W4386791285",
+     "https://openalex.org/W4416888181",
+     "https://openalex.org/W7164034365",
+     "https://openalex.org/W7125924996",
+     "https://openalex.org/W4412041721",
+     "https://openalex.org/W4402728132"
+    ],
+    "abstract_inverted_index": {
+     "Scientific": [
+      0
+     ],
+     "creativity": [
+      1
+     ],
+     "(i.e.,": [
+      2,
+      101
+     ],
+     "to": [
+      3,
+      28,
+      60,
+      76,
+      144,
+      167,
+      217
+     ],
+     "innovate": [
+      4
+     ],
+     "new": [
+      5
+     ],
+     "scientific": [
+      6,
+      32,
+      36,
+      56,
+      67
+     ],
+     "approaches": [
+      7
+     ],
+     "or": [
+      8,
+      30,
+      63
+     ],
+     "ideas)": [
+      9
+     ],
+     "is": [
+      10
+     ],
+     "a": [
+      11,
+      82,
+      86,
+      103,
+      130
+     ],
+     "fundamental": [
+      12
+     ],
+     "ability": [
+      13
+     ],
+     "for": [
+      14,
+      55,
+      85
+     ],
+     "scientists.": [
+      15
+     ],
+     "Since": [
+      16
+     ],
+     "the": [
+      17,
+      90,
+      109,
+      114,
+      127,
+      145,
+      152,
+      155,
+      160,
+      168,
+      175,
+      199,
+      212
+     ],
+     "rise": [
+      18
+     ],
+     "of": [
+      19,
+      81,
+      92,
+      151,
+      162,
+      170,
+      201,
+      214
+     ],
+     "artificial": [
+      20
+     ],
+     "intelligence": [
+      21
+     ],
+     "(AI),": [
+      22
+     ],
+     "researchers": [
+      23
+     ],
+     "have": [
+      24
+     ],
+     "used": [
+      25
+     ],
+     "specialized": [
+      26
+     ],
+     "models": [
+      27,
+      47
+     ],
+     "improve": [
+      29
+     ],
+     "automatize": [
+      31
+     ],
+     "processes": [
+      33
+     ],
+     "and": [
+      34,
+      73,
+      112,
+      118,
+      154,
+      192,
+      205,
+      210
+     ],
+     "even": [
+      35,
+      64
+     ],
+     "discoveries.": [
+      37
+     ],
+     "In": [
+      38
+     ],
+     "our": [
+      39
+     ],
+     "study,": [
+      40
+     ],
+     "we": [
+      41,
+      197
+     ],
+     "investigate": [
+      42
+     ],
+     "whether": [
+      43
+     ],
+     "proprietary": [
+      44
+     ],
+     "large": [
+      45
+     ],
+     "language": [
+      46
+     ],
+     "such": [
+      48
+     ],
+     "as": [
+      49,
+      185,
+      187
+     ],
+     "ChatGPT,": [
+      50
+     ],
+     "though": [
+      51
+     ],
+     "not": [
+      52
+     ],
+     "specifically": [
+      53
+     ],
+     "trained": [
+      54
+     ],
+     "work,": [
+      57
+     ],
+     "are": [
+      58
+     ],
+     "able": [
+      59
+     ],
+     "convincingly": [
+      61
+     ],
+     "perform": [
+      62
+     ],
+     "surpass": [
+      65
+     ],
+     "human": [
+      66,
+      146,
+      191
+     ],
+     "creativity.": [
+      68
+     ],
+     "We": [
+      69,
+      178
+     ],
+     "asked": [
+      70
+     ],
+     "graduate": [
+      71
+     ],
+     "students": [
+      72
+     ],
+     "prompted": [
+      74
+     ],
+     "ChatGPT": [
+      75,
+      137
+     ],
+     "write": [
+      77
+     ],
+     "an": [
+      78,
+      106
+     ],
+     "abbreviated": [
+      79
+     ],
+     "version": [
+      80
+     ],
+     "research": [
+      83
+     ],
+     "proposal": [
+      84
+     ],
+     "fictious": [
+      87
+     ],
+     "scenario": [
+      88
+     ],
+     "from": [
+      89,
+      126
+     ],
+     "field": [
+      91
+     ],
+     "computer": [
+      93
+     ],
+     "science/": [
+      94
+     ],
+     "robotics.": [
+      95
+     ],
+     "Four": [
+      96
+     ],
+     "specific": [
+      97
+     ],
+     "assignments": [
+      98
+     ],
+     "were": [
+      99,
+      121
+     ],
+     "given": [
+      100
+     ],
+     "formulating": [
+      102
+     ],
+     "hypothesis,": [
+      104
+     ],
+     "designing": [
+      105
+     ],
+     "experiment,": [
+      107
+     ],
+     "listing": [
+      108
+     ],
+     "required": [
+      110
+     ],
+     "equipment,": [
+      111
+     ],
+     "justifying": [
+      113
+     ],
+     "chosen": [
+      115
+     ],
+     "method).": [
+      116
+     ],
+     "Human": [
+      117
+     ],
+     "AI-generated": [
+      119
+     ],
+     "answers": [
+      120
+     ],
+     "rated": [
+      122
+     ],
+     "by": [
+      123
+     ],
+     "two": [
+      124,
+      176
+     ],
+     "scientists": [
+      125
+     ],
+     "field,": [
+      128
+     ],
+     "following": [
+      129
+     ],
+     "peer-review": [
+      131
+     ],
+     "approach.": [
+      132
+     ],
+     "Our": [
+      133
+     ],
+     "results": [
+      134
+     ],
+     "indicate": [
+      135
+     ],
+     "that": [
+      136,
+      159
+     ],
+     "reached": [
+      138
+     ],
+     "significantly": [
+      139
+     ],
+     "higher": [
+      140
+     ],
+     "overall": [
+      141
+     ],
+     "scores": [
+      142
+     ],
+     "relative": [
+      143
+     ],
+     "sample.": [
+      147
+     ],
+     "However,": [
+      148
+     ],
+     "closer": [
+      149
+     ],
+     "inspection": [
+      150
+     ],
+     "data": [
+      153
+     ],
+     "rating": [
+      156
+     ],
+     "procedure": [
+      157
+     ],
+     "revealed": [
+      158
+     ],
+     "evaluation": [
+      161
+     ],
+     "performance": [
+      163
+     ],
+     "especially": [
+      164
+     ],
+     "in": [
+      165,
+      182
+     ],
+     "regards": [
+      166
+     ],
+     "originality": [
+      169
+     ],
+     "ideas": [
+      171
+     ],
+     "differed": [
+      172
+     ],
+     "considerably": [
+      173
+     ],
+     "between": [
+      174,
+      190
+     ],
+     "raters.": [
+      177
+     ],
+     "evaluate": [
+      179
+     ],
+     "these": [
+      180
+     ],
+     "findings": [
+      181
+     ],
+     "more": [
+      183
+     ],
+     "detail,": [
+      184
+     ],
+     "well": [
+      186
+     ],
+     "qualitative": [
+      188
+     ],
+     "differences": [
+      189
+     ],
+     "AI-": [
+      193
+     ],
+     "generated": [
+      194
+     ],
+     "responses.": [
+      195
+     ],
+     "Lastly,": [
+      196
+     ],
+     "discuss": [
+      198
+     ],
+     "impact": [
+      200
+     ],
+     "raters’": [
+      202
+     ],
+     "knowledge": [
+      203
+     ],
+     "about": [
+      204
+     ],
+     "attitudes": [
+      206
+     ],
+     "towards": [
+      207
+     ],
+     "Generative": [
+      208,
+      219
+     ],
+     "AI": [
+      209
+     ],
+     "emphasize": [
+      211
+     ],
+     "importance": [
+      213
+     ],
+     "meta-cognitive": [
+      215
+     ],
+     "skills": [
+      216
+     ],
+     "identify": [
+      218
+     ],
+     "AI.": [
+      220
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414855707",
+    "counts_by_year": [],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2025-10-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7112477340",
+    "doi": null,
+    "title": "Does ChatGPT know what robots are thinking? - Evaluation of human-created vs. AI-generated scientific ideas (Supplementary Material)",
+    "display_name": "Does ChatGPT know what robots are thinking? - Evaluation of human-created vs. AI-generated scientific ideas (Supplementary Material)",
+    "alternate_titles": [],
+    "relevance_score": 409.92035,
+    "publication_year": 2025,
+    "publication_date": "2025-06-25",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7112477340"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:share.osf.io:1d6e135f-acaa-459a-a9e2-562c03037294",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://osf.io/fk49b",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401127",
+      "display_name": "OSF Preprints (OSF Preprints)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I2799848540",
+      "host_organization_name": "Center for Open Science",
+      "host_organization_lineage": [
+       "https://openalex.org/I2799848540"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "Project"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7112477340"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "preprint",
+    "is_traditional": true,
+    "indexed_in": [],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Vera Eymann",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Vera Eymann",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T13904",
+     "display_name": "Artificial Intelligence Applications",
+     "score": 0.2583000063896179,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T13904",
+      "display_name": "Artificial Intelligence Applications",
+      "score": 0.2583000063896179,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T14414",
+      "display_name": "Artificial Intelligence in Education",
+      "score": 0.12349999696016312,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3304",
+       "display_name": "Education"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10883",
+      "display_name": "Ethics and Social Impacts of AI",
+      "score": 0.1177000030875206,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/chatgpt",
+      "display_name": "ChatGPT",
+      "score": 0.8939999938011169
+     },
+     {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.953000009059906
+     },
+     {
+      "id": "https://openalex.org/keywords/scientific-creativity",
+      "display_name": "scientific creativity",
+      "score": 0.9639999866485596
+     },
+     {
+      "id": "https://openalex.org/keywords/human-ai-comparison",
+      "display_name": "human-AI comparison",
+      "score": 0.7630000114440918
+     },
+     {
+      "id": "https://openalex.org/keywords/idea-originality",
+      "display_name": "idea originality",
+      "score": 0.6800000071525574
+     },
+     {
+      "id": "https://openalex.org/keywords/peer-review",
+      "display_name": "peer review",
+      "score": 0.5379999876022339
+     },
+     {
+      "id": "https://openalex.org/keywords/rater-bias",
+      "display_name": "rater bias",
+      "score": 0.6539999842643738
+     },
+     {
+      "id": "https://openalex.org/keywords/generative-ai-detection",
+      "display_name": "generative AI detection",
+      "score": 0.7559999823570251
+     },
+     {
+      "id": "https://openalex.org/keywords/metacognitive-ability",
+      "display_name": "metacognitive skills",
+      "score": 0.7870000004768372
+     },
+     {
+      "id": "https://openalex.org/keywords/robotics",
+      "display_name": "robotics",
+      "score": 0.39899998903274536
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C9652623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190109",
+      "display_name": "Field (mathematics)",
+      "level": 2,
+      "score": 0.5652999877929688
+     },
+     {
+      "id": "https://openalex.org/C11012388",
+      "wikidata": "https://www.wikidata.org/wiki/Q170658",
+      "display_name": "Creativity",
+      "level": 2,
+      "score": 0.553600013256073
+     },
+     {
+      "id": "https://openalex.org/C2776950860",
+      "wikidata": "https://www.wikidata.org/wiki/Q2914681",
+      "display_name": "Originality",
+      "level": 3,
+      "score": 0.5357999801635742
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.527999997138977
+     },
+     {
+      "id": "https://openalex.org/C39890363",
+      "wikidata": "https://www.wikidata.org/wiki/Q36108",
+      "display_name": "Generative grammar",
+      "level": 2,
+      "score": 0.508899986743927
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.42649999260902405
+     },
+     {
+      "id": "https://openalex.org/C2522767166",
+      "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+      "display_name": "Data science",
+      "level": 1,
+      "score": 0.383899986743927
+     },
+     {
+      "id": "https://openalex.org/C539667460",
+      "wikidata": "https://www.wikidata.org/wiki/Q2414942",
+      "display_name": "Management science",
+      "level": 1,
+      "score": 0.36090001463890076
+     },
+     {
+      "id": "https://openalex.org/C55587333",
+      "wikidata": "https://www.wikidata.org/wiki/Q1133029",
+      "display_name": "Engineering ethics",
+      "level": 1,
+      "score": 0.34619998931884766
+     },
+     {
+      "id": "https://openalex.org/C2779820595",
+      "wikidata": "https://www.wikidata.org/wiki/Q798505",
+      "display_name": "Listing (finance)",
+      "level": 2,
+      "score": 0.3353999853134155
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.33169999718666077
+     },
+     {
+      "id": "https://openalex.org/C195732255",
+      "wikidata": "https://www.wikidata.org/wiki/Q981008",
+      "display_name": "Sociology of scientific knowledge",
+      "level": 2,
+      "score": 0.3215000033378601
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.3174000084400177
+     },
+     {
+      "id": "https://openalex.org/C2781083858",
+      "wikidata": "https://www.wikidata.org/wiki/Q17327049",
+      "display_name": "Scientific literature",
+      "level": 2,
+      "score": 0.31040000915527344
+     },
+     {
+      "id": "https://openalex.org/C23213167",
+      "wikidata": "https://www.wikidata.org/wiki/Q2351730",
+      "display_name": "Scientific progress",
+      "level": 2,
+      "score": 0.30480000376701355
+     },
+     {
+      "id": "https://openalex.org/C56666940",
+      "wikidata": "https://www.wikidata.org/wiki/Q788790",
+      "display_name": "Documentation",
+      "level": 2,
+      "score": 0.2896000146865845
+     },
+     {
+      "id": "https://openalex.org/C105409693",
+      "wikidata": "https://www.wikidata.org/wiki/Q5937824",
+      "display_name": "Human intelligence",
+      "level": 2,
+      "score": 0.2824999988079071
+     },
+     {
+      "id": "https://openalex.org/C2992562121",
+      "wikidata": "https://www.wikidata.org/wiki/Q3817808",
+      "display_name": "Scientific reasoning",
+      "level": 2,
+      "score": 0.27160000801086426
+     },
+     {
+      "id": "https://openalex.org/C56739046",
+      "wikidata": "https://www.wikidata.org/wiki/Q192060",
+      "display_name": "Knowledge management",
+      "level": 1,
+      "score": 0.2648000121116638
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "pmh:oai:share.osf.io:1d6e135f-acaa-459a-a9e2-562c03037294",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://osf.io/fk49b",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401127",
+       "display_name": "OSF Preprints (OSF Preprints)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I2799848540",
+       "host_organization_name": "Center for Open Science",
+       "host_organization_lineage": [
+        "https://openalex.org/I2799848540"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Project"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4414855707",
+     "https://openalex.org/W4410445470",
+     "https://openalex.org/W4387453630",
+     "https://openalex.org/W4386827094",
+     "https://openalex.org/W4386791285",
+     "https://openalex.org/W7164034365",
+     "https://openalex.org/W4416888181",
+     "https://openalex.org/W7125924996",
+     "https://openalex.org/W4412041721",
+     "https://openalex.org/W4415611871"
+    ],
+    "abstract_inverted_index": {
+     "Scientific": [
+      0
+     ],
+     "creativity": [
+      1
+     ],
+     "(i.e.,": [
+      2,
+      101
+     ],
+     "to": [
+      3,
+      28,
+      60,
+      76,
+      144,
+      167,
+      217
+     ],
+     "innovate": [
+      4
+     ],
+     "new": [
+      5
+     ],
+     "scientific": [
+      6,
+      32,
+      36,
+      56,
+      67
+     ],
+     "approaches": [
+      7
+     ],
+     "or": [
+      8,
+      30,
+      63
+     ],
+     "ideas)": [
+      9
+     ],
+     "is": [
+      10
+     ],
+     "a": [
+      11,
+      82,
+      86,
+      103,
+      130
+     ],
+     "fundamental": [
+      12
+     ],
+     "ability": [
+      13
+     ],
+     "for": [
+      14,
+      55,
+      85
+     ],
+     "scientists.": [
+      15
+     ],
+     "Since": [
+      16
+     ],
+     "the": [
+      17,
+      90,
+      109,
+      114,
+      127,
+      145,
+      152,
+      155,
+      160,
+      168,
+      175,
+      199,
+      212
+     ],
+     "rise": [
+      18
+     ],
+     "of": [
+      19,
+      81,
+      92,
+      151,
+      162,
+      170,
+      201,
+      214
+     ],
+     "artificial": [
+      20
+     ],
+     "intelligence": [
+      21
+     ],
+     "(AI),": [
+      22
+     ],
+     "researchers": [
+      23
+     ],
+     "have": [
+      24
+     ],
+     "used": [
+      25
+     ],
+     "specialized": [
+      26
+     ],
+     "models": [
+      27,
+      47
+     ],
+     "improve": [
+      29
+     ],
+     "automatize": [
+      31
+     ],
+     "processes": [
+      33
+     ],
+     "and": [
+      34,
+      73,
+      112,
+      118,
+      154,
+      192,
+      205,
+      210
+     ],
+     "even": [
+      35,
+      64
+     ],
+     "discoveries.": [
+      37
+     ],
+     "In": [
+      38
+     ],
+     "our": [
+      39
+     ],
+     "study,": [
+      40
+     ],
+     "we": [
+      41,
+      197
+     ],
+     "investigate": [
+      42
+     ],
+     "whether": [
+      43
+     ],
+     "proprietary": [
+      44
+     ],
+     "large": [
+      45
+     ],
+     "language": [
+      46
+     ],
+     "such": [
+      48
+     ],
+     "as": [
+      49,
+      185,
+      187
+     ],
+     "ChatGPT,": [
+      50
+     ],
+     "though": [
+      51
+     ],
+     "not": [
+      52
+     ],
+     "specifically": [
+      53
+     ],
+     "trained": [
+      54
+     ],
+     "work,": [
+      57
+     ],
+     "are": [
+      58
+     ],
+     "able": [
+      59
+     ],
+     "convincingly": [
+      61
+     ],
+     "perform": [
+      62
+     ],
+     "surpass": [
+      65
+     ],
+     "human": [
+      66,
+      146,
+      191
+     ],
+     "creativity.": [
+      68
+     ],
+     "We": [
+      69,
+      178
+     ],
+     "asked": [
+      70
+     ],
+     "graduate": [
+      71
+     ],
+     "students": [
+      72
+     ],
+     "prompted": [
+      74
+     ],
+     "ChatGPT": [
+      75,
+      137
+     ],
+     "write": [
+      77
+     ],
+     "an": [
+      78,
+      106
+     ],
+     "abbreviated": [
+      79
+     ],
+     "version": [
+      80
+     ],
+     "research": [
+      83
+     ],
+     "proposal": [
+      84
+     ],
+     "fictious": [
+      87
+     ],
+     "scenario": [
+      88
+     ],
+     "from": [
+      89,
+      126
+     ],
+     "field": [
+      91
+     ],
+     "computer": [
+      93
+     ],
+     "science/": [
+      94
+     ],
+     "robotics.": [
+      95
+     ],
+     "Four": [
+      96
+     ],
+     "specific": [
+      97
+     ],
+     "assignments": [
+      98
+     ],
+     "were": [
+      99,
+      121
+     ],
+     "given": [
+      100
+     ],
+     "formulating": [
+      102
+     ],
+     "hypothesis,": [
+      104
+     ],
+     "designing": [
+      105
+     ],
+     "experiment,": [
+      107
+     ],
+     "listing": [
+      108
+     ],
+     "required": [
+      110
+     ],
+     "equipment,": [
+      111
+     ],
+     "justifying": [
+      113
+     ],
+     "chosen": [
+      115
+     ],
+     "method).": [
+      116
+     ],
+     "Human": [
+      117
+     ],
+     "AI-generated": [
+      119
+     ],
+     "answers": [
+      120
+     ],
+     "rated": [
+      122
+     ],
+     "by": [
+      123
+     ],
+     "two": [
+      124,
+      176
+     ],
+     "scientists": [
+      125
+     ],
+     "field,": [
+      128
+     ],
+     "following": [
+      129
+     ],
+     "peer-review": [
+      131
+     ],
+     "approach.": [
+      132
+     ],
+     "Our": [
+      133
+     ],
+     "results": [
+      134
+     ],
+     "indicate": [
+      135
+     ],
+     "that": [
+      136,
+      159
+     ],
+     "reached": [
+      138
+     ],
+     "significantly": [
+      139
+     ],
+     "higher": [
+      140
+     ],
+     "overall": [
+      141
+     ],
+     "scores": [
+      142
+     ],
+     "relative": [
+      143
+     ],
+     "sample.": [
+      147
+     ],
+     "However,": [
+      148
+     ],
+     "closer": [
+      149
+     ],
+     "inspection": [
+      150
+     ],
+     "data": [
+      153
+     ],
+     "rating": [
+      156
+     ],
+     "procedure": [
+      157
+     ],
+     "revealed": [
+      158
+     ],
+     "evaluation": [
+      161
+     ],
+     "performance": [
+      163
+     ],
+     "especially": [
+      164
+     ],
+     "in": [
+      165,
+      182
+     ],
+     "regards": [
+      166
+     ],
+     "originality": [
+      169
+     ],
+     "ideas": [
+      171
+     ],
+     "differed": [
+      172
+     ],
+     "considerably": [
+      173
+     ],
+     "between": [
+      174,
+      190
+     ],
+     "raters.": [
+      177
+     ],
+     "evaluate": [
+      179
+     ],
+     "these": [
+      180
+     ],
+     "findings": [
+      181
+     ],
+     "more": [
+      183
+     ],
+     "detail,": [
+      184
+     ],
+     "well": [
+      186
+     ],
+     "qualitative": [
+      188
+     ],
+     "differences": [
+      189
+     ],
+     "AI-": [
+      193
+     ],
+     "generated": [
+      194
+     ],
+     "responses.": [
+      195
+     ],
+     "Lastly,": [
+      196
+     ],
+     "discuss": [
+      198
+     ],
+     "impact": [
+      200
+     ],
+     "raters’": [
+      202
+     ],
+     "knowledge": [
+      203
+     ],
+     "about": [
+      204
+     ],
+     "attitudes": [
+      206
+     ],
+     "towards": [
+      207
+     ],
+     "Generative": [
+      208,
+      219
+     ],
+     "AI": [
+      209
+     ],
+     "emphasize": [
+      211
+     ],
+     "importance": [
+      213
+     ],
+     "meta-cognitive": [
+      215
+     ],
+     "skills": [
+      216
+     ],
+     "identify": [
+      218
+     ],
+     "AI.": [
+      220
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7112477340",
+    "counts_by_year": [],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2025-12-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4414123614",
+    "doi": "https://doi.org/10.3390/educsci15091198",
+    "title": "Exploring the Impact of Generative AI ChatGPT on Critical Thinking in Higher Education: Passive AI-Directed Use or Human–AI Supported Collaboration?",
+    "display_name": "Exploring the Impact of Generative AI ChatGPT on Critical Thinking in Higher Education: Passive AI-Directed Use or Human–AI Supported Collaboration?",
+    "alternate_titles": [],
+    "relevance_score": 58.112392,
+    "publication_year": 2025,
+    "publication_date": "2025-09-11",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4414123614",
+     "doi": "https://doi.org/10.3390/educsci15091198"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.3390/educsci15091198",
+     "doi": "https://doi.org/10.3390/educsci15091198",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3390/educsci15091198",
+     "pdf_url": "https://www.mdpi.com/2227-7102/15/9/1198/pdf?version=1757591350",
+     "source": {
+      "id": "https://openalex.org/S2738008561",
+      "display_name": "Education Sciences",
+      "issn_l": "2227-7102",
+      "issn": [
+       "2227-7102"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "erih-plus",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Education Sciences",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4414123614"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://www.mdpi.com/2227-7102/15/9/1198/pdf?version=1757591350",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5105018994",
+       "display_name": "Nesma Ragab Nasr",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-6080-7995",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-6080-7995"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I192398990",
+        "display_name": "Zagazig University",
+        "ror": "https://ror.org/053g6we49",
+        "country_code": "EG",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I192398990"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I203172682",
+        "display_name": "Northern Arizona University",
+        "ror": "https://ror.org/0272j5188",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I203172682"
+        ]
+       }
+      ],
+      "countries": [
+       "EG",
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/data-curation",
+        "display_name": "Data curation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/project-administration",
+        "display_name": "Project administration"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/software",
+        "display_name": "Software"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Nesma Ragab Nasr",
+      "raw_affiliation_strings": [
+       "College of Education, Northern Arizona University, Flagstaff, AZ 86011, USA",
+       "Faculty of Education, Zagazig University, Zagazig 44519, Egypt"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0001-6080-7995",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "College of Education, Northern Arizona University, Flagstaff, AZ 86011, USA",
+        "institution_ids": [
+         "https://openalex.org/I203172682"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Faculty of Education, Zagazig University, Zagazig 44519, Egypt",
+        "institution_ids": [
+         "https://openalex.org/I192398990"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5069333201",
+       "display_name": "Chih‐Hsiung Tu",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0316-5332",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0316-5332"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I203172682",
+        "display_name": "Northern Arizona University",
+        "ror": "https://ror.org/0272j5188",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I203172682"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/data-curation",
+        "display_name": "Data curation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/project-administration",
+        "display_name": "Project administration"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Chih-Hsiung Tu",
+      "raw_affiliation_strings": [
+       "College of Education, Northern Arizona University, Flagstaff, AZ 86011, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "College of Education, Northern Arizona University, Flagstaff, AZ 86011, USA",
+        "institution_ids": [
+         "https://openalex.org/I203172682"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": null,
+       "display_name": "Jennifer Werner",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I55732556",
+        "display_name": "Arizona State University",
+        "ror": "https://ror.org/03efmqc40",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I55732556"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Jennifer Werner",
+      "raw_affiliation_strings": [
+       "Mary Lou Fulton College for Teaching and Learning Innovation, Arizona State University, Tempe, AZ 85281, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Mary Lou Fulton College for Teaching and Learning Innovation, Arizona State University, Tempe, AZ 85281, USA",
+        "institution_ids": [
+         "https://openalex.org/I55732556"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5037801287",
+       "display_name": "Tonia Bauer",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7984-5222",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7984-5222"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I127845322",
+        "display_name": "University of South Carolina Upstate",
+        "ror": "https://ror.org/00t9hhv14",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I127845322"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Tonia Bauer",
+      "raw_affiliation_strings": [
+       "College of Education, Human Performance, and Health, University of South Carolina Upstate, Health Education Complex, Spartanburg, SC 29303, USA"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-7984-5222",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "College of Education, Human Performance, and Health, University of South Carolina Upstate, Health Education Complex, Spartanburg, SC 29303, USA",
+        "institution_ids": [
+         "https://openalex.org/I127845322"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5050360125",
+       "display_name": "Cherng‐Jyh Yen",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I81365321",
+        "display_name": "Old Dominion University",
+        "ror": "https://ror.org/04zjtrb98",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I81365321"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Cherng-Jyh Yen",
+      "raw_affiliation_strings": [
+       "Darden College of Education and Professional Studies, Old Dominion University, Norfolk, VA 23529, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Darden College of Education and Professional Studies, Old Dominion University, Norfolk, VA 23529, USA",
+        "institution_ids": [
+         "https://openalex.org/I81365321"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5049606850",
+       "display_name": "Laura E Sujo-Montes",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0329-6065",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0329-6065",
+        "https://orcid.org/0000-0004-1936-8040"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210126668",
+        "display_name": "Tohono O'odham Community College",
+        "ror": "https://ror.org/03hr48p12",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4210126668"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Laura Sujo-Montes",
+      "raw_affiliation_strings": [
+       "Tohono O’odham Community College, Sells, AZ 85634, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Tohono O’odham Community College, Sells, AZ 85634, USA",
+        "institution_ids": [
+         "https://openalex.org/I4210126668"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 6,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5105018994"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I192398990",
+     "https://openalex.org/I203172682"
+    ],
+    "apc_list": {
+     "value": 1800,
+     "currency": "CHF",
+     "value_usd": 2171
+    },
+    "apc_paid": {
+     "value": 1800,
+     "currency": "CHF",
+     "value_usd": 2171
+    },
+    "fwci": 86.9928,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 184,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.99976298,
+     "is_in_top_1_percent": true,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 99,
+     "max": 100
+    },
+    "biblio": {
+     "volume": "15",
+     "issue": "9",
+     "first_page": "1198",
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T14414",
+     "display_name": "Artificial Intelligence in Education",
+     "score": 0.9688000082969666,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3304",
+      "display_name": "Education"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T14414",
+      "display_name": "Artificial Intelligence in Education",
+      "score": 0.9688000082969666,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3304",
+       "display_name": "Education"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11636",
+      "display_name": "Artificial Intelligence in Healthcare and Education",
+      "score": 0.008899999782443047,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2718",
+       "display_name": "Health Informatics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11715",
+      "display_name": "Education and Critical Thinking Development",
+      "score": 0.004100000020116568,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3304",
+       "display_name": "Education"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/generative-ai",
+      "display_name": "generative AI",
+      "score": 0.9520000219345093
+     },
+     {
+      "id": "https://openalex.org/keywords/chatgpt",
+      "display_name": "ChatGPT",
+      "score": 0.9980000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/critical-thinking",
+      "display_name": "critical thinking",
+      "score": 0.9980000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/cognitive-presence",
+      "display_name": "cognitive presence",
+      "score": 0.9369999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/college-students",
+      "display_name": "university students",
+      "score": 0.699999988079071
+     },
+     {
+      "id": "https://openalex.org/keywords/human-ai-collaboration",
+      "display_name": "human-AI collaboration",
+      "score": 0.8320000171661377
+     },
+     {
+      "id": "https://openalex.org/keywords/artificial-intelligence-in-education",
+      "display_name": "artificial intelligence in education",
+      "score": 0.4399999976158142
+     },
+     {
+      "id": "https://openalex.org/keywords/ai-assisted-learning",
+      "display_name": "AI-assisted learning",
+      "score": 0.4749999940395355
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C70587473",
+      "wikidata": "https://www.wikidata.org/wiki/Q7834111",
+      "display_name": "Transformative learning",
+      "level": 2,
+      "score": 0.7954999804496765
+     },
+     {
+      "id": "https://openalex.org/C533356498",
+      "wikidata": "https://www.wikidata.org/wiki/Q843894",
+      "display_name": "Critical thinking",
+      "level": 2,
+      "score": 0.6819999814033508
+     },
+     {
+      "id": "https://openalex.org/C169900460",
+      "wikidata": "https://www.wikidata.org/wiki/Q2200417",
+      "display_name": "Cognition",
+      "level": 2,
+      "score": 0.6283000111579895
+     },
+     {
+      "id": "https://openalex.org/C39890363",
+      "wikidata": "https://www.wikidata.org/wiki/Q36108",
+      "display_name": "Generative grammar",
+      "level": 2,
+      "score": 0.6172000169754028
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.4645000100135803
+     },
+     {
+      "id": "https://openalex.org/C188147891",
+      "wikidata": "https://www.wikidata.org/wiki/Q147638",
+      "display_name": "Cognitive science",
+      "level": 1,
+      "score": 0.3970000147819519
+     },
+     {
+      "id": "https://openalex.org/C2779530757",
+      "wikidata": "https://www.wikidata.org/wiki/Q1207505",
+      "display_name": "Quality (philosophy)",
+      "level": 2,
+      "score": 0.39430001378059387
+     },
+     {
+      "id": "https://openalex.org/C105409693",
+      "wikidata": "https://www.wikidata.org/wiki/Q5937824",
+      "display_name": "Human intelligence",
+      "level": 2,
+      "score": 0.37770000100135803
+     },
+     {
+      "id": "https://openalex.org/C2778557136",
+      "wikidata": "https://www.wikidata.org/wiki/Q21086751",
+      "display_name": "Consciousness raising",
+      "level": 2,
+      "score": 0.36329999566078186
+     },
+     {
+      "id": "https://openalex.org/C2780589192",
+      "wikidata": "https://www.wikidata.org/wiki/Q7285140",
+      "display_name": "Raising (metalworking)",
+      "level": 2,
+      "score": 0.35100001096725464
+     },
+     {
+      "id": "https://openalex.org/C138268822",
+      "wikidata": "https://www.wikidata.org/wiki/Q1051925",
+      "display_name": "Resolution (logic)",
+      "level": 2,
+      "score": 0.33809998631477356
+     },
+     {
+      "id": "https://openalex.org/C111472728",
+      "wikidata": "https://www.wikidata.org/wiki/Q9471",
+      "display_name": "Epistemology",
+      "level": 1,
+      "score": 0.335999995470047
+     },
+     {
+      "id": "https://openalex.org/C163258240",
+      "wikidata": "https://www.wikidata.org/wiki/Q25342",
+      "display_name": "Power (physics)",
+      "level": 2,
+      "score": 0.32910001277923584
+     },
+     {
+      "id": "https://openalex.org/C150681269",
+      "wikidata": "https://www.wikidata.org/wiki/Q2380771",
+      "display_name": "Cognitive style",
+      "level": 3,
+      "score": 0.3221000134944916
+     },
+     {
+      "id": "https://openalex.org/C167966045",
+      "wikidata": "https://www.wikidata.org/wiki/Q5532625",
+      "display_name": "Generative model",
+      "level": 3,
+      "score": 0.31540000438690186
+     },
+     {
+      "id": "https://openalex.org/C118147538",
+      "wikidata": "https://www.wikidata.org/wiki/Q1126970",
+      "display_name": "Metacognition",
+      "level": 3,
+      "score": 0.31310001015663147
+     },
+     {
+      "id": "https://openalex.org/C2779885105",
+      "wikidata": "https://www.wikidata.org/wiki/Q182263",
+      "display_name": "Empathy",
+      "level": 2,
+      "score": 0.30489999055862427
+     },
+     {
+      "id": "https://openalex.org/C54525549",
+      "wikidata": "https://www.wikidata.org/wiki/Q2553445",
+      "display_name": "Weaving",
+      "level": 2,
+      "score": 0.30329999327659607
+     },
+     {
+      "id": "https://openalex.org/C171560490",
+      "wikidata": "https://www.wikidata.org/wiki/Q3374857",
+      "display_name": "Convergent thinking",
+      "level": 4,
+      "score": 0.3010999858379364
+     },
+     {
+      "id": "https://openalex.org/C108867877",
+      "wikidata": "https://www.wikidata.org/wiki/Q5186773",
+      "display_name": "Critical systems thinking",
+      "level": 3,
+      "score": 0.30090001225471497
+     },
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.29440000653266907
+     },
+     {
+      "id": "https://openalex.org/C134290984",
+      "wikidata": "https://www.wikidata.org/wiki/Q5141241",
+      "display_name": "Cognitive skill",
+      "level": 3,
+      "score": 0.2881999909877777
+     },
+     {
+      "id": "https://openalex.org/C113706210",
+      "wikidata": "https://www.wikidata.org/wiki/Q301751",
+      "display_name": "Critical theory",
+      "level": 2,
+      "score": 0.2842000126838684
+     },
+     {
+      "id": "https://openalex.org/C2986255434",
+      "wikidata": "https://www.wikidata.org/wiki/Q131805",
+      "display_name": "Reflective thinking",
+      "level": 2,
+      "score": 0.2734000086784363
+     },
+     {
+      "id": "https://openalex.org/C140441792",
+      "wikidata": "https://www.wikidata.org/wiki/Q2910672",
+      "display_name": "Cognitive development",
+      "level": 3,
+      "score": 0.2637999951839447
+     },
+     {
+      "id": "https://openalex.org/C36727532",
+      "wikidata": "https://www.wikidata.org/wiki/Q861399",
+      "display_name": "Educational research",
+      "level": 2,
+      "score": 0.26260000467300415
+     },
+     {
+      "id": "https://openalex.org/C19417346",
+      "wikidata": "https://www.wikidata.org/wiki/Q7922",
+      "display_name": "Pedagogy",
+      "level": 1,
+      "score": 0.25999999046325684
+     },
+     {
+      "id": "https://openalex.org/C156393514",
+      "wikidata": "https://www.wikidata.org/wiki/Q6934800",
+      "display_name": "Multimethodology",
+      "level": 2,
+      "score": 0.258899986743927
+     },
+     {
+      "id": "https://openalex.org/C199033989",
+      "wikidata": "https://www.wikidata.org/wiki/Q1318295",
+      "display_name": "Narrative",
+      "level": 2,
+      "score": 0.2583000063896179
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.2572000026702881
+     },
+     {
+      "id": "https://openalex.org/C180747234",
+      "wikidata": "https://www.wikidata.org/wiki/Q23373",
+      "display_name": "Cognitive psychology",
+      "level": 1,
+      "score": 0.25619998574256897
+     },
+     {
+      "id": "https://openalex.org/C37228920",
+      "wikidata": "https://www.wikidata.org/wiki/Q1307600",
+      "display_name": "Experiential learning",
+      "level": 2,
+      "score": 0.2515999972820282
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.3390/educsci15091198",
+      "doi": "https://doi.org/10.3390/educsci15091198",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3390/educsci15091198",
+      "pdf_url": "https://www.mdpi.com/2227-7102/15/9/1198/pdf?version=1757591350",
+      "source": {
+       "id": "https://openalex.org/S2738008561",
+       "display_name": "Education Sciences",
+       "issn_l": "2227-7102",
+       "issn": [
+        "2227-7102"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "erih-plus",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310310987",
+       "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310310987"
+       ],
+       "host_organization_lineage_names": [
+        "Multidisciplinary Digital Publishing Institute"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Education Sciences",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:digitalcommons.odu.edu:stemps_fac_pubs-1402",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://digitalcommons.odu.edu/stemps_fac_pubs/401",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4377196314",
+       "display_name": "ODU Digital Commons (Old Dominion University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I81365321",
+       "host_organization_name": "Old Dominion University",
+       "host_organization_lineage": [
+        "https://openalex.org/I81365321"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "STEMPS Faculty Publications",
+      "raw_type": "article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:8f24ba9e6dbf497291771ae3a6ac1550",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/8f24ba9e6dbf497291771ae3a6ac1550",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Education Sciences, Vol 15, Iss 9, p 1198 (2025)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.3390/educsci15091198",
+     "doi": "https://doi.org/10.3390/educsci15091198",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3390/educsci15091198",
+     "pdf_url": "https://www.mdpi.com/2227-7102/15/9/1198/pdf?version=1757591350",
+     "source": {
+      "id": "https://openalex.org/S2738008561",
+      "display_name": "Education Sciences",
+      "issn_l": "2227-7102",
+      "issn": [
+       "2227-7102"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "erih-plus",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Education Sciences",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "score": 0.975600004196167,
+      "id": "https://metadata.un.org/sdg/4",
+      "display_name": "Quality education"
+     }
+    ],
+    "study_designs": [
+     {
+      "id": "https://openalex.org/study-designs/observational-study",
+      "display_name": "Observational Study"
+     }
+    ],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4414123614.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4414123614.grobid-xml"
+    },
+    "referenced_works_count": 56,
+    "referenced_works": [
+     "https://openalex.org/W106103440",
+     "https://openalex.org/W117609902",
+     "https://openalex.org/W1574922254",
+     "https://openalex.org/W1979290264",
+     "https://openalex.org/W2014858765",
+     "https://openalex.org/W2055854942",
+     "https://openalex.org/W2105302560",
+     "https://openalex.org/W2150374398",
+     "https://openalex.org/W2167811808",
+     "https://openalex.org/W2415382242",
+     "https://openalex.org/W2927566711",
+     "https://openalex.org/W2945967129",
+     "https://openalex.org/W3081742628",
+     "https://openalex.org/W3157202587",
+     "https://openalex.org/W4221108189",
+     "https://openalex.org/W4293774946",
+     "https://openalex.org/W4308313200",
+     "https://openalex.org/W4360980141",
+     "https://openalex.org/W4381982883",
+     "https://openalex.org/W4384340967",
+     "https://openalex.org/W4384464487",
+     "https://openalex.org/W4384699745",
+     "https://openalex.org/W4385323568",
+     "https://openalex.org/W4387169527",
+     "https://openalex.org/W4387494566",
+     "https://openalex.org/W4387597924",
+     "https://openalex.org/W4388461207",
+     "https://openalex.org/W4388817079",
+     "https://openalex.org/W4388935839",
+     "https://openalex.org/W4389089020",
+     "https://openalex.org/W4390146370",
+     "https://openalex.org/W4391062461",
+     "https://openalex.org/W4391183946",
+     "https://openalex.org/W4391545751",
+     "https://openalex.org/W4391819811",
+     "https://openalex.org/W4391896794",
+     "https://openalex.org/W4392773210",
+     "https://openalex.org/W4395675902",
+     "https://openalex.org/W4396613849",
+     "https://openalex.org/W4396833836",
+     "https://openalex.org/W4399465159",
+     "https://openalex.org/W4399745480",
+     "https://openalex.org/W4401714277",
+     "https://openalex.org/W4402042413",
+     "https://openalex.org/W4402358740",
+     "https://openalex.org/W4402366169",
+     "https://openalex.org/W4402483923",
+     "https://openalex.org/W4404756518",
+     "https://openalex.org/W4407418969",
+     "https://openalex.org/W4408086402",
+     "https://openalex.org/W4409511892",
+     "https://openalex.org/W4410129808",
+     "https://openalex.org/W4411505840",
+     "https://openalex.org/W4413192999",
+     "https://openalex.org/W6945703268",
+     "https://openalex.org/W7217052396"
+    ],
+    "related_works": [
+     "https://openalex.org/W7172096882",
+     "https://openalex.org/W7217753586",
+     "https://openalex.org/W7162685271",
+     "https://openalex.org/W4417508234",
+     "https://openalex.org/W7204253210",
+     "https://openalex.org/W7134180065",
+     "https://openalex.org/W7213876954",
+     "https://openalex.org/W7214977994",
+     "https://openalex.org/W7131796316"
+    ],
+    "abstract_inverted_index": {
+     "Generative": [
+      0
+     ],
+     "AI": [
+      1
+     ],
+     "is": [
+      2,
+      20
+     ],
+     "weaving": [
+      3
+     ],
+     "into": [
+      4
+     ],
+     "the": [
+      5,
+      64,
+      110,
+      120,
+      139,
+      178,
+      187,
+      236
+     ],
+     "fabric": [
+      6
+     ],
+     "of": [
+      7,
+      115,
+      122,
+      154,
+      167,
+      181,
+      189,
+      199,
+      238
+     ],
+     "many": [
+      8
+     ],
+     "human": [
+      9,
+      205,
+      227
+     ],
+     "aspects": [
+      10
+     ],
+     "through": [
+      11
+     ],
+     "its": [
+      12,
+      35
+     ],
+     "transformative": [
+      13
+     ],
+     "power": [
+      14
+     ],
+     "to": [
+      15,
+      160,
+      224
+     ],
+     "mimic": [
+      16
+     ],
+     "human-generated": [
+      17
+     ],
+     "content.": [
+      18
+     ],
+     "It": [
+      19
+     ],
+     "not": [
+      21,
+      209
+     ],
+     "a": [
+      22,
+      28,
+      60,
+      69,
+      165,
+      170,
+      211
+     ],
+     "mere": [
+      23
+     ],
+     "technology;": [
+      24
+     ],
+     "it": [
+      25
+     ],
+     "functions": [
+      26
+     ],
+     "as": [
+      27,
+      169,
+      210,
+      214
+     ],
+     "generative": [
+      29
+     ],
+     "virtual": [
+      30
+     ],
+     "assistant,": [
+      31
+     ],
+     "raising": [
+      32
+     ],
+     "concerns": [
+      33
+     ],
+     "about": [
+      34
+     ],
+     "impact": [
+      36
+     ],
+     "on": [
+      37,
+      186
+     ],
+     "cognition": [
+      38
+     ],
+     "and": [
+      39,
+      76,
+      100,
+      129,
+      164,
+      206,
+      231
+     ],
+     "critical": [
+      40,
+      50,
+      162,
+      229
+     ],
+     "thinking.": [
+      41
+     ],
+     "This": [
+      42,
+      174
+     ],
+     "mixed-methods": [
+      43
+     ],
+     "study": [
+      44
+     ],
+     "investigates": [
+      45
+     ],
+     "how": [
+      46
+     ],
+     "GenAI": [
+      47,
+      88,
+      145,
+      182,
+      200
+     ],
+     "ChatGPT": [
+      48,
+      74,
+      89,
+      124,
+      146,
+      168
+     ],
+     "affects": [
+      49
+     ],
+     "thinking": [
+      51,
+      163,
+      233
+     ],
+     "across": [
+      52
+     ],
+     "cognitive": [
+      53,
+      155
+     ],
+     "presence": [
+      54,
+      156
+     ],
+     "(CP)": [
+      55
+     ],
+     "phases.": [
+      56
+     ],
+     "Forty": [
+      57
+     ],
+     "students": [
+      58
+     ],
+     "from": [
+      59
+     ],
+     "four-year": [
+      61
+     ],
+     "university": [
+      62
+     ],
+     "in": [
+      63,
+      79,
+      119,
+      183,
+      201
+     ],
+     "southwestern": [
+      65
+     ],
+     "United": [
+      66
+     ],
+     "States": [
+      67
+     ],
+     "completed": [
+      68
+     ],
+     "survey;": [
+      70
+     ],
+     "six": [
+      71
+     ],
+     "provided": [
+      72
+     ],
+     "their": [
+      73
+     ],
+     "scripts,": [
+      75
+     ],
+     "two": [
+      77
+     ],
+     "engaged": [
+      78
+     ],
+     "semi-structured": [
+      80
+     ],
+     "interviews.": [
+      81
+     ],
+     "Students’": [
+      82
+     ],
+     "self-reported": [
+      83
+     ],
+     "survey": [
+      84
+     ],
+     "responses": [
+      85,
+      106
+     ],
+     "suggested": [
+      86
+     ],
+     "that": [
+      87,
+      143,
+      177,
+      203,
+      226
+     ],
+     "improved": [
+      90
+     ],
+     "triggering": [
+      91
+     ],
+     "events": [
+      92
+     ],
+     "(M": [
+      93,
+      97,
+      102
+     ],
+     "=": [
+      94,
+      98,
+      103
+     ],
+     "3.60),": [
+      95
+     ],
+     "exploration": [
+      96
+     ],
+     "3.70),": [
+      99
+     ],
+     "integration": [
+      101,
+      198
+     ],
+     "3.60);": [
+      104
+     ],
+     "however,": [
+      105
+     ],
+     "remained": [
+      107
+     ],
+     "neutral": [
+      108
+     ],
+     "during": [
+      109
+     ],
+     "resolution": [
+      111,
+      134
+     ],
+     "stage.": [
+      112
+     ],
+     "Two": [
+      113
+     ],
+     "modes": [
+      114
+     ],
+     "interaction": [
+      116
+     ],
+     "were": [
+      117,
+      157
+     ],
+     "revealed": [
+      118,
+      142
+     ],
+     "analysis": [
+      121
+     ],
+     "students’": [
+      123
+     ],
+     "scripts:": [
+      125
+     ],
+     "passive,": [
+      126
+     ],
+     "AI-directed": [
+      127
+     ],
+     "use": [
+      128,
+      180
+     ],
+     "collaborative,": [
+      130
+     ],
+     "AI-supported": [
+      131
+     ],
+     "interaction.": [
+      132,
+      191
+     ],
+     "A": [
+      133
+     ],
+     "gap": [
+      135
+     ],
+     "was": [
+      136,
+      147
+     ],
+     "identified;": [
+      137
+     ],
+     "nonetheless,": [
+      138
+     ],
+     "interview": [
+      140
+     ],
+     "results": [
+      141
+     ],
+     "when": [
+      144
+     ],
+     "utilized": [
+      148
+     ],
+     "with": [
+      149
+     ],
+     "guidance,": [
+      150
+     ],
+     "all": [
+      151
+     ],
+     "four": [
+      152
+     ],
+     "stages": [
+      153
+     ],
+     "completed,": [
+      158
+     ],
+     "leading": [
+      159
+     ],
+     "enhanced": [
+      161
+     ],
+     "reconceptualization": [
+      166
+     ],
+     "more": [
+      171
+     ],
+     "knowledgeable": [
+      172
+     ],
+     "other.": [
+      173
+     ],
+     "research": [
+      175
+     ],
+     "suggests": [
+      176
+     ],
+     "effective": [
+      179
+     ],
+     "education": [
+      184,
+      202
+     ],
+     "depends": [
+      185
+     ],
+     "quality": [
+      188
+     ],
+     "human–AI": [
+      190
+     ],
+     "Future": [
+      192
+     ],
+     "directions": [
+      193
+     ],
+     "must": [
+      194
+     ],
+     "orient": [
+      195
+     ],
+     "toward": [
+      196
+     ],
+     "an": [
+      197
+     ],
+     "positions": [
+      204
+     ],
+     "machine": [
+      207
+     ],
+     "intelligence": [
+      208
+     ],
+     "substitution": [
+      212
+     ],
+     "but": [
+      213
+     ],
+     "co-participation,": [
+      215
+     ],
+     "opening": [
+      216
+     ],
+     "new": [
+      217
+     ],
+     "epistemic": [
+      218
+     ],
+     "horizons": [
+      219
+     ],
+     "while": [
+      220
+     ],
+     "reconfiguring": [
+      221
+     ],
+     "assessment": [
+      222
+     ],
+     "practices": [
+      223
+     ],
+     "ensure": [
+      225
+     ],
+     "oversight,": [
+      228
+     ],
+     "inquiry,": [
+      230
+     ],
+     "reflective": [
+      232
+     ],
+     "remain": [
+      234
+     ],
+     "at": [
+      235
+     ],
+     "center": [
+      237
+     ],
+     "learning.": [
+      239
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414123614",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 170
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 13
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-16T07:09:27.436939",
+    "created_date": "2025-10-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4386261125",
+    "doi": "https://doi.org/10.15294/elt.v12i1.64069",
+    "title": "Artificial intelligence (AI) technology in OpenAI ChatGPT application: A review of ChatGPT in writing English essay",
+    "display_name": "Artificial intelligence (AI) technology in OpenAI ChatGPT application: A review of ChatGPT in writing English essay",
+    "alternate_titles": [],
+    "relevance_score": 53.999943,
+    "publication_year": 2023,
+    "publication_date": "2023-03-31",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4386261125",
+     "doi": "https://doi.org/10.15294/elt.v12i1.64069"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.15294/elt.v12i1.64069",
+     "doi": "https://doi.org/10.15294/elt.v12i1.64069",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.15294/elt.v12i1.64069",
+     "pdf_url": "https://journal.unnes.ac.id/sju/index.php/elt/article/download/64069/24008",
+     "source": {
+      "id": "https://openalex.org/S2736582806",
+      "display_name": "ELT Forum Journal of English Language Teaching",
+      "issn_l": "2252-6706",
+      "issn": [
+       "2252-6706",
+       "2721-4532"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "doaj",
+       "sinta-s2"
+      ],
+      "host_organization": "https://openalex.org/P4310315184",
+      "host_organization_name": "State University of Semarang",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310315184"
+      ],
+      "host_organization_lineage_names": [
+       "State University of Semarang"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "ELT Forum: Journal of English Language Teaching",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4386261125"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://journal.unnes.ac.id/sju/index.php/elt/article/download/64069/24008",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5074294121",
+       "display_name": "Tira Nur Fitria",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9316-7410",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9316-7410"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4405275066",
+        "display_name": "Institut Teknologi Bisnis AAS Indonesia",
+        "ror": "https://ror.org/02xexm710",
+        "country_code": "ID",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4405275066"
+        ]
+       }
+      ],
+      "countries": [
+       "ID"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Tira Nur Fitria",
+      "raw_affiliation_strings": [
+       "Institut Teknologi Bisnis AAS Indonesia, Sukoharjo, Central Java, Indonesia"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institut Teknologi Bisnis AAS Indonesia, Sukoharjo, Central Java, Indonesia",
+        "institution_ids": [
+         "https://openalex.org/I4405275066"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5074294121"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4405275066"
+    ],
+    "apc_list": {
+     "value": 500000,
+     "currency": "IDR",
+     "value_usd": 27
+    },
+    "apc_paid": {
+     "value": 500000,
+     "currency": "IDR",
+     "value_usd": 27
+    },
+    "fwci": 116.4137,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 631,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.99968534,
+     "is_in_top_1_percent": true,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 99,
+     "max": 100
+    },
+    "biblio": {
+     "volume": "12",
+     "issue": "1",
+     "first_page": "44",
+     "last_page": "58"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T14414",
+     "display_name": "Artificial Intelligence in Education",
+     "score": 0.7324000000953674,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3304",
+      "display_name": "Education"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T14414",
+      "display_name": "Artificial Intelligence in Education",
+      "score": 0.7324000000953674,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3304",
+       "display_name": "Education"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T14516",
+      "display_name": "English Language Learning and Teaching",
+      "score": 0.10189999639987946,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3304",
+       "display_name": "Education"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10181",
+      "display_name": "Natural Language Processing Techniques",
+      "score": 0.05700000002980232,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/chatgpt",
+      "display_name": "ChatGPT",
+      "score": 1.0
+     },
+     {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.8659999966621399
+     },
+     {
+      "id": "https://openalex.org/keywords/english-essay-writing",
+      "display_name": "English essay writing",
+      "score": 0.7559999823570251
+     },
+     {
+      "id": "https://openalex.org/keywords/ai-assisted-writing",
+      "display_name": "AI-assisted writing",
+      "score": 0.5879999995231628
+     },
+     {
+      "id": "https://openalex.org/keywords/text-structure",
+      "display_name": "text structure",
+      "score": 0.36899998784065247
+     },
+     {
+      "id": "https://openalex.org/keywords/grammatical-accuracy",
+      "display_name": "grammatical accuracy",
+      "score": 0.781000018119812
+     },
+     {
+      "id": "https://openalex.org/keywords/english-as-a-foreign-language",
+      "display_name": "English as a foreign language",
+      "score": 0.6800000071525574
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2777200299",
+      "wikidata": "https://www.wikidata.org/wiki/Q52943",
+      "display_name": "Conversation",
+      "level": 2,
+      "score": 0.5808295011520386
+     },
+     {
+      "id": "https://openalex.org/C2779041454",
+      "wikidata": "https://www.wikidata.org/wiki/Q870780",
+      "display_name": "Chatbot",
+      "level": 2,
+      "score": 0.5632179379463196
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5408653616905212
+     },
+     {
+      "id": "https://openalex.org/C2780451532",
+      "wikidata": "https://www.wikidata.org/wiki/Q759676",
+      "display_name": "Task (project management)",
+      "level": 2,
+      "score": 0.5109366774559021
+     },
+     {
+      "id": "https://openalex.org/C113324615",
+      "wikidata": "https://www.wikidata.org/wiki/Q472302",
+      "display_name": "Login",
+      "level": 2,
+      "score": 0.5003969669342041
+     },
+     {
+      "id": "https://openalex.org/C182306322",
+      "wikidata": "https://www.wikidata.org/wiki/Q1779371",
+      "display_name": "Order (exchange)",
+      "level": 2,
+      "score": 0.4691433310508728
+     },
+     {
+      "id": "https://openalex.org/C90673727",
+      "wikidata": "https://www.wikidata.org/wiki/Q901718",
+      "display_name": "Product (mathematics)",
+      "level": 2,
+      "score": 0.4147724509239197
+     },
+     {
+      "id": "https://openalex.org/C136764020",
+      "wikidata": "https://www.wikidata.org/wiki/Q466",
+      "display_name": "World Wide Web",
+      "level": 1,
+      "score": 0.3998301923274994
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.3592730760574341
+     },
+     {
+      "id": "https://openalex.org/C41895202",
+      "wikidata": "https://www.wikidata.org/wiki/Q8162",
+      "display_name": "Linguistics",
+      "level": 1,
+      "score": 0.3020349144935608
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.17171061038970947
+     },
+     {
+      "id": "https://openalex.org/C201995342",
+      "wikidata": "https://www.wikidata.org/wiki/Q682496",
+      "display_name": "Systems engineering",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C31258907",
+      "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+      "display_name": "Computer network",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C10138342",
+      "wikidata": "https://www.wikidata.org/wiki/Q43015",
+      "display_name": "Finance",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C2524010",
+      "wikidata": "https://www.wikidata.org/wiki/Q8087",
+      "display_name": "Geometry",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C162324750",
+      "wikidata": "https://www.wikidata.org/wiki/Q8134",
+      "display_name": "Economics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.15294/elt.v12i1.64069",
+      "doi": "https://doi.org/10.15294/elt.v12i1.64069",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.15294/elt.v12i1.64069",
+      "pdf_url": "https://journal.unnes.ac.id/sju/index.php/elt/article/download/64069/24008",
+      "source": {
+       "id": "https://openalex.org/S2736582806",
+       "display_name": "ELT Forum Journal of English Language Teaching",
+       "issn_l": "2252-6706",
+       "issn": [
+        "2252-6706",
+        "2721-4532"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "doaj",
+        "sinta-s2"
+       ],
+       "host_organization": "https://openalex.org/P4310315184",
+       "host_organization_name": "State University of Semarang",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310315184"
+       ],
+       "host_organization_lineage_names": [
+        "State University of Semarang"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "ELT Forum: Journal of English Language Teaching",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.15294/elt.v12i1.64069",
+     "doi": "https://doi.org/10.15294/elt.v12i1.64069",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.15294/elt.v12i1.64069",
+     "pdf_url": "https://journal.unnes.ac.id/sju/index.php/elt/article/download/64069/24008",
+     "source": {
+      "id": "https://openalex.org/S2736582806",
+      "display_name": "ELT Forum Journal of English Language Teaching",
+      "issn_l": "2252-6706",
+      "issn": [
+       "2252-6706",
+       "2721-4532"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "doaj",
+       "sinta-s2"
+      ],
+      "host_organization": "https://openalex.org/P4310315184",
+      "host_organization_name": "State University of Semarang",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310315184"
+      ],
+      "host_organization_lineage_names": [
+       "State University of Semarang"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "ELT Forum: Journal of English Language Teaching",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4386261125.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4386261125.grobid-xml"
+    },
+    "referenced_works_count": 30,
+    "referenced_works": [
+     "https://openalex.org/W1533372410",
+     "https://openalex.org/W2783429352",
+     "https://openalex.org/W2786947513",
+     "https://openalex.org/W2806468217",
+     "https://openalex.org/W2891778370",
+     "https://openalex.org/W2906105683",
+     "https://openalex.org/W2945752171",
+     "https://openalex.org/W2969992422",
+     "https://openalex.org/W2971384949",
+     "https://openalex.org/W2972930525",
+     "https://openalex.org/W2973537858",
+     "https://openalex.org/W2991026430",
+     "https://openalex.org/W2994392280",
+     "https://openalex.org/W2995787058",
+     "https://openalex.org/W3036058562",
+     "https://openalex.org/W3037508585",
+     "https://openalex.org/W3044483028",
+     "https://openalex.org/W3118866989",
+     "https://openalex.org/W3156917964",
+     "https://openalex.org/W3157103153",
+     "https://openalex.org/W3181585835",
+     "https://openalex.org/W4225471030",
+     "https://openalex.org/W4293010198",
+     "https://openalex.org/W4310917376",
+     "https://openalex.org/W4311430511",
+     "https://openalex.org/W4311824882",
+     "https://openalex.org/W4406519716",
+     "https://openalex.org/W4407761542",
+     "https://openalex.org/W4409076718",
+     "https://openalex.org/W7171500498"
+    ],
+    "related_works": [
+     "https://openalex.org/W7092287600",
+     "https://openalex.org/W7199303389",
+     "https://openalex.org/W4394797170",
+     "https://openalex.org/W7196927242",
+     "https://openalex.org/W7223035910",
+     "https://openalex.org/W4388000629",
+     "https://openalex.org/W4404364265",
+     "https://openalex.org/W4401922204",
+     "https://openalex.org/W4388025831",
+     "https://openalex.org/W7208771467"
+    ],
+    "abstract_inverted_index": {
+     "ChatGPT": [
+      0,
+      18,
+      34,
+      72,
+      83,
+      162,
+      197
+     ],
+     "is": [
+      1,
+      7,
+      24,
+      128
+     ],
+     "a": [
+      2,
+      60,
+      118,
+      130,
+      175,
+      211
+     ],
+     "product": [
+      3
+     ],
+     "of": [
+      4,
+      236
+     ],
+     "AI": [
+      5
+     ],
+     "that": [
+      6,
+      30,
+      123,
+      133,
+      148,
+      250
+     ],
+     "currently": [
+      8
+     ],
+     "being": [
+      9
+     ],
+     "widely": [
+      10
+     ],
+     "discussed": [
+      11
+     ],
+     "on": [
+      12,
+      35,
+      39,
+      159,
+      167
+     ],
+     "Twitter.": [
+      13
+     ],
+     "This": [
+      14,
+      22
+     ],
+     "research": [
+      15,
+      23,
+      246
+     ],
+     "reviews": [
+      16
+     ],
+     "how": [
+      17,
+      153
+     ],
+     "writes": [
+      19
+     ],
+     "English": [
+      20,
+      91,
+      107,
+      172,
+      237
+     ],
+     "essays.": [
+      21
+     ],
+     "descriptive": [
+      25,
+      176
+     ],
+     "qualitative.": [
+      26
+     ],
+     "The": [
+      27,
+      80
+     ],
+     "analysis": [
+      28
+     ],
+     "shows": [
+      29
+     ],
+     "we": [
+      31,
+      43,
+      49
+     ],
+     "can": [
+      32,
+      150,
+      155,
+      163
+     ],
+     "access": [
+      33
+     ],
+     "openai.com": [
+      36
+     ],
+     "or": [
+      37,
+      54,
+      62,
+      121,
+      127
+     ],
+     "chat.openai.com": [
+      38
+     ],
+     "the": [
+      40,
+      65,
+      76,
+      94,
+      199,
+      229,
+      251
+     ],
+     "browser.": [
+      41
+     ],
+     "If": [
+      42
+     ],
+     "do": [
+      44,
+      110
+     ],
+     "not": [
+      45
+     ],
+     "have": [
+      46,
+      117,
+      143
+     ],
+     "an": [
+      47
+     ],
+     "account,": [
+      48
+     ],
+     "register": [
+      50
+     ],
+     "via": [
+      51
+     ],
+     "email,": [
+      52
+     ],
+     "Google,": [
+      53
+     ],
+     "Microsoft": [
+      55
+     ],
+     "account.": [
+      56
+     ],
+     "After": [
+      57
+     ],
+     "login,": [
+      58
+     ],
+     "enter": [
+      59
+     ],
+     "question": [
+      61,
+      120
+     ],
+     "statement": [
+      63
+     ],
+     "in": [
+      64,
+      88,
+      192
+     ],
+     "conversation": [
+      66
+     ],
+     "column": [
+      67
+     ],
+     "provided.": [
+      68
+     ],
+     "Send": [
+      69
+     ],
+     "it": [
+      70,
+      223,
+      242
+     ],
+     "and": [
+      71,
+      75,
+      93,
+      180,
+      188,
+      194,
+      202,
+      210,
+      219
+     ],
+     "will": [
+      73
+     ],
+     "respond": [
+      74
+     ],
+     "answer": [
+      77,
+      164
+     ],
+     "appear": [
+      78
+     ],
+     "quickly.": [
+      79
+     ],
+     "researcher": [
+      81
+     ],
+     "tries": [
+      82
+     ],
+     "“Can": [
+      84
+     ],
+     "you": [
+      85,
+      104,
+      111,
+      116
+     ],
+     "help": [
+      86,
+      103,
+      113,
+      136
+     ],
+     "me": [
+      87
+     ],
+     "doing": [
+      89
+     ],
+     "my": [
+      90
+     ],
+     "assignment?\",": [
+      92
+     ],
+     "ChatBot": [
+      95
+     ],
+     "replies": [
+      96
+     ],
+     "\"Of": [
+      97
+     ],
+     "course!": [
+      98
+     ],
+     "I'd": [
+      99
+     ],
+     "be": [
+      100,
+      140
+     ],
+     "happy": [
+      101
+     ],
+     "to": [
+      102,
+      142,
+      228,
+      247
+     ],
+     "with": [
+      105
+     ],
+     "your": [
+      106
+     ],
+     "assignment.": [
+      108
+     ],
+     "What": [
+      109
+     ],
+     "need": [
+      112
+     ],
+     "with?": [
+      114,
+      137
+     ],
+     "Do": [
+      115
+     ],
+     "specific": [
+      119
+     ],
+     "task": [
+      122
+     ],
+     "you're": [
+      124
+     ],
+     "working": [
+      125
+     ],
+     "on,": [
+      126
+     ],
+     "there": [
+      129
+     ],
+     "broader": [
+      131
+     ],
+     "topic": [
+      132,
+      231
+     ],
+     "you'd": [
+      134
+     ],
+     "like": [
+      135
+     ],
+     "It": [
+      138,
+      213
+     ],
+     "would": [
+      139
+     ],
+     "helpful": [
+      141
+     ],
+     "some": [
+      144
+     ],
+     "more": [
+      145
+     ],
+     "information": [
+      146
+     ],
+     "so": [
+      147
+     ],
+     "I": [
+      149,
+      154
+     ],
+     "better": [
+      151
+     ],
+     "understand": [
+      152
+     ],
+     "assist": [
+      156
+     ],
+     "you\".": [
+      157
+     ],
+     "Based": [
+      158
+     ],
+     "several": [
+      160
+     ],
+     "tries,": [
+      161
+     ],
+     "all": [
+      165
+     ],
+     "questions": [
+      166
+     ],
+     "various": [
+      168
+     ],
+     "topics": [
+      169
+     ],
+     "such": [
+      170
+     ],
+     "as": [
+      171
+     ],
+     "essays": [
+      173,
+      238
+     ],
+     "including": [
+      174,
+      205
+     ],
+     "text": [
+      177,
+      184
+     ],
+     "about": [
+      178,
+      185
+     ],
+     "Solo": [
+      179
+     ],
+     "My": [
+      181
+     ],
+     "Family,": [
+      182
+     ],
+     "recount": [
+      183
+     ],
+     "personal": [
+      186
+     ],
+     "experience": [
+      187
+     ],
+     "unforgettable": [
+      189
+     ],
+     "moments,": [
+      190
+     ],
+     "resolution": [
+      191
+     ],
+     "2023,": [
+      193
+     ],
+     "future": [
+      195
+     ],
+     "career.": [
+      196
+     ],
+     "considers": [
+      198,
+      224
+     ],
+     "event": [
+      200
+     ],
+     "orders": [
+      201
+     ],
+     "writing": [
+      203
+     ],
+     "order,": [
+      204
+     ],
+     "using": [
+      206
+     ],
+     "main,": [
+      207
+     ],
+     "explanatory": [
+      208
+     ],
+     "sentences,": [
+      209
+     ],
+     "conclusion.": [
+      212
+     ],
+     "uses": [
+      214
+     ],
+     "two": [
+      215
+     ],
+     "voices": [
+      216
+     ],
+     "both": [
+      217
+     ],
+     "active": [
+      218
+     ],
+     "passive": [
+      220
+     ],
+     "voice.": [
+      221
+     ],
+     "Besides,": [
+      222
+     ],
+     "tenses": [
+      225
+     ],
+     "use": [
+      226
+     ],
+     "related": [
+      227
+     ],
+     "given": [
+      230
+     ],
+     "essay.": [
+      232
+     ],
+     "However,": [
+      233
+     ],
+     "from": [
+      234
+     ],
+     "examples": [
+      235
+     ],
+     "produced": [
+      239
+     ],
+     "by": [
+      240
+     ],
+     "ChatGPT,": [
+      241
+     ],
+     "certainly": [
+      243
+     ],
+     "requires": [
+      244
+     ],
+     "further": [
+      245
+     ],
+     "find": [
+      248
+     ],
+     "out": [
+      249
+     ],
+     "essay": [
+      252
+     ],
+     "results": [
+      253
+     ],
+     "are": [
+      254
+     ],
+     "grammatically": [
+      255
+     ],
+     "accurate.": [
+      256
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4386261125",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 138
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 220
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 208
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 65
+     }
+    ],
+    "updated_date": "2026-12-15T07:48:57.085620",
+    "created_date": "2023-08-30T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4409589475",
+    "doi": "https://doi.org/10.1002/jocb.70022",
+    "title": "Human‐AI Co‐Creativity: Does ChatGPT Make Us More Creative?",
+    "display_name": "Human‐AI Co‐Creativity: Does ChatGPT Make Us More Creative?",
+    "alternate_titles": [],
+    "relevance_score": 53.23992,
+    "publication_year": 2025,
+    "publication_date": "2025-04-18",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4409589475",
+     "doi": "https://doi.org/10.1002/jocb.70022"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1002/jocb.70022",
+     "doi": "https://doi.org/10.1002/jocb.70022",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/jocb.70022",
+     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jocb.70022",
+     "source": {
+      "id": "https://openalex.org/S85265705",
+      "display_name": "The Journal of Creative Behavior",
+      "issn_l": "0022-0175",
+      "issn": [
+       "0022-0175",
+       "2162-6057"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-c",
+       "erih-plus",
+       "jufo-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Journal of Creative Behavior",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4409589475"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jocb.70022",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5035768099",
+       "display_name": "Kelsey E. Medeiros",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7388-3970",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7388-3970"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I122266389",
+        "display_name": "University of Nebraska at Omaha",
+        "ror": "https://ror.org/04yrkc140",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I122266389"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Kelsey Medeiros",
+      "raw_affiliation_strings": [
+       "Management Department University of Nebraska at Omaha  Omaha Nebraska USA"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7388-3970",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Management Department University of Nebraska at Omaha  Omaha Nebraska USA",
+        "institution_ids": [
+         "https://openalex.org/I122266389"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5055680669",
+       "display_name": "David H. Cropley",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7964-6538",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7964-6538"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I170239107",
+        "display_name": "University of South Australia",
+        "ror": "https://ror.org/01p93h210",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I170239107",
+         "https://openalex.org/I4405259444"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "David H. Cropley",
+      "raw_affiliation_strings": [
+       "Centre for Change and Complexity in Learning (C3L), University of South Australia  Adelaide South Australia Australia",
+       "UniSA STEM, University of South Australia  Adelaide South Australia Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7964-6538",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre for Change and Complexity in Learning (C3L), University of South Australia  Adelaide South Australia Australia",
+        "institution_ids": [
+         "https://openalex.org/I170239107"
+        ]
+       },
+       {
+        "raw_affiliation_string": "UniSA STEM, University of South Australia  Adelaide South Australia Australia",
+        "institution_ids": [
+         "https://openalex.org/I170239107"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5042224421",
+       "display_name": "Rebecca L. Marrone",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9218-4120",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9218-4120"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I170239107",
+        "display_name": "University of South Australia",
+        "ror": "https://ror.org/01p93h210",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I170239107",
+         "https://openalex.org/I4405259444"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Rebecca L. Marrone",
+      "raw_affiliation_strings": [
+       "Centre for Change and Complexity in Learning (C3L), University of South Australia  Adelaide South Australia Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-9218-4120",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre for Change and Complexity in Learning (C3L), University of South Australia  Adelaide South Australia Australia",
+        "institution_ids": [
+         "https://openalex.org/I170239107"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5038946785",
+       "display_name": "Roni Reiter‐Palmon",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8259-4516",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8259-4516"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I122266389",
+        "display_name": "University of Nebraska at Omaha",
+        "ror": "https://ror.org/04yrkc140",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I122266389"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Roni Reiter‐Palmon",
+      "raw_affiliation_strings": [
+       "Psychology Department University of Nebraska at Omaha  Omaha Nebraska USA"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-8259-4516",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Psychology Department University of Nebraska at Omaha  Omaha Nebraska USA",
+        "institution_ids": [
+         "https://openalex.org/I122266389"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5055680669"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I170239107"
+    ],
+    "apc_list": {
+     "value": 2900,
+     "currency": "USD",
+     "value_usd": 2900
+    },
+    "apc_paid": {
+     "value": 2900,
+     "currency": "USD",
+     "value_usd": 2900
+    },
+    "fwci": 29.3971,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 68,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.99879475,
+     "is_in_top_1_percent": true,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 99,
+     "max": 100
+    },
+    "biblio": {
+     "volume": "59",
+     "issue": "2",
+     "first_page": "e70022",
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11079",
+     "display_name": "Creativity in Education and Neuroscience",
+     "score": 0.9911999702453613,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3205",
+      "display_name": "Experimental and Cognitive Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11079",
+      "display_name": "Creativity in Education and Neuroscience",
+      "score": 0.9911999702453613,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3205",
+       "display_name": "Experimental and Cognitive Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10672",
+      "display_name": "Design Education and Practice",
+      "score": 0.002199999988079071,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2210",
+       "display_name": "Mechanical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12650",
+      "display_name": "Aesthetic Perception and Analysis",
+      "score": 0.0005000000237487257,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2805",
+       "display_name": "Cognitive Neuroscience"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/28",
+       "display_name": "Neuroscience"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/human-ai-co-creation",
+      "display_name": "human-AI co-creation",
+      "score": 0.9940000176429749
+     },
+     {
+      "id": "https://openalex.org/keywords/chatgpt",
+      "display_name": "ChatGPT",
+      "score": 0.9190000295639038
+     },
+     {
+      "id": "https://openalex.org/keywords/generative-ai",
+      "display_name": "generative AI",
+      "score": 0.9409999847412109
+     },
+     {
+      "id": "https://openalex.org/keywords/divergent-thinking",
+      "display_name": "divergent thinking",
+      "score": 0.8050000071525574
+     },
+     {
+      "id": "https://openalex.org/keywords/idea-generation",
+      "display_name": "idea generation",
+      "score": 0.8410000205039978
+     },
+     {
+      "id": "https://openalex.org/keywords/priming",
+      "display_name": "priming",
+      "score": 0.8180000185966492
+     },
+     {
+      "id": "https://openalex.org/keywords/openness-to-experience",
+      "display_name": "openness to experience",
+      "score": 0.871999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/creativity",
+      "display_name": "creativity",
+      "score": 0.6309999823570251
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C11012388",
+      "wikidata": "https://www.wikidata.org/wiki/Q170658",
+      "display_name": "Creativity",
+      "level": 2,
+      "score": 0.5951299667358398
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.39332789182662964
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.2346593737602234
+     },
+     {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.07868567109107971
+     }
+    ],
+    "mesh": [],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.1002/jocb.70022",
+      "doi": "https://doi.org/10.1002/jocb.70022",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1002/jocb.70022",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jocb.70022",
+      "source": {
+       "id": "https://openalex.org/S85265705",
+       "display_name": "The Journal of Creative Behavior",
+       "issn_l": "0022-0175",
+       "issn": [
+        "0022-0175",
+        "2162-6057"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "dongbi-c",
+        "erih-plus",
+        "jufo-1",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320595",
+       "host_organization_name": "Wiley",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+       ],
+       "host_organization_lineage_names": [
+        "Wiley"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "The Journal of Creative Behavior",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "doi:10.31234/osf.io/98hdk",
+      "doi": "https://doi.org/10.31234/osf.io/98hdk",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.31234/osf.io/98hdk",
+      "pdf_url": "https://osf.io/98hdk/download",
+      "source": {
+       "id": "https://openalex.org/S4306401687",
+       "display_name": "PsyArXiv (OSF Preprints)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I2799848540",
+       "host_organization_name": "Center for Open Science",
+       "host_organization_lineage": [
+        "https://openalex.org/I2799848540"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "posted-content"
+     },
+     {
+      "id": "pmh:oai:digital.library.adelaide.edu.au:11541.2/43662",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://hdl.handle.net/11541.2/43662",
+      "pdf_url": "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/945f2449-ca13-432c-81a7-09b44078a813/content",
+      "source": {
+       "id": "https://openalex.org/S4306401835",
+       "display_name": "Adelaide Research & Scholarship (AR&S) (University of Adelaide)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I5681781",
+       "host_organization_name": "The University of Adelaide",
+       "host_organization_lineage": [
+        "https://openalex.org/I5681781"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "https://doi.org/10.1002/jocb.70022",
+      "raw_type": "Journal article"
+     },
+     {
+      "id": "pmh:oai:share.osf.io:0d927c13-42d7-4958-96a0-f1449a9a789f",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://osf.io/98hdk",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401687",
+       "display_name": "PsyArXiv (OSF Preprints)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I2799848540",
+       "host_organization_name": "Center for Open Science",
+       "host_organization_lineage": [
+        "https://openalex.org/I2799848540"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Preprint"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1002/jocb.70022",
+     "doi": "https://doi.org/10.1002/jocb.70022",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/jocb.70022",
+     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jocb.70022",
+     "source": {
+      "id": "https://openalex.org/S85265705",
+      "display_name": "The Journal of Creative Behavior",
+      "issn_l": "0022-0175",
+      "issn": [
+       "0022-0175",
+       "2162-6057"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-c",
+       "erih-plus",
+       "jufo-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Journal of Creative Behavior",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320320979",
+      "display_name": "University of South Australia",
+      "ror": "https://ror.org/01p93h210"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4409589475.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4409589475.grobid-xml"
+    },
+    "referenced_works_count": 37,
+    "referenced_works": [
+     "https://openalex.org/W1970251998",
+     "https://openalex.org/W1972606905",
+     "https://openalex.org/W1979270442",
+     "https://openalex.org/W2003778594",
+     "https://openalex.org/W2048606101",
+     "https://openalex.org/W2050406213",
+     "https://openalex.org/W2082173922",
+     "https://openalex.org/W2131018663",
+     "https://openalex.org/W2157392583",
+     "https://openalex.org/W2330055266",
+     "https://openalex.org/W3146361359",
+     "https://openalex.org/W3156614709",
+     "https://openalex.org/W3160649953",
+     "https://openalex.org/W3166509103",
+     "https://openalex.org/W4207050572",
+     "https://openalex.org/W4211160792",
+     "https://openalex.org/W4283321795",
+     "https://openalex.org/W4313360135",
+     "https://openalex.org/W4361019934",
+     "https://openalex.org/W4384344145",
+     "https://openalex.org/W4384524113",
+     "https://openalex.org/W4386052615",
+     "https://openalex.org/W4386740961",
+     "https://openalex.org/W4386791285",
+     "https://openalex.org/W4387453630",
+     "https://openalex.org/W4387576300",
+     "https://openalex.org/W4387966945",
+     "https://openalex.org/W4389524263",
+     "https://openalex.org/W4389767525",
+     "https://openalex.org/W4390054202",
+     "https://openalex.org/W4391713912",
+     "https://openalex.org/W4392447866",
+     "https://openalex.org/W4396833426",
+     "https://openalex.org/W4400578758",
+     "https://openalex.org/W4400650391",
+     "https://openalex.org/W4401518309",
+     "https://openalex.org/W4407113851"
+    ],
+    "related_works": [
+     "https://openalex.org/W4386791285",
+     "https://openalex.org/W4405261195",
+     "https://openalex.org/W7124287075",
+     "https://openalex.org/W4386740961",
+     "https://openalex.org/W4387453630",
+     "https://openalex.org/W7071753677",
+     "https://openalex.org/W6887731912",
+     "https://openalex.org/W4390902703",
+     "https://openalex.org/W7154447070",
+     "https://openalex.org/W4413043280"
+    ],
+    "abstract_inverted_index": {
+     "Much": [
+      0
+     ],
+     "has": [
+      1
+     ],
+     "been": [
+      2
+     ],
+     "made": [
+      3
+     ],
+     "of": [
+      4,
+      10,
+      25,
+      44,
+      80,
+      91,
+      94,
+      106,
+      112,
+      123,
+      130,
+      132,
+      174,
+      182,
+      191,
+      195
+     ],
+     "the": [
+      5,
+      17,
+      21,
+      28,
+      99,
+      121,
+      128,
+      133,
+      155,
+      171,
+      175,
+      188
+     ],
+     "apparent": [
+      6
+     ],
+     "capacity": [
+      7
+     ],
+     "for": [
+      8,
+      57,
+      198
+     ],
+     "creativity": [
+      9,
+      131,
+      173
+     ],
+     "generative": [
+      11,
+      60
+     ],
+     "AI.": [
+      12
+     ],
+     "However,": [
+      13
+     ],
+     "as": [
+      14
+     ],
+     "research": [
+      15
+     ],
+     "expands": [
+      16
+     ],
+     "knowledge": [
+      18
+     ],
+     "base": [
+      19
+     ],
+     "regarding": [
+      20
+     ],
+     "capabilities": [
+      22
+     ],
+     "and": [
+      23,
+      38,
+      90,
+      137
+     ],
+     "performance": [
+      24,
+      65
+     ],
+     "this": [
+      26,
+      49,
+      74,
+      107,
+      167
+     ],
+     "technology,": [
+      27
+     ],
+     "prevailing": [
+      29
+     ],
+     "view": [
+      30
+     ],
+     "is": [
+      31,
+      36
+     ],
+     "shifting": [
+      32
+     ],
+     "away": [
+      33
+     ],
+     "from": [
+      34,
+      84,
+      88,
+      119,
+      127,
+      148
+     ],
+     "“AI": [
+      35
+     ],
+     "creative”": [
+      37
+     ],
+     "towards": [
+      39
+     ],
+     "a": [
+      40,
+      85,
+      142,
+      179
+     ],
+     "more": [
+      41
+     ],
+     "balanced": [
+      42
+     ],
+     "model": [
+      43
+     ],
+     "Human‐AI": [
+      45,
+      199
+     ],
+     "co‐creativity.": [
+      46
+     ],
+     "Nevertheless,": [
+      47
+     ],
+     "even": [
+      48
+     ],
+     "paradigm": [
+      50
+     ],
+     "may": [
+      51
+     ],
+     "be": [
+      52,
+      147,
+      178
+     ],
+     "impacted": [
+      53
+     ],
+     "by": [
+      54
+     ],
+     "untested": [
+      55
+     ],
+     "assumptions:": [
+      56
+     ],
+     "example,": [
+      58
+     ],
+     "that": [
+      59,
+      72
+     ],
+     "AI": [
+      61
+     ],
+     "will": [
+      62
+     ],
+     "boost": [
+      63
+     ],
+     "human": [
+      64,
+      86
+     ],
+     "on": [
+      66,
+      154
+     ],
+     "idea": [
+      67
+     ],
+     "generation": [
+      68
+     ],
+     "tasks.": [
+      69
+     ],
+     "To": [
+      70
+     ],
+     "test": [
+      71
+     ],
+     "assumption": [
+      73
+     ],
+     "study": [
+      75,
+      108
+     ],
+     "primed": [
+      76
+     ],
+     "subjects": [
+      77
+     ],
+     "with": [
+      78,
+      139
+     ],
+     "lists": [
+      79
+     ],
+     "words": [
+      81
+     ],
+     "purportedly": [
+      82
+     ],
+     "either": [
+      83,
+      120
+     ],
+     "or": [
+      87,
+      126
+     ],
+     "ChatGPT,": [
+      89,
+      149
+     ],
+     "varying": [
+      92
+     ],
+     "degrees": [
+      93
+     ],
+     "creativity.": [
+      95
+     ],
+     "Subjects": [
+      96
+     ],
+     "then": [
+      97
+     ],
+     "completed": [
+      98
+     ],
+     "Divergent": [
+      100
+     ],
+     "Association": [
+      101
+     ],
+     "Task": [
+      102
+     ],
+     "(DAT).": [
+      103
+     ],
+     "The": [
+      104,
+      193
+     ],
+     "results": [
+      105
+     ],
+     "found": [
+      109
+     ],
+     "no": [
+      110
+     ],
+     "evidence": [
+      111
+     ],
+     "any": [
+      113
+     ],
+     "difference": [
+      114
+     ],
+     "in": [
+      115,
+      151
+     ],
+     "divergent": [
+      116
+     ],
+     "thinking": [
+      117
+     ],
+     "resulting": [
+      118
+     ],
+     "source": [
+      122
+     ],
+     "priming": [
+      124,
+      134,
+      160
+     ],
+     "(Human/ChatGPT)": [
+      125
+     ],
+     "level": [
+      129
+     ],
+     "(low,": [
+      135
+     ],
+     "typical,": [
+      136
+     ],
+     "high),": [
+      138
+     ],
+     "one": [
+      140
+     ],
+     "exception:": [
+      141
+     ],
+     "low‐creativity": [
+      143
+     ],
+     "prime,": [
+      144
+     ],
+     "believed": [
+      145
+     ],
+     "to": [
+      146,
+      158,
+      177,
+      187
+     ],
+     "resulted": [
+      150
+     ],
+     "lower": [
+      152
+     ],
+     "scores": [
+      153,
+      184
+     ],
+     "DAT": [
+      156,
+      183
+     ],
+     "compared": [
+      157
+     ],
+     "other": [
+      159
+     ],
+     "conditions.": [
+      161
+     ],
+     "A": [
+      162
+     ],
+     "subsequent": [
+      163
+     ],
+     "regression": [
+      164
+     ],
+     "analysis": [
+      165
+     ],
+     "supported": [
+      166
+     ],
+     "result,": [
+      168
+     ],
+     "finding": [
+      169
+     ],
+     "only": [
+      170
+     ],
+     "perceived": [
+      172
+     ],
+     "prime": [
+      176
+     ],
+     "weak": [
+      180
+     ],
+     "predictor": [
+      181
+     ],
+     "(in": [
+      185
+     ],
+     "addition": [
+      186
+     ],
+     "expected": [
+      189
+     ],
+     "trait": [
+      190
+     ],
+     "Openness).": [
+      192
+     ],
+     "consequences": [
+      194
+     ],
+     "these": [
+      196
+     ],
+     "findings": [
+      197
+     ],
+     "co‐creativity": [
+      200
+     ],
+     "are": [
+      201
+     ],
+     "discussed.": [
+      202
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409589475",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 55
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 13
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2025-04-19T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

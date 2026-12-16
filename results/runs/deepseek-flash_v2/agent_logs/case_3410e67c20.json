@@ -1,0 +1,425 @@
+{
+ "case_id": "case_3410e67c20",
+ "input": {
+  "problem": "extra",
+  "title": "Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks",
+  "first_author": "Usama Athar",
+  "lab_year": "",
+  "openalex_year": "2025",
+  "venue": "Computers and Electronics in Agriculture",
+  "doi": "10.1016/j.compag.2025.111210",
+  "openalex_url": "https://openalex.org/W4416267515",
+  "other_authors": "Usama Athar; Muhammad Ali; Zuhair Zafar; Zahid Mahmood; Farid Bourennani; Muhammad Moazam Fraz",
+  "case_id": "case_3410e67c20"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks\", \"first_author\": \"Usama Athar\", \"lab_year\": \"\", \"openalex_year\": \"2025\", \"venue\": \"Computers and Electronics in Agriculture\", \"doi\": \"10.1016/j.compag.2025.111210\", \"openalex_url\": \"https://openalex.org/W4416267515\", \"other_authors\": \"Usama Athar; Muhammad Ali; Zuhair Zafar; Zahid Mahmood; Farid Bourennani; Muhammad Moazam Fraz\", \"case_id\": \"case_3410e67c20\"}}\nFACTS:\n[C1] Crossref title: Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks\n[C2] Crossref author 1: Usama Athar (no affiliation)\n[C3] Crossref author 2: Muhammad Ali (no affiliation)\n[C4] Crossref author 3: Zuhair Zafar (no affiliation)\n[C5] Crossref author 5: Karsten Berns (no affiliation)\n[C6] Crossref author 7: Muhammad Moazam Fraz (no affiliation)\n[C7] Crossref issued year: 2026\n[C8] Crossref print year: 2026\n[C9] Crossref container: Computers and Electronics in Agriculture; type: journal-article\n[O1] OpenAlex title: Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks\n[O2] OpenAlex year: 2025; publication date: 2025-11-17\n[O3] OpenAlex author 1: Usama Athar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5072438629\n[O4] OpenAlex author 2: Muhammad Ali (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: none\n[O5] OpenAlex author 3: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250\n[O6] OpenAlex author 5: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778\n[O7] OpenAlex author 7: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474\n[O8] OpenAlex location: Computers and Electronics in Agriculture; version: publishedVersion; DOI: 10.1016/j.compag.2025.111210; landing page: https://doi.org/10.1016/j.compag.2025.111210; primary: False\n[S1] OpenAlex search result 1 (local): Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks; year: 2025; DOI: 10.1016/j.compag.2025.111210; authors: Usama Athar, Muhammad Ali, Zuhair Zafar, Karsten Berns, Muhammad Moazam Fraz (7 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (local): Analyzing Phenological Progression in Wheat Genotypes Through UAV Multispectral Imagery; year: 2024; DOI: 10.1109/icet63392.2024.10935250; authors: Usama Athar, Muhammad Ali, Zuhair Zafar, Karsten Berns, Muhammad Moazam Fraz (5 authors); similarity: 0.57\n[L1] Lab list match 1 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2024; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 0.492\n[L2] Lab list match 2 (neighbour): Granularity-Aware Transfer for Tree Instance Segmentation in Synthetic and Real Forests.; first author: Deoli; year: 2026; venue: ; similarity: 0.415\n[L3] Lab list match 3 (neighbour): Traction optimization for robust navigation in unstructured environments using deep neural networks on the example of the off-road truck Unimog.; first author: Wolf; year: 2022; venue: ; similarity: 0.41"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1016/j.compag.2025.111210",
+    "title": "Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks",
+    "author_count": 7,
+    "authors": [
+     {
+      "name": "Usama Athar",
+      "given": "Usama",
+      "family": "Athar",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Muhammad Ali",
+      "given": "Muhammad",
+      "family": "Ali",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "Zuhair Zafar",
+      "given": "Zuhair",
+      "family": "Zafar",
+      "position": 3,
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 5,
+      "affiliations": []
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "given": "Muhammad Moazam",
+      "family": "Fraz",
+      "position": 7,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2026,
+     "print": 2026,
+     "online": null
+    },
+    "conference_name": "",
+    "conference_year": null,
+    "container_title": "Computers and Electronics in Agriculture",
+    "type": "journal-article"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4416267515",
+    "title": "Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks",
+    "year": 2025,
+    "date": "2025-11-17",
+    "type": "article",
+    "author_count": 7,
+    "authors": [
+     {
+      "name": "Usama Athar",
+      "family": "Athar",
+      "position": 1,
+      "author_id": "A5072438629",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Muhammad Ali",
+      "family": "Ali",
+      "position": 2,
+      "author_id": "",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Zuhair Zafar",
+      "family": "Zafar",
+      "position": 3,
+      "author_id": "A5057145250",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 5,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "family": "Fraz",
+      "position": 7,
+      "author_id": "A5017459474",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Computers and Electronics in Agriculture",
+      "landing_page_url": "https://doi.org/10.1016/j.compag.2025.111210",
+      "doi": "10.1016/j.compag.2025.111210",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4416267515",
+     "title": "Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks",
+     "year": 2025,
+     "doi": "10.1016/j.compag.2025.111210",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 7,
+     "authors": [
+      "Usama Athar",
+      "Muhammad Ali",
+      "Zuhair Zafar",
+      "Karsten Berns",
+      "Muhammad Moazam Fraz"
+     ]
+    },
+    {
+     "openalex_id": "W4408860101",
+     "title": "Analyzing Phenological Progression in Wheat Genotypes Through UAV Multispectral Imagery",
+     "year": 2024,
+     "doi": "10.1109/icet63392.2024.10935250",
+     "source": "local",
+     "similarity": 0.57,
+     "author_count": 5,
+     "authors": [
+      "Usama Athar",
+      "Muhammad Ali",
+      "Zuhair Zafar",
+      "Karsten Berns",
+      "Muhammad Moazam Fraz"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.",
+     "first_author": "Deoli",
+     "year": "2024",
+     "venue": "Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024)",
+     "similarity": 0.492
+    },
+    {
+     "source": "neighbour",
+     "title": "Granularity-Aware Transfer for Tree Instance Segmentation in Synthetic and Real Forests.",
+     "first_author": "Deoli",
+     "year": "2026",
+     "venue": "",
+     "similarity": 0.415
+    },
+    {
+     "source": "neighbour",
+     "title": "Traction optimization for robust navigation in unstructured environments using deep neural networks on the example of the off-road truck Unimog.",
+     "first_author": "Wolf",
+     "year": "2022",
+     "venue": "",
+     "similarity": 0.41
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Usama Athar (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Muhammad Ali (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Zuhair Zafar (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 5: Karsten Berns (no affiliation)",
+   "names_karsten": true
+  },
+  {
+   "id": "C6",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 7: Muhammad Moazam Fraz (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2026"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2026"
+  },
+  {
+   "id": "C9",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Computers and Electronics in Agriculture; type: journal-article"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2025; publication date: 2025-11-17"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Usama Athar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5072438629",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Muhammad Ali (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: none",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 5: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 7: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474",
+   "names_karsten": false
+  },
+  {
+   "id": "O8",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Computers and Electronics in Agriculture; version: publishedVersion; DOI: 10.1016/j.compag.2025.111210; landing page: https://doi.org/10.1016/j.compag.2025.111210; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Phenology-aware in-season crop yield estimation through UAV multispectral imagery and deep neural networks; year: 2025; DOI: 10.1016/j.compag.2025.111210; authors: Usama Athar, Muhammad Ali, Zuhair Zafar, Karsten Berns, Muhammad Moazam Fraz (7 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (local): Analyzing Phenological Progression in Wheat Genotypes Through UAV Multispectral Imagery; year: 2024; DOI: 10.1109/icet63392.2024.10935250; authors: Usama Athar, Muhammad Ali, Zuhair Zafar, Karsten Berns, Muhammad Moazam Fraz (5 authors); similarity: 0.57"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2024; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 0.492"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (neighbour): Granularity-Aware Transfer for Tree Instance Segmentation in Synthetic and Real Forests.; first author: Deoli; year: 2026; venue: ; similarity: 0.415"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (neighbour): Traction optimization for robust navigation in unstructured environments using deep neural networks on the example of the off-road truck Unimog.; first author: Wolf; year: 2022; venue: ; similarity: 0.41"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\":\"real\",\"reason\":\"OpenAlex lists Karsten Berns at the University of Kaiserslautern as an author, and the lab list contains only unrelated neighboring papers rather than another version of this work.\",\"evidence\":[\"O6\",\"L1\"]}"
+ ],
+ "answer": {
+  "verdict": "real",
+  "reason": "OpenAlex lists Karsten Berns at the University of Kaiserslautern as an author, and the lab list contains only unrelated neighboring papers rather than another version of this work.",
+  "evidence": [
+   "O6",
+   "L1"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1862,
+ "completion_tokens": 307,
+ "cost_usd": 0.0009269999999999999,
+ "elapsed_seconds": 1.813,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "37"
+}

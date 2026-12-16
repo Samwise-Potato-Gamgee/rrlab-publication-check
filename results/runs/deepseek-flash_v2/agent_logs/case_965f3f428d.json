@@ -1,0 +1,500 @@
+{
+ "case_id": "case_965f3f428d",
+ "input": {
+  "problem": "wrong_year",
+  "title": "Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.",
+  "first_author": "Jahn",
+  "lab_year": "2025",
+  "openalex_year": "2026",
+  "venue": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+  "doi": "10.1109/cyberscitech68397.2025.00120",
+  "openalex_url": "https://openalex.org/W7124136409",
+  "other_authors": "Eva Theresa Jahn; Julia Renardias; Nora Anna Luise Hille; Ashita Ashok; Mea-Sophie Edelmann; Rainer Wieching; David William Randall; Volker Wulf",
+  "case_id": "case_965f3f428d"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.\", \"first_author\": \"Jahn\", \"lab_year\": \"2025\", \"openalex_year\": \"2026\", \"venue\": \"2025 IEEE Cyber Science and Technology Congress (CyberSciTech)\", \"doi\": \"10.1109/cyberscitech68397.2025.00120\", \"openalex_url\": \"https://openalex.org/W7124136409\", \"other_authors\": \"Eva Theresa Jahn; Julia Renardias; Nora Anna Luise Hille; Ashita Ashok; Mea-Sophie Edelmann; Rainer Wieching; David William Randall; Volker Wulf\", \"case_id\": \"case_965f3f428d\"}}\nFACTS:\n[C1] Crossref title: Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars\n[C2] Crossref author 1: Eva Theresa Jahn (University of Siegen,Siegen,Germany)\n[C3] Crossref author 2: Julia Renardias (University of Siegen,Siegen,Germany)\n[C4] Crossref author 3: Nora Hille (University of Siegen,Siegen,Germany)\n[C5] Crossref author 8: Karsten Berns (RPTU Kaiserslautern-Landau,Kaiserslautern,Germany)\n[C6] Crossref author 9: Volker Wulf (University of Siegen,Siegen,Germany)\n[C7] Crossref issued year: 2025\n[C8] Crossref print year: 2025\n[C9] Crossref container: 2025 IEEE Cyber Science and Technology Congress (CyberSciTech); type: proceedings-article\n[O1] OpenAlex title: Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars\n[O2] OpenAlex year: 2026; publication date: 2026-10-21\n[O3] OpenAlex author 1: Eva Theresa Jahn (University of Siegen (https://ror.org/02azyry73)); author ID: A5051056290\n[O4] OpenAlex author 2: Julia Renardias (University of Siegen (https://ror.org/02azyry73)); author ID: A5119804791\n[O5] OpenAlex author 3: Nora Anna Luise Hille (University of Siegen (https://ror.org/02azyry73)); author ID: A5052570127\n[O6] OpenAlex author 8: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O7] OpenAlex author 9: Volker Wulf (University of Siegen (https://ror.org/02azyry73)); author ID: A5011933120\n[O8] OpenAlex location: IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech); version: publishedVersion; DOI: 10.1109/cyberscitech68397.2025.00120; landing page: https://doi.org/10.1109/cyberscitech68397.2025.00120; primary: False\n[S1] OpenAlex search result 1 (default): Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars; year: 2026; DOI: 10.1109/cyberscitech68397.2025.00120; authors: Eva Theresa Jahn, Julia Renardias, Nora Anna Luise Hille, Karsten Berns, Volker Wulf (9 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Understanding anthropomorphism in service provision: a meta-analysis of physical robots, chatbots, and other AI; year: 2021; DOI: 10.1007/s11747-020-00762-y; authors: Markus Blut, Cheng Wang, Nancy V. Wünderlich, Christian Brock (4 authors); similarity: 0.434\n[S3] OpenAlex search result 3 (default): Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review; year: 2023; DOI: 10.1145/3570731; authors: Nicole Robinson, Brendan Tidd, Dylan Campbell, Peter Corke (5 authors); similarity: 0.431\n[S4] OpenAlex search result 4 (default): Embodied AI in the Wild: Comparing Older Adults’ Interactions with an Avatar and a Humanoid Robot in a Public Space; year: 2026; DOI: 10.1145/3800645.3813040; authors: Eva Theresa Jahn, Ashita Ashok, Mea-Sophie Edelmann, Karsten Berns, Volker Wulf (10 authors); similarity: 0.332\n[S5] OpenAlex search result 5 (default): From robots to chatbots: unveiling the dynamics of human-AI interaction; year: 2025; DOI: 10.3389/fpsyg.2025.1569277; authors: Albert Łukasik, Arkadiusz Gut (2 authors); similarity: 0.31\n[L1] Lab list match 1 (golden): Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.; first author: Jahn; year: 2025; venue: 2025 IEEE Cyber Science and Technology Congress (CyberSciTech); similarity: 1.0\n[L2] Lab list match 2 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2024; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 0.402\n[L3] Lab list match 3 (golden): Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.; first author: Paplu; year: 2023; venue: Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids); similarity: 0.394"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1109/cyberscitech68397.2025.00120",
+    "title": "Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars",
+    "author_count": 9,
+    "authors": [
+     {
+      "name": "Eva Theresa Jahn",
+      "given": "Eva Theresa",
+      "family": "Jahn",
+      "position": 1,
+      "affiliations": [
+       "University of Siegen,Siegen,Germany"
+      ]
+     },
+     {
+      "name": "Julia Renardias",
+      "given": "Julia",
+      "family": "Renardias",
+      "position": 2,
+      "affiliations": [
+       "University of Siegen,Siegen,Germany"
+      ]
+     },
+     {
+      "name": "Nora Hille",
+      "given": "Nora",
+      "family": "Hille",
+      "position": 3,
+      "affiliations": [
+       "University of Siegen,Siegen,Germany"
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 8,
+      "affiliations": [
+       "RPTU Kaiserslautern-Landau,Kaiserslautern,Germany"
+      ]
+     },
+     {
+      "name": "Volker Wulf",
+      "given": "Volker",
+      "family": "Wulf",
+      "position": 9,
+      "affiliations": [
+       "University of Siegen,Siegen,Germany"
+      ]
+     }
+    ],
+    "years": {
+     "issued": 2025,
+     "print": 2025,
+     "online": null
+    },
+    "conference_name": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+    "conference_year": null,
+    "container_title": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+    "type": "proceedings-article"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W7124136409",
+    "title": "Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars",
+    "year": 2026,
+    "date": "2026-10-21",
+    "type": "conference-paper",
+    "author_count": 9,
+    "authors": [
+     {
+      "name": "Eva Theresa Jahn",
+      "family": "Jahn",
+      "position": 1,
+      "author_id": "A5051056290",
+      "affiliations": [
+       {
+        "name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73"
+       }
+      ]
+     },
+     {
+      "name": "Julia Renardias",
+      "family": "Renardias",
+      "position": 2,
+      "author_id": "A5119804791",
+      "affiliations": [
+       {
+        "name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73"
+       }
+      ]
+     },
+     {
+      "name": "Nora Anna Luise Hille",
+      "family": "Hille",
+      "position": 3,
+      "author_id": "A5052570127",
+      "affiliations": [
+       {
+        "name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 8,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     },
+     {
+      "name": "Volker Wulf",
+      "family": "Wulf",
+      "position": 9,
+      "author_id": "A5011933120",
+      "affiliations": [
+       {
+        "name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech)",
+      "landing_page_url": "https://doi.org/10.1109/cyberscitech68397.2025.00120",
+      "doi": "10.1109/cyberscitech68397.2025.00120",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W7124136409",
+     "title": "Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars",
+     "year": 2026,
+     "doi": "10.1109/cyberscitech68397.2025.00120",
+     "source": "default",
+     "similarity": 1.0,
+     "author_count": 9,
+     "authors": [
+      "Eva Theresa Jahn",
+      "Julia Renardias",
+      "Nora Anna Luise Hille",
+      "Karsten Berns",
+      "Volker Wulf"
+     ]
+    },
+    {
+     "openalex_id": "W3119676664",
+     "title": "Understanding anthropomorphism in service provision: a meta-analysis of physical robots, chatbots, and other AI",
+     "year": 2021,
+     "doi": "10.1007/s11747-020-00762-y",
+     "source": "default",
+     "similarity": 0.434,
+     "author_count": 4,
+     "authors": [
+      "Markus Blut",
+      "Cheng Wang",
+      "Nancy V. Wünderlich",
+      "Christian Brock"
+     ]
+    },
+    {
+     "openalex_id": "W4311597143",
+     "title": "Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review",
+     "year": 2023,
+     "doi": "10.1145/3570731",
+     "source": "default",
+     "similarity": 0.431,
+     "author_count": 5,
+     "authors": [
+      "Nicole Robinson",
+      "Brendan Tidd",
+      "Dylan Campbell",
+      "Peter Corke"
+     ]
+    },
+    {
+     "openalex_id": "W7164531172",
+     "title": "Embodied AI in the Wild: Comparing Older Adults’ Interactions with an Avatar and a Humanoid Robot in a Public Space",
+     "year": 2026,
+     "doi": "10.1145/3800645.3813040",
+     "source": "default",
+     "similarity": 0.332,
+     "author_count": 10,
+     "authors": [
+      "Eva Theresa Jahn",
+      "Ashita Ashok",
+      "Mea-Sophie Edelmann",
+      "Karsten Berns",
+      "Volker Wulf"
+     ]
+    },
+    {
+     "openalex_id": "W4409308193",
+     "title": "From robots to chatbots: unveiling the dynamics of human-AI interaction",
+     "year": 2025,
+     "doi": "10.3389/fpsyg.2025.1569277",
+     "source": "default",
+     "similarity": 0.31,
+     "author_count": 2,
+     "authors": [
+      "Albert Łukasik",
+      "Arkadiusz Gut"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.",
+     "first_author": "Jahn",
+     "year": "2025",
+     "venue": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+     "similarity": 1.0
+    },
+    {
+     "source": "golden",
+     "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.",
+     "first_author": "Deoli",
+     "year": "2024",
+     "venue": "Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024)",
+     "similarity": 0.402
+    },
+    {
+     "source": "golden",
+     "title": "Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.",
+     "first_author": "Paplu",
+     "year": "2023",
+     "venue": "Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids)",
+     "similarity": 0.394
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Eva Theresa Jahn (University of Siegen,Siegen,Germany)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Julia Renardias (University of Siegen,Siegen,Germany)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Nora Hille (University of Siegen,Siegen,Germany)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 8: Karsten Berns (RPTU Kaiserslautern-Landau,Kaiserslautern,Germany)",
+   "names_karsten": true
+  },
+  {
+   "id": "C6",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 9: Volker Wulf (University of Siegen,Siegen,Germany)",
+   "names_karsten": false
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2025"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2025"
+  },
+  {
+   "id": "C9",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: 2025 IEEE Cyber Science and Technology Congress (CyberSciTech); type: proceedings-article"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2026; publication date: 2026-10-21"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Eva Theresa Jahn (University of Siegen (https://ror.org/02azyry73)); author ID: A5051056290",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Julia Renardias (University of Siegen (https://ror.org/02azyry73)); author ID: A5119804791",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Nora Anna Luise Hille (University of Siegen (https://ror.org/02azyry73)); author ID: A5052570127",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 8: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 9: Volker Wulf (University of Siegen (https://ror.org/02azyry73)); author ID: A5011933120",
+   "names_karsten": false
+  },
+  {
+   "id": "O8",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech); version: publishedVersion; DOI: 10.1109/cyberscitech68397.2025.00120; landing page: https://doi.org/10.1109/cyberscitech68397.2025.00120; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (default): Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars; year: 2026; DOI: 10.1109/cyberscitech68397.2025.00120; authors: Eva Theresa Jahn, Julia Renardias, Nora Anna Luise Hille, Karsten Berns, Volker Wulf (9 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (default): Understanding anthropomorphism in service provision: a meta-analysis of physical robots, chatbots, and other AI; year: 2021; DOI: 10.1007/s11747-020-00762-y; authors: Markus Blut, Cheng Wang, Nancy V. Wünderlich, Christian Brock (4 authors); similarity: 0.434"
+  },
+  {
+   "id": "S3",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 3 (default): Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review; year: 2023; DOI: 10.1145/3570731; authors: Nicole Robinson, Brendan Tidd, Dylan Campbell, Peter Corke (5 authors); similarity: 0.431"
+  },
+  {
+   "id": "S4",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 4 (default): Embodied AI in the Wild: Comparing Older Adults’ Interactions with an Avatar and a Humanoid Robot in a Public Space; year: 2026; DOI: 10.1145/3800645.3813040; authors: Eva Theresa Jahn, Ashita Ashok, Mea-Sophie Edelmann, Karsten Berns, Volker Wulf (10 authors); similarity: 0.332"
+  },
+  {
+   "id": "S5",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 5 (default): From robots to chatbots: unveiling the dynamics of human-AI interaction; year: 2025; DOI: 10.3389/fpsyg.2025.1569277; authors: Albert Łukasik, Arkadiusz Gut (2 authors); similarity: 0.31"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.; first author: Jahn; year: 2025; venue: 2025 IEEE Cyber Science and Technology Congress (CyberSciTech); similarity: 1.0"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2024; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 0.402"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.; first author: Paplu; year: 2023; venue: Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids); similarity: 0.394"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\":\"lab_right\",\"reason\":\"Crossref dates support publication in 2025, matching lab_year, while the only 2026 date is OpenAlex's own publication date and is inconsistent with the Crossref/venue year.\",\"evidence\":[\"C7\",\"C8\",\"O2\"]}"
+ ],
+ "answer": {
+  "verdict": "lab_right",
+  "reason": "Crossref dates support publication in 2025, matching lab_year, while the only 2026 date is OpenAlex's own publication date and is inconsistent with the Crossref/venue year.",
+  "evidence": [
+   "C7",
+   "C8",
+   "O2"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 2270,
+ "completion_tokens": 373,
+ "cost_usd": 0.0011286,
+ "elapsed_seconds": 1.914,
+ "completed": true,
+ "source": "trap",
+ "source_case_id": "trap_20"
+}

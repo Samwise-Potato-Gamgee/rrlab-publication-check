@@ -1,0 +1,373 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     29
+    ]
+   ],
+   "date-time": "2025-11-29T06:51:32Z",
+   "timestamp": 1764399092315,
+   "version": "3.46.0"
+  },
+  "reference-count": 20,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       22
+      ]
+     ],
+     "date-time": "2025-10-22T00:00:00Z",
+     "timestamp": 1761091200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       22
+      ]
+     ],
+     "date-time": "2025-10-22T00:00:00Z",
+     "timestamp": 1761091200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     22
+    ]
+   ]
+  },
+  "DOI": "10.1109/apsipaasc65261.2025.11249294",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     28
+    ]
+   ],
+   "date-time": "2025-11-28T18:40:26Z",
+   "timestamp": 1764355226000
+  },
+  "page": "2152-2157",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Layer-Wise Weight Statistics for Node Classification and Defense of Federated Large Language Models"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Alexander",
+    "family": "Berns",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Tohoku University,Center for Data-driven Science and Artificial Intelligence,Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Reon",
+    "family": "Akai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Graduate School of Natural Science and Technology, Okayama University,Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Minoru",
+    "family": "Kuribayashi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Tohoku University,Center for Data-driven Science and Artificial Intelligence,Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Rémi",
+    "family": "Cogranne",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Troyes University of Technology,Troyes,France"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.48550/ARXIV.1706.03762"
+   },
+   {
+    "key": "ref2",
+    "first-page": "1273",
+    "article-title": "Communication-efficient learning of deep networks from decentralized data",
+    "volume-title": "Proc. 20th Int. Conf. AI and Stat. (AISTATS)",
+    "author": "McMahan",
+    "year": "2017"
+   },
+   {
+    "key": "ref3",
+    "first-page": "1605",
+    "article-title": "Local model poisoning attacks to Byzantine-Robust federated learning",
+    "volume-title": "Proc. 29th (USENIX Security)",
+    "author": "Fang"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1561/2200000083"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.18653/v1/2025.naacl-long.321"
+   },
+   {
+    "key": "ref6",
+    "article-title": "Foolsgold: Defending against model poisoning attacks in federated learning",
+    "author": "Zhang",
+    "year": "2019",
+    "journal-title": "arXiv preprint"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TIFS.2020.2988575"
+   },
+   {
+    "journal-title": "Flower: A friendly fl framework",
+    "year": "2022",
+    "author": "Beutel",
+    "key": "ref8"
+   },
+   {
+    "key": "ref9",
+    "first-page": "2938",
+    "article-title": "How to back-door federated learning",
+    "volume-title": "Proc. International Confer. AI and Statistics (AISTATS)",
+    "author": "Bagdasaryan",
+    "year": "2020"
+   },
+   {
+    "key": "ref10",
+    "first-page": "634",
+    "article-title": "Analyzing fl through an adversarial lens",
+    "volume-title": "Proc. 36th Int. Conf. Mach. Learn. (ICML)",
+    "author": "Bhagoji",
+    "year": "2019"
+   },
+   {
+    "key": "ref11",
+    "first-page": "119",
+    "article-title": "Ml with adversaries: Byzantine-tolerant gradient descent",
+    "author": "Blanchard",
+    "year": "2017",
+    "journal-title": "Advances in Neural Information Processing Systems 30 (NeurIPS)"
+   },
+   {
+    "key": "ref12",
+    "first-page": "5650",
+    "article-title": "Byzantine-robust distributed learning: Toward optimal statistical rates",
+    "volume-title": "Proc. 35th (ICML)",
+    "author": "Yin",
+    "year": "2018"
+   },
+   {
+    "key": "ref13",
+    "first-page": "3521",
+    "article-title": "The hidden vulnerability of distributed learning in byzantium",
+    "volume-title": "Proc. 35th (ICML)",
+    "author": "Guerraoui",
+    "year": "2018"
+   },
+   {
+    "key": "ref14",
+    "first-page": "6893",
+    "article-title": "Zeno: Distributed stochastic gradient descent with suspicion-based fault tolerance",
+    "volume-title": "Proc. 36th (ICML)",
+    "author": "Xie",
+    "year": "2019"
+   },
+   {
+    "key": "ref15",
+    "first-page": "508",
+    "article-title": "Auror: Defending against poisoning attacks in collaborative deep-learning systems",
+    "volume-title": "Proc. 32nd Annu. Comput. Secur. Appl. Conf. (ACSAC)",
+    "author": "Shen",
+    "year": "2016"
+   },
+   {
+    "key": "ref16",
+    "first-page": "7587",
+    "article-title": "Sparsefed: Mitigating model-poisoning attacks in fl with sparsification",
+    "volume-title": "Proc. Int. Conf. AI and Stat. (AISTATS)",
+    "author": "Panda",
+    "year": "2022"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.softx.2024.101765"
+   },
+   {
+    "issue": "412",
+    "key": "ref18",
+    "first-page": "89",
+    "article-title": "A preliminary study on excluding malicious distr. nodes in fl",
+    "volume": "122",
+    "author": "Akai",
+    "year": "2023",
+    "journal-title": "IEICE Tech. Rep."
+   },
+   {
+    "key": "ref19",
+    "first-page": "620",
+    "article-title": "A study on eliminating biased nodes in federated learning",
+    "volume-title": "Proc. APSIPA ASC",
+    "author": "Akai",
+    "year": "2023"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.29172/7c2a6982-6d72-4cd8-bba6-2fccb06a7011"
+   }
+  ],
+  "event": {
+   "name": "2025 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)",
+   "start": {
+    "date-parts": [
+     [
+      2025,
+      10,
+      22
+     ]
+    ]
+   },
+   "location": "Singapore, Singapore",
+   "end": {
+    "date-parts": [
+     [
+      2025,
+      10,
+      24
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2025 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/11248853/11248968/11249294.pdf?arnumber=11249294",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     29
+    ]
+   ],
+   "date-time": "2025-11-29T06:50:42Z",
+   "timestamp": 1764399042000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11249294/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     22
+    ]
+   ]
+  },
+  "references-count": 20,
+  "URL": "https://doi.org/10.1109/apsipaasc65261.2025.11249294",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     22
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,455 @@
+{
+  "case_id": "case_9ff64ff969",
+  "input": {
+    "problem": "wrong_year",
+    "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.",
+    "first_author": "Deoli",
+    "lab_year": "2025",
+    "openalex_year": "2024",
+    "venue": "Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024)",
+    "doi": "10.1109/ur61395.2024.10597528",
+    "openalex_url": "https://openalex.org/W4401018620",
+    "other_authors": "Pankaj Deoli; S. Deshpande; Axel Vierling",
+    "case_id": "case_9ff64ff969"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.\", \"first_author\": \"Deoli\", \"lab_year\": \"2025\", \"openalex_year\": \"2024\", \"venue\": \"Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024)\", \"doi\": \"10.1109/ur61395.2024.10597528\", \"openalex_url\": \"https://openalex.org/W4401018620\", \"other_authors\": \"Pankaj Deoli; S. Deshpande; Axel Vierling\", \"case_id\": \"case_9ff64ff969\"}}\nFACTS:\n[C1] Crossref title: Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis\n[C2] Crossref author 1: Pankaj Deoli (University of Kaiserslautern-Landau,RR Lab,Germany)\n[C3] Crossref author 2: Shubham Abhay Deshpande (University of Kaiserslautern-Landau,RR Lab,Germany)\n[C4] Crossref author 3: Axel Vierling (University of Kaiserslautern-Landau,RR Lab,Germany)\n[C5] Crossref author 4: Karsten Berns (University of Kaiserslautern-Landau,RR Lab,Germany)\n[C6] Crossref issued year: 2024\n[C7] Crossref print year: 2024\n[C8] Crossref container: 2024 21st International Conference on Ubiquitous Robots (UR); type: proceedings-article\n[O1] OpenAlex title: Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis\n[O2] OpenAlex year: 2024; publication date: 2024-06-24\n[O3] OpenAlex author 1: Pankaj Deoli (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5041571246\n[O4] OpenAlex author 2: S. Deshpande (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5109753361\n[O5] OpenAlex author 3: Axel Vierling (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5087588602\n[O6] OpenAlex author 4: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O7] OpenAlex location: International Conference on Ubiquitous Robots (UR); version: publishedVersion; DOI: 10.1109/ur61395.2024.10597528; landing page: https://doi.org/10.1109/ur61395.2024.10597528; primary: False\n[S1] OpenAlex search result 1 (default): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis; year: 2024; DOI: 10.1109/ur61395.2024.10597528; authors: Pankaj Deoli, S. Deshpande, Axel Vierling, Karsten Berns (4 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): A Sensor Fusion Platform for Semantic Segmentation of Outdoor Ice Scenes; year: 2026; DOI: none; authors: Richard Rui Jia Duan (1 authors); similarity: 0.465\n[S3] OpenAlex search result 3 (default): IceSnow-Net: A Deep Semantic Segmentation Network for High-Precision Snow and Ice Mapping from UAV Imagery; year: 2025; DOI: 10.3390/rs17172964; authors: Yulin Liu, Shuyuan Yang, Guangyang Zhang, Zeming Zhou (7 authors); similarity: 0.443\n[S4] OpenAlex search result 4 (default): Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments; year: 2026; DOI: 10.48550/arxiv.2603.11952; authors: Pankaj Deoli, Karthik Ranganath, Karsten Berns (3 authors); similarity: 0.442\n[S5] OpenAlex search result 5 (default): Illumination-Robust Navigation around Unknown Space Objects using Multispectral Imagery; year: 2026; DOI: none; authors: Eric J. Elias (1 authors); similarity: 0.378\n[L1] Lab list match 1 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2025; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 1.0\n[L2] Lab list match 2 (golden): Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.; first author: Deoli; year: 2024; venue: Proceedings of 23rd International Conference on Machine Learning and Applications (ICMLA 2024) (To appear); similarity: 0.557\n[L3] Lab list match 3 (golden): Evaluating the Robustness of Off-Road Autonomous Driving Segmentation against Adversarial Attacks. A Dataset-Centric analysis.; first author: Deoli; year: 2024; venue: arXiv; similarity: 0.543"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.1109/ur61395.2024.10597528",
+        "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis",
+        "author_count": 4,
+        "authors": [
+          {
+            "name": "Pankaj Deoli",
+            "given": "Pankaj",
+            "family": "Deoli",
+            "position": 1,
+            "affiliations": [
+              "University of Kaiserslautern-Landau,RR Lab,Germany"
+            ]
+          },
+          {
+            "name": "Shubham Abhay Deshpande",
+            "given": "Shubham Abhay",
+            "family": "Deshpande",
+            "position": 2,
+            "affiliations": [
+              "University of Kaiserslautern-Landau,RR Lab,Germany"
+            ]
+          },
+          {
+            "name": "Axel Vierling",
+            "given": "Axel",
+            "family": "Vierling",
+            "position": 3,
+            "affiliations": [
+              "University of Kaiserslautern-Landau,RR Lab,Germany"
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "given": "Karsten",
+            "family": "Berns",
+            "position": 4,
+            "affiliations": [
+              "University of Kaiserslautern-Landau,RR Lab,Germany"
+            ]
+          }
+        ],
+        "years": {
+          "issued": 2024,
+          "print": 2024,
+          "online": null
+        },
+        "conference_name": "2024 21st International Conference on Ubiquitous Robots (UR)",
+        "conference_year": null,
+        "container_title": "2024 21st International Conference on Ubiquitous Robots (UR)",
+        "type": "proceedings-article"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W4401018620",
+        "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis",
+        "year": 2024,
+        "date": "2024-06-24",
+        "type": "conference-paper",
+        "author_count": 4,
+        "authors": [
+          {
+            "name": "Pankaj Deoli",
+            "family": "Deoli",
+            "position": 1,
+            "author_id": "A5041571246",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "S. Deshpande",
+            "family": "Deshpande",
+            "position": 2,
+            "author_id": "A5109753361",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Axel Vierling",
+            "family": "Vierling",
+            "position": 3,
+            "author_id": "A5087588602",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "family": "Berns",
+            "position": 4,
+            "author_id": "A5027711778",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "International Conference on Ubiquitous Robots (UR)",
+            "landing_page_url": "https://doi.org/10.1109/ur61395.2024.10597528",
+            "doi": "10.1109/ur61395.2024.10597528",
+            "version": "publishedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W4401018620",
+          "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis",
+          "year": 2024,
+          "doi": "10.1109/ur61395.2024.10597528",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 4,
+          "authors": [
+            "Pankaj Deoli",
+            "S. Deshpande",
+            "Axel Vierling",
+            "Karsten Berns"
+          ]
+        },
+        {
+          "openalex_id": "W7235828493",
+          "title": "A Sensor Fusion Platform for Semantic Segmentation of Outdoor Ice Scenes",
+          "year": 2026,
+          "doi": "",
+          "source": "default",
+          "similarity": 0.465,
+          "author_count": 1,
+          "authors": [
+            "Richard Rui Jia Duan"
+          ]
+        },
+        {
+          "openalex_id": "W4413739773",
+          "title": "IceSnow-Net: A Deep Semantic Segmentation Network for High-Precision Snow and Ice Mapping from UAV Imagery",
+          "year": 2025,
+          "doi": "10.3390/rs17172964",
+          "source": "default",
+          "similarity": 0.443,
+          "author_count": 7,
+          "authors": [
+            "Yulin Liu",
+            "Shuyuan Yang",
+            "Guangyang Zhang",
+            "Zeming Zhou"
+          ]
+        },
+        {
+          "openalex_id": "W7135218490",
+          "title": "Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments",
+          "year": 2026,
+          "doi": "10.48550/arxiv.2603.11952",
+          "source": "default",
+          "similarity": 0.442,
+          "author_count": 3,
+          "authors": [
+            "Pankaj Deoli",
+            "Karthik Ranganath",
+            "Karsten Berns"
+          ]
+        },
+        {
+          "openalex_id": "W7223076504",
+          "title": "Illumination-Robust Navigation around Unknown Space Objects using Multispectral Imagery",
+          "year": 2026,
+          "doi": "",
+          "source": "default",
+          "similarity": 0.378,
+          "author_count": 1,
+          "authors": [
+            "Eric J. Elias"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "golden",
+          "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.",
+          "first_author": "Deoli",
+          "year": "2025",
+          "venue": "Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024)",
+          "similarity": 1.0
+        },
+        {
+          "source": "golden",
+          "title": "Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.",
+          "first_author": "Deoli",
+          "year": "2024",
+          "venue": "Proceedings of 23rd International Conference on Machine Learning and Applications (ICMLA 2024) (To appear)",
+          "similarity": 0.557
+        },
+        {
+          "source": "golden",
+          "title": "Evaluating the Robustness of Off-Road Autonomous Driving Segmentation against Adversarial Attacks. A Dataset-Centric analysis.",
+          "first_author": "Deoli",
+          "year": "2024",
+          "venue": "arXiv",
+          "similarity": 0.543
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Pankaj Deoli (University of Kaiserslautern-Landau,RR Lab,Germany)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Shubham Abhay Deshpande (University of Kaiserslautern-Landau,RR Lab,Germany)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: Axel Vierling (University of Kaiserslautern-Landau,RR Lab,Germany)",
+      "names_karsten": false
+    },
+    {
+      "id": "C5",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 4: Karsten Berns (University of Kaiserslautern-Landau,RR Lab,Germany)",
+      "names_karsten": true
+    },
+    {
+      "id": "C6",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2024"
+    },
+    {
+      "id": "C7",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref print year: 2024"
+    },
+    {
+      "id": "C8",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: 2024 21st International Conference on Ubiquitous Robots (UR); type: proceedings-article"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2024; publication date: 2024-06-24"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Pankaj Deoli (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5041571246",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: S. Deshpande (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5109753361",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Axel Vierling (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5087588602",
+      "names_karsten": false
+    },
+    {
+      "id": "O6",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 4: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+      "names_karsten": true
+    },
+    {
+      "id": "O7",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: International Conference on Ubiquitous Robots (UR); version: publishedVersion; DOI: 10.1109/ur61395.2024.10597528; landing page: https://doi.org/10.1109/ur61395.2024.10597528; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis; year: 2024; DOI: 10.1109/ur61395.2024.10597528; authors: Pankaj Deoli, S. Deshpande, Axel Vierling, Karsten Berns (4 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): A Sensor Fusion Platform for Semantic Segmentation of Outdoor Ice Scenes; year: 2026; DOI: none; authors: Richard Rui Jia Duan (1 authors); similarity: 0.465"
+    },
+    {
+      "id": "S3",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 3 (default): IceSnow-Net: A Deep Semantic Segmentation Network for High-Precision Snow and Ice Mapping from UAV Imagery; year: 2025; DOI: 10.3390/rs17172964; authors: Yulin Liu, Shuyuan Yang, Guangyang Zhang, Zeming Zhou (7 authors); similarity: 0.443"
+    },
+    {
+      "id": "S4",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 4 (default): Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments; year: 2026; DOI: 10.48550/arxiv.2603.11952; authors: Pankaj Deoli, Karthik Ranganath, Karsten Berns (3 authors); similarity: 0.442"
+    },
+    {
+      "id": "S5",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 5 (default): Illumination-Robust Navigation around Unknown Space Objects using Multispectral Imagery; year: 2026; DOI: none; authors: Eric J. Elias (1 authors); similarity: 0.378"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2025; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 1.0"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (golden): Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.; first author: Deoli; year: 2024; venue: Proceedings of 23rd International Conference on Machine Learning and Applications (ICMLA 2024) (To appear); similarity: 0.557"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (golden): Evaluating the Robustness of Off-Road Autonomous Driving Segmentation against Adversarial Attacks. A Dataset-Centric analysis.; first author: Deoli; year: 2024; venue: arXiv; similarity: 0.543"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\":\"openalex_right\",\"reason\":\"Crossref lists the issued and print years as 2024, and OpenAlex gives a 2024 publication date. No date fact supports the lab list year 2025.\",\"evidence\":[\"C6\",\"O2\"]}"
+  ],
+  "answer": {
+    "verdict": "openalex_right",
+    "reason": "Crossref lists the issued and print years as 2024, and OpenAlex gives a 2024 publication date. No date fact supports the lab list year 2025.",
+    "evidence": [
+      "C6",
+      "O2"
+    ],
+    "note": ""
+  },
+  "model": "deepseek-flash",
+  "prompt_tokens": 2150,
+  "completion_tokens": 252,
+  "cost_usd": 0.0009473999999999999,
+  "elapsed_seconds": 1.307,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_05"
+}

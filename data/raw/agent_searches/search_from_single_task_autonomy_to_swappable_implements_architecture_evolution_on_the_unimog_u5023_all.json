@@ -1,0 +1,478 @@
+{
+ "query": "From Single-Task Autonomy to Swappable Implements: Architecture Evolution on the Unimog U5023",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 1,
+   "db_response_time_ms": 76,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (From Single-Task Autonomy to Swappable Implements: Architecture Evolution on the Unimog U5023) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (From Single-Task Autonomy to Swappable Implements: Architecture Evolution on the Unimog U5023) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "From Single-Task Autonomy to Swappable Implements: Architecture Evolution on the Unimog U5023",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:From Single-Task Autonomy to Swappable Implements: Architecture Evolution on the Unimog U5023&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W7164590112",
+    "doi": "https://doi.org/10.13140/rg.2.2.29813.74723",
+    "title": "From Single-Task Autonomy to Swappable Implements: Architecture Evolution on the Unimog U5023",
+    "display_name": "From Single-Task Autonomy to Swappable Implements: Architecture Evolution on the Unimog U5023",
+    "alternate_titles": [],
+    "relevance_score": 494.75937,
+    "publication_year": 2026,
+    "publication_date": "2026-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W7164590112",
+     "doi": "https://doi.org/10.13140/rg.2.2.29813.74723"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.13140/rg.2.2.29813.74723",
+     "doi": "https://doi.org/10.13140/rg.2.2.29813.74723",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.13140/rg.2.2.29813.74723",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "article-journal"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7164590112"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5046630046",
+       "display_name": "Jannis Egelhof",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Egelhof, Jannis",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5041571246",
+       "display_name": "Pankaj Deoli",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-0876-7367",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-0876-7367"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Deoli, Pankaj",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5138523324",
+       "display_name": "Qi Li",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Li, Qi",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5138535804",
+       "display_name": "Ulrich Isecke",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Isecke, Ulrich",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5136047707",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Berns, Karsten",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5134758138",
+       "display_name": "Patrick Wolf",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2740-7655",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2740-7655"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Wolf, Patrick",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10639",
+     "display_name": "Advanced Software Engineering Methodologies",
+     "score": 0.49390000104904175,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1712",
+      "display_name": "Software"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10639",
+      "display_name": "Advanced Software Engineering Methodologies",
+      "score": 0.49390000104904175,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1712",
+       "display_name": "Software"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11729",
+      "display_name": "Product Development and Customization",
+      "score": 0.17810000479221344,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1405",
+       "display_name": "Management of Technology and Innovation"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/14",
+       "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12000",
+      "display_name": "Systems Engineering Methodologies and Applications",
+      "score": 0.1168999969959259,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/architectural-evolution",
+      "display_name": "architectural evolution",
+      "score": 0.5609999895095825
+     },
+     {
+      "id": "https://openalex.org/keywords/autonomous-vehicles",
+      "display_name": "autonomous vehicles",
+      "score": 0.41999998688697815
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C123657996",
+      "wikidata": "https://www.wikidata.org/wiki/Q12271",
+      "display_name": "Architecture",
+      "level": 2,
+      "score": 0.4999000132083893
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.49540001153945923
+     },
+     {
+      "id": "https://openalex.org/C65414064",
+      "wikidata": "https://www.wikidata.org/wiki/Q484105",
+      "display_name": "Autonomy",
+      "level": 2,
+      "score": 0.4271000027656555
+     },
+     {
+      "id": "https://openalex.org/C26517878",
+      "wikidata": "https://www.wikidata.org/wiki/Q228039",
+      "display_name": "Key (lock)",
+      "level": 2,
+      "score": 0.3206999897956848
+     },
+     {
+      "id": "https://openalex.org/C144133560",
+      "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+      "display_name": "Business",
+      "level": 0,
+      "score": 0.3140999972820282
+     },
+     {
+      "id": "https://openalex.org/C12713177",
+      "wikidata": "https://www.wikidata.org/wiki/Q1900281",
+      "display_name": "Perspective (graphical)",
+      "level": 2,
+      "score": 0.31119999289512634
+     },
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.29120001196861267
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.2827000021934509
+     },
+     {
+      "id": "https://openalex.org/C2776401178",
+      "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+      "display_name": "Feature (linguistics)",
+      "level": 2,
+      "score": 0.2782000005245209
+     },
+     {
+      "id": "https://openalex.org/C195094911",
+      "wikidata": "https://www.wikidata.org/wiki/Q14167904",
+      "display_name": "Process management",
+      "level": 1,
+      "score": 0.2720000147819519
+     },
+     {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.2651999890804291
+     },
+     {
+      "id": "https://openalex.org/C108170787",
+      "wikidata": "https://www.wikidata.org/wiki/Q3951828",
+      "display_name": "Agency (philosophy)",
+      "level": 2,
+      "score": 0.25940001010894775
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.25529998540878296
+     },
+     {
+      "id": "https://openalex.org/C56739046",
+      "wikidata": "https://www.wikidata.org/wiki/Q192060",
+      "display_name": "Knowledge management",
+      "level": 1,
+      "score": 0.2547000050544739
+     },
+     {
+      "id": "https://openalex.org/C2775924081",
+      "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+      "display_name": "Control (management)",
+      "level": 2,
+      "score": 0.2547000050544739
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.13140/rg.2.2.29813.74723",
+      "doi": "https://doi.org/10.13140/rg.2.2.29813.74723",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.13140/rg.2.2.29813.74723",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "article-journal"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [
+     {
+      "display_name": "Industry, innovation and infrastructure",
+      "score": 0.5378999710083008,
+      "id": "https://metadata.un.org/sdg/9"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W2589667379",
+     "https://openalex.org/W2611484612",
+     "https://openalex.org/W2275322589",
+     "https://openalex.org/W7134021111",
+     "https://openalex.org/W1483402960",
+     "https://openalex.org/W121860147",
+     "https://openalex.org/W4253843826",
+     "https://openalex.org/W2022520518",
+     "https://openalex.org/W7023784609",
+     "https://openalex.org/W2558531182"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7164590112",
+    "counts_by_year": [],
+    "updated_date": "2026-11-14T11:04:58.165337",
+    "created_date": "2026-06-13T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

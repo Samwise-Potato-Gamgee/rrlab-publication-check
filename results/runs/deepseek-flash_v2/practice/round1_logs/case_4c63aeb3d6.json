@@ -1,0 +1,467 @@
+{
+  "case_id": "case_4c63aeb3d6",
+  "input": {
+    "problem": "extra",
+    "title": "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry",
+    "first_author": "Oleksandr Sivak",
+    "lab_year": "",
+    "openalex_year": "2026",
+    "venue": "Actuators",
+    "doi": "10.3390/act15030145",
+    "openalex_url": "https://openalex.org/W7133300033",
+    "other_authors": "Oleksandr Sivak; Krzysztof Mianowski; Steffen Schütz",
+    "case_id": "case_4c63aeb3d6"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry\", \"first_author\": \"Oleksandr Sivak\", \"lab_year\": \"\", \"openalex_year\": \"2026\", \"venue\": \"Actuators\", \"doi\": \"10.3390/act15030145\", \"openalex_url\": \"https://openalex.org/W7133300033\", \"other_authors\": \"Oleksandr Sivak; Krzysztof Mianowski; Steffen Schütz\", \"case_id\": \"case_4c63aeb3d6\"}}\nFACTS:\n[C1] Crossref title: Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry\n[C2] Crossref author 1: Oleksandr Sivak (Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany)\n[C3] Crossref author 2: Krzysztof Mianowski (Faculty of Power and Aeronautical Engineering, Warsaw University of Technology, 00-665 Warsaw, Poland)\n[C4] Crossref author 3: Steffen Schütz (Faculty of Applied Engineering Sciences, University of Applied Sciences Kaiserslautern, 67663 Kaiserslautern, Germany)\n[C5] Crossref author 4: Karsten Berns (Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany)\n[C6] Crossref issued year: 2026\n[C7] Crossref online year: 2026\n[C8] Crossref container: Actuators; type: journal-article\n[O1] OpenAlex title: Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry\n[O2] OpenAlex year: 2026; publication date: 2026-03-03\n[O3] OpenAlex author 1: Oleksandr Sivak (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5081340691\n[O4] OpenAlex author 2: Krzysztof Mianowski (Warsaw University of Technology (https://ror.org/00y0xnp53)); author ID: A5007775928\n[O5] OpenAlex author 3: Steffen Schütz (University of Applied Sciences Kaiserslautern (https://ror.org/05dkqa017)); author ID: A5038079453\n[O6] OpenAlex author 4: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O7] OpenAlex location: Actuators; version: publishedVersion; DOI: 10.3390/act15030145; landing page: https://doi.org/10.3390/act15030145; primary: False\n[O8] OpenAlex location: DOAJ (DOAJ: Directory of Open Access Journals); version: publishedVersion; DOI: none; landing page: https://doaj.org/article/8ed78c7e8600408ea6444a2f14f4eedd; primary: False\n[S1] OpenAlex search result 1 (default): Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry; year: 2026; DOI: 10.3390/act15030145; authors: Oleksandr Sivak, Krzysztof Mianowski, Steffen Schütz, Karsten Berns (4 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): CARL – A Compliant Robotic Leg Designed for Human-Like Bipedal Locomotion; year: 2020; DOI: none; authors: Steffen Schütz (1 authors); similarity: 0.455\n[S3] OpenAlex search result 3 (default): Advancing Musculoskeletal Robot Design for Dynamic and Energy-Efficient Bipedal Locomotion; year: 2014; DOI: 10.26083/tuprints-00003934; authors: Katayon Radkhah (1 authors); similarity: 0.452\n[S4] OpenAlex search result 4 (extended): Exploiting embodiment in the design of dextral bipedal robots; year: 2013; DOI: 10.5167/uzh-91633; authors: Harold Martinez (1 authors); similarity: 0.357\n[S5] OpenAlex search result 5 (default): Biarticular muscles in light of template models, experiments and robotics: a review; year: 2020; DOI: 10.1098/rsif.2018.0413; authors: C. Schumacher, Maziar Ahmad Sharbafi, Andre Seyfarth, Christian Rode (4 authors); similarity: 0.316\n[L1] Lab list match 1 (golden): Ontologies for Autonomous Agricultural Robots and Implements.; first author: Gassen; year: 2025; venue: 2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.449\n[L2] Lab list match 2 (neighbour): Residual Reinforcement Learning for Waste-Container Lifting Using Large-Scale Cranes with Underactuated Tools.; first author: Li; year: 2026; venue: ; similarity: 0.4\n[L3] Lab list match 3 (neighbour): Harnessing Long-term Memory for Personalized Human-Robot Interactions.; first author: Paplu; year: 2022; venue: ; similarity: 0.4"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.3390/act15030145",
+        "title": "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry",
+        "author_count": 4,
+        "authors": [
+          {
+            "name": "Oleksandr Sivak",
+            "given": "Oleksandr",
+            "family": "Sivak",
+            "position": 1,
+            "affiliations": [
+              "Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany"
+            ]
+          },
+          {
+            "name": "Krzysztof Mianowski",
+            "given": "Krzysztof",
+            "family": "Mianowski",
+            "position": 2,
+            "affiliations": [
+              "Faculty of Power and Aeronautical Engineering, Warsaw University of Technology, 00-665 Warsaw, Poland"
+            ]
+          },
+          {
+            "name": "Steffen Schütz",
+            "given": "Steffen",
+            "family": "Schütz",
+            "position": 3,
+            "affiliations": [
+              "Faculty of Applied Engineering Sciences, University of Applied Sciences Kaiserslautern, 67663 Kaiserslautern, Germany"
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "given": "Karsten",
+            "family": "Berns",
+            "position": 4,
+            "affiliations": [
+              "Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany"
+            ]
+          }
+        ],
+        "years": {
+          "issued": 2026,
+          "print": null,
+          "online": 2026
+        },
+        "conference_name": "",
+        "conference_year": null,
+        "container_title": "Actuators",
+        "type": "journal-article"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W7133300033",
+        "title": "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry",
+        "year": 2026,
+        "date": "2026-03-03",
+        "type": "article",
+        "author_count": 4,
+        "authors": [
+          {
+            "name": "Oleksandr Sivak",
+            "family": "Sivak",
+            "position": 1,
+            "author_id": "A5081340691",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Krzysztof Mianowski",
+            "family": "Mianowski",
+            "position": 2,
+            "author_id": "A5007775928",
+            "affiliations": [
+              {
+                "name": "Warsaw University of Technology",
+                "ror": "https://ror.org/00y0xnp53"
+              }
+            ]
+          },
+          {
+            "name": "Steffen Schütz",
+            "family": "Schütz",
+            "position": 3,
+            "author_id": "A5038079453",
+            "affiliations": [
+              {
+                "name": "University of Applied Sciences Kaiserslautern",
+                "ror": "https://ror.org/05dkqa017"
+              }
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "family": "Berns",
+            "position": 4,
+            "author_id": "A5027711778",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "Actuators",
+            "landing_page_url": "https://doi.org/10.3390/act15030145",
+            "doi": "10.3390/act15030145",
+            "version": "publishedVersion",
+            "is_primary": false
+          },
+          {
+            "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "landing_page_url": "https://doaj.org/article/8ed78c7e8600408ea6444a2f14f4eedd",
+            "doi": "",
+            "version": "publishedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W7133300033",
+          "title": "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry",
+          "year": 2026,
+          "doi": "10.3390/act15030145",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 4,
+          "authors": [
+            "Oleksandr Sivak",
+            "Krzysztof Mianowski",
+            "Steffen Schütz",
+            "Karsten Berns"
+          ]
+        },
+        {
+          "openalex_id": "W3033251493",
+          "title": "CARL – A Compliant Robotic Leg Designed for Human-Like Bipedal Locomotion",
+          "year": 2020,
+          "doi": "",
+          "source": "default",
+          "similarity": 0.455,
+          "author_count": 1,
+          "authors": [
+            "Steffen Schütz"
+          ]
+        },
+        {
+          "openalex_id": "W1674558814",
+          "title": "Advancing Musculoskeletal Robot Design for Dynamic and Energy-Efficient Bipedal Locomotion",
+          "year": 2014,
+          "doi": "10.26083/tuprints-00003934",
+          "source": "default",
+          "similarity": 0.452,
+          "author_count": 1,
+          "authors": [
+            "Katayon Radkhah"
+          ]
+        },
+        {
+          "openalex_id": "W6911043997",
+          "title": "Exploiting embodiment in the design of dextral bipedal robots",
+          "year": 2013,
+          "doi": "10.5167/uzh-91633",
+          "source": "extended",
+          "similarity": 0.357,
+          "author_count": 1,
+          "authors": [
+            "Harold Martinez"
+          ]
+        },
+        {
+          "openalex_id": "W3007488297",
+          "title": "Biarticular muscles in light of template models, experiments and robotics: a review",
+          "year": 2020,
+          "doi": "10.1098/rsif.2018.0413",
+          "source": "default",
+          "similarity": 0.316,
+          "author_count": 4,
+          "authors": [
+            "C. Schumacher",
+            "Maziar Ahmad Sharbafi",
+            "Andre Seyfarth",
+            "Christian Rode"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "golden",
+          "title": "Ontologies for Autonomous Agricultural Robots and Implements.",
+          "first_author": "Gassen",
+          "year": "2025",
+          "venue": "2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)",
+          "similarity": 0.449
+        },
+        {
+          "source": "neighbour",
+          "title": "Residual Reinforcement Learning for Waste-Container Lifting Using Large-Scale Cranes with Underactuated Tools.",
+          "first_author": "Li",
+          "year": "2026",
+          "venue": "",
+          "similarity": 0.4
+        },
+        {
+          "source": "neighbour",
+          "title": "Harnessing Long-term Memory for Personalized Human-Robot Interactions.",
+          "first_author": "Paplu",
+          "year": "2022",
+          "venue": "",
+          "similarity": 0.4
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Oleksandr Sivak (Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Krzysztof Mianowski (Faculty of Power and Aeronautical Engineering, Warsaw University of Technology, 00-665 Warsaw, Poland)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: Steffen Schütz (Faculty of Applied Engineering Sciences, University of Applied Sciences Kaiserslautern, 67663 Kaiserslautern, Germany)",
+      "names_karsten": false
+    },
+    {
+      "id": "C5",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 4: Karsten Berns (Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany)",
+      "names_karsten": true
+    },
+    {
+      "id": "C6",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2026"
+    },
+    {
+      "id": "C7",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref online year: 2026"
+    },
+    {
+      "id": "C8",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: Actuators; type: journal-article"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2026; publication date: 2026-03-03"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Oleksandr Sivak (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5081340691",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Krzysztof Mianowski (Warsaw University of Technology (https://ror.org/00y0xnp53)); author ID: A5007775928",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Steffen Schütz (University of Applied Sciences Kaiserslautern (https://ror.org/05dkqa017)); author ID: A5038079453",
+      "names_karsten": false
+    },
+    {
+      "id": "O6",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 4: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+      "names_karsten": true
+    },
+    {
+      "id": "O7",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: Actuators; version: publishedVersion; DOI: 10.3390/act15030145; landing page: https://doi.org/10.3390/act15030145; primary: False"
+    },
+    {
+      "id": "O8",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: DOAJ (DOAJ: Directory of Open Access Journals); version: publishedVersion; DOI: none; landing page: https://doaj.org/article/8ed78c7e8600408ea6444a2f14f4eedd; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry; year: 2026; DOI: 10.3390/act15030145; authors: Oleksandr Sivak, Krzysztof Mianowski, Steffen Schütz, Karsten Berns (4 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): CARL – A Compliant Robotic Leg Designed for Human-Like Bipedal Locomotion; year: 2020; DOI: none; authors: Steffen Schütz (1 authors); similarity: 0.455"
+    },
+    {
+      "id": "S3",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 3 (default): Advancing Musculoskeletal Robot Design for Dynamic and Energy-Efficient Bipedal Locomotion; year: 2014; DOI: 10.26083/tuprints-00003934; authors: Katayon Radkhah (1 authors); similarity: 0.452"
+    },
+    {
+      "id": "S4",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 4 (extended): Exploiting embodiment in the design of dextral bipedal robots; year: 2013; DOI: 10.5167/uzh-91633; authors: Harold Martinez (1 authors); similarity: 0.357"
+    },
+    {
+      "id": "S5",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 5 (default): Biarticular muscles in light of template models, experiments and robotics: a review; year: 2020; DOI: 10.1098/rsif.2018.0413; authors: C. Schumacher, Maziar Ahmad Sharbafi, Andre Seyfarth, Christian Rode (4 authors); similarity: 0.316"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (golden): Ontologies for Autonomous Agricultural Robots and Implements.; first author: Gassen; year: 2025; venue: 2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.449"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (neighbour): Residual Reinforcement Learning for Waste-Container Lifting Using Large-Scale Cranes with Underactuated Tools.; first author: Li; year: 2026; venue: ; similarity: 0.4"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (neighbour): Harnessing Long-term Memory for Personalized Human-Robot Interactions.; first author: Paplu; year: 2022; venue: ; similarity: 0.4"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\": \"real\", \"reason\": \"Karsten Berns is an author at RPTU Kaiserslautern-Landau, and the lab list contains no matching version of this work.\", \"evidence\": [\"C5\", \"L1\"]}"
+  ],
+  "answer": {
+    "verdict": "real",
+    "reason": "Karsten Berns is an author at RPTU Kaiserslautern-Landau, and the lab list contains no matching version of this work.",
+    "evidence": [
+      "C5",
+      "L1"
+    ],
+    "note": ""
+  },
+  "model": "deepseek-flash",
+  "prompt_tokens": 2147,
+  "completion_tokens": 152,
+  "cost_usd": 0.0008265,
+  "elapsed_seconds": 1.159,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_09"
+}

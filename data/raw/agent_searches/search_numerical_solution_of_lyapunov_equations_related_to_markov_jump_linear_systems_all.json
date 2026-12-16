@@ -1,0 +1,4855 @@
+{
+ "query": "Numerical solution of Lyapunov equations related to Markov jump linear systems",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 4014,
+   "db_response_time_ms": 113,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Numerical solution of Lyapunov equations related to Markov jump linear systems) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Numerical solution of Lyapunov equations related to Markov jump linear systems) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Numerical solution of Lyapunov equations related to Markov jump linear systems",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Numerical solution of Lyapunov equations related to Markov jump linear systems&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W2616183784",
+    "doi": "https://doi.org/10.1002/nla.2113",
+    "title": "Numerical solution of Lyapunov equations related to Markov jump linear systems",
+    "display_name": "Numerical solution of Lyapunov equations related to Markov jump linear systems",
+    "alternate_titles": [],
+    "relevance_score": 374.37994,
+    "publication_year": 2017,
+    "publication_date": "2017-08-09",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W2616183784",
+     "doi": "https://doi.org/10.1002/nla.2113",
+     "mag": "2616183784",
+     "arxiv": "https://arxiv.org/abs/1703.04459"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1002/nla.2113",
+     "doi": "https://doi.org/10.1002/nla.2113",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1002/nla.2113",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S60324941",
+      "display_name": "Numerical Linear Algebra with Applications",
+      "issn_l": "1070-5325",
+      "issn": [
+       "1070-5325",
+       "1099-1506"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Numerical Linear Algebra with Applications",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2616183784"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/1703.04459",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5084460858",
+       "display_name": "Tobias Damm",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-8550-8174",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8550-8174"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I153267046",
+        "display_name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I153267046",
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Tobias Damm",
+      "raw_affiliation_strings": [
+       "Department of Mathematics, University of Kaiserslautern, Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-8550-8174",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Mathematics, University of Kaiserslautern, Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I153267046"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5091598191",
+       "display_name": "Kazuhiro Sato",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1895-6548",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1895-6548"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I98957242",
+        "display_name": "Kitami Institute of Technology",
+        "ror": "https://ror.org/05wks2t16",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4405287286",
+         "https://openalex.org/I98957242"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Kazuhiro Sato",
+      "raw_affiliation_strings": [
+       "School of Regional Innovation and Social Design Engineering, Kitami Institute of Technology, Kitami, Japan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Regional Innovation and Social Design Engineering, Kitami Institute of Technology, Kitami, Japan",
+        "institution_ids": [
+         "https://openalex.org/I98957242"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5087588602",
+       "display_name": "Axel Vierling",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-8984-3797",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8984-3797"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I153267046",
+        "display_name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I153267046",
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Axel Vierling",
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I153267046"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5084460858"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I153267046"
+    ],
+    "apc_list": {
+     "value": 5120,
+     "currency": "USD",
+     "value_usd": 5120
+    },
+    "apc_paid": null,
+    "fwci": 0.2302,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 2,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.42314161,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 62,
+     "max": 67
+    },
+    "biblio": {
+     "volume": "25",
+     "issue": "6",
+     "first_page": "e2113",
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10792",
+     "display_name": "Matrix Theory and Algorithms",
+     "score": 0.9657999873161316,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1703",
+      "display_name": "Computational Theory and Mathematics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10792",
+      "display_name": "Matrix Theory and Algorithms",
+      "score": 0.9657999873161316,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1703",
+       "display_name": "Computational Theory and Mathematics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10046",
+      "display_name": "Stability and Control of Uncertain Systems",
+      "score": 0.019999999552965164,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10791",
+      "display_name": "Advanced Control Systems Optimization",
+      "score": 0.004600000102072954,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/lyapunov-equation",
+      "display_name": "Lyapunov equation",
+      "score": 0.9829999804496765
+     },
+     {
+      "id": "https://openalex.org/keywords/markovian-jump-systems",
+      "display_name": "Markovian jump systems",
+      "score": 0.9710000157356262
+     },
+     {
+      "id": "https://openalex.org/keywords/fixed-point-iteration",
+      "display_name": "fixed point iteration",
+      "score": 0.6830000281333923
+     },
+     {
+      "id": "https://openalex.org/keywords/krylov-subspace-methods",
+      "display_name": "Krylov subspace methods",
+      "score": 0.996999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/trust-region-method",
+      "display_name": "trust region method",
+      "score": 0.8169999718666077
+     },
+     {
+      "id": "https://openalex.org/keywords/conjugate-gradient-method",
+      "display_name": "conjugate gradient method",
+      "score": 0.847000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/gradient-descent",
+      "display_name": "gradient descent",
+      "score": 0.9679999947547913
+     },
+     {
+      "id": "https://openalex.org/keywords/linear-matrix-inequalities",
+      "display_name": "linear matrix inequalities",
+      "score": 0.8080000281333923
+     },
+     {
+      "id": "https://openalex.org/keywords/networked-control-systems",
+      "display_name": "networked control systems",
+      "score": 0.9269999861717224
+     },
+     {
+      "id": "https://openalex.org/keywords/large-scale-matrix-equations",
+      "display_name": "large-scale matrix equations",
+      "score": 0.6349999904632568
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.745858907699585
+     },
+     {
+      "id": "https://openalex.org/C81184566",
+      "wikidata": "https://www.wikidata.org/wiki/Q1191895",
+      "display_name": "Conjugate gradient method",
+      "level": 2,
+      "score": 0.6147486567497253
+     },
+     {
+      "id": "https://openalex.org/C2778770139",
+      "wikidata": "https://www.wikidata.org/wiki/Q1966904",
+      "display_name": "Solver",
+      "level": 2,
+      "score": 0.5804307460784912
+     },
+     {
+      "id": "https://openalex.org/C147060835",
+      "wikidata": "https://www.wikidata.org/wiki/Q1757151",
+      "display_name": "Krylov subspace",
+      "level": 3,
+      "score": 0.5781753659248352
+     },
+     {
+      "id": "https://openalex.org/C60640748",
+      "wikidata": "https://www.wikidata.org/wiki/Q2337858",
+      "display_name": "Lyapunov function",
+      "level": 3,
+      "score": 0.5576340556144714
+     },
+     {
+      "id": "https://openalex.org/C6802819",
+      "wikidata": "https://www.wikidata.org/wiki/Q1072174",
+      "display_name": "Linear system",
+      "level": 2,
+      "score": 0.5421098470687866
+     },
+     {
+      "id": "https://openalex.org/C28826006",
+      "wikidata": "https://www.wikidata.org/wiki/Q33521",
+      "display_name": "Applied mathematics",
+      "level": 1,
+      "score": 0.4950231909751892
+     },
+     {
+      "id": "https://openalex.org/C126255220",
+      "wikidata": "https://www.wikidata.org/wiki/Q141495",
+      "display_name": "Mathematical optimization",
+      "level": 1,
+      "score": 0.4315930902957916
+     },
+     {
+      "id": "https://openalex.org/C61445026",
+      "wikidata": "https://www.wikidata.org/wiki/Q217608",
+      "display_name": "Fixed point",
+      "level": 2,
+      "score": 0.4236799478530884
+     },
+     {
+      "id": "https://openalex.org/C98763669",
+      "wikidata": "https://www.wikidata.org/wiki/Q176645",
+      "display_name": "Markov chain",
+      "level": 2,
+      "score": 0.42166346311569214
+     },
+     {
+      "id": "https://openalex.org/C159694833",
+      "wikidata": "https://www.wikidata.org/wiki/Q2321565",
+      "display_name": "Iterative method",
+      "level": 2,
+      "score": 0.30417126417160034
+     },
+     {
+      "id": "https://openalex.org/C134306372",
+      "wikidata": "https://www.wikidata.org/wiki/Q7754",
+      "display_name": "Mathematical analysis",
+      "level": 1,
+      "score": 0.16712650656700134
+     },
+     {
+      "id": "https://openalex.org/C158622935",
+      "wikidata": "https://www.wikidata.org/wiki/Q660848",
+      "display_name": "Nonlinear system",
+      "level": 2,
+      "score": 0.09730222821235657
+     },
+     {
+      "id": "https://openalex.org/C105795698",
+      "wikidata": "https://www.wikidata.org/wiki/Q12483",
+      "display_name": "Statistics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C62520636",
+      "wikidata": "https://www.wikidata.org/wiki/Q944",
+      "display_name": "Quantum mechanics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1002/nla.2113",
+      "doi": "https://doi.org/10.1002/nla.2113",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1002/nla.2113",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S60324941",
+       "display_name": "Numerical Linear Algebra with Applications",
+       "issn_l": "1070-5325",
+       "issn": [
+        "1070-5325",
+        "1099-1506"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-b",
+        "jufo-1",
+        "ki-jl-1",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310320595",
+       "host_organization_name": "Wiley",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+       ],
+       "host_organization_lineage_names": [
+        "Wiley"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Numerical Linear Algebra with Applications",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:1703.04459",
+      "doi": "https://doi.org/10.48550/arxiv.1703.04459",
+      "is_oa": true,
+      "landing_page_url": "https://arxiv.org/abs/1703.04459",
+      "pdf_url": "https://arxiv.org/pdf/1703.04459",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:1703.04459",
+     "doi": "https://doi.org/10.48550/arxiv.1703.04459",
+     "is_oa": true,
+     "landing_page_url": "https://arxiv.org/abs/1703.04459",
+     "pdf_url": "https://arxiv.org/pdf/1703.04459",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2616183784.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2616183784.grobid-xml"
+    },
+    "referenced_works_count": 41,
+    "referenced_works": [
+     "https://openalex.org/W613462629",
+     "https://openalex.org/W651734400",
+     "https://openalex.org/W1506342804",
+     "https://openalex.org/W1522977283",
+     "https://openalex.org/W1531240711",
+     "https://openalex.org/W1551784909",
+     "https://openalex.org/W1713098870",
+     "https://openalex.org/W1966472619",
+     "https://openalex.org/W1984948634",
+     "https://openalex.org/W1993483669",
+     "https://openalex.org/W2005545232",
+     "https://openalex.org/W2005700349",
+     "https://openalex.org/W2008015371",
+     "https://openalex.org/W2013683603",
+     "https://openalex.org/W2020580820",
+     "https://openalex.org/W2033353732",
+     "https://openalex.org/W2041755925",
+     "https://openalex.org/W2050980572",
+     "https://openalex.org/W2063142364",
+     "https://openalex.org/W2066009815",
+     "https://openalex.org/W2069027429",
+     "https://openalex.org/W2072204339",
+     "https://openalex.org/W2072281876",
+     "https://openalex.org/W2074678431",
+     "https://openalex.org/W2075963501",
+     "https://openalex.org/W2088748973",
+     "https://openalex.org/W2090696580",
+     "https://openalex.org/W2091549324",
+     "https://openalex.org/W2110662303",
+     "https://openalex.org/W2119617201",
+     "https://openalex.org/W2133573351",
+     "https://openalex.org/W2145883151",
+     "https://openalex.org/W2153623795",
+     "https://openalex.org/W2155216327",
+     "https://openalex.org/W2169754855",
+     "https://openalex.org/W2225449929",
+     "https://openalex.org/W2255739630",
+     "https://openalex.org/W2327403873",
+     "https://openalex.org/W3210839039",
+     "https://openalex.org/W4301014524",
+     "https://openalex.org/W4301491118"
+    ],
+    "related_works": [
+     "https://openalex.org/W1531240711",
+     "https://openalex.org/W1987762518",
+     "https://openalex.org/W2005700349",
+     "https://openalex.org/W2971473364",
+     "https://openalex.org/W2188789746",
+     "https://openalex.org/W1583791294",
+     "https://openalex.org/W2986963127",
+     "https://openalex.org/W2008015371",
+     "https://openalex.org/W2523671410",
+     "https://openalex.org/W2072204339"
+    ],
+    "abstract_inverted_index": {
+     "Summary": [
+      0
+     ],
+     "We": [
+      1
+     ],
+     "suggest": [
+      2
+     ],
+     "and": [
+      3,
+      28,
+      42,
+      48
+     ],
+     "compare": [
+      4
+     ],
+     "different": [
+      5
+     ],
+     "methods": [
+      6
+     ],
+     "for": [
+      7,
+      55,
+      72
+     ],
+     "the": [
+      8,
+      36,
+      58,
+      83,
+      96,
+      102
+     ],
+     "numerical": [
+      9
+     ],
+     "solution": [
+      10,
+      67
+     ],
+     "of": [
+      11,
+      18
+     ],
+     "Lyapunov‐like": [
+      12
+     ],
+     "equations": [
+      13
+     ],
+     "with": [
+      14
+     ],
+     "application": [
+      15
+     ],
+     "to": [
+      16,
+      82
+     ],
+     "control": [
+      17,
+      93
+     ],
+     "Markovian": [
+      19
+     ],
+     "jump": [
+      20
+     ],
+     "linear": [
+      21,
+      73
+     ],
+     "systems.": [
+      22
+     ],
+     "First,": [
+      23
+     ],
+     "we": [
+      24,
+      34,
+      89
+     ],
+     "consider": [
+      25,
+      43,
+      90
+     ],
+     "fixed‐point": [
+      26,
+      77
+     ],
+     "iterations": [
+      27
+     ],
+     "associated": [
+      29
+     ],
+     "Krylov": [
+      30
+     ],
+     "subspace": [
+      31
+     ],
+     "formulations.": [
+      32
+     ],
+     "Second,": [
+      33
+     ],
+     "reformulate": [
+      35
+     ],
+     "equation": [
+      37
+     ],
+     "as": [
+      38
+     ],
+     "an": [
+      39,
+      87
+     ],
+     "optimization": [
+      40,
+      84
+     ],
+     "problem": [
+      41
+     ],
+     "steepest": [
+      44
+     ],
+     "descent,": [
+      45
+     ],
+     "conjugate": [
+      46
+     ],
+     "gradient,": [
+      47
+     ],
+     "trust‐region": [
+      49,
+      59
+     ],
+     "methods.": [
+      50,
+      85
+     ],
+     "Numerical": [
+      51
+     ],
+     "experiments": [
+      52
+     ],
+     "illustrate": [
+      53
+     ],
+     "that,": [
+      54
+     ],
+     "large‐scale": [
+      56
+     ],
+     "problems,": [
+      57
+     ],
+     "method": [
+      60
+     ],
+     "is": [
+      61,
+      80
+     ],
+     "more": [
+      62
+     ],
+     "efficient": [
+      63
+     ],
+     "than": [
+      64
+     ],
+     "a": [
+      65,
+      69,
+      91
+     ],
+     "direct": [
+      66
+     ],
+     "or": [
+      68
+     ],
+     "standard": [
+      70
+     ],
+     "solver": [
+      71
+     ],
+     "matrix": [
+      74
+     ],
+     "inequalities.": [
+      75
+     ],
+     "The": [
+      76
+     ],
+     "approach,": [
+      78
+     ],
+     "however,": [
+      79
+     ],
+     "superior": [
+      81
+     ],
+     "As": [
+      86
+     ],
+     "application,": [
+      88
+     ],
+     "networked": [
+      92
+     ],
+     "system,": [
+      94
+     ],
+     "where": [
+      95
+     ],
+     "Markov": [
+      97
+     ],
+     "jumps": [
+      98
+     ],
+     "are": [
+      99
+     ],
+     "induced": [
+      100
+     ],
+     "by": [
+      101
+     ],
+     "wireless": [
+      103
+     ],
+     "communication": [
+      104
+     ],
+     "protocol.": [
+      105
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2616183784",
+    "counts_by_year": [
+     {
+      "year": 2021,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-09T08:50:49.936800",
+    "created_date": "2017-05-26T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2072204339",
+    "doi": "https://doi.org/10.1016/j.camwa.2008.07.037",
+    "title": "Convergence of gradient-based iterative solution of coupled Markovian jump Lyapunov equations",
+    "display_name": "Convergence of gradient-based iterative solution of coupled Markovian jump Lyapunov equations",
+    "alternate_titles": [],
+    "relevance_score": 65.065254,
+    "publication_year": 2008,
+    "publication_date": "2008-09-08",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W2072204339",
+     "doi": "https://doi.org/10.1016/j.camwa.2008.07.037",
+     "mag": "2072204339"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1016/j.camwa.2008.07.037",
+     "doi": "https://doi.org/10.1016/j.camwa.2008.07.037",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.camwa.2008.07.037",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0898122108004367/pdf",
+     "source": {
+      "id": "https://openalex.org/S4210205691",
+      "display_name": "Computers & Mathematics with Applications",
+      "issn_l": "0898-1221",
+      "issn": [
+       "0898-1221",
+       "1873-7668"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-d",
+       "jufo-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Computers &amp; Mathematics with Applications",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2072204339"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "bronze",
+     "oa_url": "https://www.sciencedirect.com/science/article/pii/S0898122108004367/pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5060424750",
+       "display_name": "Bin Zhou",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1272-2652",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1272-2652",
+        "https://orcid.org/0000-0001-8022-2065"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I204983213",
+        "display_name": "Harbin Institute of Technology",
+        "ror": "https://ror.org/01yqg2h08",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Bin Zhou",
+      "raw_affiliation_strings": [
+       "Center for Control Theory and Guidance Technology, Harbin Institute of Technology, Harbin, PR China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Center for Control Theory and Guidance Technology, Harbin Institute of Technology, Harbin, PR China",
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5038930344",
+       "display_name": "James Lam",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0294-0640",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0294-0640"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I889458895",
+        "display_name": "University of Hong Kong",
+        "ror": "https://ror.org/02zhqgq86",
+        "country_code": "HK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I889458895"
+        ]
+       }
+      ],
+      "countries": [
+       "HK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "James Lam",
+      "raw_affiliation_strings": [
+       "Department of Mechanical Engineering, University of Hong Kong, Hong Kong"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Mechanical Engineering, University of Hong Kong, Hong Kong",
+        "institution_ids": [
+         "https://openalex.org/I889458895"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5043623971",
+       "display_name": "Guang‐Ren Duan",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-8169-2218",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8169-2218"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I204983213",
+        "display_name": "Harbin Institute of Technology",
+        "ror": "https://ror.org/01yqg2h08",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Guang-Ren Duan",
+      "raw_affiliation_strings": [
+       "Center for Control Theory and Guidance Technology, Harbin Institute of Technology, Harbin, PR China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Center for Control Theory and Guidance Technology, Harbin Institute of Technology, Harbin, PR China",
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5060424750"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I204983213"
+    ],
+    "apc_list": {
+     "value": 3170,
+     "currency": "USD",
+     "value_usd": 3170
+    },
+    "apc_paid": null,
+    "fwci": 2.2984,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 53,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.86568787,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 92,
+     "max": 93
+    },
+    "biblio": {
+     "volume": "56",
+     "issue": "12",
+     "first_page": "3070",
+     "last_page": "3078"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10792",
+     "display_name": "Matrix Theory and Algorithms",
+     "score": 0.9599999785423279,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1703",
+      "display_name": "Computational Theory and Mathematics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10792",
+      "display_name": "Matrix Theory and Algorithms",
+      "score": 0.9599999785423279,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1703",
+       "display_name": "Computational Theory and Mathematics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10046",
+      "display_name": "Stability and Control of Uncertain Systems",
+      "score": 0.024000000208616257,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11416",
+      "display_name": "Numerical Solvers for Ordinary Differential Equations",
+      "score": 0.0020000000949949026,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2612",
+       "display_name": "Numerical Analysis"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/26",
+       "display_name": "Mathematics"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/gradient-based-iterative-algorithm",
+      "display_name": "gradient-based iterative algorithm",
+      "score": 0.7360000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/convergence-analysis",
+      "display_name": "convergence analysis",
+      "score": 0.8970000147819519
+     },
+     {
+      "id": "https://openalex.org/keywords/markovian-jump-linear-systems",
+      "display_name": "Markovian jump linear systems",
+      "score": 0.8519999980926514
+     },
+     {
+      "id": "https://openalex.org/keywords/stability-analysis",
+      "display_name": "stability analysis",
+      "score": 0.593999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/controller-design",
+      "display_name": "controller design",
+      "score": 0.8489999771118164
+     },
+     {
+      "id": "https://openalex.org/keywords/optimal-step-size",
+      "display_name": "optimal step size",
+      "score": 0.7670000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/convergence-rate",
+      "display_name": "convergence rate",
+      "score": 0.9120000004768372
+     },
+     {
+      "id": "https://openalex.org/keywords/condition-number",
+      "display_name": "condition number",
+      "score": 0.9419999718666077
+     },
+     {
+      "id": "https://openalex.org/keywords/matrix-equation-solution",
+      "display_name": "matrix equation solution",
+      "score": 0.382999986410141
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.7959338426589966
+     },
+     {
+      "id": "https://openalex.org/C57869625",
+      "wikidata": "https://www.wikidata.org/wiki/Q1783502",
+      "display_name": "Rate of convergence",
+      "level": 3,
+      "score": 0.67793208360672
+     },
+     {
+      "id": "https://openalex.org/C2777303404",
+      "wikidata": "https://www.wikidata.org/wiki/Q759757",
+      "display_name": "Convergence (economics)",
+      "level": 2,
+      "score": 0.5344193577766418
+     },
+     {
+      "id": "https://openalex.org/C28826006",
+      "wikidata": "https://www.wikidata.org/wiki/Q33521",
+      "display_name": "Applied mathematics",
+      "level": 1,
+      "score": 0.5053820610046387
+     },
+     {
+      "id": "https://openalex.org/C60640748",
+      "wikidata": "https://www.wikidata.org/wiki/Q2337858",
+      "display_name": "Lyapunov function",
+      "level": 3,
+      "score": 0.4948713183403015
+     },
+     {
+      "id": "https://openalex.org/C106487976",
+      "wikidata": "https://www.wikidata.org/wiki/Q685816",
+      "display_name": "Matrix (chemical analysis)",
+      "level": 2,
+      "score": 0.45441046357154846
+     },
+     {
+      "id": "https://openalex.org/C34388435",
+      "wikidata": "https://www.wikidata.org/wiki/Q2267362",
+      "display_name": "Bounded function",
+      "level": 2,
+      "score": 0.4291793704032898
+     },
+     {
+      "id": "https://openalex.org/C126255220",
+      "wikidata": "https://www.wikidata.org/wiki/Q141495",
+      "display_name": "Mathematical optimization",
+      "level": 1,
+      "score": 0.36469119787216187
+     },
+     {
+      "id": "https://openalex.org/C134306372",
+      "wikidata": "https://www.wikidata.org/wiki/Q7754",
+      "display_name": "Mathematical analysis",
+      "level": 1,
+      "score": 0.17945218086242676
+     },
+     {
+      "id": "https://openalex.org/C158622935",
+      "wikidata": "https://www.wikidata.org/wiki/Q660848",
+      "display_name": "Nonlinear system",
+      "level": 2,
+      "score": 0.17553213238716125
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.13489660620689392
+     },
+     {
+      "id": "https://openalex.org/C50522688",
+      "wikidata": "https://www.wikidata.org/wiki/Q189833",
+      "display_name": "Economic growth",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C162324750",
+      "wikidata": "https://www.wikidata.org/wiki/Q8134",
+      "display_name": "Economics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C159985019",
+      "wikidata": "https://www.wikidata.org/wiki/Q181790",
+      "display_name": "Composite material",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C192562407",
+      "wikidata": "https://www.wikidata.org/wiki/Q228736",
+      "display_name": "Materials science",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C127162648",
+      "wikidata": "https://www.wikidata.org/wiki/Q16858953",
+      "display_name": "Channel (broadcasting)",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C62520636",
+      "wikidata": "https://www.wikidata.org/wiki/Q944",
+      "display_name": "Quantum mechanics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C31258907",
+      "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+      "display_name": "Computer network",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1016/j.camwa.2008.07.037",
+      "doi": "https://doi.org/10.1016/j.camwa.2008.07.037",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1016/j.camwa.2008.07.037",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0898122108004367/pdf",
+      "source": {
+       "id": "https://openalex.org/S4210205691",
+       "display_name": "Computers & Mathematics with Applications",
+       "issn_l": "0898-1221",
+       "issn": [
+        "0898-1221",
+        "1873-7668"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-d",
+        "jufo-1",
+        "norway-1",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320990",
+       "host_organization_name": "Elsevier BV",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320990"
+       ],
+       "host_organization_lineage_names": [
+        "Elsevier BV"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Computers &amp; Mathematics with Applications",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:hub.hku.hk:10722/156986",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://hdl.handle.net/10722/156986",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4377196271",
+       "display_name": "The HKU Scholars Hub (University of Hong Kong)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I889458895",
+       "host_organization_name": "University of Hong Kong",
+       "host_organization_lineage": [
+        "https://openalex.org/I889458895"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "Article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1016/j.camwa.2008.07.037",
+     "doi": "https://doi.org/10.1016/j.camwa.2008.07.037",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.camwa.2008.07.037",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0898122108004367/pdf",
+     "source": {
+      "id": "https://openalex.org/S4210205691",
+      "display_name": "Computers & Mathematics with Applications",
+      "issn_l": "0898-1221",
+      "issn": [
+       "0898-1221",
+       "1873-7668"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-d",
+       "jufo-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Computers &amp; Mathematics with Applications",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G4057795125",
+      "display_name": null,
+      "funder_award_id": "60710002",
+      "funder_id": "https://openalex.org/F4320321001",
+      "funder_display_name": "National Natural Science Foundation of China"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320321001",
+      "display_name": "National Natural Science Foundation of China",
+      "ror": "https://ror.org/01h0zpd94"
+     },
+     {
+      "id": "https://openalex.org/F4320338204",
+      "display_name": "Program for Changjiang Scholars and Innovative Research Team in University",
+      "ror": null
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2072204339.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2072204339.grobid-xml"
+    },
+    "referenced_works_count": 18,
+    "referenced_works": [
+     "https://openalex.org/W1498203006",
+     "https://openalex.org/W1994788070",
+     "https://openalex.org/W1994990833",
+     "https://openalex.org/W2007467673",
+     "https://openalex.org/W2008015371",
+     "https://openalex.org/W2011961136",
+     "https://openalex.org/W2026660422",
+     "https://openalex.org/W2033291829",
+     "https://openalex.org/W2042710419",
+     "https://openalex.org/W2049871086",
+     "https://openalex.org/W2050980572",
+     "https://openalex.org/W2073550654",
+     "https://openalex.org/W2092273264",
+     "https://openalex.org/W2093138696",
+     "https://openalex.org/W2112893311",
+     "https://openalex.org/W2113257446",
+     "https://openalex.org/W2133221285",
+     "https://openalex.org/W2138844572"
+    ],
+    "related_works": [
+     "https://openalex.org/W2971473364",
+     "https://openalex.org/W2074678431",
+     "https://openalex.org/W2986963127",
+     "https://openalex.org/W2008015371",
+     "https://openalex.org/W2005700349",
+     "https://openalex.org/W2980441484",
+     "https://openalex.org/W2523671410",
+     "https://openalex.org/W2133573351",
+     "https://openalex.org/W1531240711",
+     "https://openalex.org/W2894685135"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2072204339",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 5
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 4
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2019,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 4
+     },
+     {
+      "year": 2017,
+      "cited_by_count": 8
+     },
+     {
+      "year": 2016,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2015,
+      "cited_by_count": 5
+     },
+     {
+      "year": 2014,
+      "cited_by_count": 4
+     },
+     {
+      "year": 2013,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2012,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-10T08:27:13.731797",
+    "created_date": "2016-06-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2971473364",
+    "doi": "https://doi.org/10.1080/00051144.2019.1652406",
+    "title": "A gradient-based iterative algorithm for solving coupled Lyapunov equations of continuous-time Markovian jump systems",
+    "display_name": "A gradient-based iterative algorithm for solving coupled Lyapunov equations of continuous-time Markovian jump systems",
+    "alternate_titles": [],
+    "relevance_score": 53.7122,
+    "publication_year": 2019,
+    "publication_date": "2019-09-05",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W2971473364",
+     "doi": "https://doi.org/10.1080/00051144.2019.1652406",
+     "mag": "2971473364"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1080/00051144.2019.1652406",
+     "doi": "https://doi.org/10.1080/00051144.2019.1652406",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1080/00051144.2019.1652406",
+     "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/00051144.2019.1652406?needAccess=true",
+     "source": {
+      "id": "https://openalex.org/S62387513",
+      "display_name": "Automatika",
+      "issn_l": "0005-1144",
+      "issn": [
+       "0005-1144",
+       "1848-3380"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310320547",
+      "host_organization_name": "Taylor & Francis",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320547",
+       "https://openalex.org/P4310320449"
+      ],
+      "host_organization_lineage_names": [
+       "Taylor & Francis",
+       "Informa"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc",
+     "license_id": "https://openalex.org/licenses/cc-by-nc",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Automatika",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2971473364"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/00051144.2019.1652406?needAccess=true",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5100366737",
+       "display_name": "Kun Wang",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4180-6150",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4180-6150"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I151893264",
+        "display_name": "Jiamusi University",
+        "ror": "https://ror.org/01vasff55",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I151893264"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I47689461",
+        "display_name": "Northeast Forestry University",
+        "ror": "https://ror.org/02yxnh564",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I47689461"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Wang Kun",
+      "raw_affiliation_strings": [
+       "College of Information and Computer Engineering, Northeast Forestry University, Harbin, People's Republic of China",
+       "College of Information and Electronic Technology, Jiamusi University, Jiamusi, People's Republic of China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "College of Information and Computer Engineering, Northeast Forestry University, Harbin, People's Republic of China",
+        "institution_ids": [
+         "https://openalex.org/I47689461"
+        ]
+       },
+       {
+        "raw_affiliation_string": "College of Information and Electronic Technology, Jiamusi University, Jiamusi, People's Republic of China",
+        "institution_ids": [
+         "https://openalex.org/I151893264"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5101762874",
+       "display_name": "Yaqiu Liu",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3639-9503",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3639-9503",
+        "https://orcid.org/0000-0001-9799-1047"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I47689461",
+        "display_name": "Northeast Forestry University",
+        "ror": "https://ror.org/02yxnh564",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I47689461"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Liu Yaqiu",
+      "raw_affiliation_strings": [
+       "College of Information and Computer Engineering, Northeast Forestry University, Harbin, People's Republic of China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "College of Information and Computer Engineering, Northeast Forestry University, Harbin, People's Republic of China",
+        "institution_ids": [
+         "https://openalex.org/I47689461"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5112393467",
+       "display_name": "Huaqi Zhao",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I151893264",
+        "display_name": "Jiamusi University",
+        "ror": "https://ror.org/01vasff55",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I151893264"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Zhao Huaqi",
+      "raw_affiliation_strings": [
+       "College of Information and Electronic Technology, Jiamusi University, Jiamusi, People's Republic of China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "College of Information and Electronic Technology, Jiamusi University, Jiamusi, People's Republic of China",
+        "institution_ids": [
+         "https://openalex.org/I151893264"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5100366737",
+     "https://openalex.org/A5112393467"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I151893264",
+     "https://openalex.org/I47689461"
+    ],
+    "apc_list": {
+     "value": 850,
+     "currency": "USD",
+     "value_usd": 850
+    },
+    "apc_paid": {
+     "value": 850,
+     "currency": "USD",
+     "value_usd": 850
+    },
+    "fwci": 0.4029,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 5,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.51661931,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 72,
+     "max": 75
+    },
+    "biblio": {
+     "volume": "60",
+     "issue": "4",
+     "first_page": "510",
+     "last_page": "518"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10792",
+     "display_name": "Matrix Theory and Algorithms",
+     "score": 0.7910000085830688,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1703",
+      "display_name": "Computational Theory and Mathematics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10792",
+      "display_name": "Matrix Theory and Algorithms",
+      "score": 0.7910000085830688,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1703",
+       "display_name": "Computational Theory and Mathematics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10046",
+      "display_name": "Stability and Control of Uncertain Systems",
+      "score": 0.10849999636411667,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11081",
+      "display_name": "Advanced Control Systems Design",
+      "score": 0.019700000062584877,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/markovian-jump-linear-systems",
+      "display_name": "Markovian jump linear systems",
+      "score": 0.8270000219345093
+     },
+     {
+      "id": "https://openalex.org/keywords/continuous-time-systems",
+      "display_name": "continuous-time systems",
+      "score": 0.9259999990463257
+     },
+     {
+      "id": "https://openalex.org/keywords/gradient-based-iterative-algorithm",
+      "display_name": "gradient-based iterative algorithm",
+      "score": 0.9860000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/convergence-analysis",
+      "display_name": "convergence analysis",
+      "score": 0.8109999895095825
+     },
+     {
+      "id": "https://openalex.org/keywords/convergence-rate",
+      "display_name": "convergence rate",
+      "score": 0.7239999771118164
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C159694833",
+      "wikidata": "https://www.wikidata.org/wiki/Q2321565",
+      "display_name": "Iterative method",
+      "level": 2,
+      "score": 0.5196089148521423
+     },
+     {
+      "id": "https://openalex.org/C47446073",
+      "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+      "display_name": "Control theory (sociology)",
+      "level": 3,
+      "score": 0.5149617791175842
+     },
+     {
+      "id": "https://openalex.org/C2780695682",
+      "wikidata": "https://www.wikidata.org/wiki/Q4005959",
+      "display_name": "Jump",
+      "level": 2,
+      "score": 0.5100224614143372
+     },
+     {
+      "id": "https://openalex.org/C28826006",
+      "wikidata": "https://www.wikidata.org/wiki/Q33521",
+      "display_name": "Applied mathematics",
+      "level": 1,
+      "score": 0.45508840680122375
+     },
+     {
+      "id": "https://openalex.org/C60640748",
+      "wikidata": "https://www.wikidata.org/wiki/Q2337858",
+      "display_name": "Lyapunov function",
+      "level": 3,
+      "score": 0.453681617975235
+     },
+     {
+      "id": "https://openalex.org/C159886148",
+      "wikidata": "https://www.wikidata.org/wiki/Q176645",
+      "display_name": "Markov process",
+      "level": 2,
+      "score": 0.44349002838134766
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.4428386092185974
+     },
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.42740023136138916
+     },
+     {
+      "id": "https://openalex.org/C25854792",
+      "wikidata": "https://www.wikidata.org/wiki/Q1028945",
+      "display_name": "Lyapunov equation",
+      "level": 4,
+      "score": 0.4236734211444855
+     },
+     {
+      "id": "https://openalex.org/C11413529",
+      "wikidata": "https://www.wikidata.org/wiki/Q8366",
+      "display_name": "Algorithm",
+      "level": 1,
+      "score": 0.4229009747505188
+     },
+     {
+      "id": "https://openalex.org/C191544260",
+      "wikidata": "https://www.wikidata.org/wiki/Q1238630",
+      "display_name": "Lyapunov exponent",
+      "level": 3,
+      "score": 0.2981047034263611
+     },
+     {
+      "id": "https://openalex.org/C158622935",
+      "wikidata": "https://www.wikidata.org/wiki/Q660848",
+      "display_name": "Nonlinear system",
+      "level": 2,
+      "score": 0.1460731029510498
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.12464606761932373
+     },
+     {
+      "id": "https://openalex.org/C2777052490",
+      "wikidata": "https://www.wikidata.org/wiki/Q5072826",
+      "display_name": "Chaotic",
+      "level": 2,
+      "score": 0.10550856590270996
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.07767239212989807
+     },
+     {
+      "id": "https://openalex.org/C2775924081",
+      "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+      "display_name": "Control (management)",
+      "level": 2,
+      "score": 0.07269003987312317
+     },
+     {
+      "id": "https://openalex.org/C62520636",
+      "wikidata": "https://www.wikidata.org/wiki/Q944",
+      "display_name": "Quantum mechanics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C105795698",
+      "wikidata": "https://www.wikidata.org/wiki/Q12483",
+      "display_name": "Statistics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.1080/00051144.2019.1652406",
+      "doi": "https://doi.org/10.1080/00051144.2019.1652406",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1080/00051144.2019.1652406",
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/00051144.2019.1652406?needAccess=true",
+      "source": {
+       "id": "https://openalex.org/S62387513",
+       "display_name": "Automatika",
+       "issn_l": "0005-1144",
+       "issn": [
+        "0005-1144",
+        "1848-3380"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "dongbi-c",
+        "norway-1",
+        "poland-20",
+        "russia-white-list-2"
+       ],
+       "host_organization": "https://openalex.org/P4310320547",
+       "host_organization_name": "Taylor & Francis",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320547",
+        "https://openalex.org/P4310320449"
+       ],
+       "host_organization_lineage_names": [
+        "Taylor & Francis",
+        "Informa"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc",
+      "license_id": "https://openalex.org/licenses/cc-by-nc",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Automatika",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:5d14012311454ce096d9288308b80d81",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/5d14012311454ce096d9288308b80d81",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Automatika, Vol 60, Iss 4, Pp 510-518 (2019)",
+      "raw_type": "article"
+     },
+     {
+      "id": "pmh:oai:hrcak.srce.hr:239837",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://hrcak.srce.hr/239837",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306400071",
+       "display_name": "University of Zagreb University Computing Centre (SRCE)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I181343428",
+       "host_organization_name": "University of Zagreb",
+       "host_organization_lineage": [
+        "https://openalex.org/I181343428"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Automatika : časopis za automatiku, mjerenje, elektroniku, računarstvo i komunikacije",
+      "raw_type": "info:eu-repo/semantics/article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1080/00051144.2019.1652406",
+     "doi": "https://doi.org/10.1080/00051144.2019.1652406",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1080/00051144.2019.1652406",
+     "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/00051144.2019.1652406?needAccess=true",
+     "source": {
+      "id": "https://openalex.org/S62387513",
+      "display_name": "Automatika",
+      "issn_l": "0005-1144",
+      "issn": [
+       "0005-1144",
+       "1848-3380"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310320547",
+      "host_organization_name": "Taylor & Francis",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320547",
+       "https://openalex.org/P4310320449"
+      ],
+      "host_organization_lineage_names": [
+       "Taylor & Francis",
+       "Informa"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc",
+     "license_id": "https://openalex.org/licenses/cc-by-nc",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Automatika",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G3341353593",
+      "display_name": null,
+      "funder_award_id": "51278227",
+      "funder_id": "https://openalex.org/F4320321001",
+      "funder_display_name": "National Natural Science Foundation of China"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320321001",
+      "display_name": "National Natural Science Foundation of China",
+      "ror": "https://ror.org/01h0zpd94"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2971473364.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2971473364.grobid-xml"
+    },
+    "referenced_works_count": 22,
+    "referenced_works": [
+     "https://openalex.org/W1274006562",
+     "https://openalex.org/W1966838017",
+     "https://openalex.org/W2011961136",
+     "https://openalex.org/W2013683603",
+     "https://openalex.org/W2090488975",
+     "https://openalex.org/W2095590702",
+     "https://openalex.org/W2133573351",
+     "https://openalex.org/W2509072564",
+     "https://openalex.org/W2523671410",
+     "https://openalex.org/W2544081764",
+     "https://openalex.org/W2564711818",
+     "https://openalex.org/W2745733182",
+     "https://openalex.org/W2746691475",
+     "https://openalex.org/W2752337087",
+     "https://openalex.org/W2763013132",
+     "https://openalex.org/W2778357605",
+     "https://openalex.org/W2887868885",
+     "https://openalex.org/W2894685135",
+     "https://openalex.org/W2900691296",
+     "https://openalex.org/W2902233811",
+     "https://openalex.org/W2904117453",
+     "https://openalex.org/W2920449143"
+    ],
+    "related_works": [
+     "https://openalex.org/W2986963127",
+     "https://openalex.org/W2523671410",
+     "https://openalex.org/W1583791294",
+     "https://openalex.org/W2005700349",
+     "https://openalex.org/W2072204339",
+     "https://openalex.org/W1987762518",
+     "https://openalex.org/W1531240711",
+     "https://openalex.org/W2980441484",
+     "https://openalex.org/W2133573351",
+     "https://openalex.org/W2074678431"
+    ],
+    "abstract_inverted_index": {
+     "In": [
+      0,
+      40
+     ],
+     "this": [
+      1
+     ],
+     "paper,": [
+      2
+     ],
+     "a": [
+      3
+     ],
+     "new": [
+      4
+     ],
+     "gradient-based": [
+      5,
+      34
+     ],
+     "iterative": [
+      6,
+      35
+     ],
+     "algorithm": [
+      7,
+      36,
+      57
+     ],
+     "is": [
+      8,
+      29,
+      58
+     ],
+     "proposed": [
+      9,
+      33,
+      56
+     ],
+     "to": [
+      10,
+      37,
+      67
+     ],
+     "solve": [
+      11
+     ],
+     "the": [
+      12,
+      32,
+      42,
+      46,
+      50,
+      55,
+      69
+     ],
+     "coupled": [
+      13
+     ],
+     "Lyapunov": [
+      14
+     ],
+     "matrix": [
+      15
+     ],
+     "equations": [
+      16
+     ],
+     "associated": [
+      17
+     ],
+     "with": [
+      18
+     ],
+     "continuous-time": [
+      19
+     ],
+     "Markovian": [
+      20
+     ],
+     "jump": [
+      21
+     ],
+     "linear": [
+      22
+     ],
+     "systems.": [
+      23
+     ],
+     "A": [
+      24
+     ],
+     "necessary": [
+      25
+     ],
+     "and": [
+      26
+     ],
+     "sufficient": [
+      27
+     ],
+     "condition": [
+      28
+     ],
+     "established": [
+      30
+     ],
+     "for": [
+      31
+     ],
+     "be": [
+      38
+     ],
+     "convergent.": [
+      39
+     ],
+     "addition,": [
+      41
+     ],
+     "optimal": [
+      43
+     ],
+     "value": [
+      44
+     ],
+     "of": [
+      45,
+      54
+     ],
+     "tunable": [
+      47
+     ],
+     "parameter": [
+      48
+     ],
+     "achieving": [
+      49
+     ],
+     "fastest": [
+      51
+     ],
+     "convergence": [
+      52
+     ],
+     "rate": [
+      53
+     ],
+     "given": [
+      59,
+      66
+     ],
+     "explicitly.": [
+      60
+     ],
+     "Finally,": [
+      61
+     ],
+     "some": [
+      62
+     ],
+     "numerical": [
+      63
+     ],
+     "simulations": [
+      64
+     ],
+     "are": [
+      65
+     ],
+     "validate": [
+      68
+     ],
+     "obtained": [
+      70
+     ],
+     "theoretical": [
+      71
+     ],
+     "results.": [
+      72
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2971473364",
+    "counts_by_year": [
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2019-09-12T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2536730668",
+    "doi": "https://doi.org/10.1109/tac.2016.2618844",
+    "title": "Stability and Stabilization of Semi-Markov Jump Linear Systems With Exponentially Modulated Periodic Distributions of Sojourn Time",
+    "display_name": "Stability and Stabilization of Semi-Markov Jump Linear Systems With Exponentially Modulated Periodic Distributions of Sojourn Time",
+    "alternate_titles": [],
+    "relevance_score": 53.24079,
+    "publication_year": 2016,
+    "publication_date": "2016-10-19",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W2536730668",
+     "doi": "https://doi.org/10.1109/tac.2016.2618844",
+     "mag": "2536730668"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/tac.2016.2618844",
+     "doi": "https://doi.org/10.1109/tac.2016.2618844",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/tac.2016.2618844",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S184954342",
+      "display_name": "IEEE Transactions on Automatic Control",
+      "issn_l": "0018-9286",
+      "issn": [
+       "0018-9286",
+       "1558-2523",
+       "2334-3303"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "jufo-3",
+       "ki-jl-1",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "IEEE Transactions on Automatic Control",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2536730668"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://re.public.polimi.it/bitstream/11311/1026596/1/tac-EMP.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5003943487",
+       "display_name": "Lixian Zhang",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7948-6052",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7948-6052"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I204983213",
+        "display_name": "Harbin Institute of Technology",
+        "ror": "https://ror.org/01yqg2h08",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I204983213"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Lixian Zhang",
+      "raw_affiliation_strings": [
+       "School of Astronautics, Harbin Institute of Technology, Harbin, China"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7948-6052",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Astronautics, Harbin Institute of Technology, Harbin, China",
+        "institution_ids": [
+         "https://openalex.org/I204983213"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5101827455",
+       "display_name": "Ting Yang",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3345-866X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3345-866X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I17145004",
+        "display_name": "Northwestern Polytechnical University",
+        "ror": "https://ror.org/01y0j0j86",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I17145004"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ting Yang",
+      "raw_affiliation_strings": [
+       "School of Automation, Northwestern Polytechnical University, Xi'an, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Automation, Northwestern Polytechnical University, Xi'an, China",
+        "institution_ids": [
+         "https://openalex.org/I17145004"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5067595796",
+       "display_name": "Patrizio Colaneri",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-6465-0737",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6465-0737"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I93860229",
+        "display_name": "Politecnico di Milano",
+        "ror": "https://ror.org/01nffqt88",
+        "country_code": "IT",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I93860229"
+        ]
+       }
+      ],
+      "countries": [
+       "IT"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Patrizio Colaneri",
+      "raw_affiliation_strings": [
+       "Dipartimento di Elettronica e Informazione, Politecnico di Milano, Milano, Italy"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Dipartimento di Elettronica e Informazione, Politecnico di Milano, Milano, Italy",
+        "institution_ids": [
+         "https://openalex.org/I93860229"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 3,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": {
+     "value": 2645,
+     "currency": "USD",
+     "value_usd": 2645
+    },
+    "apc_paid": null,
+    "fwci": 9.0404,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 143,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.98234317,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 98,
+     "max": 99
+    },
+    "biblio": {
+     "volume": "62",
+     "issue": "6",
+     "first_page": "2870",
+     "last_page": "2885"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10046",
+     "display_name": "Stability and Control of Uncertain Systems",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10046",
+      "display_name": "Stability and Control of Uncertain Systems",
+      "score": 0.9994999766349792,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10541",
+      "display_name": "Nonlinear Differential Equations Analysis",
+      "score": 9.999999747378752e-05,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2604",
+       "display_name": "Applied Mathematics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/26",
+       "display_name": "Mathematics"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11081",
+      "display_name": "Advanced Control Systems Design",
+      "score": 9.999999747378752e-05,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/mean-square-stability",
+      "display_name": "mean square stability",
+      "score": 0.9120000004768372
+     },
+     {
+      "id": "https://openalex.org/keywords/stabilization",
+      "display_name": "stabilization",
+      "score": 0.8119999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/discrete-time-systems",
+      "display_name": "discrete-time systems",
+      "score": 0.6919999718666077
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.7326093912124634
+     },
+     {
+      "id": "https://openalex.org/C112972136",
+      "wikidata": "https://www.wikidata.org/wiki/Q7595718",
+      "display_name": "Stability (learning theory)",
+      "level": 2,
+      "score": 0.6103566288948059
+     },
+     {
+      "id": "https://openalex.org/C28826006",
+      "wikidata": "https://www.wikidata.org/wiki/Q33521",
+      "display_name": "Applied mathematics",
+      "level": 1,
+      "score": 0.5706040263175964
+     },
+     {
+      "id": "https://openalex.org/C55689738",
+      "wikidata": "https://www.wikidata.org/wiki/Q15963867",
+      "display_name": "Discrete time and continuous time",
+      "level": 2,
+      "score": 0.5288977026939392
+     },
+     {
+      "id": "https://openalex.org/C60640748",
+      "wikidata": "https://www.wikidata.org/wiki/Q2337858",
+      "display_name": "Lyapunov function",
+      "level": 3,
+      "score": 0.5173599123954773
+     },
+     {
+      "id": "https://openalex.org/C167964875",
+      "wikidata": "https://www.wikidata.org/wiki/Q17011487",
+      "display_name": "Exponential stability",
+      "level": 3,
+      "score": 0.5099502801895142
+     },
+     {
+      "id": "https://openalex.org/C98763669",
+      "wikidata": "https://www.wikidata.org/wiki/Q176645",
+      "display_name": "Markov chain",
+      "level": 2,
+      "score": 0.4981882572174072
+     },
+     {
+      "id": "https://openalex.org/C197055811",
+      "wikidata": "https://www.wikidata.org/wiki/Q207522",
+      "display_name": "Probability density function",
+      "level": 2,
+      "score": 0.49540984630584717
+     },
+     {
+      "id": "https://openalex.org/C47446073",
+      "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+      "display_name": "Control theory (sociology)",
+      "level": 3,
+      "score": 0.4798533320426941
+     },
+     {
+      "id": "https://openalex.org/C159886148",
+      "wikidata": "https://www.wikidata.org/wiki/Q176645",
+      "display_name": "Markov process",
+      "level": 2,
+      "score": 0.47753965854644775
+     },
+     {
+      "id": "https://openalex.org/C2780695682",
+      "wikidata": "https://www.wikidata.org/wiki/Q4005959",
+      "display_name": "Jump",
+      "level": 2,
+      "score": 0.4718601405620575
+     },
+     {
+      "id": "https://openalex.org/C2908647359",
+      "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+      "display_name": "Population",
+      "level": 2,
+      "score": 0.45860040187835693
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.1729409098625183
+     },
+     {
+      "id": "https://openalex.org/C105795698",
+      "wikidata": "https://www.wikidata.org/wiki/Q12483",
+      "display_name": "Statistics",
+      "level": 1,
+      "score": 0.14696717262268066
+     },
+     {
+      "id": "https://openalex.org/C158622935",
+      "wikidata": "https://www.wikidata.org/wiki/Q660848",
+      "display_name": "Nonlinear system",
+      "level": 2,
+      "score": 0.11108732223510742
+     },
+     {
+      "id": "https://openalex.org/C2775924081",
+      "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+      "display_name": "Control (management)",
+      "level": 2,
+      "score": 0.10803204774856567
+     },
+     {
+      "id": "https://openalex.org/C149923435",
+      "wikidata": "https://www.wikidata.org/wiki/Q37732",
+      "display_name": "Demography",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C62520636",
+      "wikidata": "https://www.wikidata.org/wiki/Q944",
+      "display_name": "Quantum mechanics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1109/tac.2016.2618844",
+      "doi": "https://doi.org/10.1109/tac.2016.2618844",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/tac.2016.2618844",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S184954342",
+       "display_name": "IEEE Transactions on Automatic Control",
+       "issn_l": "0018-9286",
+       "issn": [
+        "0018-9286",
+        "1558-2523",
+        "2334-3303"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-a",
+        "jufo-3",
+        "ki-jl-1",
+        "norway-2",
+        "poland-200",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310319808",
+       "host_organization_name": "Institute of Electrical and Electronics Engineers",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+       ],
+       "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "IEEE Transactions on Automatic Control",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:re.public.polimi.it:11311/1026596",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://hdl.handle.net/11311/1026596",
+      "pdf_url": "https://re.public.polimi.it/bitstream/11311/1026596/1/tac-EMP.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306400312",
+       "display_name": "IRIS Politecnico di Milano",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I93860229",
+       "host_organization_name": "Politecnico di Milano",
+       "host_organization_lineage": [
+        "https://openalex.org/I93860229"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "IEEE TRANSACTIONS ON AUTOMATIC CONTROL",
+      "raw_type": "info:eu-repo/semantics/article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:re.public.polimi.it:11311/1026596",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/11311/1026596",
+     "pdf_url": "https://re.public.polimi.it/bitstream/11311/1026596/1/tac-EMP.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306400312",
+      "display_name": "IRIS Politecnico di Milano",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I93860229",
+      "host_organization_name": "Politecnico di Milano",
+      "host_organization_lineage": [
+       "https://openalex.org/I93860229"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "IEEE TRANSACTIONS ON AUTOMATIC CONTROL",
+     "raw_type": "info:eu-repo/semantics/article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G1348221533",
+      "display_name": null,
+      "funder_award_id": "JC2015015",
+      "funder_id": "https://openalex.org/F4320321001",
+      "funder_display_name": "National Natural Science Foundation of China"
+     },
+     {
+      "id": "https://openalex.org/G2097639303",
+      "display_name": null,
+      "funder_award_id": "61322301",
+      "funder_id": "https://openalex.org/F4320321001",
+      "funder_display_name": "National Natural Science Foundation of China"
+     },
+     {
+      "id": "https://openalex.org/G2343509452",
+      "display_name": null,
+      "funder_award_id": "F201417",
+      "funder_id": "https://openalex.org/F4320321001",
+      "funder_display_name": "National Natural Science Foundation of China"
+     },
+     {
+      "id": "https://openalex.org/G3828927958",
+      "display_name": null,
+      "funder_award_id": "201306",
+      "funder_id": "https://openalex.org/F4320321001",
+      "funder_display_name": "National Natural Science Foundation of China"
+     },
+     {
+      "id": "https://openalex.org/G7761907332",
+      "display_name": null,
+      "funder_award_id": "HIT.BRETIV.201306",
+      "funder_id": "https://openalex.org/F4320335787",
+      "funder_display_name": "Fundamental Research Funds for the Central Universities"
+     },
+     {
+      "id": "https://openalex.org/G8932574275",
+      "display_name": null,
+      "funder_award_id": "JC2015015",
+      "funder_id": "https://openalex.org/F4320335787",
+      "funder_display_name": "Fundamental Research Funds for the Central Universities"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320321001",
+      "display_name": "National Natural Science Foundation of China",
+      "ror": "https://ror.org/01h0zpd94"
+     },
+     {
+      "id": "https://openalex.org/F4320335787",
+      "display_name": "Fundamental Research Funds for the Central Universities",
+      "ror": null
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2536730668.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2536730668.grobid-xml"
+    },
+    "referenced_works_count": 26,
+    "referenced_works": [
+     "https://openalex.org/W208541306",
+     "https://openalex.org/W1490978409",
+     "https://openalex.org/W1905964562",
+     "https://openalex.org/W1965497192",
+     "https://openalex.org/W1976745230",
+     "https://openalex.org/W1979011691",
+     "https://openalex.org/W1983491872",
+     "https://openalex.org/W1985357728",
+     "https://openalex.org/W1993489876",
+     "https://openalex.org/W2006650882",
+     "https://openalex.org/W2026631926",
+     "https://openalex.org/W2079538138",
+     "https://openalex.org/W2105203909",
+     "https://openalex.org/W2113827117",
+     "https://openalex.org/W2127968539",
+     "https://openalex.org/W2139025031",
+     "https://openalex.org/W2140517118",
+     "https://openalex.org/W2147429131",
+     "https://openalex.org/W2149588608",
+     "https://openalex.org/W2151358087",
+     "https://openalex.org/W2155369452",
+     "https://openalex.org/W2162825695",
+     "https://openalex.org/W2168755708",
+     "https://openalex.org/W2275985665",
+     "https://openalex.org/W2300351358",
+     "https://openalex.org/W7061203076"
+    ],
+    "related_works": [
+     "https://openalex.org/W3009147166",
+     "https://openalex.org/W2346983419",
+     "https://openalex.org/W2275985665",
+     "https://openalex.org/W2568673160",
+     "https://openalex.org/W4400226448",
+     "https://openalex.org/W2924005565",
+     "https://openalex.org/W2903998267",
+     "https://openalex.org/W4285223972",
+     "https://openalex.org/W1985357728",
+     "https://openalex.org/W3038163430"
+    ],
+    "abstract_inverted_index": {
+     "This": [
+      0
+     ],
+     "paper": [
+      1
+     ],
+     "is": [
+      2,
+      82,
+      119,
+      155
+     ],
+     "concerned": [
+      3
+     ],
+     "with": [
+      4
+     ],
+     "a": [
+      5,
+      37,
+      101,
+      190
+     ],
+     "class": [
+      6,
+      191
+     ],
+     "of": [
+      7,
+      24,
+      30,
+      46,
+      78,
+      90,
+      116,
+      136,
+      149,
+      163,
+      178,
+      180,
+      192,
+      204
+     ],
+     "discrete-time": [
+      8
+     ],
+     "semi-Markov": [
+      9
+     ],
+     "jump": [
+      10
+     ],
+     "linear": [
+      11
+     ],
+     "systems": [
+      12,
+      43,
+      112,
+      195
+     ],
+     "(S-MJLSs)": [
+      13
+     ],
+     "subject": [
+      14
+     ],
+     "to": [
+      15,
+      68,
+      103,
+      127,
+      198
+     ],
+     "exponentially": [
+      16
+     ],
+     "modulated": [
+      17
+     ],
+     "periodic": [
+      18
+     ],
+     "(EMP)": [
+      19
+     ],
+     "probability": [
+      20
+     ],
+     "density": [
+      21
+     ],
+     "function": [
+      22,
+      154
+     ],
+     "(PDF)": [
+      23
+     ],
+     "sojourn": [
+      25,
+      117,
+      123,
+      137
+     ],
+     "time,": [
+      26,
+      138
+     ],
+     "and": [
+      27,
+      32,
+      62,
+      71,
+      92,
+      202
+     ],
+     "the": [
+      28,
+      41,
+      48,
+      79,
+      98,
+      106,
+      111,
+      114,
+      122,
+      134,
+      141,
+      145,
+      160,
+      176,
+      183,
+      200,
+      205
+     ],
+     "problems": [
+      29
+     ],
+     "stability": [
+      31,
+      61,
+      77,
+      184
+     ],
+     "stabilization": [
+      33,
+      63
+     ],
+     "are": [
+      34,
+      44,
+      65,
+      166,
+      196
+     ],
+     "addressed.": [
+      35
+     ],
+     "Setting": [
+      36
+     ],
+     "relatively": [
+      38
+     ],
+     "large": [
+      39
+     ],
+     "period,": [
+      40
+     ],
+     "considered": [
+      42
+     ],
+     "capable": [
+      45
+     ],
+     "approximating": [
+      47
+     ],
+     "general": [
+      49,
+      80
+     ],
+     "S-MJLSs": [
+      50,
+      81
+     ],
+     "(without": [
+      51
+     ],
+     "any": [
+      52
+     ],
+     "requirements": [
+      53
+     ],
+     "on": [
+      54,
+      133
+     ],
+     "sojourn-time": [
+      55
+     ],
+     "PDFs)": [
+      56
+     ],
+     "for": [
+      57,
+      74,
+      110
+     ],
+     "which": [
+      58,
+      85,
+      139,
+      159
+     ],
+     "numerically": [
+      59,
+      107
+     ],
+     "testable": [
+      60,
+      108
+     ],
+     "conditions": [
+      64,
+      91,
+      109,
+      162
+     ],
+     "rather": [
+      66
+     ],
+     "difficult": [
+      67
+     ],
+     "obtain.": [
+      69
+     ],
+     "Necessary": [
+      70
+     ],
+     "sufficient": [
+      72
+     ],
+     "criterion": [
+      73
+     ],
+     "mean": [
+      75
+     ],
+     "square": [
+      76
+     ],
+     "first": [
+      83
+     ],
+     "derived,": [
+      84
+     ],
+     "involves": [
+      86
+     ],
+     "an": [
+      87
+     ],
+     "infinite": [
+      88
+     ],
+     "number": [
+      89
+     ],
+     "as": [
+      93,
+      168
+     ],
+     "such": [
+      94
+     ],
+     "not": [
+      95
+     ],
+     "checkable.": [
+      96
+     ],
+     "However,": [
+      97
+     ],
+     "developments": [
+      99
+     ],
+     "lay": [
+      100
+     ],
+     "foundation": [
+      102
+     ],
+     "further": [
+      104
+     ],
+     "establish": [
+      105
+     ],
+     "when": [
+      113
+     ],
+     "PDF": [
+      115,
+      135
+     ],
+     "time": [
+      118,
+      124
+     ],
+     "EMP": [
+      120
+     ],
+     "albeit": [
+      121
+     ],
+     "can": [
+      125,
+      174
+     ],
+     "tend": [
+      126
+     ],
+     "infinity.": [
+      128
+     ],
+     "The": [
+      129,
+      151
+     ],
+     "derivations": [
+      130
+     ],
+     "explicitly": [
+      131
+     ],
+     "depend": [
+      132
+     ],
+     "circumvents": [
+      140
+     ],
+     "difficulty": [
+      142
+     ],
+     "in": [
+      143,
+      182
+     ],
+     "obtaining": [
+      144
+     ],
+     "memory": [
+      146
+     ],
+     "transition": [
+      147
+     ],
+     "probabilities": [
+      148
+     ],
+     "S-MJLSs.": [
+      150
+     ],
+     "adopted": [
+      152
+     ],
+     "Lyapunov": [
+      153
+     ],
+     "sojourn-time-dependent": [
+      156
+     ],
+     "(STD),": [
+      157
+     ],
+     "by": [
+      158
+     ],
+     "existence": [
+      161
+     ],
+     "STD": [
+      164
+     ],
+     "controller": [
+      165
+     ],
+     "developed": [
+      167,
+      206
+     ],
+     "well": [
+      169
+     ],
+     "using": [
+      170
+     ],
+     "certain": [
+      171
+     ],
+     "techniques": [
+      172
+     ],
+     "that": [
+      173
+     ],
+     "eliminate": [
+      175
+     ],
+     "terms": [
+      177
+     ],
+     "power": [
+      179
+     ],
+     "matrices": [
+      181
+     ],
+     "conditions.": [
+      185
+     ],
+     "Two": [
+      186
+     ],
+     "illustrative": [
+      187
+     ],
+     "examples": [
+      188
+     ],
+     "including": [
+      189
+     ],
+     "population": [
+      193
+     ],
+     "ecological": [
+      194
+     ],
+     "presented": [
+      197
+     ],
+     "show": [
+      199
+     ],
+     "validity": [
+      201
+     ],
+     "applicability": [
+      203
+     ],
+     "theoretical": [
+      207
+     ],
+     "results.": [
+      208
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2536730668",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 7
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 4
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 12
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 14
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 16
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 19
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 16
+     },
+     {
+      "year": 2019,
+      "cited_by_count": 29
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 20
+     },
+     {
+      "year": 2017,
+      "cited_by_count": 6
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2016-10-28T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2150607130",
+    "doi": "https://doi.org/10.1109/cdc.2007.4434509",
+    "title": "Realization theory of stochastic jump-Markov linear systems",
+    "display_name": "Realization theory of stochastic jump-Markov linear systems",
+    "alternate_titles": [],
+    "relevance_score": 51.6452,
+    "publication_year": 2007,
+    "publication_date": "2007-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W2150607130",
+     "doi": "https://doi.org/10.1109/cdc.2007.4434509",
+     "mag": "2150607130",
+     "arxiv": "https://arxiv.org/abs/1412.5020"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/cdc.2007.4434509",
+     "doi": "https://doi.org/10.1109/cdc.2007.4434509",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/cdc.2007.4434509",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210221977",
+      "display_name": "IEEE Conference on Decision and Control (CDC)",
+      "issn_l": "0191-2216",
+      "issn": [
+       "0191-2216"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2007 46th IEEE Conference on Decision and Control",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W7239958086",
+      "display_name": "2007 46th IEEE Conference on Decision and Control",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W2150607130",
+     "https://openalex.org/W7239958086"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/1412.5020",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5090098518",
+       "display_name": "Mihály Petreczky",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2264-5689",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2264-5689"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I83019370",
+        "display_name": "Eindhoven University of Technology",
+        "ror": "https://ror.org/02c2kyt77",
+        "country_code": "NL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I83019370"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mihaly Petreczky",
+      "raw_affiliation_strings": [
+       "Eindhovan University of Technology, Netherlands",
+       "Eindhoven University of Technology. Eindhoven"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Eindhovan University of Technology, Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I83019370"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Eindhoven University of Technology. Eindhoven",
+        "institution_ids": [
+         "https://openalex.org/I83019370"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5011256828",
+       "display_name": "René Vidal",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1838-0761",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1838-0761"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I145311948",
+        "display_name": "Johns Hopkins University",
+        "ror": "https://ror.org/00za53h95",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I145311948"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Rene Vidal",
+      "raw_affiliation_strings": [
+       "Johns Hopkins University, Baltimore, MD, USA",
+       "Johns Hopkins Univ., Baltimore, MD (USA)"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Johns Hopkins University, Baltimore, MD, USA",
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Johns Hopkins Univ., Baltimore, MD (USA)",
+        "institution_ids": [
+         "https://openalex.org/I145311948"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 6.2803,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 23,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.97161848,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 86,
+     "max": 87
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "4668",
+     "last_page": "4674"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11236",
+     "display_name": "Control Systems and Identification",
+     "score": 0.9696999788284302,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11236",
+      "display_name": "Control Systems and Identification",
+      "score": 0.9696999788284302,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10046",
+      "display_name": "Stability and Control of Uncertain Systems",
+      "score": 0.027000000700354576,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11081",
+      "display_name": "Advanced Control Systems Design",
+      "score": 0.0006000000284984708,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/stochastic-realization-theory",
+      "display_name": "stochastic realization theory",
+      "score": 0.8339999914169312
+     },
+     {
+      "id": "https://openalex.org/keywords/markovian-jump-systems",
+      "display_name": "Markovian jump systems",
+      "score": 0.9900000095367432
+     },
+     {
+      "id": "https://openalex.org/keywords/formal-power-series",
+      "display_name": "formal power series",
+      "score": 0.8579999804496765
+     },
+     {
+      "id": "https://openalex.org/keywords/minimality",
+      "display_name": "minimality",
+      "score": 0.640999972820282
+     },
+     {
+      "id": "https://openalex.org/keywords/reachability",
+      "display_name": "reachability",
+      "score": 0.9369999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/observability",
+      "display_name": "observability",
+      "score": 0.9990000128746033
+     },
+     {
+      "id": "https://openalex.org/keywords/realization-algorithm",
+      "display_name": "realization algorithm",
+      "score": 0.6710000038146973
+     },
+     {
+      "id": "https://openalex.org/keywords/necessary-and-sufficient-conditions",
+      "display_name": "necessary and sufficient conditions",
+      "score": 0.6779999732971191
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2781089630",
+      "wikidata": "https://www.wikidata.org/wiki/Q21856745",
+      "display_name": "Realization (probability)",
+      "level": 2,
+      "score": 0.8772220611572266
+     },
+     {
+      "id": "https://openalex.org/C36299963",
+      "wikidata": "https://www.wikidata.org/wiki/Q1369844",
+      "display_name": "Observability",
+      "level": 2,
+      "score": 0.6644078493118286
+     },
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.594395637512207
+     },
+     {
+      "id": "https://openalex.org/C136643341",
+      "wikidata": "https://www.wikidata.org/wiki/Q1361526",
+      "display_name": "Reachability",
+      "level": 2,
+      "score": 0.5869351625442505
+     },
+     {
+      "id": "https://openalex.org/C205609532",
+      "wikidata": "https://www.wikidata.org/wiki/Q770324",
+      "display_name": "Minimal realization",
+      "level": 3,
+      "score": 0.552783727645874
+     },
+     {
+      "id": "https://openalex.org/C6802819",
+      "wikidata": "https://www.wikidata.org/wiki/Q1072174",
+      "display_name": "Linear system",
+      "level": 2,
+      "score": 0.5025200843811035
+     },
+     {
+      "id": "https://openalex.org/C205203396",
+      "wikidata": "https://www.wikidata.org/wiki/Q612143",
+      "display_name": "Bilinear interpolation",
+      "level": 2,
+      "score": 0.479259729385376
+     },
+     {
+      "id": "https://openalex.org/C112633086",
+      "wikidata": "https://www.wikidata.org/wiki/Q381287",
+      "display_name": "White noise",
+      "level": 2,
+      "score": 0.45979711413383484
+     },
+     {
+      "id": "https://openalex.org/C8272713",
+      "wikidata": "https://www.wikidata.org/wiki/Q176737",
+      "display_name": "Stochastic process",
+      "level": 2,
+      "score": 0.458626925945282
+     },
+     {
+      "id": "https://openalex.org/C159886148",
+      "wikidata": "https://www.wikidata.org/wiki/Q176645",
+      "display_name": "Markov process",
+      "level": 2,
+      "score": 0.45336395502090454
+     },
+     {
+      "id": "https://openalex.org/C2780695682",
+      "wikidata": "https://www.wikidata.org/wiki/Q4005959",
+      "display_name": "Jump",
+      "level": 2,
+      "score": 0.44447317719459534
+     },
+     {
+      "id": "https://openalex.org/C28826006",
+      "wikidata": "https://www.wikidata.org/wiki/Q33521",
+      "display_name": "Applied mathematics",
+      "level": 1,
+      "score": 0.35198336839675903
+     },
+     {
+      "id": "https://openalex.org/C126255220",
+      "wikidata": "https://www.wikidata.org/wiki/Q141495",
+      "display_name": "Mathematical optimization",
+      "level": 1,
+      "score": 0.33257877826690674
+     },
+     {
+      "id": "https://openalex.org/C11413529",
+      "wikidata": "https://www.wikidata.org/wiki/Q8366",
+      "display_name": "Algorithm",
+      "level": 1,
+      "score": 0.16267573833465576
+     },
+     {
+      "id": "https://openalex.org/C134306372",
+      "wikidata": "https://www.wikidata.org/wiki/Q7754",
+      "display_name": "Mathematical analysis",
+      "level": 1,
+      "score": 0.09506687521934509
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C105795698",
+      "wikidata": "https://www.wikidata.org/wiki/Q12483",
+      "display_name": "Statistics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C62520636",
+      "wikidata": "https://www.wikidata.org/wiki/Q944",
+      "display_name": "Quantum mechanics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.1109/cdc.2007.4434509",
+      "doi": "https://doi.org/10.1109/cdc.2007.4434509",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/cdc.2007.4434509",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4210221977",
+       "display_name": "IEEE Conference on Decision and Control (CDC)",
+       "issn_l": "0191-2216",
+       "issn": [
+        "0191-2216"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319808",
+       "host_organization_name": "Institute of Electrical and Electronics Engineers",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+       ],
+       "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+       ],
+       "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2007 46th IEEE Conference on Decision and Control",
+      "raw_type": "proceedings-article"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:1412.5020",
+      "doi": "https://doi.org/10.48550/arxiv.1412.5020",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/1412.5020",
+      "pdf_url": "https://arxiv.org/pdf/1412.5020",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     },
+     {
+      "id": "pmh:oai:CiteSeerX.psu:10.1.1.125.4625",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.125.4625",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "http://www.math.rutgers.edu/~sontag/FTP_DIR/07cdc-papers-refs-eds/0836.pdf",
+      "raw_type": "text"
+     },
+     {
+      "id": "pmh:oai:CiteSeerX.psu:10.1.1.70.4709",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.70.4709",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "http://www.cis.jhu.edu/~rvidal/publications/cdc07-real-final.pdf",
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:1412.5020",
+     "doi": "https://doi.org/10.48550/arxiv.1412.5020",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/1412.5020",
+     "pdf_url": "https://arxiv.org/pdf/1412.5020",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G2989804772",
+      "display_name": "CAREER: Recognition of Dynamic Activities in Unstructured Environments",
+      "funder_award_id": "0447739",
+      "funder_id": "https://openalex.org/F4320306076",
+      "funder_display_name": "National Science Foundation"
+     },
+     {
+      "id": "https://openalex.org/G4353487559",
+      "display_name": null,
+      "funder_award_id": "ONR-N00014",
+      "funder_id": "https://openalex.org/F4320337345",
+      "funder_display_name": "Office of Naval Research"
+     },
+     {
+      "id": "https://openalex.org/G4530855394",
+      "display_name": null,
+      "funder_award_id": "N00014-05-1083",
+      "funder_id": "https://openalex.org/F4320337345",
+      "funder_display_name": "Office of Naval Research"
+     },
+     {
+      "id": "https://openalex.org/G586261681",
+      "display_name": "CRS--EHS: Collaborative Research: An Algebraic Geometric Approach to Hybrid Systems Identification",
+      "funder_award_id": "0509101",
+      "funder_id": "https://openalex.org/F4320306076",
+      "funder_display_name": "National Science Foundation"
+     },
+     {
+      "id": "https://openalex.org/G6671297155",
+      "display_name": null,
+      "funder_award_id": "CAREER",
+      "funder_id": "https://openalex.org/F4320306076",
+      "funder_display_name": "National Science Foundation"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320306076",
+      "display_name": "National Science Foundation",
+      "ror": "https://ror.org/021nxhr62"
+     },
+     {
+      "id": "https://openalex.org/F4320337345",
+      "display_name": "Office of Naval Research",
+      "ror": "https://ror.org/00rk2pe57"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2150607130.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2150607130.grobid-xml"
+    },
+    "referenced_works_count": 39,
+    "referenced_works": [
+     "https://openalex.org/W27611319",
+     "https://openalex.org/W59538625",
+     "https://openalex.org/W100872452",
+     "https://openalex.org/W182219424",
+     "https://openalex.org/W587095264",
+     "https://openalex.org/W1488696470",
+     "https://openalex.org/W1490978409",
+     "https://openalex.org/W1539454732",
+     "https://openalex.org/W1539718883",
+     "https://openalex.org/W1574254865",
+     "https://openalex.org/W1579841578",
+     "https://openalex.org/W1591655516",
+     "https://openalex.org/W1602828814",
+     "https://openalex.org/W1966384998",
+     "https://openalex.org/W1968049934",
+     "https://openalex.org/W1970122508",
+     "https://openalex.org/W1992094168",
+     "https://openalex.org/W1992151670",
+     "https://openalex.org/W1992922836",
+     "https://openalex.org/W2009180289",
+     "https://openalex.org/W2025587889",
+     "https://openalex.org/W2039083270",
+     "https://openalex.org/W2039189339",
+     "https://openalex.org/W2053857396",
+     "https://openalex.org/W2063532086",
+     "https://openalex.org/W2074945926",
+     "https://openalex.org/W2092726230",
+     "https://openalex.org/W2106587426",
+     "https://openalex.org/W2107886288",
+     "https://openalex.org/W2119495590",
+     "https://openalex.org/W2148659099",
+     "https://openalex.org/W2151613785",
+     "https://openalex.org/W2153495320",
+     "https://openalex.org/W2166496770",
+     "https://openalex.org/W2169862119",
+     "https://openalex.org/W2327769779",
+     "https://openalex.org/W2578503119",
+     "https://openalex.org/W7042787926",
+     "https://openalex.org/W7070958061"
+    ],
+    "related_works": [
+     "https://openalex.org/W2621373471",
+     "https://openalex.org/W2057959289",
+     "https://openalex.org/W2082207774",
+     "https://openalex.org/W1793090933",
+     "https://openalex.org/W2895724183",
+     "https://openalex.org/W2124512774",
+     "https://openalex.org/W1993673071",
+     "https://openalex.org/W2116999811",
+     "https://openalex.org/W3004532219",
+     "https://openalex.org/W2077787650"
+    ],
+    "abstract_inverted_index": {
+     "We": [
+      0,
+      12,
+      35
+     ],
+     "present": [
+      1
+     ],
+     "a": [
+      2,
+      21,
+      25,
+      38,
+      66,
+      71
+     ],
+     "stochastic": [
+      3,
+      7,
+      55,
+      67
+     ],
+     "realization": [
+      4,
+      39,
+      56,
+      68
+     ],
+     "theory": [
+      5,
+      82
+     ],
+     "for": [
+      6,
+      18,
+      52,
+      58,
+      70
+     ],
+     "jump-Markov": [
+      8
+     ],
+     "linear": [
+      9
+     ],
+     "systems": [
+      10,
+      76
+     ],
+     "(JMLSs).": [
+      11
+     ],
+     "derive": [
+      13
+     ],
+     "necessary": [
+      14
+     ],
+     "and": [
+      15,
+      33,
+      41,
+      63
+     ],
+     "sufficient": [
+      16
+     ],
+     "conditions": [
+      17
+     ],
+     "existence": [
+      19
+     ],
+     "of": [
+      20,
+      27,
+      31,
+      65,
+      74,
+      83
+     ],
+     "realization,": [
+      22
+     ],
+     "along": [
+      23
+     ],
+     "with": [
+      24,
+      77
+     ],
+     "characterization": [
+      26
+     ],
+     "minimality": [
+      28,
+      44
+     ],
+     "in": [
+      29
+     ],
+     "terms": [
+      30
+     ],
+     "reachability": [
+      32
+     ],
+     "observability.": [
+      34
+     ],
+     "also": [
+      36
+     ],
+     "sketch": [
+      37
+     ],
+     "algorithm": [
+      40
+     ],
+     "argue": [
+      42
+     ],
+     "that": [
+      43
+     ],
+     "can": [
+      45
+     ],
+     "be": [
+      46
+     ],
+     "checked": [
+      47
+     ],
+     "algorithmically.": [
+      48
+     ],
+     "The": [
+      49
+     ],
+     "main": [
+      50
+     ],
+     "tool": [
+      51
+     ],
+     "solving": [
+      53
+     ],
+     "the": [
+      54,
+      61,
+      81
+     ],
+     "problem": [
+      57,
+      69
+     ],
+     "JMLSs": [
+      59
+     ],
+     "is": [
+      60
+     ],
+     "formulation": [
+      62
+     ],
+     "solution": [
+      64
+     ],
+     "general": [
+      72
+     ],
+     "class": [
+      73
+     ],
+     "bilinear": [
+      75
+     ],
+     "nonwhite-noise": [
+      78
+     ],
+     "inputs": [
+      79
+     ],
+     "using": [
+      80
+     ],
+     "formal": [
+      84
+     ],
+     "power": [
+      85
+     ],
+     "series.": [
+      86
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2150607130",
+    "counts_by_year": [
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2019,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2017,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2016,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2014,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2013,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2016-06-24T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "case_id": "case_aa1266b48f",
+ "input": {
+  "problem": "extra",
+  "title": "What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?",
+  "first_author": "Jeffrey S. Berns",
+  "lab_year": "",
+  "openalex_year": "2023",
+  "venue": "Clinical Journal of the American Society of Nephrology",
+  "doi": "10.2215/cjn.0000000000000184",
+  "openalex_url": "https://openalex.org/W4367302290",
+  "other_authors": "",
+  "case_id": "case_aa1266b48f"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?\", \"first_author\": \"Jeffrey S. Berns\", \"lab_year\": \"\", \"openalex_year\": \"2023\", \"venue\": \"Clinical Journal of the American Society of Nephrology\", \"doi\": \"10.2215/cjn.0000000000000184\", \"openalex_url\": \"https://openalex.org/W4367302290\", \"other_authors\": \"\", \"case_id\": \"case_aa1266b48f\"}}\nFACTS:\n[C1] Crossref title: What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?\n[C2] Crossref author 1: Jeffrey S. Berns (Renal, Electrolyte, and Hypertension Division, Hospital of the University of Pennsylvania, Perelman School of Medicine at the University of Pennsylvania, Philadelphia, Pennsylvania)\n[C3] Crossref issued year: 2023\n[C4] Crossref print year: 2023\n[C5] Crossref online year: 2023\n[C6] Crossref container: Clinical Journal of the American Society of Nephrology; type: journal-article\n[O1] OpenAlex title: What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?\n[O2] OpenAlex year: 2023; publication date: 2023-04-28\n[O3] OpenAlex author 1: Jeffrey S. Berns (Hospital of the University of Pennsylvania (https://ror.org/02917wp91), University of Pennsylvania (https://ror.org/00b30xv10)); author ID: A5025629807\n[O4] OpenAlex location: Clinical Journal of the American Society of Nephrology; version: publishedVersion; DOI: 10.2215/cjn.0000000000000184; landing page: https://doi.org/10.2215/cjn.0000000000000184; primary: False\n[O5] OpenAlex location: PubMed Central; version: publishedVersion; DOI: none; landing page: https://www.ncbi.nlm.nih.gov/pmc/articles/10637450; primary: False\n[O6] OpenAlex location: PubMed; version: publishedVersion; DOI: none; landing page: https://pubmed.ncbi.nlm.nih.gov/37116458; primary: False\n[S1] OpenAlex search result 1 (default): What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?; year: 2023; DOI: 10.2215/cjn.0000000000000184; authors: Jeffrey S. Berns (1 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Hypoxia-Inducible Factor Prolyl Hydroxylase Inhibitors as a New Treatment Option for Anemia in Chronic Kidney Disease; year: 2024; DOI: 10.3390/biomedicines12081884; authors: Piotr Bartnicki (1 authors); similarity: 0.507\n[S3] OpenAlex search result 3 (default): Efficacy and safety of daprodustat in patients on peritoneal dialysis in the ASCEND-D trial; year: 2024; DOI: 10.1093/ndt/gfae273; authors: Indranil Dasgupta, Amy M. Meadowcroft, Purav R. Bhatt, Ajay K. Singh (16 authors); similarity: 0.492\n[S4] OpenAlex search result 4 (default): Hypoxia-inducible factor-prolyl hydroxylase inhibitors for treatment of anemia in chronic kidney disease: a systematic review and network meta-analysis; year: 2024; DOI: 10.3389/fphar.2024.1406588; authors: Song Ren, Yurong Zhao, Jingyu Wu, Yunlin Feng (5 authors); similarity: 0.471\n[S5] OpenAlex search result 5 (default): Treatment of Anemia in Kidney Disease: Beyond Erythropoietin; year: 2021; DOI: 10.1016/j.ekir.2021.05.028; authors: Jay B. Wish (1 authors); similarity: 0.408\n[L1] Lab list match 1 (golden): Thorough Analysis and Reasoning of Environmental Factors on End-to-End Driving in Pedestrian Zones.; first author: Jan; year: 2023; venue: Proceedings of the 20th International Conference on Informatics in Control, Automation and Robotics; similarity: 0.398\n[L2] Lab list match 2 (golden): Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.; first author: Jan; year: 2024; venue: SN Computer Science; similarity: 0.388\n[L3] Lab list match 3 (golden): Foundations of Probabilistic Behavior Networks Aiming for Structured, Distributed Control of Complex Systems like Legged Robots.; first author: Vonwirth; year: 2024; venue: 2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob); similarity: 0.383"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.2215/cjn.0000000000000184",
+    "title": "What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?",
+    "author_count": 1,
+    "authors": [
+     {
+      "name": "Jeffrey S. Berns",
+      "given": "Jeffrey S.",
+      "family": "Berns",
+      "position": 1,
+      "affiliations": [
+       "Renal, Electrolyte, and Hypertension Division, Hospital of the University of Pennsylvania, Perelman School of Medicine at the University of Pennsylvania, Philadelphia, Pennsylvania"
+      ]
+     }
+    ],
+    "years": {
+     "issued": 2023,
+     "print": 2023,
+     "online": 2023
+    },
+    "conference_name": "",
+    "conference_year": null,
+    "container_title": "Clinical Journal of the American Society of Nephrology",
+    "type": "journal-article"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4367302290",
+    "title": "What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?",
+    "year": 2023,
+    "date": "2023-04-28",
+    "type": "article",
+    "author_count": 1,
+    "authors": [
+     {
+      "name": "Jeffrey S. Berns",
+      "family": "Berns",
+      "position": 1,
+      "author_id": "A5025629807",
+      "affiliations": [
+       {
+        "name": "Hospital of the University of Pennsylvania",
+        "ror": "https://ror.org/02917wp91"
+       },
+       {
+        "name": "University of Pennsylvania",
+        "ror": "https://ror.org/00b30xv10"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Clinical Journal of the American Society of Nephrology",
+      "landing_page_url": "https://doi.org/10.2215/cjn.0000000000000184",
+      "doi": "10.2215/cjn.0000000000000184",
+      "version": "publishedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "PubMed Central",
+      "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10637450",
+      "doi": "",
+      "version": "publishedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "PubMed",
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/37116458",
+      "doi": "",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4367302290",
+     "title": "What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?",
+     "year": 2023,
+     "doi": "10.2215/cjn.0000000000000184",
+     "source": "default",
+     "similarity": 1.0,
+     "author_count": 1,
+     "authors": [
+      "Jeffrey S. Berns"
+     ]
+    },
+    {
+     "openalex_id": "W4401705136",
+     "title": "Hypoxia-Inducible Factor Prolyl Hydroxylase Inhibitors as a New Treatment Option for Anemia in Chronic Kidney Disease",
+     "year": 2024,
+     "doi": "10.3390/biomedicines12081884",
+     "source": "default",
+     "similarity": 0.507,
+     "author_count": 1,
+     "authors": [
+      "Piotr Bartnicki"
+     ]
+    },
+    {
+     "openalex_id": "W4406427927",
+     "title": "Efficacy and safety of daprodustat in patients on peritoneal dialysis in the ASCEND-D trial",
+     "year": 2024,
+     "doi": "10.1093/ndt/gfae273",
+     "source": "default",
+     "similarity": 0.492,
+     "author_count": 16,
+     "authors": [
+      "Indranil Dasgupta",
+      "Amy M. Meadowcroft",
+      "Purav R. Bhatt",
+      "Ajay K. Singh"
+     ]
+    },
+    {
+     "openalex_id": "W4400497255",
+     "title": "Hypoxia-inducible factor-prolyl hydroxylase inhibitors for treatment of anemia in chronic kidney disease: a systematic review and network meta-analysis",
+     "year": 2024,
+     "doi": "10.3389/fphar.2024.1406588",
+     "source": "default",
+     "similarity": 0.471,
+     "author_count": 5,
+     "authors": [
+      "Song Ren",
+      "Yurong Zhao",
+      "Jingyu Wu",
+      "Yunlin Feng"
+     ]
+    },
+    {
+     "openalex_id": "W3173115516",
+     "title": "Treatment of Anemia in Kidney Disease: Beyond Erythropoietin",
+     "year": 2021,
+     "doi": "10.1016/j.ekir.2021.05.028",
+     "source": "default",
+     "similarity": 0.408,
+     "author_count": 1,
+     "authors": [
+      "Jay B. Wish"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Thorough Analysis and Reasoning of Environmental Factors on End-to-End Driving in Pedestrian Zones.",
+     "first_author": "Jan",
+     "year": "2023",
+     "venue": "Proceedings of the 20th International Conference on Informatics in Control, Automation and Robotics",
+     "similarity": 0.398
+    },
+    {
+     "source": "golden",
+     "title": "Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.",
+     "first_author": "Jan",
+     "year": "2024",
+     "venue": "SN Computer Science",
+     "similarity": 0.388
+    },
+    {
+     "source": "golden",
+     "title": "Foundations of Probabilistic Behavior Networks Aiming for Structured, Distributed Control of Complex Systems like Legged Robots.",
+     "first_author": "Vonwirth",
+     "year": "2024",
+     "venue": "2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob)",
+     "similarity": 0.383
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Jeffrey S. Berns (Renal, Electrolyte, and Hypertension Division, Hospital of the University of Pennsylvania, Perelman School of Medicine at the University of Pennsylvania, Philadelphia, Pennsylvania)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2023"
+  },
+  {
+   "id": "C4",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2023"
+  },
+  {
+   "id": "C5",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2023"
+  },
+  {
+   "id": "C6",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Clinical Journal of the American Society of Nephrology; type: journal-article"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2023; publication date: 2023-04-28"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Jeffrey S. Berns (Hospital of the University of Pennsylvania (https://ror.org/02917wp91), University of Pennsylvania (https://ror.org/00b30xv10)); author ID: A5025629807",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Clinical Journal of the American Society of Nephrology; version: publishedVersion; DOI: 10.2215/cjn.0000000000000184; landing page: https://doi.org/10.2215/cjn.0000000000000184; primary: False"
+  },
+  {
+   "id": "O5",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: PubMed Central; version: publishedVersion; DOI: none; landing page: https://www.ncbi.nlm.nih.gov/pmc/articles/10637450; primary: False"
+  },
+  {
+   "id": "O6",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: PubMed; version: publishedVersion; DOI: none; landing page: https://pubmed.ncbi.nlm.nih.gov/37116458; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (default): What Is the Role of Daprodustat in Treatment of Anemia in People on Maintenance Dialysis?; year: 2023; DOI: 10.2215/cjn.0000000000000184; authors: Jeffrey S. Berns (1 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (default): Hypoxia-Inducible Factor Prolyl Hydroxylase Inhibitors as a New Treatment Option for Anemia in Chronic Kidney Disease; year: 2024; DOI: 10.3390/biomedicines12081884; authors: Piotr Bartnicki (1 authors); similarity: 0.507"
+  },
+  {
+   "id": "S3",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 3 (default): Efficacy and safety of daprodustat in patients on peritoneal dialysis in the ASCEND-D trial; year: 2024; DOI: 10.1093/ndt/gfae273; authors: Indranil Dasgupta, Amy M. Meadowcroft, Purav R. Bhatt, Ajay K. Singh (16 authors); similarity: 0.492"
+  },
+  {
+   "id": "S4",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 4 (default): Hypoxia-inducible factor-prolyl hydroxylase inhibitors for treatment of anemia in chronic kidney disease: a systematic review and network meta-analysis; year: 2024; DOI: 10.3389/fphar.2024.1406588; authors: Song Ren, Yurong Zhao, Jingyu Wu, Yunlin Feng (5 authors); similarity: 0.471"
+  },
+  {
+   "id": "S5",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 5 (default): Treatment of Anemia in Kidney Disease: Beyond Erythropoietin; year: 2021; DOI: 10.1016/j.ekir.2021.05.028; authors: Jay B. Wish (1 authors); similarity: 0.408"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Thorough Analysis and Reasoning of Environmental Factors on End-to-End Driving in Pedestrian Zones.; first author: Jan; year: 2023; venue: Proceedings of the 20th International Conference on Informatics in Control, Automation and Robotics; similarity: 0.398"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.; first author: Jan; year: 2024; venue: SN Computer Science; similarity: 0.388"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Foundations of Probabilistic Behavior Networks Aiming for Structured, Distributed Control of Complex Systems like Legged Robots.; first author: Vonwirth; year: 2024; venue: 2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob); similarity: 0.383"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\":\"wrong_author\",\"reason\":\"The Berns on this paper is Jeffrey S. Berns at the University of Pennsylvania, not Karsten Berns of RRLab. The lab list contains no version of this nephrology paper.\",\"evidence\":[\"C2\",\"O3\"]}"
+ ],
+ "answer": {
+  "verdict": "wrong_author",
+  "reason": "The Berns on this paper is Jeffrey S. Berns at the University of Pennsylvania, not Karsten Berns of RRLab. The lab list contains no version of this nephrology paper.",
+  "evidence": [
+   "C2",
+   "O3"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1998,
+ "completion_tokens": 181,
+ "cost_usd": 0.0008166,
+ "elapsed_seconds": 1.236,
+ "completed": true,
+ "source": "trap",
+ "source_case_id": "trap_04"
+}

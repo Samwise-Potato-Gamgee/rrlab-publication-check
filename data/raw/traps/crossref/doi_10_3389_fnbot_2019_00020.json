@@ -1,0 +1,731 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     7
+    ]
+   ],
+   "date-time": "2026-05-07T23:07:50Z",
+   "timestamp": 1778195270023,
+   "version": "3.51.4"
+  },
+  "reference-count": 41,
+  "publisher": "Frontiers Media SA",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       5,
+       17
+      ]
+     ],
+     "date-time": "2019-05-17T00:00:00Z",
+     "timestamp": 1558051200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100011102",
+    "name": "Seventh Framework Programme",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "600698"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "600698"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100011102",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003130",
+    "name": "Fonds Wetenschappelijk Onderzoek",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100003130",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "frontiersin.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Front. Neurorobot."
+  ],
+  "DOI": "10.3389/fnbot.2019.00020",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     17
+    ]
+   ],
+   "date-time": "2019-05-17T12:53:52Z",
+   "timestamp": 1558097632000
+  },
+  "update-policy": "https://doi.org/10.3389/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 25,
+  "title": [
+   "A Variable Stiffness Actuator Module With Favorable Mass Distribution for a Bio-inspired Biped Robot"
+  ],
+  "prefix": "10.3389",
+  "volume": "13",
+  "author": [
+   {
+    "given": "David",
+    "family": "Rodriguez-Cianca",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Maarten",
+    "family": "Weckx",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Rene",
+    "family": "Jimenez-Fabian",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Diego",
+    "family": "Torricelli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jose",
+    "family": "Gonzalez-Vargas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "M.Carmen",
+    "family": "Sanchez-Villamañan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Massimo",
+    "family": "Sartori",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Bram",
+    "family": "Vanderborght",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "J. Luis",
+    "family": "Pons",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Dirk",
+    "family": "Lefeber",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "1965",
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     17
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "B1",
+    "doi-asserted-by": "publisher",
+    "first-page": "515",
+    "DOI": "10.1249/mss.0b013e31802b3562",
+    "article-title": "The effects of adding mass to the legs on the energetics and biomechanics of walking",
+    "volume": "39",
+    "author": "Browning",
+    "year": "2007",
+    "journal-title": "Med. Sci. Sports Exe."
+   },
+   {
+    "key": "B2",
+    "first-page": "5090",
+    "article-title": "Vsa-cubebot: a modular variable stiffness platform for multiple degrees of freedom robots,",
+    "volume-title": "IEEE International Conference on Robotics and Automation (ICRA)",
+    "author": "Catalano",
+    "year": "2011"
+   },
+   {
+    "key": "B3",
+    "doi-asserted-by": "publisher",
+    "first-page": "889",
+    "DOI": "10.1109/TMECH.2014.2324036",
+    "article-title": "An adjustable compliant joint for lower-limb exoskeletons",
+    "volume": "20",
+    "author": "Cestari",
+    "year": "2015",
+    "journal-title": "IEEE/ASME Trans. Mech."
+   },
+   {
+    "key": "B4",
+    "doi-asserted-by": "publisher",
+    "first-page": "1082",
+    "DOI": "10.1126/science.1107799",
+    "article-title": "Efficient bipedal robots based on passive-dynamic walkers",
+    "volume": "307",
+    "author": "Collins",
+    "year": "2005",
+    "journal-title": "Science"
+   },
+   {
+    "key": "B5",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1115/1.4030388",
+    "article-title": "Rapid manufacture of novel variable impedance robots",
+    "volume": "8",
+    "author": "Enoch",
+    "year": "2015",
+    "journal-title": "J. Mech. Robot."
+   },
+   {
+    "key": "B6",
+    "doi-asserted-by": "crossref",
+    "first-page": "181",
+    "DOI": "10.1016/0021-9290(95)00029-1",
+    "article-title": "Leg stiffness and stride frequency in human running",
+    "volume": "29",
+    "author": "Farley",
+    "year": "1996",
+    "journal-title": "J. Biomech."
+   },
+   {
+    "key": "B7",
+    "doi-asserted-by": "crossref",
+    "first-page": "989",
+    "DOI": "10.1098/rspb.1998.0388",
+    "article-title": "Running in the real world: Adjusting leg stiffness for different surfaces",
+    "volume": "265",
+    "author": "Ferris",
+    "year": "1998",
+    "journal-title": "Proc. R. Soc. Lond B Bio. Sci."
+   },
+   {
+    "key": "B8",
+    "doi-asserted-by": "publisher",
+    "first-page": "589",
+    "DOI": "10.1109/TMECH.2013.2251894",
+    "article-title": "The variable stiffness actuator vsaut-ii: mechanical design, modeling, and identification",
+    "volume": "19",
+    "author": "Groothuis",
+    "year": "2014",
+    "journal-title": "IEEE/ASME Trans. Mech."
+   },
+   {
+    "key": "B9",
+    "article-title": "Double inverted pendulum model of reactive human stance control,",
+    "volume-title": "Multibody Dynamics",
+    "author": "Hettich",
+    "year": "2011"
+   },
+   {
+    "key": "B10",
+    "doi-asserted-by": "crossref",
+    "first-page": "787",
+    "DOI": "10.1007/3-540-29461-9_77",
+    "article-title": "Ankle joints and flat feet in dynamic walking,",
+    "volume-title": "Climbing and Walking Robots",
+    "author": "Hobbelen",
+    "year": "2005"
+   },
+   {
+    "key": "B11",
+    "doi-asserted-by": "publisher",
+    "first-page": "598",
+    "DOI": "10.1109/TMECH.2012.2213608",
+    "article-title": "Step length and velocity control of dynamic bipedal walking robot with adaptable compliant joints",
+    "volume": "18",
+    "author": "Huang",
+    "year": "2013",
+    "journal-title": "IEEE/ASME Trans. Mech."
+   },
+   {
+    "key": "B12",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1109/TMECH.2012.2218615",
+    "article-title": "A new actuator with adjustable stiffness based on a variable ratio lever mechanism",
+    "volume": "19",
+    "author": "Jafari",
+    "year": "2012",
+    "journal-title": "IEEE/ASME Trans. Mech."
+   },
+   {
+    "key": "B13",
+    "doi-asserted-by": "publisher",
+    "first-page": "1866",
+    "DOI": "10.1109/TMECH.2018.2841193",
+    "article-title": "Online reconfiguration of a variable-stiffness actuator",
+    "volume": "23",
+    "author": "Jimenez-Fabian",
+    "year": "2018",
+    "journal-title": "IEEE/ASME Trans. Mech"
+   },
+   {
+    "key": "B14",
+    "doi-asserted-by": "crossref",
+    "first-page": "4000",
+    "DOI": "10.1109/IROS.2012.6385728",
+    "article-title": "Development of the lower limbs for a humanoid robot",
+    "author": "Kim",
+    "year": "2012",
+    "journal-title": "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+   },
+   {
+    "key": "B15",
+    "doi-asserted-by": "crossref",
+    "first-page": "2895",
+    "DOI": "10.1109/IROS.2012.6385484",
+    "article-title": "Antagonistic control of multi-dof joint.",
+    "volume-title": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+    "author": "Koganezawa",
+    "year": "2012"
+   },
+   {
+    "key": "B16",
+    "unstructured": "Control of bipedal walking exploiting postural reflexes and passive dynamics, LukschT. BernsK. IEEE International Conference on Applied Bionics and Biomechanics (ICABB)2010"
+   },
+   {
+    "key": "B17",
+    "doi-asserted-by": "publisher",
+    "first-page": "62",
+    "DOI": "10.1177/027836499000900206",
+    "article-title": "Passive dynamic walking",
+    "volume": "9",
+    "author": "McGeer",
+    "year": "1990",
+    "journal-title": "I. J. Robotic Res."
+   },
+   {
+    "key": "B18",
+    "doi-asserted-by": "crossref",
+    "first-page": "294",
+    "DOI": "10.1109/ICHR.2007.4813883",
+    "article-title": "An advanced musculoskeletal humanoid kojiro,",
+    "volume-title": "2007 7th IEEE-RAS International Conference on Humanoid Robots",
+    "author": "Mizuuchi",
+    "year": "2007"
+   },
+   {
+    "key": "B19",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1109/HUMANOIDS.2012.6651491",
+    "article-title": "Design concept of detail musculoskeletal humanoid kenshiro-toward a real human body musculoskeletal simulator,",
+    "volume-title": "2012 12th IEEE-RAS International Conference on Humanoid Robots (Humanoids 2012)",
+    "author": "Nakanishi",
+    "year": "2012"
+   },
+   {
+    "key": "B20",
+    "first-page": "1817",
+    "article-title": "Walk-man humanoid lower body design optimization for enhanced physical performance,",
+    "volume-title": "IEEE International Conference on Robotics and Automation",
+    "author": "Negrello",
+    "year": "2016"
+   },
+   {
+    "key": "B21",
+    "doi-asserted-by": "publisher",
+    "first-page": "1080",
+    "DOI": "10.1109/TMECH.2013.2270435",
+    "article-title": "Design and control considerations for high-performance series elastic actuators",
+    "volume": "19",
+    "author": "Paine",
+    "year": "2014",
+    "journal-title": "IEEE/ASME Trans. Mech."
+   },
+   {
+    "key": "B22",
+    "doi-asserted-by": "crossref",
+    "first-page": "7",
+    "DOI": "10.1109/HUMANOIDS.2014.7041310",
+    "article-title": "Realising herbert: an affordable design approach of an anthropometrically correct compliant humanoid robot,",
+    "volume-title": "IEEE-RAS International Conference on Humanoid Robots",
+    "author": "Pierce",
+    "year": "2014"
+   },
+   {
+    "key": "B23",
+    "doi-asserted-by": "crossref",
+    "first-page": "1059",
+    "DOI": "10.1109/MED.2011.5983000",
+    "article-title": "Anthropomimetic robot with passive compliance-contact dynamics and control,",
+    "volume-title": "2011 19th Mediterranean Conference on Control & Automation (MED)",
+    "author": "Potkonjak",
+    "year": "2011"
+   },
+   {
+    "key": "B24",
+    "doi-asserted-by": "crossref",
+    "first-page": "264",
+    "DOI": "10.1109/HUMANOIDS.2015.7363545",
+    "article-title": "A compliant 2-dof ankle-foot system for a biologically inspired humanoid robot,",
+    "volume-title": "2015 IEEE-RAS 15th International Conference on Humanoid Robots (Humanoids)",
+    "author": "Rodríguez-Cianca",
+    "year": "2015"
+   },
+   {
+    "key": "B25",
+    "doi-asserted-by": "publisher",
+    "first-page": "1080",
+    "DOI": "10.1109/TMECH.2015.2493359",
+    "article-title": "Development and control of a compliant asymmetric antagonistic actuator for energy efficient mobility",
+    "volume": "21",
+    "author": "Roozing",
+    "year": "2015",
+    "journal-title": "IEEE/ASME Trans. Mech."
+   },
+   {
+    "key": "B26",
+    "doi-asserted-by": "publisher",
+    "first-page": "562",
+    "DOI": "10.1109/TBME.2012.2230261",
+    "article-title": "The difference between stiffness and quasi-stiffness in the context of biomechanical modeling",
+    "volume": "60",
+    "author": "Rouse",
+    "year": "2013",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "B27",
+    "doi-asserted-by": "publisher",
+    "first-page": "649",
+    "DOI": "10.1249/01.MSS.0000159007.56083.96",
+    "article-title": "Manipulations of leg mass and moment of inertia: effects on energy cost of walking",
+    "volume": "37",
+    "author": "Royer",
+    "year": "2005",
+    "journal-title": "Med. Sci. Sports Exe."
+   },
+   {
+    "key": "B28",
+    "doi-asserted-by": "publisher",
+    "first-page": "2509",
+    "DOI": "10.1152/jn.00989.2014",
+    "article-title": "Modeling and simulating the neuromuscular mechanisms regulating ankle and knee joint stiffness during human locomotion",
+    "volume": "114",
+    "author": "Sartori",
+    "year": "2015",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "B29",
+    "doi-asserted-by": "publisher",
+    "first-page": "1422",
+    "DOI": "10.1016/j.apergo.2014.04.009",
+    "article-title": "Metabolic rate of carrying added mass: a function of walking speed, carried mass and mass location",
+    "volume": "45",
+    "author": "Schertzer",
+    "year": "2014",
+    "journal-title": "Appl. Ergonom."
+   },
+   {
+    "key": "B30",
+    "first-page": "1786",
+    "article-title": "Dimensioning and evaluation of the elastic element in a variable torsion stiffness actuator,",
+    "volume-title": "IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM)",
+    "author": "Schuy",
+    "year": "2013"
+   },
+   {
+    "key": "B31",
+    "doi-asserted-by": "crossref",
+    "first-page": "383",
+    "DOI": "10.1007/978-3-540-36119-0_18",
+    "article-title": "Running and walking with compliant legs,",
+    "author": "Seyfarth",
+    "year": "2006",
+    "journal-title": "Fast Motions in Biomechanics and Robotics"
+   },
+   {
+    "key": "B32",
+    "doi-asserted-by": "publisher",
+    "first-page": "e81841",
+    "DOI": "10.1371/journal.pone.0081841",
+    "article-title": "Estimation of quasi-stiffness of the human hip in the stance phase of walking",
+    "volume": "8",
+    "author": "Shamaei",
+    "year": "2013",
+    "journal-title": "PLoS ONE"
+   },
+   {
+    "key": "B33",
+    "doi-asserted-by": "publisher",
+    "first-page": "051002",
+    "DOI": "10.1088/1748-3190/11/5/051002",
+    "article-title": "Human-like compliant locomotion: state of the art of robotic implementations",
+    "volume": "11",
+    "author": "Torricelli",
+    "year": "2016",
+    "journal-title": "Bioinspir. Biomimet."
+   },
+   {
+    "key": "B34",
+    "first-page": "673",
+    "article-title": "Compliant humanoid coman: optimal joint stiffness tuning for modal frequency control,",
+    "volume-title": "IEEE International Conference on Robotics and Automation",
+    "author": "Tsagarakis",
+    "year": "2013"
+   },
+   {
+    "key": "B35",
+    "doi-asserted-by": "publisher",
+    "first-page": "761",
+    "DOI": "10.1016/j.robot.2007.03.001",
+    "article-title": "MACCEPA, the mechanically adjustable compliance and controllable equilibrium position actuator: Design and implementation in a biped robot",
+    "volume": "55",
+    "author": "Van Ham",
+    "year": "2007",
+    "journal-title": "Robot. Auton. Syst."
+   },
+   {
+    "key": "B36",
+    "doi-asserted-by": "publisher",
+    "first-page": "1601",
+    "DOI": "10.1016/j.robot.2013.06.009",
+    "article-title": "Variable impedance actuators: a review",
+    "volume": "61",
+    "author": "Vanderborght",
+    "year": "2013",
+    "journal-title": "Robot. Auton. Syst."
+   },
+   {
+    "key": "B37",
+    "doi-asserted-by": "publisher",
+    "first-page": "55",
+    "DOI": "10.1007/s10514-011-9230-7",
+    "article-title": "Maccepa 2.0: Compliant actuator used for energy efficient hopping robot chobino1d",
+    "volume": "31",
+    "author": "Vanderborght",
+    "year": "2011",
+    "journal-title": "Auton. Robots"
+   },
+   {
+    "key": "B38",
+    "doi-asserted-by": "publisher",
+    "first-page": "1027",
+    "DOI": "10.1163/156855308X324749",
+    "article-title": "Overview of the lucy project: dynamic stabilization of a biped powered by pneumatic artificial muscles",
+    "volume": "22",
+    "author": "Vanderborght",
+    "year": "2008",
+    "journal-title": "Adv. Robot."
+   },
+   {
+    "key": "B39",
+    "author": "Vukobratović",
+    "year": "1975",
+    "journal-title": "Legged Locomotion Robots and Anthropomorphic Mechanisms"
+   },
+   {
+    "key": "B40",
+    "doi-asserted-by": "publisher",
+    "first-page": "157",
+    "DOI": "10.1142/S0219843604000083",
+    "article-title": "Zero-moment point-thirty five years of its life",
+    "volume": "1",
+    "author": "Vukobratović",
+    "year": "2004",
+    "journal-title": "Int. J. Human. Robot."
+   },
+   {
+    "key": "B41",
+    "doi-asserted-by": "publisher",
+    "first-page": "20",
+    "DOI": "10.3390/act3020020",
+    "article-title": "A two-degree of freedom variable stiffness actuator based on the maccepa concept",
+    "volume": "3",
+    "author": "Weckx",
+    "year": "2014",
+    "journal-title": "Actuators"
+   }
+  ],
+  "container-title": [
+   "Frontiers in Neurorobotics"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://www.frontiersin.org/article/10.3389/fnbot.2019.00020/full",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     11,
+     25
+    ]
+   ],
+   "date-time": "2019-11-25T16:39:16Z",
+   "timestamp": 1574699956000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.frontiersin.org/article/10.3389/fnbot.2019.00020/full"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     17
+    ]
+   ]
+  },
+  "references-count": 41,
+  "alternative-id": [
+   "10.3389/fnbot.2019.00020"
+  ],
+  "URL": "https://doi.org/10.3389/fnbot.2019.00020",
+  "relation": {},
+  "ISSN": [
+   "1662-5218"
+  ],
+  "issn-type": [
+   {
+    "value": "1662-5218",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     17
+    ]
+   ]
+  },
+  "article-number": "20"
+ }
+}

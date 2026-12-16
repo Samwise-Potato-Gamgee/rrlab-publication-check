@@ -1,0 +1,5037 @@
+{
+ "query": "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation",
+ "corpus": "default",
+ "response": {
+  "meta": {
+   "count": 13,
+   "db_response_time_ms": 180,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (LSSF-Net: Lightweight segmentation with self-awareness spatial attention \"and\" focal modulation) in the title, abstract, or full text",
+    "x_new_oql": "get works with (LSSF-Net: Lightweight segmentation with self-awareness spatial attention \"and\" focal modulation) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "LSSF-Net: Lightweight segmentation with self-awareness spatial attention and focal modulation",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:LSSF-Net: Lightweight segmentation with self-awareness spatial attention and focal modulation&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4404257484",
+    "doi": "https://doi.org/10.1016/j.artmed.2024.103012",
+    "title": "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation",
+    "display_name": "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation",
+    "alternate_titles": [],
+    "relevance_score": 516.5365,
+    "publication_year": 2024,
+    "publication_date": "2024-11-12",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4404257484",
+     "doi": "https://doi.org/10.1016/j.artmed.2024.103012",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/39547075",
+     "arxiv": "https://arxiv.org/abs/2409.01572"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1016/j.artmed.2024.103012",
+     "doi": "https://doi.org/10.1016/j.artmed.2024.103012",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.artmed.2024.103012",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S42468263",
+      "display_name": "Artificial Intelligence in Medicine",
+      "issn_l": "0933-3657",
+      "issn": [
+       "0933-3657",
+       "1873-2860"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "ccf-c",
+       "cwts-core",
+       "dongbi-c",
+       "doyens",
+       "jufo-2",
+       "ki-jl-2",
+       "medline",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Artificial Intelligence in Medicine",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4404257484"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/2409.01572",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Hamza Farooq",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0004-8180-2167",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-8180-2167"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Hamza Farooq",
+      "raw_affiliation_strings": [
+       "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences & Technology (NUST), Islamabad 44000, Pakistan"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0004-8180-2167",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences & Technology (NUST), Islamabad 44000, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5057145250",
+       "display_name": "Zuhair Zafar",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2330-4384",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2330-4384"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Zuhair Zafar",
+      "raw_affiliation_strings": [
+       "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences & Technology (NUST), Islamabad 44000, Pakistan"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-2330-4384",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences & Technology (NUST), Islamabad 44000, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5077119614",
+       "display_name": "Ahsan Saadat",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4106-0002",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4106-0002"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I63525965",
+        "display_name": "Western Sydney University",
+        "ror": "https://ror.org/03t52dk35",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I63525965"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "AU",
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ahsan Saadat",
+      "raw_affiliation_strings": [
+       "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences & Technology (NUST), Islamabad 44000, Pakistan; Sydney City Campus, Western Sydney University, Sydney, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-4106-0002",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences & Technology (NUST), Islamabad 44000, Pakistan; Sydney City Campus, Western Sydney University, Sydney, Australia",
+        "institution_ids": [
+         "https://openalex.org/I63525965",
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5055990973",
+       "display_name": "Tariq Mahmood Khan",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7477-1591",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7477-1591"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I31746571",
+        "display_name": "UNSW Sydney",
+        "ror": "https://ror.org/03r8z3t63",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I31746571"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Tariq M. Khan",
+      "raw_affiliation_strings": [
+       "School of Computer Science and Engineering, UNSW, Sydney, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7477-1591",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Computer Science and Engineering, UNSW, Sydney, Australia",
+        "institution_ids": [
+         "https://openalex.org/I31746571"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5070808694",
+       "display_name": "Shahzaib Iqbal",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3105-4373",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3105-4373",
+        "https://orcid.org/0009-0002-3348-7399"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I53831458",
+        "display_name": "Abasyn University",
+        "ror": "https://ror.org/05ws11813",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I53831458"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Shahzaib Iqbal",
+      "raw_affiliation_strings": [
+       "Department of Computing, Abasyn University Islamabad Campus, Pakistan. Electronic address: shahzaib.iqbal91@gmail.com"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-3105-4373",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computing, Abasyn University Islamabad Campus, Pakistan. Electronic address: shahzaib.iqbal91@gmail.com",
+        "institution_ids": [
+         "https://openalex.org/I53831458"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5033585021",
+       "display_name": "Imran Razzak",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3930-6600",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3930-6600"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I31746571",
+        "display_name": "UNSW Sydney",
+        "ror": "https://ror.org/03r8z3t63",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I31746571"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Imran Razzak",
+      "raw_affiliation_strings": [
+       "School of Computer Science and Engineering, UNSW, Sydney, Australia"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Computer Science and Engineering, UNSW, Sydney, Australia",
+        "institution_ids": [
+         "https://openalex.org/I31746571"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 4,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5070808694"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I53831458"
+    ],
+    "apc_list": {
+     "value": 3230,
+     "currency": "USD",
+     "value_usd": 3230
+    },
+    "apc_paid": null,
+    "fwci": 2.4754,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 20,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.92109983,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 94,
+     "max": 95
+    },
+    "biblio": {
+     "volume": "158",
+     "issue": null,
+     "first_page": "103012",
+     "last_page": "103012"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10392",
+     "display_name": "Cutaneous Melanoma Detection and Management",
+     "score": 0.913100004196167,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2730",
+      "display_name": "Oncology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10392",
+      "display_name": "Cutaneous Melanoma Detection and Management",
+      "score": 0.913100004196167,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10052",
+      "display_name": "Medical Image Segmentation Techniques",
+      "score": 0.04809999838471413,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10862",
+      "display_name": "AI in cancer detection",
+      "score": 0.02810000069439411,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/skin-lesion-segmentation",
+      "display_name": "skin lesion segmentation",
+      "score": 0.9980000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/dermoscopic-images",
+      "display_name": "dermoscopic images",
+      "score": 0.9160000085830688
+     },
+     {
+      "id": "https://openalex.org/keywords/melanoma",
+      "display_name": "melanoma",
+      "score": 0.843999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/lightweight-neural-networks",
+      "display_name": "lightweight neural networks",
+      "score": 0.7799999713897705
+     },
+     {
+      "id": "https://openalex.org/keywords/mobile-medical-imaging",
+      "display_name": "mobile medical imaging",
+      "score": 0.5019999742507935
+     },
+     {
+      "id": "https://openalex.org/keywords/conformers",
+      "display_name": "conformational isomers",
+      "score": 0.578000009059906
+     },
+     {
+      "id": "https://openalex.org/keywords/spatial-attention",
+      "display_name": "spatial attention",
+      "score": 0.7570000290870667
+     },
+     {
+      "id": "https://openalex.org/keywords/focal-modulation",
+      "display_name": "focal modulation",
+      "score": 0.7720000147819519
+     },
+     {
+      "id": "https://openalex.org/keywords/channel-shuffle",
+      "display_name": "channel shuffle",
+      "score": 0.8840000033378601
+     },
+     {
+      "id": "https://openalex.org/keywords/encoder-decoder-architecture",
+      "display_name": "encoder-decoder architecture",
+      "score": 0.7960000038146973
+     },
+     {
+      "id": "https://openalex.org/keywords/computer-aided-diagnosis",
+      "display_name": "computer-aided diagnosis",
+      "score": 0.9390000104904175
+     },
+     {
+      "id": "https://openalex.org/keywords/skin-cancer-detection",
+      "display_name": "skin cancer detection",
+      "score": 0.7829999923706055
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7691524028778076
+     },
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.598795473575592
+     },
+     {
+      "id": "https://openalex.org/C3019745063",
+      "wikidata": "https://www.wikidata.org/wiki/Q107304836",
+      "display_name": "Spatial modulation",
+      "level": 4,
+      "score": 0.5486144423484802
+     },
+     {
+      "id": "https://openalex.org/C123079801",
+      "wikidata": "https://www.wikidata.org/wiki/Q750240",
+      "display_name": "Modulation (music)",
+      "level": 2,
+      "score": 0.4376094341278076
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.4295625686645508
+     },
+     {
+      "id": "https://openalex.org/C76155785",
+      "wikidata": "https://www.wikidata.org/wiki/Q418",
+      "display_name": "Telecommunications",
+      "level": 1,
+      "score": 0.14974218606948853
+     },
+     {
+      "id": "https://openalex.org/C127162648",
+      "wikidata": "https://www.wikidata.org/wiki/Q16858953",
+      "display_name": "Channel (broadcasting)",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C107038049",
+      "wikidata": "https://www.wikidata.org/wiki/Q35986",
+      "display_name": "Aesthetics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C207987634",
+      "wikidata": "https://www.wikidata.org/wiki/Q176862",
+      "display_name": "MIMO",
+      "level": 3,
+      "score": 0.0
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D007090",
+      "descriptor_name": "Image Interpretation, Computer-Assisted",
+      "qualifier_ui": "Q000379",
+      "qualifier_name": "methods",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008545",
+      "descriptor_name": "Melanoma",
+      "qualifier_ui": "Q000000981",
+      "qualifier_name": "diagnostic imaging",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008545",
+      "descriptor_name": "Melanoma",
+      "qualifier_ui": "Q000473",
+      "qualifier_name": "pathology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D012878",
+      "descriptor_name": "Skin Neoplasms",
+      "qualifier_ui": "Q000000981",
+      "qualifier_name": "diagnostic imaging",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D012878",
+      "descriptor_name": "Skin Neoplasms",
+      "qualifier_ui": "Q000473",
+      "qualifier_name": "pathology",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D016571",
+      "descriptor_name": "Neural Networks, Computer",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D046169",
+      "descriptor_name": "Dermoscopy",
+      "qualifier_ui": "Q000379",
+      "qualifier_name": "methods",
+      "is_major_topic": false
+     }
+    ],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.1016/j.artmed.2024.103012",
+      "doi": "https://doi.org/10.1016/j.artmed.2024.103012",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1016/j.artmed.2024.103012",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S42468263",
+       "display_name": "Artificial Intelligence in Medicine",
+       "issn_l": "0933-3657",
+       "issn": [
+        "0933-3657",
+        "1873-2860"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "ccf-c",
+        "cwts-core",
+        "dongbi-c",
+        "doyens",
+        "jufo-2",
+        "ki-jl-2",
+        "medline",
+        "norway-2",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320990",
+       "host_organization_name": "Elsevier BV",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320990"
+       ],
+       "host_organization_lineage_names": [
+        "Elsevier BV"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Artificial Intelligence in Medicine",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmid:39547075",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39547075",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Artificial intelligence in medicine",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:2409.01572",
+      "doi": "https://doi.org/10.48550/arxiv.2409.01572",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2409.01572",
+      "pdf_url": "https://arxiv.org/pdf/2409.01572",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     },
+     {
+      "id": "pmh:oai:figshare.com:article/27957852",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://figshare.com/articles/journal_contribution/LSSF-Net_Lightweight_segmentation_with_self-awareness_spatial_attention_and_focal_modulation/27957852",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4377196282",
+       "display_name": "Figshare",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4210132348",
+       "host_organization_name": "Figshare (United Kingdom)",
+       "host_organization_lineage": [
+        "https://openalex.org/I4210132348"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:2409.01572",
+     "doi": "https://doi.org/10.48550/arxiv.2409.01572",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2409.01572",
+     "pdf_url": "https://arxiv.org/pdf/2409.01572",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [
+     {
+      "score": 0.8048999905586243,
+      "id": "https://metadata.un.org/sdg/3",
+      "display_name": "Good health and well-being"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4404257484.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4404257484.grobid-xml"
+    },
+    "referenced_works_count": 82,
+    "referenced_works": [
+     "https://openalex.org/W1836465849",
+     "https://openalex.org/W1901129140",
+     "https://openalex.org/W2061253660",
+     "https://openalex.org/W2346705140",
+     "https://openalex.org/W2560023338",
+     "https://openalex.org/W2565639579",
+     "https://openalex.org/W2630837129",
+     "https://openalex.org/W2703616258",
+     "https://openalex.org/W2762941258",
+     "https://openalex.org/W2788906943",
+     "https://openalex.org/W2794825826",
+     "https://openalex.org/W2798122215",
+     "https://openalex.org/W2799213142",
+     "https://openalex.org/W2803452582",
+     "https://openalex.org/W2884436604",
+     "https://openalex.org/W2885668531",
+     "https://openalex.org/W2888358068",
+     "https://openalex.org/W2892923422",
+     "https://openalex.org/W2907750714",
+     "https://openalex.org/W2921406441",
+     "https://openalex.org/W2932083555",
+     "https://openalex.org/W2939217524",
+     "https://openalex.org/W2964309882",
+     "https://openalex.org/W2971483637",
+     "https://openalex.org/W2991372685",
+     "https://openalex.org/W3012128277",
+     "https://openalex.org/W3013198566",
+     "https://openalex.org/W3014974815",
+     "https://openalex.org/W3023282579",
+     "https://openalex.org/W3027969476",
+     "https://openalex.org/W3090085905",
+     "https://openalex.org/W3091392488",
+     "https://openalex.org/W3094502228",
+     "https://openalex.org/W3127751679",
+     "https://openalex.org/W3131644474",
+     "https://openalex.org/W3132016183",
+     "https://openalex.org/W3138516171",
+     "https://openalex.org/W3153025617",
+     "https://openalex.org/W3170544306",
+     "https://openalex.org/W3170841864",
+     "https://openalex.org/W3185856484",
+     "https://openalex.org/W3196811303",
+     "https://openalex.org/W3204166336",
+     "https://openalex.org/W3209646389",
+     "https://openalex.org/W4200015473",
+     "https://openalex.org/W4200566685",
+     "https://openalex.org/W4205189720",
+     "https://openalex.org/W4206302084",
+     "https://openalex.org/W4213075384",
+     "https://openalex.org/W4220797664",
+     "https://openalex.org/W4224058739",
+     "https://openalex.org/W4226118487",
+     "https://openalex.org/W4283698101",
+     "https://openalex.org/W4292237026",
+     "https://openalex.org/W4294326265",
+     "https://openalex.org/W4296433039",
+     "https://openalex.org/W4302276450",
+     "https://openalex.org/W4306369316",
+     "https://openalex.org/W4307828581",
+     "https://openalex.org/W4310416222",
+     "https://openalex.org/W4312203639",
+     "https://openalex.org/W4312812783",
+     "https://openalex.org/W4319216049",
+     "https://openalex.org/W4319978621",
+     "https://openalex.org/W4321232185",
+     "https://openalex.org/W4322490905",
+     "https://openalex.org/W4323364945",
+     "https://openalex.org/W4379162534",
+     "https://openalex.org/W4380148842",
+     "https://openalex.org/W4382877880",
+     "https://openalex.org/W4384159609",
+     "https://openalex.org/W4386071539",
+     "https://openalex.org/W4386561400",
+     "https://openalex.org/W4388505078",
+     "https://openalex.org/W4389610297",
+     "https://openalex.org/W4391365474",
+     "https://openalex.org/W4391517610",
+     "https://openalex.org/W4399151254",
+     "https://openalex.org/W4399259232",
+     "https://openalex.org/W4402915443",
+     "https://openalex.org/W4411318237",
+     "https://openalex.org/W7137610503"
+    ],
+    "related_works": [
+     "https://openalex.org/W4403777094",
+     "https://openalex.org/W4407852493",
+     "https://openalex.org/W7164853901",
+     "https://openalex.org/W7148709106",
+     "https://openalex.org/W3175649216",
+     "https://openalex.org/W2957642943",
+     "https://openalex.org/W7134137641",
+     "https://openalex.org/W4407168502",
+     "https://openalex.org/W4416964073"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4404257484",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 8
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 10
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-12T07:42:16.572039",
+    "created_date": "2024-11-12T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4404988841",
+    "doi": "https://doi.org/10.1016/j.engappai.2025.112603",
+    "title": "A novel approach to skin lesion segmentation using transformer attention and focal modulation",
+    "display_name": "A novel approach to skin lesion segmentation using transformer attention and focal modulation",
+    "alternate_titles": [],
+    "relevance_score": 60.073017,
+    "publication_year": 2025,
+    "publication_date": "2025-10-11",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4404988841",
+     "doi": "https://doi.org/10.1016/j.engappai.2025.112603",
+     "arxiv": "https://arxiv.org/abs/2411.17556"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1016/j.engappai.2025.112603",
+     "doi": "https://doi.org/10.1016/j.engappai.2025.112603",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.engappai.2025.112603",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S900972176",
+      "display_name": "Engineering Applications of Artificial Intelligence",
+      "issn_l": "0952-1976",
+      "issn": [
+       "0952-1976",
+       "1873-6769"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "ccf-c",
+       "cwts-core",
+       "dongbi-d",
+       "jufo-2",
+       "ki-jl-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Engineering Applications of Artificial Intelligence",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4404988841"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/2411.17556",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5104021170",
+       "display_name": "Tariq Mehmood Khan",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7477-1591",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7477-1591"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210142658",
+        "display_name": "Naif Arab University for Security Sciences",
+        "ror": "https://ror.org/049c46160",
+        "country_code": "SA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4210142658"
+        ]
+       }
+      ],
+      "countries": [
+       "SA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Tariq M. Khan",
+      "raw_affiliation_strings": [
+       "Department of Cybersecurity and Digital Forensics, Center of Excellence in Cybercrime and Digital Forensics, Naif Arab University for Security Sciences, Riyadh, Saudi Arabia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7477-1591",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Cybersecurity and Digital Forensics, Center of Excellence in Cybercrime and Digital Forensics, Naif Arab University for Security Sciences, Riyadh, Saudi Arabia",
+        "institution_ids": [
+         "https://openalex.org/I4210142658"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5014252171",
+       "display_name": "Dawn S. Y. Lin",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7872-6931",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7872-6931"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I31746571",
+        "display_name": "UNSW Sydney",
+        "ror": "https://ror.org/03r8z3t63",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I31746571"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Dawn Lin",
+      "raw_affiliation_strings": [
+       "School of Computer Science and Engineering, UNSW, Sydney, Australia"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Computer Science and Engineering, UNSW, Sydney, Australia",
+        "institution_ids": [
+         "https://openalex.org/I31746571"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5070808694",
+       "display_name": "Shahzaib Iqbal",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3105-4373",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3105-4373",
+        "https://orcid.org/0009-0002-3348-7399"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I53831458",
+        "display_name": "Abasyn University",
+        "ror": "https://ror.org/05ws11813",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I53831458"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Shahzaib Iqbal",
+      "raw_affiliation_strings": [
+       "Department of Computing, Abasyn University Islamabad Campus, Islamabad, Pakistan"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-3105-4373",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computing, Abasyn University Islamabad Campus, Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I53831458"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5023548565",
+       "display_name": "Erik H. W. Meijering",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8015-8358",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8015-8358"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I31746571",
+        "display_name": "UNSW Sydney",
+        "ror": "https://ror.org/03r8z3t63",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I31746571"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Erik Meijering",
+      "raw_affiliation_strings": [
+       "School of Computer Science and Engineering, UNSW, Sydney, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-8015-8358",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Computer Science and Engineering, UNSW, Sydney, Australia",
+        "institution_ids": [
+         "https://openalex.org/I31746571"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 3,
+    "institutions_distinct_count": 3,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5104021170"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4210142658"
+    ],
+    "apc_list": {
+     "value": 3200,
+     "currency": "USD",
+     "value_usd": 3200
+    },
+    "apc_paid": null,
+    "fwci": 0.8166,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 3,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.68191487,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 83,
+     "max": 87
+    },
+    "biblio": {
+     "volume": "162",
+     "issue": null,
+     "first_page": "112603",
+     "last_page": "112603"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10392",
+     "display_name": "Cutaneous Melanoma Detection and Management",
+     "score": 0.7749000191688538,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2730",
+      "display_name": "Oncology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10392",
+      "display_name": "Cutaneous Melanoma Detection and Management",
+      "score": 0.7749000191688538,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10052",
+      "display_name": "Medical Image Segmentation Techniques",
+      "score": 0.1665000021457672,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10862",
+      "display_name": "AI in cancer detection",
+      "score": 0.03310000151395798,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/skin-lesion-segmentation",
+      "display_name": "skin lesion segmentation",
+      "score": 1.0
+     },
+     {
+      "id": "https://openalex.org/keywords/melanoma",
+      "display_name": "melanoma",
+      "score": 0.8059999942779541
+     },
+     {
+      "id": "https://openalex.org/keywords/transformer-attention",
+      "display_name": "transformer attention",
+      "score": 0.7239999771118164
+     },
+     {
+      "id": "https://openalex.org/keywords/focal-modulation",
+      "display_name": "focal modulation",
+      "score": 0.996999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/dynamic-loss-function",
+      "display_name": "dynamic loss function",
+      "score": 0.8209999799728394
+     },
+     {
+      "id": "https://openalex.org/keywords/boundary-precision",
+      "display_name": "boundary precision",
+      "score": 0.7239999771118164
+     },
+     {
+      "id": "https://openalex.org/keywords/dermatological-image-analysis",
+      "display_name": "dermatological image analysis",
+      "score": 0.7590000033378601
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.6158339977264404
+     },
+     {
+      "id": "https://openalex.org/C66322947",
+      "wikidata": "https://www.wikidata.org/wiki/Q11658",
+      "display_name": "Transformer",
+      "level": 3,
+      "score": 0.5628819465637207
+     },
+     {
+      "id": "https://openalex.org/C2781156865",
+      "wikidata": "https://www.wikidata.org/wiki/Q827023",
+      "display_name": "Lesion",
+      "level": 2,
+      "score": 0.4906446039676666
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.39555639028549194
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.3754495084285736
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.32671207189559937
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.2791682183742523
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.20840132236480713
+     },
+     {
+      "id": "https://openalex.org/C119599485",
+      "wikidata": "https://www.wikidata.org/wiki/Q43035",
+      "display_name": "Electrical engineering",
+      "level": 1,
+      "score": 0.11246788501739502
+     },
+     {
+      "id": "https://openalex.org/C165801399",
+      "wikidata": "https://www.wikidata.org/wiki/Q25428",
+      "display_name": "Voltage",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C118552586",
+      "wikidata": "https://www.wikidata.org/wiki/Q7867",
+      "display_name": "Psychiatry",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1016/j.engappai.2025.112603",
+      "doi": "https://doi.org/10.1016/j.engappai.2025.112603",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1016/j.engappai.2025.112603",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S900972176",
+       "display_name": "Engineering Applications of Artificial Intelligence",
+       "issn_l": "0952-1976",
+       "issn": [
+        "0952-1976",
+        "1873-6769"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "ccf-c",
+        "cwts-core",
+        "dongbi-d",
+        "jufo-2",
+        "ki-jl-1",
+        "norway-1",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320990",
+       "host_organization_name": "Elsevier BV",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320990"
+       ],
+       "host_organization_lineage_names": [
+        "Elsevier BV"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Engineering Applications of Artificial Intelligence",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:2411.17556",
+      "doi": "https://doi.org/10.48550/arxiv.2411.17556",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2411.17556",
+      "pdf_url": "https://arxiv.org/pdf/2411.17556",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:2411.17556",
+     "doi": "https://doi.org/10.48550/arxiv.2411.17556",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2411.17556",
+     "pdf_url": "https://arxiv.org/pdf/2411.17556",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [
+     {
+      "score": 0.6000000238418579,
+      "id": "https://metadata.un.org/sdg/3",
+      "display_name": "Good health and well-being"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4404988841.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4404988841.grobid-xml"
+    },
+    "referenced_works_count": 69,
+    "referenced_works": [
+     "https://openalex.org/W1901129140",
+     "https://openalex.org/W2422852360",
+     "https://openalex.org/W2564596280",
+     "https://openalex.org/W2564782580",
+     "https://openalex.org/W2762941258",
+     "https://openalex.org/W2798122215",
+     "https://openalex.org/W2884436604",
+     "https://openalex.org/W2884585870",
+     "https://openalex.org/W2885668531",
+     "https://openalex.org/W2895340898",
+     "https://openalex.org/W2914959431",
+     "https://openalex.org/W2952232639",
+     "https://openalex.org/W2962767316",
+     "https://openalex.org/W2962858109",
+     "https://openalex.org/W2966434031",
+     "https://openalex.org/W2971483637",
+     "https://openalex.org/W3013198566",
+     "https://openalex.org/W3027969476",
+     "https://openalex.org/W3090085905",
+     "https://openalex.org/W3090220040",
+     "https://openalex.org/W3104175476",
+     "https://openalex.org/W3145444543",
+     "https://openalex.org/W3153025617",
+     "https://openalex.org/W3196811303",
+     "https://openalex.org/W4200129382",
+     "https://openalex.org/W4200566685",
+     "https://openalex.org/W4213075384",
+     "https://openalex.org/W4220710271",
+     "https://openalex.org/W4220797664",
+     "https://openalex.org/W4220888491",
+     "https://openalex.org/W4226118487",
+     "https://openalex.org/W4291301110",
+     "https://openalex.org/W4292237026",
+     "https://openalex.org/W4302276450",
+     "https://openalex.org/W4307828581",
+     "https://openalex.org/W4309495147",
+     "https://openalex.org/W4311088269",
+     "https://openalex.org/W4312203639",
+     "https://openalex.org/W4319978621",
+     "https://openalex.org/W4321232185",
+     "https://openalex.org/W4323364945",
+     "https://openalex.org/W4365420927",
+     "https://openalex.org/W4379162534",
+     "https://openalex.org/W4380148842",
+     "https://openalex.org/W4382372249",
+     "https://openalex.org/W4386352888",
+     "https://openalex.org/W4386561400",
+     "https://openalex.org/W4387511188",
+     "https://openalex.org/W4388440240",
+     "https://openalex.org/W4388505078",
+     "https://openalex.org/W4389610297",
+     "https://openalex.org/W4391517610",
+     "https://openalex.org/W4392246079",
+     "https://openalex.org/W4394693725",
+     "https://openalex.org/W4399151254",
+     "https://openalex.org/W4399259232",
+     "https://openalex.org/W4400850161",
+     "https://openalex.org/W4402632143",
+     "https://openalex.org/W4402656131",
+     "https://openalex.org/W4402915443",
+     "https://openalex.org/W4404257484",
+     "https://openalex.org/W4406412880",
+     "https://openalex.org/W4406488955",
+     "https://openalex.org/W4406569078",
+     "https://openalex.org/W4407358957",
+     "https://openalex.org/W4407470370",
+     "https://openalex.org/W4413179796",
+     "https://openalex.org/W4414243662",
+     "https://openalex.org/W7133215953"
+    ],
+    "related_works": [
+     "https://openalex.org/W4390146618",
+     "https://openalex.org/W7214699506",
+     "https://openalex.org/W4381387893",
+     "https://openalex.org/W7204896679",
+     "https://openalex.org/W4401431204",
+     "https://openalex.org/W4402626767",
+     "https://openalex.org/W7136901584",
+     "https://openalex.org/W4390963893",
+     "https://openalex.org/W4410739877",
+     "https://openalex.org/W7135012773"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4404988841",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-12T07:42:16.572039",
+    "created_date": "2024-12-05T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4417471197",
+    "doi": "https://doi.org/10.1109/iccvdm66874.2025.11290271",
+    "title": "LFA-Net: A Lightweight Network with LiteFusion Attention for Retinal Vessel Segmentation",
+    "display_name": "LFA-Net: A Lightweight Network with LiteFusion Attention for Retinal Vessel Segmentation",
+    "alternate_titles": [],
+    "relevance_score": 57.40704,
+    "publication_year": 2025,
+    "publication_date": "2025-09-12",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4417471197",
+     "doi": "https://doi.org/10.1109/iccvdm66874.2025.11290271"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/iccvdm66874.2025.11290271",
+     "doi": "https://doi.org/10.1109/iccvdm66874.2025.11290271",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/iccvdm66874.2025.11290271",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363608353",
+      "display_name": "International Conference on Computer Vision and Data Mining (ICCVDM)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2025 6th International Conference on Computer Vision and Data Mining (ICCVDM)",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4417471738",
+      "display_name": "2025 6th International Conference on Computer Vision and Data Mining (ICCVDM)",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4417471197",
+     "https://openalex.org/W4417471738"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://pureadmin.qub.ac.uk/ws/files/652869663/Document.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5000036345",
+       "display_name": "Mehwish Mehmood",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3985-8699",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3985-8699"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I126231945",
+        "display_name": "Queen's University Belfast",
+        "ror": "https://ror.org/00hswnk62",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I126231945"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mehwish Mehmood",
+      "raw_affiliation_strings": [
+       "Queen’s University Belfast,School of EEECS,Belfast,United Kingdom,BT7 1NN"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Queen’s University Belfast,School of EEECS,Belfast,United Kingdom,BT7 1NN",
+        "institution_ids": [
+         "https://openalex.org/I126231945"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5049905270",
+       "display_name": "Ivor T. A. Spence",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0289-6790",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0289-6790"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I126231945",
+        "display_name": "Queen's University Belfast",
+        "ror": "https://ror.org/00hswnk62",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I126231945"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ivor Spence",
+      "raw_affiliation_strings": [
+       "Queen’s University Belfast,School of EEECS,Belfast,United Kingdom,BT7 1NN"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Queen’s University Belfast,School of EEECS,Belfast,United Kingdom,BT7 1NN",
+        "institution_ids": [
+         "https://openalex.org/I126231945"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5073275664",
+       "display_name": "Muhammad Fahim",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6259-5458",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6259-5458"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I126231945",
+        "display_name": "Queen's University Belfast",
+        "ror": "https://ror.org/00hswnk62",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I126231945"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Muhammad Fahim",
+      "raw_affiliation_strings": [
+       "Queen’s University Belfast,School of EEECS,Belfast,United Kingdom,BT7 1NN"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Queen’s University Belfast,School of EEECS,Belfast,United Kingdom,BT7 1NN",
+        "institution_ids": [
+         "https://openalex.org/I126231945"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5073275664"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I126231945"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 6.7541,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 5,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.96407625,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 89,
+     "max": 91
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "54",
+     "last_page": "62"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11438",
+     "display_name": "Retinal Imaging and Analysis",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2741",
+      "display_name": "Radiology, Nuclear Medicine and Imaging"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11438",
+      "display_name": "Retinal Imaging and Analysis",
+      "score": 0.9994999766349792,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2741",
+       "display_name": "Radiology, Nuclear Medicine and Imaging"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10052",
+      "display_name": "Medical Image Segmentation Techniques",
+      "score": 0.0003000000142492354,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10036",
+      "display_name": "Advanced Neural Network Applications",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/retinal-vessel-segmentation",
+      "display_name": "retinal vessel segmentation",
+      "score": 0.9990000128746033
+     },
+     {
+      "id": "https://openalex.org/keywords/lightweight-neural-networks",
+      "display_name": "lightweight neural networks",
+      "score": 0.7200000286102295
+     },
+     {
+      "id": "https://openalex.org/keywords/attention-mechanism",
+      "display_name": "attention mechanism",
+      "score": 0.7820000052452087
+     },
+     {
+      "id": "https://openalex.org/keywords/vision-mamba",
+      "display_name": "Vision Mamba",
+      "score": 0.8299999833106995
+     },
+     {
+      "id": "https://openalex.org/keywords/resource-constrained-clinical-settings",
+      "display_name": "resource-constrained clinical settings",
+      "score": 0.6570000052452087
+     },
+     {
+      "id": "https://openalex.org/keywords/drive",
+      "display_name": "drive",
+      "score": 0.4309999942779541
+     },
+     {
+      "id": "https://openalex.org/keywords/stare",
+      "display_name": "STARE",
+      "score": 0.9869999885559082
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.8360999822616577
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7384999990463257
+     },
+     {
+      "id": "https://openalex.org/C203519979",
+      "wikidata": "https://www.wikidata.org/wiki/Q865360",
+      "display_name": "Jaccard index",
+      "level": 3,
+      "score": 0.6931999921798706
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.6621999740600586
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.5651000142097473
+     },
+     {
+      "id": "https://openalex.org/C2779343474",
+      "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+      "display_name": "Context (archaeology)",
+      "level": 2,
+      "score": 0.5566999912261963
+     },
+     {
+      "id": "https://openalex.org/C124504099",
+      "wikidata": "https://www.wikidata.org/wiki/Q56933",
+      "display_name": "Image segmentation",
+      "level": 3,
+      "score": 0.398499995470047
+     },
+     {
+      "id": "https://openalex.org/C108583219",
+      "wikidata": "https://www.wikidata.org/wiki/Q197536",
+      "display_name": "Deep learning",
+      "level": 2,
+      "score": 0.3955000042915344
+     },
+     {
+      "id": "https://openalex.org/C65885262",
+      "wikidata": "https://www.wikidata.org/wiki/Q7429708",
+      "display_name": "Scale-space segmentation",
+      "level": 4,
+      "score": 0.3880000114440918
+     },
+     {
+      "id": "https://openalex.org/C155512373",
+      "wikidata": "https://www.wikidata.org/wiki/Q287450",
+      "display_name": "Residual",
+      "level": 2,
+      "score": 0.3779999911785126
+     },
+     {
+      "id": "https://openalex.org/C22029948",
+      "wikidata": "https://www.wikidata.org/wiki/Q45089",
+      "display_name": "Dice",
+      "level": 2,
+      "score": 0.3741999864578247
+     },
+     {
+      "id": "https://openalex.org/C2776760102",
+      "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+      "display_name": "Code (set theory)",
+      "level": 3,
+      "score": 0.3686000108718872
+     },
+     {
+      "id": "https://openalex.org/C66024118",
+      "wikidata": "https://www.wikidata.org/wiki/Q1122506",
+      "display_name": "Computational model",
+      "level": 2,
+      "score": 0.32170000672340393
+     },
+     {
+      "id": "https://openalex.org/C153180895",
+      "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+      "display_name": "Pattern recognition (psychology)",
+      "level": 2,
+      "score": 0.2702000141143799
+     },
+     {
+      "id": "https://openalex.org/C99498987",
+      "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+      "display_name": "Noise (video)",
+      "level": 3,
+      "score": 0.2669000029563904
+     },
+     {
+      "id": "https://openalex.org/C2776639384",
+      "wikidata": "https://www.wikidata.org/wiki/Q840396",
+      "display_name": "Ideal (ethics)",
+      "level": 2,
+      "score": 0.25949999690055847
+     },
+     {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.25600001215934753
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1109/iccvdm66874.2025.11290271",
+      "doi": "https://doi.org/10.1109/iccvdm66874.2025.11290271",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/iccvdm66874.2025.11290271",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4363608353",
+       "display_name": "International Conference on Computer Vision and Data Mining (ICCVDM)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2025 6th International Conference on Computer Vision and Data Mining (ICCVDM)",
+      "raw_type": "proceedings-article"
+     },
+     {
+      "id": "pmh:oai:pure.qub.ac.uk/portal:openaire/259b81f2-935f-4e24-89e1-652401ca4b61",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://pure.qub.ac.uk/en/publications/259b81f2-935f-4e24-89e1-652401ca4b61",
+      "pdf_url": "https://pureadmin.qub.ac.uk/ws/files/652869663/Document.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306402319",
+       "display_name": "Research Portal (Queen's University Belfast)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I126231945",
+       "host_organization_name": "Queen's University Belfast",
+       "host_organization_lineage": [
+        "https://openalex.org/I126231945"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Mehmood, M, Spence, I & Fahim, M 2025, LFA-Net: a lightweight network with LiteFusion Attention for retinal vessel segmentation. in 2025 6th International Conference on Computer Vision and Data Mining (ICCVDM): Proceedings. IEEE, pp. 54-62, 6th International Conference on Computer Vision and Data Mining, London, United Kingdom, 12/09/2025. https://doi.org/10.1109/ICCVDM66874.2025.11290271",
+      "raw_type": "info:eu-repo/semantics/conferenceObject"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:pure.qub.ac.uk/portal:openaire/259b81f2-935f-4e24-89e1-652401ca4b61",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://pure.qub.ac.uk/en/publications/259b81f2-935f-4e24-89e1-652401ca4b61",
+     "pdf_url": "https://pureadmin.qub.ac.uk/ws/files/652869663/Document.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306402319",
+      "display_name": "Research Portal (Queen's University Belfast)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I126231945",
+      "host_organization_name": "Queen's University Belfast",
+      "host_organization_lineage": [
+       "https://openalex.org/I126231945"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Mehmood, M, Spence, I & Fahim, M 2025, LFA-Net: a lightweight network with LiteFusion Attention for retinal vessel segmentation. in 2025 6th International Conference on Computer Vision and Data Mining (ICCVDM): Proceedings. IEEE, pp. 54-62, 6th International Conference on Computer Vision and Data Mining, London, United Kingdom, 12/09/2025. https://doi.org/10.1109/ICCVDM66874.2025.11290271",
+     "raw_type": "info:eu-repo/semantics/conferenceObject"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4417471197.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4417471197.grobid-xml"
+    },
+    "referenced_works_count": 34,
+    "referenced_works": [
+     "https://openalex.org/W1901129140",
+     "https://openalex.org/W1910657905",
+     "https://openalex.org/W2120287738",
+     "https://openalex.org/W2145305441",
+     "https://openalex.org/W2488605601",
+     "https://openalex.org/W2798122215",
+     "https://openalex.org/W2884436604",
+     "https://openalex.org/W2928133111",
+     "https://openalex.org/W2971483637",
+     "https://openalex.org/W3013766724",
+     "https://openalex.org/W3025177399",
+     "https://openalex.org/W3167876016",
+     "https://openalex.org/W4310416222",
+     "https://openalex.org/W4313420293",
+     "https://openalex.org/W4386558630",
+     "https://openalex.org/W4391013663",
+     "https://openalex.org/W4392947686",
+     "https://openalex.org/W4399259232",
+     "https://openalex.org/W4399864499",
+     "https://openalex.org/W4399881685",
+     "https://openalex.org/W4400227139",
+     "https://openalex.org/W4402224610",
+     "https://openalex.org/W4402916462",
+     "https://openalex.org/W4404257484",
+     "https://openalex.org/W4404730341",
+     "https://openalex.org/W4405853863",
+     "https://openalex.org/W4407093429",
+     "https://openalex.org/W4407287350",
+     "https://openalex.org/W4408431492",
+     "https://openalex.org/W4409191261",
+     "https://openalex.org/W4409474101",
+     "https://openalex.org/W4411799351",
+     "https://openalex.org/W4411875153",
+     "https://openalex.org/W4413342410"
+    ],
+    "related_works": [
+     "https://openalex.org/W7117462923",
+     "https://openalex.org/W7134041747",
+     "https://openalex.org/W7163702642",
+     "https://openalex.org/W7204134193",
+     "https://openalex.org/W4402916462",
+     "https://openalex.org/W4414065436",
+     "https://openalex.org/W4387712983",
+     "https://openalex.org/W4411238872",
+     "https://openalex.org/W7154729664"
+    ],
+    "abstract_inverted_index": {
+     "Lightweight": [
+      0
+     ],
+     "retinal": [
+      1
+     ],
+     "vessel": [
+      2,
+      42
+     ],
+     "segmentation": [
+      3,
+      26,
+      43,
+      57
+     ],
+     "is": [
+      4,
+      155
+     ],
+     "important": [
+      5
+     ],
+     "for": [
+      6,
+      115
+     ],
+     "the": [
+      7,
+      82
+     ],
+     "early": [
+      8
+     ],
+     "diagnosis": [
+      9
+     ],
+     "of": [
+      10,
+      40,
+      134,
+      137,
+      145,
+      153
+     ],
+     "vision-threatening": [
+      11
+     ],
+     "and": [
+      12,
+      44,
+      78,
+      87,
+      91,
+      108,
+      126,
+      140,
+      142,
+      148
+     ],
+     "systemic": [
+      13
+     ],
+     "diseases,": [
+      14
+     ],
+     "especially": [
+      15
+     ],
+     "in": [
+      16,
+      92,
+      132
+     ],
+     "a": [
+      17,
+      54,
+      62,
+      93
+     ],
+     "real-world": [
+      18
+     ],
+     "clinical": [
+      19
+     ],
+     "environment": [
+      20
+     ],
+     "with": [
+      21,
+      100,
+      129
+     ],
+     "limited": [
+      22
+     ],
+     "computational": [
+      23,
+      46
+     ],
+     "resources.": [
+      24
+     ],
+     "Although": [
+      25
+     ],
+     "methods": [
+      27
+     ],
+     "based": [
+      28
+     ],
+     "on": [
+      29,
+      123
+     ],
+     "deep": [
+      30
+     ],
+     "learning": [
+      31,
+      73
+     ],
+     "are": [
+      32,
+      36
+     ],
+     "improving,": [
+      33
+     ],
+     "existing": [
+      34
+     ],
+     "models": [
+      35
+     ],
+     "still": [
+      37
+     ],
+     "facing": [
+      38
+     ],
+     "challenges": [
+      39
+     ],
+     "small": [
+      41
+     ],
+     "high": [
+      45,
+      98
+     ],
+     "costs.": [
+      47
+     ],
+     "To": [
+      48
+     ],
+     "address": [
+      49
+     ],
+     "these": [
+      50
+     ],
+     "challenges,": [
+      51
+     ],
+     "we": [
+      52
+     ],
+     "proposed": [
+      53,
+      121
+     ],
+     "new": [
+      55
+     ],
+     "vascular": [
+      56
+     ],
+     "network,": [
+      58
+     ],
+     "LFA-Net,": [
+      59
+     ],
+     "which": [
+      60,
+      111
+     ],
+     "incorporates": [
+      61,
+      71
+     ],
+     "newly": [
+      63
+     ],
+     "designed": [
+      64
+     ],
+     "attention": [
+      65,
+      69
+     ],
+     "module,": [
+      66
+     ],
+     "LiteFusion-Attention.": [
+      67
+     ],
+     "This": [
+      68
+     ],
+     "module": [
+      70
+     ],
+     "residual": [
+      72
+     ],
+     "connections,": [
+      74
+     ],
+     "Vision": [
+      75
+     ],
+     "Mamba-inspired": [
+      76
+     ],
+     "dynamics,": [
+      77
+     ],
+     "modulation-based": [
+      79
+     ],
+     "attention,": [
+      80
+     ],
+     "enabling": [
+      81
+     ],
+     "model": [
+      83,
+      122
+     ],
+     "to": [
+      84
+     ],
+     "capture": [
+      85
+     ],
+     "local": [
+      86
+     ],
+     "global": [
+      88
+     ],
+     "context": [
+      89
+     ],
+     "efficiently": [
+      90
+     ],
+     "lightweight": [
+      94
+     ],
+     "manner.": [
+      95
+     ],
+     "LFA-Net": [
+      96,
+      154
+     ],
+     "offers": [
+      97
+     ],
+     "performance": [
+      99,
+      131
+     ],
+     "0.11": [
+      101
+     ],
+     "million": [
+      102
+     ],
+     "parameters,": [
+      103
+     ],
+     "0.42": [
+      104
+     ],
+     "MB": [
+      105
+     ],
+     "memory": [
+      106
+     ],
+     "size,": [
+      107
+     ],
+     "4.46": [
+      109
+     ],
+     "GFLOPs,": [
+      110
+     ],
+     "make": [
+      112
+     ],
+     "it": [
+      113
+     ],
+     "ideal": [
+      114
+     ],
+     "resource-constrained": [
+      116
+     ],
+     "environments.": [
+      117
+     ],
+     "We": [
+      118
+     ],
+     "validated": [
+      119
+     ],
+     "our": [
+      120
+     ],
+     "DRIVE,": [
+      124
+     ],
+     "STARE,": [
+      125
+     ],
+     "CHASE": [
+      127
+     ],
+     "DB": [
+      128
+     ],
+     "outstanding": [
+      130
+     ],
+     "terms": [
+      133
+     ],
+     "dice": [
+      135
+     ],
+     "scores": [
+      136
+     ],
+     "83.28,": [
+      138
+     ],
+     "87.44,": [
+      139
+     ],
+     "84.50%": [
+      141
+     ],
+     "jaccard": [
+      143
+     ],
+     "indices": [
+      144
+     ],
+     "72.85,": [
+      146
+     ],
+     "79.31,": [
+      147
+     ],
+     "74.70%,": [
+      149
+     ],
+     "respectively.": [
+      150
+     ],
+     "The": [
+      151
+     ],
+     "code": [
+      152
+     ],
+     "available": [
+      156
+     ],
+     "online": [
+      157
+     ],
+     "https://github.com/Mehwish4593/LFA-Net.": [
+      158
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4417471197",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 5
+     }
+    ],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2025-12-18T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4411238872",
+    "doi": "https://doi.org/10.2139/ssrn.5288261",
+    "title": "Lvs-Net: A Lightweight Vessels Segmentation Network for Retinal Image Analysis",
+    "display_name": "Lvs-Net: A Lightweight Vessels Segmentation Network for Retinal Image Analysis",
+    "alternate_titles": [],
+    "relevance_score": 52.574776,
+    "publication_year": 2025,
+    "publication_date": "2025-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W4411238872",
+     "doi": "https://doi.org/10.2139/ssrn.5288261",
+     "arxiv": "https://arxiv.org/abs/2412.05968"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.2139/ssrn.5288261",
+     "doi": "https://doi.org/10.2139/ssrn.5288261",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.2139/ssrn.5288261",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210172589",
+      "display_name": "SSRN Electronic Journal",
+      "issn_l": "1556-5068",
+      "issn": [
+       "1556-5068"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I1318003438",
+      "host_organization_name": "RELX Group (Netherlands)",
+      "host_organization_lineage": [
+       "https://openalex.org/I1318003438"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "posted-content"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4411238872"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "preprint",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/2412.05968",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5000036345",
+       "display_name": "Mehwish Mehmood",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3985-8699",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3985-8699"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Mehwish Mehmood",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5070808694",
+       "display_name": "Shahzaib Iqbal",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3105-4373",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3105-4373",
+        "https://orcid.org/0009-0002-3348-7399"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I16076960",
+        "display_name": "COMSATS University Islamabad",
+        "ror": "https://ror.org/00nqqvk19",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I16076960"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Shahzaib Iqbal",
+      "raw_affiliation_strings": [
+       "COMSATS University Islamabad, COMSATS University Islamabad, Islamabad, 44000"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "COMSATS University Islamabad, COMSATS University Islamabad, Islamabad, 44000",
+        "institution_ids": [
+         "https://openalex.org/I16076960"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5108117323",
+       "display_name": "Tariq Mahmood Khan",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Tariq Mahmood Khan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5049905270",
+       "display_name": "Ivor T. A. Spence",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0289-6790",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0289-6790"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ivor Spence",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5073275664",
+       "display_name": "Muhammad Fahim",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6259-5458",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6259-5458"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Muhammad Fahim",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5000036345"
+    ],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 8,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": {
+     "min": 94,
+     "max": 95
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11438",
+     "display_name": "Retinal Imaging and Analysis",
+     "score": 1.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2741",
+      "display_name": "Radiology, Nuclear Medicine and Imaging"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11438",
+      "display_name": "Retinal Imaging and Analysis",
+      "score": 1.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2741",
+       "display_name": "Radiology, Nuclear Medicine and Imaging"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10052",
+      "display_name": "Medical Image Segmentation Techniques",
+      "score": 9.999999747378752e-05,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10036",
+      "display_name": "Advanced Neural Network Applications",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/retinal-vessel-segmentation",
+      "display_name": "retinal vessel segmentation",
+      "score": 0.9679999947547913
+     },
+     {
+      "id": "https://openalex.org/keywords/lightweight-neural-networks",
+      "display_name": "lightweight neural networks",
+      "score": 0.7099999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/encoder-decoder-architecture",
+      "display_name": "encoder-decoder architecture",
+      "score": 0.8970000147819519
+     },
+     {
+      "id": "https://openalex.org/keywords/multiscale-convolution",
+      "display_name": "multi-scale convolution",
+      "score": 0.7879999876022339
+     },
+     {
+      "id": "https://openalex.org/keywords/skip-connections",
+      "display_name": "skip connections",
+      "score": 0.7680000066757202
+     },
+     {
+      "id": "https://openalex.org/keywords/retinal-image-analysis",
+      "display_name": "retinal image analysis",
+      "score": 0.7459999918937683
+     },
+     {
+      "id": "https://openalex.org/keywords/dementia-detection",
+      "display_name": "dementia detection",
+      "score": 0.6039999723434448
+     },
+     {
+      "id": "https://openalex.org/keywords/computational-efficiency",
+      "display_name": "computational efficiency",
+      "score": 0.5540000200271606
+     },
+     {
+      "id": "https://openalex.org/keywords/drive-dataset",
+      "display_name": "DRIVE dataset",
+      "score": 0.656000018119812
+     },
+     {
+      "id": "https://openalex.org/keywords/stare-dataset",
+      "display_name": "STARE dataset",
+      "score": 0.9990000128746033
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5574305653572083
+     },
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.5366138219833374
+     },
+     {
+      "id": "https://openalex.org/C2780827179",
+      "wikidata": "https://www.wikidata.org/wiki/Q422001",
+      "display_name": "Retinal",
+      "level": 2,
+      "score": 0.5186883211135864
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.48577454686164856
+     },
+     {
+      "id": "https://openalex.org/C115961682",
+      "wikidata": "https://www.wikidata.org/wiki/Q860623",
+      "display_name": "Image (mathematics)",
+      "level": 2,
+      "score": 0.4615165889263153
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.4313996136188507
+     },
+     {
+      "id": "https://openalex.org/C124504099",
+      "wikidata": "https://www.wikidata.org/wiki/Q56933",
+      "display_name": "Image segmentation",
+      "level": 3,
+      "score": 0.4133185148239136
+     },
+     {
+      "id": "https://openalex.org/C118487528",
+      "wikidata": "https://www.wikidata.org/wiki/Q161437",
+      "display_name": "Ophthalmology",
+      "level": 1,
+      "score": 0.21122992038726807
+     },
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.1399647295475006
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.2139/ssrn.5288261",
+      "doi": "https://doi.org/10.2139/ssrn.5288261",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.2139/ssrn.5288261",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4210172589",
+       "display_name": "SSRN Electronic Journal",
+       "issn_l": "1556-5068",
+       "issn": [
+        "1556-5068"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1318003438",
+       "host_organization_name": "RELX Group (Netherlands)",
+       "host_organization_lineage": [
+        "https://openalex.org/I1318003438"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "posted-content"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:2412.05968",
+      "doi": "https://doi.org/10.48550/arxiv.2412.05968",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2412.05968",
+      "pdf_url": "https://arxiv.org/pdf/2412.05968",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:2412.05968",
+     "doi": "https://doi.org/10.48550/arxiv.2412.05968",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2412.05968",
+     "pdf_url": "https://arxiv.org/pdf/2412.05968",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [
+     {
+      "score": 0.4043000042438507,
+      "id": "https://metadata.un.org/sdg/3",
+      "display_name": "Good health and well-being"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4411238872.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4411238872.grobid-xml"
+    },
+    "referenced_works_count": 79,
+    "referenced_works": [
+     "https://openalex.org/W1901129140",
+     "https://openalex.org/W1910657905",
+     "https://openalex.org/W2033723371",
+     "https://openalex.org/W2120287738",
+     "https://openalex.org/W2145305441",
+     "https://openalex.org/W2270168057",
+     "https://openalex.org/W2488605601",
+     "https://openalex.org/W2564596280",
+     "https://openalex.org/W2568855851",
+     "https://openalex.org/W2612445135",
+     "https://openalex.org/W2762941258",
+     "https://openalex.org/W2792348955",
+     "https://openalex.org/W2794329395",
+     "https://openalex.org/W2798122215",
+     "https://openalex.org/W2884436604",
+     "https://openalex.org/W2916950160",
+     "https://openalex.org/W2928133111",
+     "https://openalex.org/W2952916216",
+     "https://openalex.org/W2971483637",
+     "https://openalex.org/W2979430722",
+     "https://openalex.org/W2984146701",
+     "https://openalex.org/W2986274801",
+     "https://openalex.org/W2996025707",
+     "https://openalex.org/W3001014289",
+     "https://openalex.org/W3004890872",
+     "https://openalex.org/W3006169930",
+     "https://openalex.org/W3008700480",
+     "https://openalex.org/W3014974815",
+     "https://openalex.org/W3025177399",
+     "https://openalex.org/W3084160844",
+     "https://openalex.org/W3090085905",
+     "https://openalex.org/W3090220040",
+     "https://openalex.org/W3094502228",
+     "https://openalex.org/W3104175476",
+     "https://openalex.org/W3118610157",
+     "https://openalex.org/W3120862679",
+     "https://openalex.org/W3131644474",
+     "https://openalex.org/W3132016183",
+     "https://openalex.org/W3136635488",
+     "https://openalex.org/W3143422447",
+     "https://openalex.org/W3153025617",
+     "https://openalex.org/W3161838454",
+     "https://openalex.org/W3170841864",
+     "https://openalex.org/W3171052542",
+     "https://openalex.org/W3177459389",
+     "https://openalex.org/W3190606213",
+     "https://openalex.org/W3199377726",
+     "https://openalex.org/W4200129382",
+     "https://openalex.org/W4213075384",
+     "https://openalex.org/W4223429944",
+     "https://openalex.org/W4283828743",
+     "https://openalex.org/W4285087688",
+     "https://openalex.org/W4293107689",
+     "https://openalex.org/W4302276450",
+     "https://openalex.org/W4307356452",
+     "https://openalex.org/W4307828581",
+     "https://openalex.org/W4309019371",
+     "https://openalex.org/W4310416222",
+     "https://openalex.org/W4312203639",
+     "https://openalex.org/W4319978621",
+     "https://openalex.org/W4323364945",
+     "https://openalex.org/W4375853563",
+     "https://openalex.org/W4376872676",
+     "https://openalex.org/W4379162534",
+     "https://openalex.org/W4383340634",
+     "https://openalex.org/W4388505078",
+     "https://openalex.org/W4391305940",
+     "https://openalex.org/W4394695470",
+     "https://openalex.org/W4400227139",
+     "https://openalex.org/W4401201036",
+     "https://openalex.org/W4402632143",
+     "https://openalex.org/W4402656131",
+     "https://openalex.org/W4402915443",
+     "https://openalex.org/W4402916462",
+     "https://openalex.org/W4404257484",
+     "https://openalex.org/W4407470370",
+     "https://openalex.org/W4411318237",
+     "https://openalex.org/W7133197843",
+     "https://openalex.org/W7133215953"
+    ],
+    "related_works": [
+     "https://openalex.org/W7134041747",
+     "https://openalex.org/W7117462923",
+     "https://openalex.org/W4407540378",
+     "https://openalex.org/W7204134193",
+     "https://openalex.org/W4363650584",
+     "https://openalex.org/W4206017121",
+     "https://openalex.org/W4324118046",
+     "https://openalex.org/W7083700966",
+     "https://openalex.org/W7163702642"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4411238872",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 6
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-01T09:48:08.866793",
+    "created_date": "2025-10-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7168420479",
+    "doi": "https://doi.org/10.1038/s41598-026-74096-0",
+    "title": "Artifact-aware lightweight dermoscopic lesion segmentation with reproducible corruption robustness evaluation",
+    "display_name": "Artifact-aware lightweight dermoscopic lesion segmentation with reproducible corruption robustness evaluation",
+    "alternate_titles": [],
+    "relevance_score": 45.385,
+    "publication_year": 2026,
+    "publication_date": "2026-11-14",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7168420479",
+     "doi": "https://doi.org/10.1038/s41598-026-74096-0"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1038/s41598-026-74096-0",
+     "doi": "https://doi.org/10.1038/s41598-026-74096-0",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1038/s41598-026-74096-0",
+     "pdf_url": "https://www.nature.com/articles/s41598-026-74096-0_reference.pdf",
+     "source": {
+      "id": "https://openalex.org/S196734849",
+      "display_name": "Scientific Reports",
+      "issn_l": "2045-2322",
+      "issn": [
+       "2045-2322"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319908",
+      "host_organization_name": "Nature Portfolio",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319908",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Nature Portfolio",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Scientific Reports",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7168420479"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://www.nature.com/articles/s41598-026-74096-0_reference.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5140873306",
+       "display_name": "Haixiao Gong",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210107865",
+        "display_name": "Wuzhou University",
+        "ror": "https://ror.org/01vv37n49",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4210107865"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/software",
+        "display_name": "Software"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       }
+      ],
+      "raw_author_name": "Haixiao Gong",
+      "raw_affiliation_strings": [
+       "Guangxi Key Laboratory of Machine Vision and Intelligent Control, Wuzhou University, Wuzhou, 543002, China",
+       "School of Electronic Information and Artificial Intelligence, Wuzhou University, Wuzhou, 543000, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Guangxi Key Laboratory of Machine Vision and Intelligent Control, Wuzhou University, Wuzhou, 543002, China",
+        "institution_ids": [
+         "https://openalex.org/I4210107865"
+        ]
+       },
+       {
+        "raw_affiliation_string": "School of Electronic Information and Artificial Intelligence, Wuzhou University, Wuzhou, 543000, China",
+        "institution_ids": [
+         "https://openalex.org/I4210107865"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5140942625",
+       "display_name": "Cuijiao Yin",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4405282133",
+        "display_name": "Wuzhou Vocational College",
+        "ror": "https://ror.org/05ce76z29",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4405282133"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/project-administration",
+        "display_name": "Project administration"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Cuijiao Yin",
+      "raw_affiliation_strings": [
+       "Wuzhou Vocational College, Wuzhou, 543002, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Wuzhou Vocational College, Wuzhou, 543002, China",
+        "institution_ids": [
+         "https://openalex.org/I4405282133"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5140842295",
+       "display_name": "Jie He",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210107865",
+        "display_name": "Wuzhou University",
+        "ror": "https://ror.org/01vv37n49",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4210107865"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/software",
+        "display_name": "Software"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       }
+      ],
+      "raw_author_name": "Jie He",
+      "raw_affiliation_strings": [
+       "Guangxi Key Laboratory of Machine Vision and Intelligent Control, Wuzhou University, Wuzhou, 543002, China",
+       "School of Electronic Information and Artificial Intelligence, Wuzhou University, Wuzhou, 543000, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Guangxi Key Laboratory of Machine Vision and Intelligent Control, Wuzhou University, Wuzhou, 543002, China",
+        "institution_ids": [
+         "https://openalex.org/I4210107865"
+        ]
+       },
+       {
+        "raw_affiliation_string": "School of Electronic Information and Artificial Intelligence, Wuzhou University, Wuzhou, 543000, China",
+        "institution_ids": [
+         "https://openalex.org/I4210107865"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5140769043",
+       "display_name": "Hui Guo",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210107865",
+        "display_name": "Wuzhou University",
+        "ror": "https://ror.org/01vv37n49",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4210107865"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/data-curation",
+        "display_name": "Data curation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       }
+      ],
+      "raw_author_name": "Hui Guo",
+      "raw_affiliation_strings": [
+       "Guangxi Key Laboratory of Machine Vision and Intelligent Control, Wuzhou University, Wuzhou, 543002, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Guangxi Key Laboratory of Machine Vision and Intelligent Control, Wuzhou University, Wuzhou, 543002, China",
+        "institution_ids": [
+         "https://openalex.org/I4210107865"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5140795865",
+       "display_name": "Mei Tang",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4405282133",
+        "display_name": "Wuzhou Vocational College",
+        "ror": "https://ror.org/05ce76z29",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4405282133"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/data-curation",
+        "display_name": "Data curation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       }
+      ],
+      "raw_author_name": "Mei Tang",
+      "raw_affiliation_strings": [
+       "Wuzhou Vocational College, Wuzhou, 543002, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Wuzhou Vocational College, Wuzhou, 543002, China",
+        "institution_ids": [
+         "https://openalex.org/I4405282133"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5140819785",
+       "display_name": "Linting Meng",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210107865",
+        "display_name": "Wuzhou University",
+        "ror": "https://ror.org/01vv37n49",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4210107865"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       }
+      ],
+      "raw_author_name": "Linting Meng",
+      "raw_affiliation_strings": [
+       "Guangxi Key Laboratory of Machine Vision and Intelligent Control, Wuzhou University, Wuzhou, 543002, China",
+       "School of Electronic Information and Artificial Intelligence, Wuzhou University, Wuzhou, 543000, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Guangxi Key Laboratory of Machine Vision and Intelligent Control, Wuzhou University, Wuzhou, 543002, China",
+        "institution_ids": [
+         "https://openalex.org/I4210107865"
+        ]
+       },
+       {
+        "raw_affiliation_string": "School of Electronic Information and Artificial Intelligence, Wuzhou University, Wuzhou, 543000, China",
+        "institution_ids": [
+         "https://openalex.org/I4210107865"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5140792921",
+       "display_name": "Chengchen Gong",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       }
+      ],
+      "raw_author_name": "Chengchen Gong",
+      "raw_affiliation_strings": [
+       "School of Tourism, Qinghai Minzu University, Xining, 810007, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Tourism, Qinghai Minzu University, Xining, 810007, China",
+        "institution_ids": []
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5140942625"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4405282133"
+    ],
+    "apc_list": {
+     "value": 2850,
+     "currency": "USD",
+     "value_usd": 2850
+    },
+    "apc_paid": {
+     "value": 2850,
+     "currency": "USD",
+     "value_usd": 2850
+    },
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10392",
+     "display_name": "Cutaneous Melanoma Detection and Management",
+     "score": 0.9125999808311462,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2730",
+      "display_name": "Oncology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10392",
+      "display_name": "Cutaneous Melanoma Detection and Management",
+      "score": 0.9125999808311462,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10052",
+      "display_name": "Medical Image Segmentation Techniques",
+      "score": 0.05389999970793724,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10862",
+      "display_name": "AI in cancer detection",
+      "score": 0.025699999183416367,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/lightweight-segmentation-network",
+      "display_name": "lightweight segmentation model",
+      "score": 0.597000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/artifact-robustness",
+      "display_name": "artifact robustness",
+      "score": 0.8090000152587891
+     },
+     {
+      "id": "https://openalex.org/keywords/air-bubbles",
+      "display_name": "air bubbles",
+      "score": 0.8169999718666077
+     },
+     {
+      "id": "https://openalex.org/keywords/depthwise-separable-convolution",
+      "display_name": "depthwise separable convolution",
+      "score": 0.8550000190734863
+     },
+     {
+      "id": "https://openalex.org/keywords/channel-gating",
+      "display_name": "channel gating",
+      "score": 0.9049999713897705
+     },
+     {
+      "id": "https://openalex.org/keywords/curriculum-learning",
+      "display_name": "curriculum learning",
+      "score": 0.7860000133514404
+     },
+     {
+      "id": "https://openalex.org/keywords/isic",
+      "display_name": "ISIC",
+      "score": 0.42100000381469727
+     },
+     {
+      "id": "https://openalex.org/keywords/ph2",
+      "display_name": "PH2",
+      "score": 0.722000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/skin-cancer",
+      "display_name": "skin cancer",
+      "score": 0.800000011920929
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C63479239",
+      "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+      "display_name": "Robustness (evolution)",
+      "level": 3,
+      "score": 0.8126999735832214
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7806000113487244
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.5989000201225281
+     },
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.5928999781608582
+     },
+     {
+      "id": "https://openalex.org/C118505674",
+      "wikidata": "https://www.wikidata.org/wiki/Q42586063",
+      "display_name": "Encoder",
+      "level": 2,
+      "score": 0.47870001196861267
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.47099998593330383
+     },
+     {
+      "id": "https://openalex.org/C2779010991",
+      "wikidata": "https://www.wikidata.org/wiki/Q2720909",
+      "display_name": "Artifact (error)",
+      "level": 2,
+      "score": 0.4632999897003174
+     },
+     {
+      "id": "https://openalex.org/C124504099",
+      "wikidata": "https://www.wikidata.org/wiki/Q56933",
+      "display_name": "Image segmentation",
+      "level": 3,
+      "score": 0.43369999527931213
+     },
+     {
+      "id": "https://openalex.org/C153180895",
+      "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+      "display_name": "Pattern recognition (psychology)",
+      "level": 2,
+      "score": 0.367900013923645
+     },
+     {
+      "id": "https://openalex.org/C79337645",
+      "wikidata": "https://www.wikidata.org/wiki/Q779824",
+      "display_name": "Outlier",
+      "level": 2,
+      "score": 0.2849999964237213
+     },
+     {
+      "id": "https://openalex.org/C105339364",
+      "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+      "display_name": "Software deployment",
+      "level": 2,
+      "score": 0.2827000021934509
+     },
+     {
+      "id": "https://openalex.org/C150899416",
+      "wikidata": "https://www.wikidata.org/wiki/Q1820378",
+      "display_name": "Transfer of learning",
+      "level": 2,
+      "score": 0.26989999413490295
+     },
+     {
+      "id": "https://openalex.org/C185798385",
+      "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+      "display_name": "Benchmark (surveying)",
+      "level": 2,
+      "score": 0.2671999931335449
+     },
+     {
+      "id": "https://openalex.org/C2776214188",
+      "wikidata": "https://www.wikidata.org/wiki/Q408386",
+      "display_name": "Inference",
+      "level": 2,
+      "score": 0.2667999863624573
+     },
+     {
+      "id": "https://openalex.org/C43126263",
+      "wikidata": "https://www.wikidata.org/wiki/Q128751",
+      "display_name": "Source code",
+      "level": 2,
+      "score": 0.2621000111103058
+     },
+     {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.25690001249313354
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1038/s41598-026-74096-0",
+      "doi": "https://doi.org/10.1038/s41598-026-74096-0",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1038/s41598-026-74096-0",
+      "pdf_url": "https://www.nature.com/articles/s41598-026-74096-0_reference.pdf",
+      "source": {
+       "id": "https://openalex.org/S196734849",
+       "display_name": "Scientific Reports",
+       "issn_l": "2045-2322",
+       "issn": [
+        "2045-2322"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "dongbi-c",
+        "doyens",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-1",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319908",
+       "host_organization_name": "Nature Portfolio",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319908",
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "Nature Portfolio",
+        "Springer Nature"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Scientific Reports",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "doi:10.21203/rs.3.rs-10197577/v1",
+      "doi": "https://doi.org/10.21203/rs.3.rs-10197577/v1",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.21203/rs.3.rs-10197577/v1",
+      "pdf_url": "https://www.researchsquare.com/article/rs-10197577/latest.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306525896",
+       "display_name": "Research Square",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Research Square",
+      "raw_type": "posted-content"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1038/s41598-026-74096-0",
+     "doi": "https://doi.org/10.1038/s41598-026-74096-0",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1038/s41598-026-74096-0",
+     "pdf_url": "https://www.nature.com/articles/s41598-026-74096-0_reference.pdf",
+     "source": {
+      "id": "https://openalex.org/S196734849",
+      "display_name": "Scientific Reports",
+      "issn_l": "2045-2322",
+      "issn": [
+       "2045-2322"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319908",
+      "host_organization_name": "Nature Portfolio",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319908",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Nature Portfolio",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Scientific Reports",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "score": 0.4000000059604645,
+      "id": "https://metadata.un.org/sdg/3",
+      "display_name": "Good health and well-being"
+     }
+    ],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G9001369026",
+      "display_name": null,
+      "funder_award_id": "GuiKeFN2600640336",
+      "funder_id": "https://openalex.org/F4320327278",
+      "funder_display_name": "Science and Technology Department of Guangxi Zhuang Autonomous"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320327278",
+      "display_name": "Science and Technology Department of Guangxi Zhuang Autonomous",
+      "ror": "https://ror.org/00dhpdx54"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7168420479.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7168420479.grobid-xml"
+    },
+    "referenced_works_count": 47,
+    "referenced_works": [
+     "https://openalex.org/W1901129140",
+     "https://openalex.org/W1991607872",
+     "https://openalex.org/W2023204574",
+     "https://openalex.org/W2061253660",
+     "https://openalex.org/W2296073425",
+     "https://openalex.org/W2346705140",
+     "https://openalex.org/W2500897438",
+     "https://openalex.org/W2581082771",
+     "https://openalex.org/W2592929672",
+     "https://openalex.org/W2612445135",
+     "https://openalex.org/W2752782242",
+     "https://openalex.org/W2794825826",
+     "https://openalex.org/W2798122215",
+     "https://openalex.org/W2808402517",
+     "https://openalex.org/W2884436604",
+     "https://openalex.org/W2884585870",
+     "https://openalex.org/W2905631704",
+     "https://openalex.org/W2932083555",
+     "https://openalex.org/W2957642943",
+     "https://openalex.org/W2961540362",
+     "https://openalex.org/W3014974815",
+     "https://openalex.org/W3127751679",
+     "https://openalex.org/W3158892156",
+     "https://openalex.org/W3177617320",
+     "https://openalex.org/W3204166336",
+     "https://openalex.org/W4220791756",
+     "https://openalex.org/W4295934721",
+     "https://openalex.org/W4313527340",
+     "https://openalex.org/W4319216049",
+     "https://openalex.org/W4321232185",
+     "https://openalex.org/W4380148842",
+     "https://openalex.org/W4385195123",
+     "https://openalex.org/W4387211614",
+     "https://openalex.org/W4388505078",
+     "https://openalex.org/W4390784781",
+     "https://openalex.org/W4400241904",
+     "https://openalex.org/W4400269415",
+     "https://openalex.org/W4402591870",
+     "https://openalex.org/W4403777094",
+     "https://openalex.org/W4404257484",
+     "https://openalex.org/W4404756190",
+     "https://openalex.org/W4411929338",
+     "https://openalex.org/W4414747258",
+     "https://openalex.org/W7138178477",
+     "https://openalex.org/W7139987474",
+     "https://openalex.org/W7148709106",
+     "https://openalex.org/W7159838011"
+    ],
+    "related_works": [
+     "https://openalex.org/W4376624981",
+     "https://openalex.org/W4404257484",
+     "https://openalex.org/W3175649216",
+     "https://openalex.org/W7221001617",
+     "https://openalex.org/W7212084337",
+     "https://openalex.org/W4401669258",
+     "https://openalex.org/W2546944464",
+     "https://openalex.org/W7167692074",
+     "https://openalex.org/W7164337216"
+    ],
+    "abstract_inverted_index": {
+     "Automated": [
+      0
+     ],
+     "dermoscopic": [
+      1,
+      18,
+      246
+     ],
+     "lesion": [
+      2,
+      111
+     ],
+     "segmentation": [
+      3,
+      50,
+      234
+     ],
+     "is": [
+      4,
+      251
+     ],
+     "a": [
+      5,
+      54,
+      69,
+      99,
+      105,
+      232,
+      237
+     ],
+     "key": [
+      6
+     ],
+     "step": [
+      7
+     ],
+     "in": [
+      8,
+      245
+     ],
+     "computer-aided": [
+      9
+     ],
+     "skin": [
+      10,
+      34
+     ],
+     "cancer": [
+      11
+     ],
+     "analysis,": [
+      12
+     ],
+     "yet": [
+      13
+     ],
+     "lightweight": [
+      14,
+      48,
+      179,
+      233
+     ],
+     "models": [
+      15
+     ],
+     "for": [
+      16,
+      58,
+      241
+     ],
+     "resource-constrained": [
+      17
+     ],
+     "image": [
+      19,
+      247
+     ],
+     "analysis": [
+      20
+     ],
+     "can": [
+      21
+     ],
+     "be": [
+      22
+     ],
+     "unstable": [
+      23
+     ],
+     "when": [
+      24
+     ],
+     "images": [
+      25
+     ],
+     "contain": [
+      26
+     ],
+     "acquisition": [
+      27
+     ],
+     "artifacts": [
+      28
+     ],
+     "such": [
+      29
+     ],
+     "as": [
+      30
+     ],
+     "hair,": [
+      31
+     ],
+     "specular": [
+      32
+     ],
+     "highlights,": [
+      33
+     ],
+     "lines,": [
+      35
+     ],
+     "and": [
+      36,
+      77,
+      91,
+      144,
+      162,
+      173,
+      203,
+      224,
+      236
+     ],
+     "air": [
+      37
+     ],
+     "bubbles.": [
+      38
+     ],
+     "This": [
+      39
+     ],
+     "paper": [
+      40
+     ],
+     "addresses": [
+      41
+     ],
+     "this": [
+      42,
+      229
+     ],
+     "problem": [
+      43
+     ],
+     "by": [
+      44,
+      147
+     ],
+     "proposing": [
+      45
+     ],
+     "an": [
+      46
+     ],
+     "artifact-aware": [
+      47,
+      218
+     ],
+     "U-shaped": [
+      49
+     ],
+     "framework": [
+      51,
+      63,
+      187,
+      235
+     ],
+     "together": [
+      52
+     ],
+     "with": [
+      53,
+      87,
+      113,
+      158
+     ],
+     "reproducible": [
+      55,
+      238
+     ],
+     "corruption": [
+      56
+     ],
+     "benchmark": [
+      57
+     ],
+     "robustness": [
+      59,
+      131,
+      244
+     ],
+     "evaluation.": [
+      60
+     ],
+     "The": [
+      61,
+      181
+     ],
+     "proposed": [
+      62,
+      186
+     ],
+     "first": [
+      64
+     ],
+     "estimates": [
+      65
+     ],
+     "artifact-prone": [
+      66
+     ],
+     "regions": [
+      67
+     ],
+     "through": [
+      68
+     ],
+     "multi-cue": [
+      70
+     ],
+     "stem": [
+      71
+     ],
+     "that": [
+      72,
+      184
+     ],
+     "combines": [
+      73
+     ],
+     "Laplacian,": [
+      74
+     ],
+     "bright-region,": [
+      75
+     ],
+     "dark-region,": [
+      76
+     ],
+     "learned": [
+      78
+     ],
+     "responses.": [
+      79
+     ],
+     "It": [
+      80
+     ],
+     "then": [
+      81
+     ],
+     "uses": [
+      82
+     ],
+     "efficient": [
+      83
+     ],
+     "multi-scale": [
+      84
+     ],
+     "encoder": [
+      85,
+      222
+     ],
+     "blocks": [
+      86
+     ],
+     "depthwise": [
+      88
+     ],
+     "separable": [
+      89
+     ],
+     "operations": [
+      90
+     ],
+     "channel": [
+      92
+     ],
+     "gating": [
+      93
+     ],
+     "to": [
+      94,
+      206
+     ],
+     "preserve": [
+      95
+     ],
+     "lesion-relevant": [
+      96
+     ],
+     "features": [
+      97,
+      124
+     ],
+     "under": [
+      98,
+      199
+     ],
+     "limited": [
+      100
+     ],
+     "parameter": [
+      101
+     ],
+     "budget.": [
+      102
+     ],
+     "During": [
+      103
+     ],
+     "decoding,": [
+      104
+     ],
+     "mask-guided": [
+      106,
+      225
+     ],
+     "skip-fusion": [
+      107
+     ],
+     "module": [
+      108
+     ],
+     "integrates": [
+      109
+     ],
+     "coarse": [
+      110
+     ],
+     "predictions": [
+      112
+     ],
+     "propagated": [
+      114
+     ],
+     "artifact": [
+      115,
+      152,
+      164,
+      171,
+      175,
+      201,
+      243
+     ],
+     "cues,": [
+      116
+     ],
+     "reducing": [
+      117
+     ],
+     "the": [
+      118,
+      185,
+      214
+     ],
+     "direct": [
+      119,
+      170
+     ],
+     "transfer": [
+      120
+     ],
+     "of": [
+      121,
+      217
+     ],
+     "contaminated": [
+      122
+     ],
+     "shallow": [
+      123
+     ],
+     "while": [
+      125
+     ],
+     "retaining": [
+      126
+     ],
+     "boundary": [
+      127
+     ],
+     "information.": [
+      128
+     ],
+     "To": [
+      129
+     ],
+     "evaluate": [
+      130
+     ],
+     "beyond": [
+      132
+     ],
+     "clean": [
+      133
+     ],
+     "ISIC": [
+      134,
+      142,
+      145
+     ],
+     "images,": [
+      135
+     ],
+     "we": [
+      136
+     ],
+     "construct": [
+      137
+     ],
+     "fixed": [
+      138
+     ],
+     "corrupted": [
+      139
+     ],
+     "subsets": [
+      140
+     ],
+     "from": [
+      141,
+      196
+     ],
+     "2017": [
+      143
+     ],
+     "2018": [
+      146
+     ],
+     "applying": [
+      148
+     ],
+     "four": [
+      149
+     ],
+     "clinically": [
+      150
+     ],
+     "motivated": [
+      151
+     ],
+     "categories": [
+      153
+     ],
+     "at": [
+      154
+     ],
+     "two": [
+      155
+     ],
+     "severity": [
+      156
+     ],
+     "levels,": [
+      157
+     ],
+     "unchanged": [
+      159
+     ],
+     "ground-truth": [
+      160
+     ],
+     "masks": [
+      161
+     ],
+     "recorded": [
+      163
+     ],
+     "metadata.": [
+      165
+     ],
+     "Experiments": [
+      166
+     ],
+     "compare": [
+      167
+     ],
+     "clean-only": [
+      168
+     ],
+     "training,": [
+      169
+     ],
+     "augmentation,": [
+      172
+     ],
+     "curriculum-based": [
+      174
+     ],
+     "exposure": [
+      176
+     ],
+     "against": [
+      177
+     ],
+     "representative": [
+      178
+     ],
+     "baselines.": [
+      180
+     ],
+     "results": [
+      182
+     ],
+     "show": [
+      183
+     ],
+     "maintains": [
+      188
+     ],
+     "competitive": [
+      189
+     ],
+     "clean-domain": [
+      190
+     ],
+     "accuracy,": [
+      191
+     ],
+     "improves": [
+      192
+     ],
+     "corrupted-domain": [
+      193
+     ],
+     "robustness,": [
+      194
+     ],
+     "benefits": [
+      195
+     ],
+     "curriculum": [
+      197
+     ],
+     "training": [
+      198
+     ],
+     "stronger": [
+      200
+     ],
+     "severity,": [
+      202
+     ],
+     "transfers": [
+      204
+     ],
+     "better": [
+      205
+     ],
+     "PH2": [
+      207
+     ],
+     "without": [
+      208
+     ],
+     "fine-tuning.": [
+      209
+     ],
+     "Ablation": [
+      210
+     ],
+     "studies": [
+      211
+     ],
+     "further": [
+      212
+     ],
+     "verify": [
+      213
+     ],
+     "complementary": [
+      215
+     ],
+     "effects": [
+      216
+     ],
+     "input": [
+      219
+     ],
+     "modeling,": [
+      220
+     ],
+     "robust": [
+      221
+     ],
+     "design,": [
+      223
+     ],
+     "skip": [
+      226
+     ],
+     "fusion.": [
+      227
+     ],
+     "Overall,": [
+      228
+     ],
+     "work": [
+      230
+     ],
+     "provides": [
+      231
+     ],
+     "evaluation": [
+      239
+     ],
+     "protocol": [
+      240
+     ],
+     "studying": [
+      242
+     ],
+     "segmentation.": [
+      248
+     ],
+     "Our": [
+      249
+     ],
+     "code": [
+      250
+     ],
+     "available": [
+      252
+     ],
+     "at:": [
+      253
+     ],
+     "https://github.com/28001736/ARL-UNet": [
+      254
+     ],
+     ".": [
+      255
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7168420479",
+    "counts_by_year": [],
+    "updated_date": "2026-12-10T08:27:13.731797",
+    "created_date": "2026-07-16T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

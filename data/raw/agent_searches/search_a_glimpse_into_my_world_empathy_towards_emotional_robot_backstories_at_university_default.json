@@ -1,0 +1,4134 @@
+{
+ "query": "“A Glimpse into My World”. Empathy Towards Emotional Robot Backstories at University.",
+ "corpus": "default",
+ "response": {
+  "meta": {
+   "count": 3,
+   "db_response_time_ms": 114,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (. Empathy Towards Emotional Robot Backstories at University. AND stemmed \"A Glimpse into My World\") in the title, abstract, or full text",
+    "x_new_oql": "get works with (. Empathy Towards Emotional Robot Backstories at University. AND stemmed \"A Glimpse into My World\") in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": ". Empathy Towards Emotional Robot Backstories at University.",
+       "operator": "has"
+      },
+      {
+       "column_id": "fulltext.search",
+       "value": "\"A Glimpse into My World\"",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:. Empathy Towards Emotional Robot Backstories at University.,fulltext.search:%22A Glimpse into My World%22&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4410298016",
+    "doi": "https://doi.org/10.1109/hri61500.2025.10973995",
+    "title": "“A Glimpse Into My World”: Empathy Towards Emotional Robot Backstories at University",
+    "display_name": "“A Glimpse Into My World”: Empathy Towards Emotional Robot Backstories at University",
+    "alternate_titles": [],
+    "relevance_score": 73.52223,
+    "publication_year": 2025,
+    "publication_date": "2025-03-04",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4410298016",
+     "doi": "https://doi.org/10.1109/hri61500.2025.10973995"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/hri61500.2025.10973995",
+     "doi": "https://doi.org/10.1109/hri61500.2025.10973995",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/hri61500.2025.10973995",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363608246",
+      "display_name": "ACM/IEEE International Conference on Human-Robot Interaction (HRI)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2025 20th ACM/IEEE International Conference on Human-Robot Interaction (HRI)",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4409985154",
+      "display_name": "2025 20th ACM/IEEE International Conference on Human-Robot Interaction (HRI)",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4410298016",
+     "https://openalex.org/W4409985154"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5029298396",
+       "display_name": "Ashita Ashok",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0000-1346-0629",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-1346-0629"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ashita Ashok",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau,Department of Computer Science,Kaiserslautern,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau,Department of Computer Science,Kaiserslautern,Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": null,
+       "display_name": "Lan Nguyen",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Lan Nguyen",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau,Department of Social Sciences,Kaiserslautern,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau,Department of Social Sciences,Kaiserslautern,Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5027711778",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karsten Berns",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau,Department of Computer Science,Kaiserslautern,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau,Department of Computer Science,Kaiserslautern,Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4387152675"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 2.3426,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 5,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.88082421,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 89,
+     "max": 91
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "1227",
+     "last_page": "1231"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 1.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10709",
+      "display_name": "Social Robot Interaction and HRI",
+      "score": 1.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3207",
+       "display_name": "Social Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12128",
+      "display_name": "AI in Service Interactions",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1406",
+       "display_name": "Marketing"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/14",
+       "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10803",
+      "display_name": "Innovative Human-Technology Interaction",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1709",
+       "display_name": "Human-Computer Interaction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/social-robots",
+      "display_name": "social robots",
+      "score": 0.7879999876022339
+     },
+     {
+      "id": "https://openalex.org/keywords/emotional-narratives",
+      "display_name": "emotional narratives",
+      "score": 0.578000009059906
+     },
+     {
+      "id": "https://openalex.org/keywords/human-robot-interaction",
+      "display_name": "human-robot interaction",
+      "score": 0.7820000052452087
+     },
+     {
+      "id": "https://openalex.org/keywords/gender-differences-in-empathy",
+      "display_name": "gender differences in empathy",
+      "score": 0.8820000290870667
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-voice",
+      "display_name": "robot voice",
+      "score": 0.7559999823570251
+     },
+     {
+      "id": "https://openalex.org/keywords/facial-expressions",
+      "display_name": "facial expressions",
+      "score": 0.6850000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/uncanny-valley",
+      "display_name": "uncanny valley",
+      "score": 0.824999988079071
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-expressiveness",
+      "display_name": "robot expressiveness",
+      "score": 0.6579999923706055
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2779885105",
+      "wikidata": "https://www.wikidata.org/wiki/Q182263",
+      "display_name": "Empathy",
+      "level": 2,
+      "score": 0.8801161050796509
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.5898619294166565
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.4837646484375
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.4687858819961548
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.41809308528900146
+     },
+     {
+      "id": "https://openalex.org/C180747234",
+      "wikidata": "https://www.wikidata.org/wiki/Q23373",
+      "display_name": "Cognitive psychology",
+      "level": 1,
+      "score": 0.3397423028945923
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.31057208776474
+     },
+     {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.25282174348831177
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1109/hri61500.2025.10973995",
+      "doi": "https://doi.org/10.1109/hri61500.2025.10973995",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/hri61500.2025.10973995",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4363608246",
+       "display_name": "ACM/IEEE International Conference on Human-Robot Interaction (HRI)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2025 20th ACM/IEEE International Conference on Human-Robot Interaction (HRI)",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4399267372",
+     "https://openalex.org/W4280574362",
+     "https://openalex.org/W4298128049",
+     "https://openalex.org/W4323536963",
+     "https://openalex.org/W7116883449",
+     "https://openalex.org/W4410776275",
+     "https://openalex.org/W7116880655",
+     "https://openalex.org/W2767061744",
+     "https://openalex.org/W2958188635",
+     "https://openalex.org/W6925143438"
+    ],
+    "abstract_inverted_index": {
+     "Backstory": [
+      0
+     ],
+     "enriches": [
+      1
+     ],
+     "the": [
+      2,
+      42,
+      52,
+      80,
+      91,
+      113,
+      122,
+      131,
+      144
+     ],
+     "depth": [
+      3
+     ],
+     "of": [
+      4,
+      51,
+      83,
+      88,
+      115
+     ],
+     "a": [
+      5,
+      66,
+      74
+     ],
+     "character": [
+      6
+     ],
+     "by": [
+      7
+     ],
+     "providing": [
+      8
+     ],
+     "context": [
+      9
+     ],
+     "and": [
+      10,
+      29,
+      57,
+      139
+     ],
+     "history.": [
+      11
+     ],
+     "This": [
+      12
+     ],
+     "online": [
+      13
+     ],
+     "study": [
+      14
+     ],
+     "explored": [
+      15
+     ],
+     "how": [
+      16
+     ],
+     "social": [
+      17,
+      98
+     ],
+     "robots": [
+      18
+     ],
+     "narrating": [
+      19
+     ],
+     "emotional": [
+      20
+     ],
+     "backstories": [
+      21,
+      84
+     ],
+     "affect": [
+      22
+     ],
+     "human": [
+      23
+     ],
+     "empathy.": [
+      24
+     ],
+     "Three": [
+      25
+     ],
+     "backstories-happy,": [
+      26
+     ],
+     "neutral": [
+      27
+     ],
+     "(control),": [
+      28
+     ],
+     "sad-": [
+      30
+     ],
+     "were": [
+      31,
+      45
+     ],
+     "crafted": [
+      32
+     ],
+     "to": [
+      33,
+      142
+     ],
+     "mirror": [
+      34
+     ],
+     "believable": [
+      35
+     ],
+     "robot": [
+      36,
+      53
+     ],
+     "experiences.": [
+      37
+     ],
+     "These": [
+      38
+     ],
+     "narratives,": [
+      39
+     ],
+     "personified": [
+      40
+     ],
+     "as": [
+      41,
+      126
+     ],
+     "robot's": [
+      43,
+      123
+     ],
+     "emotions,": [
+      44
+     ],
+     "conveyed": [
+      46
+     ],
+     "through": [
+      47,
+      65
+     ],
+     "multi-modal": [
+      48
+     ],
+     "video": [
+      49
+     ],
+     "recordings": [
+      50
+     ],
+     "that": [
+      54
+     ],
+     "featured": [
+      55
+     ],
+     "visual": [
+      56
+     ],
+     "textual": [
+      58
+     ],
+     "elements.": [
+      59
+     ],
+     "A": [
+      60
+     ],
+     "within-subject": [
+      61
+     ],
+     "experiment": [
+      62
+     ],
+     "was": [
+      63
+     ],
+     "conducted": [
+      64
+     ],
+     "web-based": [
+      67
+     ],
+     "survey": [
+      68
+     ],
+     "among": [
+      69
+     ],
+     "60": [
+      70
+     ],
+     "English-speaking": [
+      71
+     ],
+     "students": [
+      72
+     ],
+     "from": [
+      73,
+      101
+     ],
+     "German": [
+      75
+     ],
+     "university.": [
+      76
+     ],
+     "Our": [
+      77
+     ],
+     "results": [
+      78
+     ],
+     "highlight": [
+      79
+     ],
+     "significant": [
+      81
+     ],
+     "role": [
+      82
+     ],
+     "in": [
+      85,
+      109,
+      136
+     ],
+     "shaping": [
+      86
+     ],
+     "perceptions": [
+      87
+     ],
+     "robots,": [
+      89,
+      99
+     ],
+     "with": [
+      90,
+      121
+     ],
+     "sad": [
+      92,
+      116
+     ],
+     "backstory": [
+      93
+     ],
+     "notably": [
+      94
+     ],
+     "increasing": [
+      95
+     ],
+     "empathy": [
+      96
+     ],
+     "towards": [
+      97
+     ],
+     "diverging": [
+      100
+     ],
+     "prior": [
+      102
+     ],
+     "Human-Robot": [
+      103
+     ],
+     "Interaction": [
+      104
+     ],
+     "paradigms.": [
+      105
+     ],
+     "Furthermore,": [
+      106
+     ],
+     "gender-based": [
+      107
+     ],
+     "differences": [
+      108
+     ],
+     "empathetic": [
+      110
+     ],
+     "responses": [
+      111
+     ],
+     "highlighted": [
+      112
+     ],
+     "impact": [
+      114
+     ],
+     "narratives": [
+      117
+     ],
+     "on": [
+      118
+     ],
+     "female": [
+      119
+     ],
+     "participants,": [
+      120
+     ],
+     "voice": [
+      124
+     ],
+     "set": [
+      125
+     ],
+     "female.": [
+      127
+     ],
+     "Open-ended": [
+      128
+     ],
+     "feedback": [
+      129
+     ],
+     "suggested": [
+      130
+     ],
+     "need": [
+      132
+     ],
+     "for": [
+      133
+     ],
+     "improved": [
+      134
+     ],
+     "expressiveness": [
+      135
+     ],
+     "facial": [
+      137
+     ],
+     "expressions": [
+      138
+     ],
+     "gaze": [
+      140
+     ],
+     "strategies": [
+      141
+     ],
+     "mitigate": [
+      143
+     ],
+     "uncanny": [
+      145
+     ],
+     "valley": [
+      146
+     ],
+     "phenomenon.": [
+      147
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4410298016",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 4
+     }
+    ],
+    "updated_date": "2026-12-10T08:27:13.731797",
+    "created_date": "2025-05-13T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7164497617",
+    "doi": "https://doi.org/10.1145/3800645.3812962",
+    "title": "Designing Artificial Identity: The Identity Design Framework and Research Agenda",
+    "display_name": "Designing Artificial Identity: The Identity Design Framework and Research Agenda",
+    "alternate_titles": [],
+    "relevance_score": 5.964964,
+    "publication_year": 2026,
+    "publication_date": "2026-06-12",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7164497617",
+     "doi": "https://doi.org/10.1145/3800645.3812962"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1145/3800645.3812962",
+     "doi": "https://doi.org/10.1145/3800645.3812962",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3800645.3812962",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363608268",
+      "display_name": "Designing Interactive Systems Conference",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 2026 Designing Interactive Systems Conference",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W3081790547",
+      "display_name": "Proceedings of the 2019 on Designing Interactive Systems Conference",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W7164497617",
+     "https://openalex.org/W3081790547"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://doi.org/10.1145/3800645.3812962",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5030105656",
+       "display_name": "Karla Bransky",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5658-2236",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5658-2236"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I118347636",
+        "display_name": "Australian National University",
+        "ror": "https://ror.org/019wvm592",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I118347636"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karla Bransky",
+      "raw_affiliation_strings": [
+       "The Australian National University, Canberra, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-5658-2236",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "The Australian National University, Canberra, Australia",
+        "institution_ids": [
+         "https://openalex.org/I118347636"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5063432097",
+       "display_name": "Penny Sweetser",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-6543-557X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6543-557X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I118347636",
+        "display_name": "Australian National University",
+        "ror": "https://ror.org/019wvm592",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I118347636"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Penny Sweetser",
+      "raw_affiliation_strings": [
+       "The Australian National University, Canberra, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-6543-557X",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "The Australian National University, Canberra, Australia",
+        "institution_ids": [
+         "https://openalex.org/I118347636"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5041716094",
+       "display_name": "Patrick Holthaus",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8450-9362",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8450-9362"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141584323",
+        "display_name": "University of Hertfordshire",
+        "ror": "https://ror.org/0267vjk41",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141584323"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Patrick Holthaus",
+      "raw_affiliation_strings": [
+       "University of Hertfordshire, Hatfield, United Kingdom"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-8450-9362",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Hertfordshire, Hatfield, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I141584323"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5027666533",
+       "display_name": "Guy Laban",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3796-1804",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3796-1804"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I124227911",
+        "display_name": "Ben-Gurion University of the Negev",
+        "ror": "https://ror.org/05tkyf982",
+        "country_code": "IL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I124227911"
+        ]
+       }
+      ],
+      "countries": [
+       "IL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Guy Laban",
+      "raw_affiliation_strings": [
+       "Ben-Gurion University of the Negev, Beer Sheva, Israel"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-3796-1804",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Ben-Gurion University of the Negev, Beer Sheva, Israel",
+        "institution_ids": [
+         "https://openalex.org/I124227911"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5089342160",
+       "display_name": "Katie Winkle",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3309-3552",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3309-3552"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I123387679",
+        "display_name": "Uppsala University",
+        "ror": "https://ror.org/048a87296",
+        "country_code": "SE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I123387679"
+        ]
+       }
+      ],
+      "countries": [
+       "SE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Katie Winkle",
+      "raw_affiliation_strings": [
+       "Uppsala University, Uppsala, Sweden"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-3309-3552",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Uppsala University, Uppsala, Sweden",
+        "institution_ids": [
+         "https://openalex.org/I123387679"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5075949977",
+       "display_name": "Neziha Akalın",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6168-0706",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6168-0706"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I94616838",
+        "display_name": "Jönköping University",
+        "ror": "https://ror.org/03t54am93",
+        "country_code": "SE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I94616838"
+        ]
+       }
+      ],
+      "countries": [
+       "SE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Neziha Akalin",
+      "raw_affiliation_strings": [
+       "Jönköping University, Jönköping, Sweden"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-6168-0706",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Jönköping University, Jönköping, Sweden",
+        "institution_ids": [
+         "https://openalex.org/I94616838"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5029298396",
+       "display_name": "Ashita Ashok",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0000-1346-0629",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-1346-0629"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ashita Ashok",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau, Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0000-1346-0629",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau, Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5100414533",
+       "display_name": "Jihye Lee",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0004-0759-219X",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-0759-219X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I139264467",
+        "display_name": "Seoul National University",
+        "ror": "https://ror.org/04h9pn542",
+        "country_code": "KR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I139264467"
+        ]
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Jihye Lee",
+      "raw_affiliation_strings": [
+       "Seoul National University, Seoul, Republic of Korea"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0000-3183-1294",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Seoul National University, Seoul, Republic of Korea",
+        "institution_ids": [
+         "https://openalex.org/I139264467"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5094123348",
+       "display_name": "Rucha Khot",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-6746-1245",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-6746-1245"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I83019370",
+        "display_name": "Eindhoven University of Technology",
+        "ror": "https://ror.org/02c2kyt77",
+        "country_code": "NL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I83019370"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Rucha Khot",
+      "raw_affiliation_strings": [
+       "Eindhoven University of Technology, Eindhoven, Netherlands"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0001-6746-1245",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Eindhoven University of Technology, Eindhoven, Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I83019370"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5034413441",
+       "display_name": "Alexandra Bejarano",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-6875-6926",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6875-6926"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I859038795",
+        "display_name": "Virginia Tech",
+        "ror": "https://ror.org/02smfhw86",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I859038795"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Alexandra Bejarano",
+      "raw_affiliation_strings": [
+       "Virginia Tech, Blacksburg, Virginia, USA"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-6875-6926",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Virginia Tech, Blacksburg, Virginia, USA",
+        "institution_ids": [
+         "https://openalex.org/I859038795"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5127462641",
+       "display_name": "Jorrit Thijn",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0003-5820-4831",
+       "observed_orcids": [
+        "https://orcid.org/0009-0003-5820-4831"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802751956",
+        "display_name": "University of the Arts Utrecht",
+        "ror": "https://ror.org/018bzp792",
+        "country_code": "NL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I2802751956"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Jorrit Thijn",
+      "raw_affiliation_strings": [
+       "University of the Arts, Utrecht, Netherlands"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0003-5820-4831",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of the Arts, Utrecht, Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I2802751956"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5033198799",
+       "display_name": "Roger K. Moore",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0065-3311",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0065-3311"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I91136226",
+        "display_name": "University of Sheffield",
+        "ror": "https://ror.org/05krs5044",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I91136226"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Roger K. Moore",
+      "raw_affiliation_strings": [
+       "University of Sheffield, Sheffield, United Kingdom"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-0065-3311",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Sheffield, Sheffield, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I91136226"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5069073713",
+       "display_name": "Minsu Jang",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7166-0300",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7166-0300"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I142401562",
+        "display_name": "Electronics and Telecommunications Research Institute",
+        "ror": "https://ror.org/03ysstz10",
+        "country_code": "KR",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I142401562",
+         "https://openalex.org/I2801339556",
+         "https://openalex.org/I4210144908",
+         "https://openalex.org/I4387152098"
+        ]
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Minsu Jang",
+      "raw_affiliation_strings": [
+       "Electronics and Telecommunications Research Institute, Daejeon, Republic of Korea"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7166-0300",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Electronics and Telecommunications Research Institute, Daejeon, Republic of Korea",
+        "institution_ids": [
+         "https://openalex.org/I142401562"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5091627990",
+       "display_name": "Joel E. Fischer",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8878-2454",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8878-2454"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I142263535",
+        "display_name": "University of Nottingham",
+        "ror": "https://ror.org/01ee9ar58",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I142263535"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Joel E Fischer",
+      "raw_affiliation_strings": [
+       "University of Nottingham, Nottingham, United Kingdom"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-8878-2454",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Nottingham, Nottingham, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I142263535"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5003227858",
+       "display_name": "Minha Lee",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7990-9035",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7990-9035"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I83019370",
+        "display_name": "Eindhoven University of Technology",
+        "ror": "https://ror.org/02c2kyt77",
+        "country_code": "NL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I83019370"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Minha Lee",
+      "raw_affiliation_strings": [
+       "Eindhoven University of Technology, Eindhoven, Netherlands"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7990-9035",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Eindhoven University of Technology, Eindhoven, Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I83019370"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 8,
+    "institutions_distinct_count": 13,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 12.2612,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 7,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.98426922,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 98,
+     "max": 99
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "4330",
+     "last_page": "4347"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9961000084877014,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10709",
+      "display_name": "Social Robot Interaction and HRI",
+      "score": 0.9961000084877014,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3207",
+       "display_name": "Social Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10883",
+      "display_name": "Ethics and Social Impacts of AI",
+      "score": 0.001500000013038516,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10803",
+      "display_name": "Innovative Human-Technology Interaction",
+      "score": 0.0007999999797903001,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1709",
+       "display_name": "Human-Computer Interaction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/artificial-identity",
+      "display_name": "artificial identity",
+      "score": 0.9210000038146973
+     },
+     {
+      "id": "https://openalex.org/keywords/artificial-agents",
+      "display_name": "artificial agents",
+      "score": 0.6710000038146973
+     },
+     {
+      "id": "https://openalex.org/keywords/human-robot-interaction",
+      "display_name": "human-robot interaction",
+      "score": 0.8769999742507935
+     },
+     {
+      "id": "https://openalex.org/keywords/design-principles",
+      "display_name": "design principles",
+      "score": 0.6299999952316284
+     },
+     {
+      "id": "https://openalex.org/keywords/recognisability",
+      "display_name": "recognisability",
+      "score": 0.8920000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/behavioral-consistency",
+      "display_name": "behavioral consistency",
+      "score": 0.9509999752044678
+     },
+     {
+      "id": "https://openalex.org/keywords/identity-continuity",
+      "display_name": "identity continuity",
+      "score": 0.871999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/social-alignment",
+      "display_name": "social alignment",
+      "score": 0.8769999742507935
+     },
+     {
+      "id": "https://openalex.org/keywords/benevolence",
+      "display_name": "benevolence",
+      "score": 0.7739999890327454
+     },
+     {
+      "id": "https://openalex.org/keywords/artificiality",
+      "display_name": "artificiality",
+      "score": 0.7289999723434448
+     },
+     {
+      "id": "https://openalex.org/keywords/social-justice",
+      "display_name": "social justice",
+      "score": 0.9819999933242798
+     },
+     {
+      "id": "https://openalex.org/keywords/transparency",
+      "display_name": "transparency",
+      "score": 0.9890000224113464
+     },
+     {
+      "id": "https://openalex.org/keywords/stereotypes",
+      "display_name": "stereotypes",
+      "score": 0.703000009059906
+     },
+     {
+      "id": "https://openalex.org/keywords/deception",
+      "display_name": "deception",
+      "score": 0.8659999966621399
+     },
+     {
+      "id": "https://openalex.org/keywords/virtual-agents",
+      "display_name": "virtual agents",
+      "score": 0.9520000219345093
+     },
+     {
+      "id": "https://openalex.org/keywords/language-models",
+      "display_name": "language models",
+      "score": 0.6439999938011169
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.5042999982833862
+     },
+     {
+      "id": "https://openalex.org/C2778355321",
+      "wikidata": "https://www.wikidata.org/wiki/Q17079427",
+      "display_name": "Identity (music)",
+      "level": 2,
+      "score": 0.48399999737739563
+     },
+     {
+      "id": "https://openalex.org/C111472728",
+      "wikidata": "https://www.wikidata.org/wiki/Q9471",
+      "display_name": "Epistemology",
+      "level": 1,
+      "score": 0.3871000111103058
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.37700000405311584
+     },
+     {
+      "id": "https://openalex.org/C55587333",
+      "wikidata": "https://www.wikidata.org/wiki/Q1133029",
+      "display_name": "Engineering ethics",
+      "level": 1,
+      "score": 0.3203999996185303
+     },
+     {
+      "id": "https://openalex.org/C39549134",
+      "wikidata": "https://www.wikidata.org/wiki/Q133080",
+      "display_name": "Public relations",
+      "level": 1,
+      "score": 0.29580000042915344
+     },
+     {
+      "id": "https://openalex.org/C26517878",
+      "wikidata": "https://www.wikidata.org/wiki/Q228039",
+      "display_name": "Key (lock)",
+      "level": 2,
+      "score": 0.28949999809265137
+     },
+     {
+      "id": "https://openalex.org/C539667460",
+      "wikidata": "https://www.wikidata.org/wiki/Q2414942",
+      "display_name": "Management science",
+      "level": 1,
+      "score": 0.2890999913215637
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.28610000014305115
+     },
+     {
+      "id": "https://openalex.org/C12713177",
+      "wikidata": "https://www.wikidata.org/wiki/Q1900281",
+      "display_name": "Perspective (graphical)",
+      "level": 2,
+      "score": 0.28349998593330383
+     },
+     {
+      "id": "https://openalex.org/C138852830",
+      "wikidata": "https://www.wikidata.org/wiki/Q2292993",
+      "display_name": "Design methods",
+      "level": 2,
+      "score": 0.28290000557899475
+     },
+     {
+      "id": "https://openalex.org/C2779343474",
+      "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+      "display_name": "Context (archaeology)",
+      "level": 2,
+      "score": 0.27799999713897705
+     },
+     {
+      "id": "https://openalex.org/C56739046",
+      "wikidata": "https://www.wikidata.org/wiki/Q192060",
+      "display_name": "Knowledge management",
+      "level": 1,
+      "score": 0.2745000123977661
+     },
+     {
+      "id": "https://openalex.org/C2780791683",
+      "wikidata": "https://www.wikidata.org/wiki/Q846785",
+      "display_name": "Action (physics)",
+      "level": 2,
+      "score": 0.2685999870300293
+     },
+     {
+      "id": "https://openalex.org/C190248442",
+      "wikidata": "https://www.wikidata.org/wiki/Q839486",
+      "display_name": "Qualitative research",
+      "level": 2,
+      "score": 0.2676999866962433
+     },
+     {
+      "id": "https://openalex.org/C2779318504",
+      "wikidata": "https://www.wikidata.org/wiki/Q1438035",
+      "display_name": "Research design",
+      "level": 2,
+      "score": 0.26600000262260437
+     },
+     {
+      "id": "https://openalex.org/C9652623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190109",
+      "display_name": "Field (mathematics)",
+      "level": 2,
+      "score": 0.25699999928474426
+     },
+     {
+      "id": "https://openalex.org/C2778137410",
+      "wikidata": "https://www.wikidata.org/wiki/Q2732820",
+      "display_name": "Government (linguistics)",
+      "level": 2,
+      "score": 0.25600001215934753
+     }
+    ],
+    "mesh": [],
+    "locations_count": 6,
+    "locations": [
+     {
+      "id": "doi:10.1145/3800645.3812962",
+      "doi": "https://doi.org/10.1145/3800645.3812962",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3800645.3812962",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4363608268",
+       "display_name": "Designing Interactive Systems Conference",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319798",
+       "host_organization_name": "Association for Computing Machinery",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319798"
+       ],
+       "host_organization_lineage_names": [
+        "Association for Computing Machinery"
+       ],
+       "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2026 Designing Interactive Systems Conference",
+      "raw_type": "proceedings-article"
+     },
+     {
+      "id": "pmh:oai:openresearch-repository.anu.edu.au:1885/733811773",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://hdl.handle.net/1885/733811773",
+      "pdf_url": "https://openresearch-repository.anu.edu.au/bitstreams/9f6c7278-8a8b-4d38-9238-0ab389c76482/download",
+      "source": {
+       "id": "https://openalex.org/S4306402539",
+       "display_name": "ANU Open Research (Australian National University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I118347636",
+       "host_organization_name": "Australian National University",
+       "host_organization_lineage": [
+        "https://openalex.org/I118347636"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Conference paper"
+     },
+     {
+      "id": "pmh:oai:eprints.whiterose.ac.uk:243049",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://eprints.whiterose.ac.uk/id/eprint/243049/",
+      "pdf_url": "https://eprints.whiterose.ac.uk/id/eprint/243049/1/3800645.3812962.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306400854",
+       "display_name": "White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I2800616092",
+       "host_organization_name": "White Rose University Consortium",
+       "host_organization_lineage": [
+        "https://openalex.org/I2800616092"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Proceedings Paper"
+     },
+     {
+      "id": "pmh:oai:uhra.herts.ac.uk:27428",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://uhra.herts.ac.uk/id/eprint/27428/2/Bransky2026.pdf",
+      "pdf_url": "https://uhra.herts.ac.uk/id/eprint/27428/1/3800645.3812962.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306400241",
+       "display_name": "University of Hertfordshire Research Archive (University of Hertfordshire)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I141584323",
+       "host_organization_name": "University of Hertfordshire",
+       "host_organization_lineage": [
+        "https://openalex.org/I141584323"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Conference or Workshop Item"
+     },
+     {
+      "id": "pmh:oai:DiVA.org:hj-73588",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:hj:diva-73588",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4377196548",
+       "display_name": "DiVA - Jönköping University",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I94616838",
+       "host_organization_name": "Jönköping University",
+       "host_organization_lineage": [
+        "https://openalex.org/I94616838"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "info:eu-repo/semantics/conferenceObject"
+     },
+     {
+      "id": "pmh:oai:DiVA.org:uu-605110",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-605110",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306402042",
+       "display_name": "Uppsala University Publications (Uppsala University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I123387679",
+       "host_organization_name": "Uppsala University",
+       "host_organization_lineage": [
+        "https://openalex.org/I123387679"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "info:eu-repo/semantics/conferenceObject"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1145/3800645.3812962",
+     "doi": "https://doi.org/10.1145/3800645.3812962",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3800645.3812962",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363608268",
+      "display_name": "Designing Interactive Systems Conference",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 2026 Designing Interactive Systems Conference",
+     "raw_type": "proceedings-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G1962051642",
+      "display_name": null,
+      "funder_award_id": "EP/V00784X/1, EP/Y009800/1",
+      "funder_id": "https://openalex.org/F4320334627",
+      "funder_display_name": "Engineering and Physical Sciences Research Council"
+     },
+     {
+      "id": "https://openalex.org/G2486810260",
+      "display_name": null,
+      "funder_award_id": "10300",
+      "funder_id": "https://openalex.org/F4320335334",
+      "funder_display_name": "Defence Science and Technology Group"
+     },
+     {
+      "id": "https://openalex.org/G3321750416",
+      "display_name": "AI UK: Creating an International Ecosystem for Responsible AI Research and Innovation",
+      "funder_award_id": "EP/Y009800/1",
+      "funder_id": "https://openalex.org/F4320334627",
+      "funder_display_name": "Engineering and Physical Sciences Research Council"
+     },
+     {
+      "id": "https://openalex.org/G578418305",
+      "display_name": "UKRI Trustworthy Autonomous Systems Hub",
+      "funder_award_id": "EP/V00784X/1",
+      "funder_id": "https://openalex.org/F4320334627",
+      "funder_display_name": "Engineering and Physical Sciences Research Council"
+     },
+     {
+      "id": "https://openalex.org/G8251700772",
+      "display_name": null,
+      "funder_award_id": "V00784X/1",
+      "funder_id": "https://openalex.org/F4320334627",
+      "funder_display_name": "Engineering and Physical Sciences Research Council"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320334627",
+      "display_name": "Engineering and Physical Sciences Research Council",
+      "ror": "https://ror.org/0439y7842"
+     },
+     {
+      "id": "https://openalex.org/F4320335334",
+      "display_name": "Defence Science and Technology Group",
+      "ror": null
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7164497617.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7164497617.grobid-xml"
+    },
+    "referenced_works_count": 214,
+    "referenced_works": [
+     "https://openalex.org/W58260600",
+     "https://openalex.org/W68715904",
+     "https://openalex.org/W584427169",
+     "https://openalex.org/W1494215347",
+     "https://openalex.org/W1570754220",
+     "https://openalex.org/W1583073396",
+     "https://openalex.org/W1664684160",
+     "https://openalex.org/W1786509822",
+     "https://openalex.org/W1908393357",
+     "https://openalex.org/W1911684995",
+     "https://openalex.org/W1947177169",
+     "https://openalex.org/W1969607943",
+     "https://openalex.org/W1973203990",
+     "https://openalex.org/W1983568846",
+     "https://openalex.org/W1986100731",
+     "https://openalex.org/W1990650019",
+     "https://openalex.org/W1990718951",
+     "https://openalex.org/W1991015565",
+     "https://openalex.org/W1997705013",
+     "https://openalex.org/W2010883446",
+     "https://openalex.org/W2019217070",
+     "https://openalex.org/W2020785866",
+     "https://openalex.org/W2026031825",
+     "https://openalex.org/W2032497511",
+     "https://openalex.org/W2043544130",
+     "https://openalex.org/W2063306756",
+     "https://openalex.org/W2070490410",
+     "https://openalex.org/W2075132641",
+     "https://openalex.org/W2079455354",
+     "https://openalex.org/W2084235337",
+     "https://openalex.org/W2085456268",
+     "https://openalex.org/W2094251476",
+     "https://openalex.org/W2097585998",
+     "https://openalex.org/W2101444924",
+     "https://openalex.org/W2110531388",
+     "https://openalex.org/W2112065758",
+     "https://openalex.org/W2113245105",
+     "https://openalex.org/W2114993507",
+     "https://openalex.org/W2115040353",
+     "https://openalex.org/W2116746357",
+     "https://openalex.org/W2128733948",
+     "https://openalex.org/W2130442228",
+     "https://openalex.org/W2137055730",
+     "https://openalex.org/W2147602649",
+     "https://openalex.org/W2154157725",
+     "https://openalex.org/W2154556191",
+     "https://openalex.org/W2156897926",
+     "https://openalex.org/W2161695224",
+     "https://openalex.org/W2164079142",
+     "https://openalex.org/W2168476865",
+     "https://openalex.org/W2175873029",
+     "https://openalex.org/W2267107524",
+     "https://openalex.org/W2301573792",
+     "https://openalex.org/W2337525770",
+     "https://openalex.org/W2403343111",
+     "https://openalex.org/W2461933025",
+     "https://openalex.org/W2482427843",
+     "https://openalex.org/W2499596584",
+     "https://openalex.org/W2552244797",
+     "https://openalex.org/W2584919286",
+     "https://openalex.org/W2594633004",
+     "https://openalex.org/W2610364475",
+     "https://openalex.org/W2613049552",
+     "https://openalex.org/W2766931555",
+     "https://openalex.org/W2774299076",
+     "https://openalex.org/W2774915524",
+     "https://openalex.org/W2775909200",
+     "https://openalex.org/W2787712888",
+     "https://openalex.org/W2788481061",
+     "https://openalex.org/W2794387617",
+     "https://openalex.org/W2806395939",
+     "https://openalex.org/W2883145718",
+     "https://openalex.org/W2893300308",
+     "https://openalex.org/W2915124689",
+     "https://openalex.org/W2942520813",
+     "https://openalex.org/W2942642507",
+     "https://openalex.org/W2945573609",
+     "https://openalex.org/W2951846435",
+     "https://openalex.org/W2954680622",
+     "https://openalex.org/W2955853369",
+     "https://openalex.org/W2964243274",
+     "https://openalex.org/W2969898304",
+     "https://openalex.org/W2990671640",
+     "https://openalex.org/W2996435796",
+     "https://openalex.org/W3009157024",
+     "https://openalex.org/W3013499767",
+     "https://openalex.org/W3032289186",
+     "https://openalex.org/W3041617862",
+     "https://openalex.org/W3083173864",
+     "https://openalex.org/W3092065233",
+     "https://openalex.org/W3094155002",
+     "https://openalex.org/W3103819349",
+     "https://openalex.org/W3113432594",
+     "https://openalex.org/W3114284325",
+     "https://openalex.org/W3119084295",
+     "https://openalex.org/W3130542062",
+     "https://openalex.org/W3134046199",
+     "https://openalex.org/W3134285182",
+     "https://openalex.org/W3134847547",
+     "https://openalex.org/W3134988587",
+     "https://openalex.org/W3135364542",
+     "https://openalex.org/W3135620699",
+     "https://openalex.org/W3160907309",
+     "https://openalex.org/W3173863170",
+     "https://openalex.org/W3175566306",
+     "https://openalex.org/W3192253141",
+     "https://openalex.org/W4200243073",
+     "https://openalex.org/W4206802134",
+     "https://openalex.org/W4220808445",
+     "https://openalex.org/W4221071943",
+     "https://openalex.org/W4225151977",
+     "https://openalex.org/W4231160062",
+     "https://openalex.org/W4238869533",
+     "https://openalex.org/W4245765010",
+     "https://openalex.org/W4252407247",
+     "https://openalex.org/W4281615125",
+     "https://openalex.org/W4283662733",
+     "https://openalex.org/W4285058494",
+     "https://openalex.org/W4289517112",
+     "https://openalex.org/W4293363958",
+     "https://openalex.org/W4296280786",
+     "https://openalex.org/W4298112207",
+     "https://openalex.org/W4303710191",
+     "https://openalex.org/W4312396160",
+     "https://openalex.org/W4312707658",
+     "https://openalex.org/W4312946015",
+     "https://openalex.org/W4313006835",
+     "https://openalex.org/W4313181376",
+     "https://openalex.org/W4319792959",
+     "https://openalex.org/W4323537050",
+     "https://openalex.org/W4323537382",
+     "https://openalex.org/W4323687853",
+     "https://openalex.org/W4361281660",
+     "https://openalex.org/W4372300294",
+     "https://openalex.org/W4376473334",
+     "https://openalex.org/W4380321809",
+     "https://openalex.org/W4384520714",
+     "https://openalex.org/W4385374144",
+     "https://openalex.org/W4387835442",
+     "https://openalex.org/W4388623942",
+     "https://openalex.org/W4388623979",
+     "https://openalex.org/W4388624193",
+     "https://openalex.org/W4388912285",
+     "https://openalex.org/W4389197313",
+     "https://openalex.org/W4389517568",
+     "https://openalex.org/W4390810078",
+     "https://openalex.org/W4391334977",
+     "https://openalex.org/W4392293114",
+     "https://openalex.org/W4392633404",
+     "https://openalex.org/W4392633422",
+     "https://openalex.org/W4392633668",
+     "https://openalex.org/W4392633759",
+     "https://openalex.org/W4392633934",
+     "https://openalex.org/W4392646041",
+     "https://openalex.org/W4392646054",
+     "https://openalex.org/W4392646149",
+     "https://openalex.org/W4392674536",
+     "https://openalex.org/W4394688860",
+     "https://openalex.org/W4396832890",
+     "https://openalex.org/W4399790131",
+     "https://openalex.org/W4399992361",
+     "https://openalex.org/W4401029638",
+     "https://openalex.org/W4402232615",
+     "https://openalex.org/W4402713106",
+     "https://openalex.org/W4402727830",
+     "https://openalex.org/W4402849693",
+     "https://openalex.org/W4402978752",
+     "https://openalex.org/W4403130071",
+     "https://openalex.org/W4403458927",
+     "https://openalex.org/W4403918517",
+     "https://openalex.org/W4403918842",
+     "https://openalex.org/W4403919021",
+     "https://openalex.org/W4403920085",
+     "https://openalex.org/W4404331749",
+     "https://openalex.org/W4406353352",
+     "https://openalex.org/W4407152977",
+     "https://openalex.org/W4407676471",
+     "https://openalex.org/W4407903076",
+     "https://openalex.org/W4408054645",
+     "https://openalex.org/W4408055303",
+     "https://openalex.org/W4408327030",
+     "https://openalex.org/W4408405153",
+     "https://openalex.org/W4408767060",
+     "https://openalex.org/W4409736277",
+     "https://openalex.org/W4409886201",
+     "https://openalex.org/W4410112630",
+     "https://openalex.org/W4410204022",
+     "https://openalex.org/W4410296684",
+     "https://openalex.org/W4410297075",
+     "https://openalex.org/W4410297116",
+     "https://openalex.org/W4410297173",
+     "https://openalex.org/W4410297198",
+     "https://openalex.org/W4410298016",
+     "https://openalex.org/W4410731759",
+     "https://openalex.org/W4410893020",
+     "https://openalex.org/W4411014285",
+     "https://openalex.org/W4411046711",
+     "https://openalex.org/W4412046621",
+     "https://openalex.org/W4412888934",
+     "https://openalex.org/W4413186524",
+     "https://openalex.org/W4415821599",
+     "https://openalex.org/W4415822028",
+     "https://openalex.org/W4415822059",
+     "https://openalex.org/W4415822191",
+     "https://openalex.org/W4416035019",
+     "https://openalex.org/W6884608811",
+     "https://openalex.org/W6910633587",
+     "https://openalex.org/W6996602232",
+     "https://openalex.org/W7095233538",
+     "https://openalex.org/W7125808183",
+     "https://openalex.org/W7133220405",
+     "https://openalex.org/W7149444239",
+     "https://openalex.org/W7154161029",
+     "https://openalex.org/W7196931879"
+    ],
+    "related_works": [
+     "https://openalex.org/W7118186759",
+     "https://openalex.org/W2780300436",
+     "https://openalex.org/W7222973397",
+     "https://openalex.org/W7149641608",
+     "https://openalex.org/W7084275153",
+     "https://openalex.org/W7171816478",
+     "https://openalex.org/W4392674536",
+     "https://openalex.org/W172713329",
+     "https://openalex.org/W3134847547",
+     "https://openalex.org/W2964386990"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0,
+      110
+     ],
+     "identity": [
+      1,
+      44,
+      70,
+      91,
+      129
+     ],
+     "design": [
+      2,
+      82
+     ],
+     "of": [
+      3,
+      121
+     ],
+     "artificial": [
+      4,
+      34,
+      43,
+      69
+     ],
+     "agents": [
+      5
+     ],
+     "carries": [
+      6
+     ],
+     "growing": [
+      7
+     ],
+     "ethical,": [
+      8
+     ],
+     "psychological,": [
+      9
+     ],
+     "and": [
+      10,
+      17,
+      32,
+      49,
+      59,
+      74,
+      103,
+      119,
+      125,
+      139,
+      145
+     ],
+     "cultural": [
+      11
+     ],
+     "weight,": [
+      12
+     ],
+     "as": [
+      13
+     ],
+     "ubiquitous": [
+      14
+     ],
+     "language": [
+      15
+     ],
+     "models": [
+      16
+     ],
+     "diverse": [
+      18
+     ],
+     "robotic": [
+      19
+     ],
+     "forms": [
+      20
+     ],
+     "are": [
+      21
+     ],
+     "blended": [
+      22
+     ],
+     "into": [
+      23
+     ],
+     "everyday": [
+      24
+     ],
+     "use.": [
+      25
+     ],
+     "However,": [
+      26
+     ],
+     "structured": [
+      27
+     ],
+     "approaches": [
+      28
+     ],
+     "to": [
+      29
+     ],
+     "designing": [
+      30
+     ],
+     "coherent": [
+      31
+     ],
+     "interpretable": [
+      33
+     ],
+     "identities": [
+      35
+     ],
+     "remain": [
+      36
+     ],
+     "limited.": [
+      37
+     ],
+     "To": [
+      38
+     ],
+     "address": [
+      39
+     ],
+     "urgent": [
+      40
+     ],
+     "challenges": [
+      41
+     ],
+     "in": [
+      42,
+      71,
+      142
+     ],
+     "design,": [
+      45
+     ],
+     "including": [
+      46
+     ],
+     "harmful": [
+      47
+     ],
+     "stereotypes": [
+      48
+     ],
+     "deceptive": [
+      50
+     ],
+     "practices,": [
+      51
+     ],
+     "we": [
+      52,
+      79
+     ],
+     "introduce": [
+      53
+     ],
+     "the": [
+      54,
+      117,
+      134
+     ],
+     "Identity": [
+      55
+     ],
+     "Design": [
+      56
+     ],
+     "(ID)": [
+      57
+     ],
+     "Framework": [
+      58
+     ],
+     "an": [
+      60,
+      76
+     ],
+     "accompanying": [
+      61
+     ],
+     "research": [
+      62,
+      111,
+      138
+     ],
+     "agenda.": [
+      63
+     ],
+     "Drawing": [
+      64
+     ],
+     "on": [
+      65,
+      68
+     ],
+     "emerging": [
+      66
+     ],
+     "work": [
+      67
+     ],
+     "human-robot": [
+      72
+     ],
+     "interaction": [
+      73
+     ],
+     "taking": [
+      75
+     ],
+     "interdisciplinary": [
+      77
+     ],
+     "perspective,": [
+      78
+     ],
+     "propose": [
+      80
+     ],
+     "twelve": [
+      81
+     ],
+     "principles": [
+      83
+     ],
+     "across": [
+      84
+     ],
+     "three": [
+      85
+     ],
+     "levels:": [
+      86
+     ],
+     "individual": [
+      87
+     ],
+     "(recognisability,": [
+      88
+     ],
+     "behavioural": [
+      89
+     ],
+     "consistency,": [
+      90
+     ],
+     "continuity,": [
+      92
+     ],
+     "memory,": [
+      93
+     ],
+     "persistent": [
+      94
+     ],
+     "goals),": [
+      95
+     ],
+     "group": [
+      96
+     ],
+     "(membership": [
+      97
+     ],
+     "signalling,": [
+      98
+     ],
+     "social": [
+      99,
+      107,
+      123
+     ],
+     "alignment,": [
+      100
+     ],
+     "role": [
+      101
+     ],
+     "clarity),": [
+      102
+     ],
+     "societal": [
+      104
+     ],
+     "(benevolence,": [
+      105
+     ],
+     "artificiality,": [
+      106
+     ],
+     "justice,": [
+      108
+     ],
+     "transparency).": [
+      109
+     ],
+     "agenda": [
+      112
+     ],
+     "outlines": [
+      113
+     ],
+     "open": [
+      114
+     ],
+     "questions": [
+      115
+     ],
+     "around": [
+      116
+     ],
+     "operationalisation": [
+      118
+     ],
+     "measurement": [
+      120
+     ],
+     "identity,": [
+      122
+     ],
+     "dynamics,": [
+      124
+     ],
+     "ethical": [
+      126
+     ],
+     "considerations": [
+      127
+     ],
+     "for": [
+      128,
+      136
+     ],
+     "design.": [
+      130
+     ],
+     "Together,": [
+      131
+     ],
+     "they": [
+      132
+     ],
+     "lay": [
+      133
+     ],
+     "groundwork": [
+      135
+     ],
+     "future": [
+      137
+     ],
+     "responsible": [
+      140
+     ],
+     "practice": [
+      141
+     ],
+     "robotic,": [
+      143
+     ],
+     "virtual,": [
+      144
+     ],
+     "multi-embodied": [
+      146
+     ],
+     "agents.": [
+      147
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7164497617",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 6
+     }
+    ],
+    "updated_date": "2026-12-12T07:42:16.572039",
+    "created_date": "2026-06-13T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7153980046",
+    "doi": "https://doi.org/10.1145/3772318.3791030",
+    "title": "The Nuances of Creepiness: A Systematic Literature Review of Creepy Technology",
+    "display_name": "The Nuances of Creepiness: A Systematic Literature Review of Creepy Technology",
+    "alternate_titles": [],
+    "relevance_score": 4.6361427,
+    "publication_year": 2026,
+    "publication_date": "2026-04-13",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7153980046",
+     "doi": "https://doi.org/10.1145/3772318.3791030"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1145/3772318.3791030",
+     "doi": "https://doi.org/10.1145/3772318.3791030",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3772318.3791030",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363607743",
+      "display_name": "CHI Conference on Human Factors in Computing Systems",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W7153847913",
+      "display_name": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W7153980046",
+     "https://openalex.org/W7153847913"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "review",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://doi.org/10.1145/3772318.3791030",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5107631065",
+       "display_name": "Tora Jarsve",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0009-8602-5180",
+       "observed_orcids": [
+        "https://orcid.org/0009-0009-8602-5180"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I184942183",
+        "display_name": "University of Oslo",
+        "ror": "https://ror.org/01xtthb56",
+        "country_code": "NO",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I184942183"
+        ]
+       }
+      ],
+      "countries": [
+       "NO"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Tora Jarsve",
+      "raw_affiliation_strings": [
+       "University of Oslo, Oslo, Norway"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0009-8602-5180",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Oslo, Oslo, Norway",
+        "institution_ids": [
+         "https://openalex.org/I184942183"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": null,
+       "display_name": "Barbara Sienkiewicz",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0008-1977-5806",
+       "observed_orcids": [
+        "https://orcid.org/0009-0008-1977-5806"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I126596746",
+        "display_name": "Jagiellonian University",
+        "ror": "https://ror.org/03bqmcz70",
+        "country_code": "PL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I126596746"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I188884621",
+        "display_name": "Lodz University of Technology",
+        "ror": "https://ror.org/00s8fpf52",
+        "country_code": "PL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I188884621"
+        ]
+       }
+      ],
+      "countries": [
+       "PL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Barbara Sienkiewicz",
+      "raw_affiliation_strings": [
+       "Institute of Applied Computer Science, Łódź University of Technology, Łódź, Poland and Cognitive Science Department, Jagiellonian University, Krakow, Poland"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0008-1977-5806",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute of Applied Computer Science, Łódź University of Technology, Łódź, Poland and Cognitive Science Department, Jagiellonian University, Krakow, Poland",
+        "institution_ids": [
+         "https://openalex.org/I126596746",
+         "https://openalex.org/I188884621"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5093679895",
+       "display_name": "Meagan B. Loerakker",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-3905-4271",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-3905-4271"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I145847075",
+        "display_name": "TU Wien",
+        "ror": "https://ror.org/04d836q62",
+        "country_code": "AT",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I145847075"
+        ]
+       }
+      ],
+      "countries": [
+       "AT"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Meagan B. Loerakker",
+      "raw_affiliation_strings": [
+       "TU Wien, Vienna, Austria"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0001-3905-4271",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "TU Wien, Vienna, Austria",
+        "institution_ids": [
+         "https://openalex.org/I145847075"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5068706567",
+       "display_name": "Paweł W. Woźniak",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3670-1813",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3670-1813"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I145847075",
+        "display_name": "TU Wien",
+        "ror": "https://ror.org/04d836q62",
+        "country_code": "AT",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I145847075"
+        ]
+       }
+      ],
+      "countries": [
+       "AT"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Paweł W. Woźniak",
+      "raw_affiliation_strings": [
+       "TU Wien, Vienna, Austria"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-3670-1813",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "TU Wien, Vienna, Austria",
+        "institution_ids": [
+         "https://openalex.org/I145847075"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5019863592",
+       "display_name": "Jasmin Niess",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3529-0653",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3529-0653"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I184942183",
+        "display_name": "University of Oslo",
+        "ror": "https://ror.org/01xtthb56",
+        "country_code": "NO",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I184942183"
+        ]
+       }
+      ],
+      "countries": [
+       "NO"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Jasmin Niess",
+      "raw_affiliation_strings": [
+       "University of Oslo, Oslo, Norway"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-3529-0653",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Oslo, Oslo, Norway",
+        "institution_ids": [
+         "https://openalex.org/I184942183"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 3,
+    "institutions_distinct_count": 4,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 5.9339,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 11,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.95970696,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 99,
+     "max": 100
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "1",
+     "last_page": "28"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": true,
+    "ai_disclosure": "An AI language model, the built-in spellchecker of Overleaf, and Grammarly were used to rectify spelling errors and obtain valuable suggestions aimed at enhancing the quality of our writing. All ideas and content remain the authors.",
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10803",
+     "display_name": "Innovative Human-Technology Interaction",
+     "score": 0.9672999978065491,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1709",
+      "display_name": "Human-Computer Interaction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10803",
+      "display_name": "Innovative Human-Technology Interaction",
+      "score": 0.9672999978065491,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1709",
+       "display_name": "Human-Computer Interaction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10709",
+      "display_name": "Social Robot Interaction and HRI",
+      "score": 0.023600000888109207,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3207",
+       "display_name": "Social Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10470",
+      "display_name": "Usability and User Interface Design",
+      "score": 0.0013000000035390258,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1709",
+       "display_name": "Human-Computer Interaction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/creepiness",
+      "display_name": "creepiness",
+      "score": 0.8080000281333923
+     },
+     {
+      "id": "https://openalex.org/keywords/human-robot-interaction",
+      "display_name": "human-robot interaction",
+      "score": 0.7329999804496765
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-appearance",
+      "display_name": "robot appearance",
+      "score": 0.640999972820282
+     },
+     {
+      "id": "https://openalex.org/keywords/data-privacy",
+      "display_name": "data privacy",
+      "score": 0.7919999957084656
+     },
+     {
+      "id": "https://openalex.org/keywords/user-trust",
+      "display_name": "user trust",
+      "score": 0.722000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/user-experience",
+      "display_name": "user experience",
+      "score": 0.8619999885559082
+     },
+     {
+      "id": "https://openalex.org/keywords/design-decisions",
+      "display_name": "design decisions",
+      "score": 0.5889999866485596
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2780522230",
+      "wikidata": "https://www.wikidata.org/wiki/Q1140419",
+      "display_name": "Ambiguity",
+      "level": 2,
+      "score": 0.7975999712944031
+     },
+     {
+      "id": "https://openalex.org/C189708586",
+      "wikidata": "https://www.wikidata.org/wiki/Q1504425",
+      "display_name": "Systematic review",
+      "level": 3,
+      "score": 0.6679999828338623
+     },
+     {
+      "id": "https://openalex.org/C122980154",
+      "wikidata": "https://www.wikidata.org/wiki/Q205555",
+      "display_name": "Feeling",
+      "level": 2,
+      "score": 0.6241999864578247
+     },
+     {
+      "id": "https://openalex.org/C527412718",
+      "wikidata": "https://www.wikidata.org/wiki/Q855395",
+      "display_name": "Interpretation (philosophy)",
+      "level": 2,
+      "score": 0.5708000063896179
+     },
+     {
+      "id": "https://openalex.org/C55587333",
+      "wikidata": "https://www.wikidata.org/wiki/Q1133029",
+      "display_name": "Engineering ethics",
+      "level": 1,
+      "score": 0.49799999594688416
+     },
+     {
+      "id": "https://openalex.org/C26517878",
+      "wikidata": "https://www.wikidata.org/wiki/Q228039",
+      "display_name": "Key (lock)",
+      "level": 2,
+      "score": 0.4941999912261963
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.4562000036239624
+     },
+     {
+      "id": "https://openalex.org/C539667460",
+      "wikidata": "https://www.wikidata.org/wiki/Q2414942",
+      "display_name": "Management science",
+      "level": 1,
+      "score": 0.4361000061035156
+     },
+     {
+      "id": "https://openalex.org/C111472728",
+      "wikidata": "https://www.wikidata.org/wiki/Q9471",
+      "display_name": "Epistemology",
+      "level": 1,
+      "score": 0.38929998874664307
+     },
+     {
+      "id": "https://openalex.org/C2776889888",
+      "wikidata": "https://www.wikidata.org/wiki/Q1135789",
+      "display_name": "Unintended consequences",
+      "level": 2,
+      "score": 0.38420000672340393
+     },
+     {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.37220001220703125
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.3330000042915344
+     },
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.3287000060081482
+     },
+     {
+      "id": "https://openalex.org/C56739046",
+      "wikidata": "https://www.wikidata.org/wiki/Q192060",
+      "display_name": "Knowledge management",
+      "level": 1,
+      "score": 0.32519999146461487
+     },
+     {
+      "id": "https://openalex.org/C2781249084",
+      "wikidata": "https://www.wikidata.org/wiki/Q908656",
+      "display_name": "Preference",
+      "level": 2,
+      "score": 0.3208000063896179
+     },
+     {
+      "id": "https://openalex.org/C2522767166",
+      "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+      "display_name": "Data science",
+      "level": 1,
+      "score": 0.305400013923645
+     },
+     {
+      "id": "https://openalex.org/C75630572",
+      "wikidata": "https://www.wikidata.org/wiki/Q538904",
+      "display_name": "Applied psychology",
+      "level": 1,
+      "score": 0.29330000281333923
+     },
+     {
+      "id": "https://openalex.org/C18762648",
+      "wikidata": "https://www.wikidata.org/wiki/Q42213",
+      "display_name": "Work (physics)",
+      "level": 2,
+      "score": 0.27059999108314514
+     },
+     {
+      "id": "https://openalex.org/C2776401178",
+      "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+      "display_name": "Feature (linguistics)",
+      "level": 2,
+      "score": 0.26750001311302185
+     },
+     {
+      "id": "https://openalex.org/C2776608160",
+      "wikidata": "https://www.wikidata.org/wiki/Q4785462",
+      "display_name": "Natural (archaeology)",
+      "level": 2,
+      "score": 0.2632000148296356
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.2623000144958496
+     },
+     {
+      "id": "https://openalex.org/C2780339515",
+      "wikidata": "https://www.wikidata.org/wiki/Q3074698",
+      "display_name": "Arrow",
+      "level": 2,
+      "score": 0.25699999928474426
+     },
+     {
+      "id": "https://openalex.org/C145912823",
+      "wikidata": "https://www.wikidata.org/wiki/Q113558",
+      "display_name": "Dynamics (music)",
+      "level": 2,
+      "score": 0.2540000081062317
+     },
+     {
+      "id": "https://openalex.org/C190248442",
+      "wikidata": "https://www.wikidata.org/wiki/Q839486",
+      "display_name": "Qualitative research",
+      "level": 2,
+      "score": 0.2535000145435333
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1145/3772318.3791030",
+      "doi": "https://doi.org/10.1145/3772318.3791030",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3772318.3791030",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4363607743",
+       "display_name": "CHI Conference on Human Factors in Computing Systems",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319798",
+       "host_organization_name": "Association for Computing Machinery",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319798"
+       ],
+       "host_organization_lineage_names": [
+        "Association for Computing Machinery"
+       ],
+       "type": "conference"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "raw_type": "proceedings-article"
+     },
+     {
+      "id": "pmh:oai:repositum.tuwien.at:20.500.12708/227991",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://hdl.handle.net/20.500.12708/227991",
+      "pdf_url": "https://repositum.tuwien.at/bitstream/20.500.12708/227991/1/Jarsve-2026-The%20Nuances%20of%20Creepiness%20A%20Systematic%20Literature%20Review%20of%20C...-vor.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306400493",
+       "display_name": "reposiTUm (TU Wien)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I145847075",
+       "host_organization_name": "TU Wien",
+       "host_organization_lineage": [
+        "https://openalex.org/I145847075"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "CHI '26: Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "raw_type": "http://purl.org/coar/resource_type/c_5794"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1145/3772318.3791030",
+     "doi": "https://doi.org/10.1145/3772318.3791030",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3772318.3791030",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363607743",
+      "display_name": "CHI Conference on Human Factors in Computing Systems",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+     "raw_type": "proceedings-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [
+     {
+      "id": "https://openalex.org/study-designs/systematic-review",
+      "display_name": "Systematic Review"
+     }
+    ],
+    "awards": [
+     {
+      "id": "https://openalex.org/G895446154",
+      "display_name": "Intuitive Collaboration with Household Robots in Everyday Settings.",
+      "funder_award_id": "2021/43/I/ST6/02489",
+      "funder_id": "https://openalex.org/F4320322511",
+      "funder_display_name": "Narodowe Centrum Nauki"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320322511",
+      "display_name": "Narodowe Centrum Nauki",
+      "ror": "https://ror.org/03ha2q922"
+     },
+     {
+      "id": "https://openalex.org/F4320322839",
+      "display_name": "Technische Universität Wien",
+      "ror": "https://ror.org/04d836q62"
+     },
+     {
+      "id": "https://openalex.org/F4320323260",
+      "display_name": "Universitetet i Oslo",
+      "ror": "https://ror.org/01xtthb56"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7153980046.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7153980046.grobid-xml"
+    },
+    "referenced_works_count": 140,
+    "referenced_works": [
+     "https://openalex.org/W1270658374",
+     "https://openalex.org/W1984519402",
+     "https://openalex.org/W2011673487",
+     "https://openalex.org/W2084235337",
+     "https://openalex.org/W2139630251",
+     "https://openalex.org/W2163346850",
+     "https://openalex.org/W2166261011",
+     "https://openalex.org/W2318903536",
+     "https://openalex.org/W2330152664",
+     "https://openalex.org/W2402661097",
+     "https://openalex.org/W2792467893",
+     "https://openalex.org/W2908520132",
+     "https://openalex.org/W2911218248",
+     "https://openalex.org/W2913999503",
+     "https://openalex.org/W2921694757",
+     "https://openalex.org/W2925746042",
+     "https://openalex.org/W2940771230",
+     "https://openalex.org/W2942109448",
+     "https://openalex.org/W2942216755",
+     "https://openalex.org/W2943399188",
+     "https://openalex.org/W2954507271",
+     "https://openalex.org/W2964449242",
+     "https://openalex.org/W2969624079",
+     "https://openalex.org/W2972653683",
+     "https://openalex.org/W2973288614",
+     "https://openalex.org/W2974679499",
+     "https://openalex.org/W2974746094",
+     "https://openalex.org/W2979088337",
+     "https://openalex.org/W2998062991",
+     "https://openalex.org/W2999296938",
+     "https://openalex.org/W2999806517",
+     "https://openalex.org/W3005347113",
+     "https://openalex.org/W3009264379",
+     "https://openalex.org/W3010066263",
+     "https://openalex.org/W3010164621",
+     "https://openalex.org/W3028765225",
+     "https://openalex.org/W3029832204",
+     "https://openalex.org/W3030535408",
+     "https://openalex.org/W3031371264",
+     "https://openalex.org/W3031647340",
+     "https://openalex.org/W3031955824",
+     "https://openalex.org/W3082359581",
+     "https://openalex.org/W3093697423",
+     "https://openalex.org/W3096005786",
+     "https://openalex.org/W3114284325",
+     "https://openalex.org/W3119840119",
+     "https://openalex.org/W3129272660",
+     "https://openalex.org/W3131622053",
+     "https://openalex.org/W3133561363",
+     "https://openalex.org/W3134751414",
+     "https://openalex.org/W3147152149",
+     "https://openalex.org/W3161325750",
+     "https://openalex.org/W3161406929",
+     "https://openalex.org/W3161780438",
+     "https://openalex.org/W3162004644",
+     "https://openalex.org/W3165204372",
+     "https://openalex.org/W3173863170",
+     "https://openalex.org/W3177353899",
+     "https://openalex.org/W3182987549",
+     "https://openalex.org/W3195451846",
+     "https://openalex.org/W3197986413",
+     "https://openalex.org/W3205443800",
+     "https://openalex.org/W3211513991",
+     "https://openalex.org/W4200245523",
+     "https://openalex.org/W4211033381",
+     "https://openalex.org/W4211141234",
+     "https://openalex.org/W4212943951",
+     "https://openalex.org/W4220908484",
+     "https://openalex.org/W4221029209",
+     "https://openalex.org/W4225009224",
+     "https://openalex.org/W4281631169",
+     "https://openalex.org/W4281662534",
+     "https://openalex.org/W4283169065",
+     "https://openalex.org/W4283170650",
+     "https://openalex.org/W4285009134",
+     "https://openalex.org/W4294215472",
+     "https://openalex.org/W4309258301",
+     "https://openalex.org/W4309505376",
+     "https://openalex.org/W4310865121",
+     "https://openalex.org/W4313558622",
+     "https://openalex.org/W4366529056",
+     "https://openalex.org/W4366547435",
+     "https://openalex.org/W4366548134",
+     "https://openalex.org/W4366548978",
+     "https://openalex.org/W4366549409",
+     "https://openalex.org/W4366587379",
+     "https://openalex.org/W4366587901",
+     "https://openalex.org/W4366587971",
+     "https://openalex.org/W4366596349",
+     "https://openalex.org/W4377115533",
+     "https://openalex.org/W4381104219",
+     "https://openalex.org/W4381799832",
+     "https://openalex.org/W4381952119",
+     "https://openalex.org/W4382197778",
+     "https://openalex.org/W4385160209",
+     "https://openalex.org/W4385484115",
+     "https://openalex.org/W4386283031",
+     "https://openalex.org/W4387087040",
+     "https://openalex.org/W4387319142",
+     "https://openalex.org/W4387860316",
+     "https://openalex.org/W4388177275",
+     "https://openalex.org/W4388948658",
+     "https://openalex.org/W4389256656",
+     "https://openalex.org/W4390094954",
+     "https://openalex.org/W4391023983",
+     "https://openalex.org/W4392405673",
+     "https://openalex.org/W4392646033",
+     "https://openalex.org/W4393159756",
+     "https://openalex.org/W4396218426",
+     "https://openalex.org/W4396832782",
+     "https://openalex.org/W4396833478",
+     "https://openalex.org/W4396852934",
+     "https://openalex.org/W4400067059",
+     "https://openalex.org/W4400142451",
+     "https://openalex.org/W4401502994",
+     "https://openalex.org/W4401732891",
+     "https://openalex.org/W4401732963",
+     "https://openalex.org/W4402389422",
+     "https://openalex.org/W4402401827",
+     "https://openalex.org/W4402490747",
+     "https://openalex.org/W4402575771",
+     "https://openalex.org/W4402709809",
+     "https://openalex.org/W4402967787",
+     "https://openalex.org/W4403004074",
+     "https://openalex.org/W4403576083",
+     "https://openalex.org/W4404553988",
+     "https://openalex.org/W4404918222",
+     "https://openalex.org/W4405833246",
+     "https://openalex.org/W4406063464",
+     "https://openalex.org/W4406254428",
+     "https://openalex.org/W4407418667",
+     "https://openalex.org/W4408125005",
+     "https://openalex.org/W4408281120",
+     "https://openalex.org/W4409125220",
+     "https://openalex.org/W4409720021",
+     "https://openalex.org/W4409721389",
+     "https://openalex.org/W4409735903",
+     "https://openalex.org/W4410297278",
+     "https://openalex.org/W4410298016",
+     "https://openalex.org/W4410486511"
+    ],
+    "related_works": [
+     "https://openalex.org/W7153729075",
+     "https://openalex.org/W3131622053",
+     "https://openalex.org/W7081540712",
+     "https://openalex.org/W7111332458",
+     "https://openalex.org/W7164567775",
+     "https://openalex.org/W4409596733",
+     "https://openalex.org/W4400722378",
+     "https://openalex.org/W4409596716",
+     "https://openalex.org/W2043214291",
+     "https://openalex.org/W2129818049"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0,
+      111
+     ],
+     "ambiguity": [
+      1,
+      52
+     ],
+     "surrounding": [
+      2
+     ],
+     "‘creepy": [
+      3
+     ],
+     "technology’": [
+      4
+     ],
+     "in": [
+      5,
+      65
+     ],
+     "HCI": [
+      6
+     ],
+     "poses": [
+      7
+     ],
+     "significant": [
+      8
+     ],
+     "challenges,": [
+      9
+     ],
+     "as": [
+      10,
+      57
+     ],
+     "its": [
+      11
+     ],
+     "interpretation": [
+      12
+     ],
+     "varies": [
+      13
+     ],
+     "considerably": [
+      14
+     ],
+     "based": [
+      15
+     ],
+     "on": [
+      16,
+      91
+     ],
+     "research": [
+      17
+     ],
+     "focus.": [
+      18
+     ],
+     "While": [
+      19
+     ],
+     "it": [
+      20,
+      36,
+      58
+     ],
+     "is": [
+      21,
+      37,
+      53
+     ],
+     "commonly": [
+      22
+     ],
+     "linked": [
+      23
+     ],
+     "to": [
+      24,
+      82,
+      141
+     ],
+     "the": [
+      25,
+      96,
+      104,
+      114,
+      130
+     ],
+     "appearance": [
+      26
+     ],
+     "of": [
+      27,
+      45,
+      75,
+      88,
+      106,
+      116,
+      132,
+      145
+     ],
+     "robots": [
+      28
+     ],
+     "and": [
+      29,
+      34,
+      43,
+      48,
+      63,
+      85,
+      108,
+      138
+     ],
+     "concerns": [
+      30
+     ],
+     "about": [
+      31
+     ],
+     "data": [
+      32
+     ],
+     "privacy": [
+      33
+     ],
+     "security,": [
+      35
+     ],
+     "increasingly": [
+      38
+     ],
+     "associated": [
+      39
+     ],
+     "with": [
+      40
+     ],
+     "functionality,": [
+      41
+     ],
+     "unpredictability,": [
+      42
+     ],
+     "appropriateness": [
+      44
+     ],
+     "system": [
+      46
+     ],
+     "behaviour": [
+      47
+     ],
+     "interaction.": [
+      49
+     ],
+     "Clarifying": [
+      50
+     ],
+     "this": [
+      51,
+      92
+     ],
+     "vital": [
+      54
+     ],
+     "for": [
+      55
+     ],
+     "designers,": [
+      56
+     ],
+     "directly": [
+      59
+     ],
+     "affects": [
+      60
+     ],
+     "user": [
+      61
+     ],
+     "experience": [
+      62
+     ],
+     "trust": [
+      64
+     ],
+     "technology.": [
+      66,
+      118
+     ],
+     "To": [
+      67
+     ],
+     "address": [
+      68
+     ],
+     "this,": [
+      69
+     ],
+     "we": [
+      70,
+      94,
+      120
+     ],
+     "undertook": [
+      71
+     ],
+     "a": [
+      72
+     ],
+     "systematic": [
+      73
+     ],
+     "review": [
+      74
+     ],
+     "115": [
+      76
+     ],
+     "papers,": [
+      77
+     ],
+     "identifying": [
+      78
+     ],
+     "key": [
+      79
+     ],
+     "themes": [
+      80
+     ],
+     "related": [
+      81
+     ],
+     "design": [
+      83
+     ],
+     "choices": [
+      84
+     ],
+     "contextual": [
+      86
+     ],
+     "elements": [
+      87
+     ],
+     "creepiness.": [
+      89,
+      146
+     ],
+     "Based": [
+      90
+     ],
+     "review,": [
+      93
+     ],
+     "developed": [
+      95
+     ],
+     "Creepiness": [
+      97,
+      107
+     ],
+     "Framework,": [
+      98
+     ],
+     "which": [
+      99
+     ],
+     "comprises": [
+      100
+     ],
+     "two": [
+      101
+     ],
+     "main": [
+      102
+     ],
+     "components:": [
+      103
+     ],
+     "Structure": [
+      105
+     ],
+     "Felt": [
+      109
+     ],
+     "Creepiness.": [
+      110
+     ],
+     "framework": [
+      112
+     ],
+     "clarifies": [
+      113
+     ],
+     "dynamics": [
+      115
+     ],
+     "creepy": [
+      117
+     ],
+     "Additionally,": [
+      119
+     ],
+     "derive": [
+      121
+     ],
+     "design-relevant": [
+      122
+     ],
+     "insights": [
+      123
+     ],
+     "into": [
+      124
+     ],
+     "creepiness": [
+      125
+     ],
+     "features": [
+      126
+     ],
+     "that": [
+      127,
+      134
+     ],
+     "can": [
+      128
+     ],
+     "guide": [
+      129
+     ],
+     "development": [
+      131
+     ],
+     "technologies": [
+      133
+     ],
+     "are": [
+      135
+     ],
+     "more": [
+      136
+     ],
+     "predictable": [
+      137
+     ],
+     "less": [
+      139
+     ],
+     "likely": [
+      140
+     ],
+     "evoke": [
+      142
+     ],
+     "unintended": [
+      143
+     ],
+     "feelings": [
+      144
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7153980046",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 11
+     }
+    ],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2026-04-14T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

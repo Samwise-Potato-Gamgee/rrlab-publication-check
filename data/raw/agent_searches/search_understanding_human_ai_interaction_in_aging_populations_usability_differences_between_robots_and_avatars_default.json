@@ -1,0 +1,7186 @@
+{
+ "query": "Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.",
+ "corpus": "default",
+ "response": {
+  "meta": {
+   "count": 7161,
+   "db_response_time_ms": 201,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots \"and\" Avatars.) in the title, abstract, or full text",
+    "x_new_oql": "get works with (Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots \"and\" Avatars.) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Understanding Human%E2%80%93AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W7124136409",
+    "doi": "https://doi.org/10.1109/cyberscitech68397.2025.00120",
+    "title": "Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars",
+    "display_name": "Understanding Human–AI Interaction in Aging Populations: Usability Differences between Robots and Avatars",
+    "alternate_titles": [],
+    "relevance_score": 365.93494,
+    "publication_year": 2025,
+    "publication_date": "2025-10-21",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7124136409",
+     "doi": "https://doi.org/10.1109/cyberscitech68397.2025.00120"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/cyberscitech68397.2025.00120",
+     "doi": "https://doi.org/10.1109/cyberscitech68397.2025.00120",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/cyberscitech68397.2025.00120",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363605495",
+      "display_name": "IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W7124141070",
+      "display_name": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W7124136409",
+     "https://openalex.org/W7124141070"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5051056290",
+       "display_name": "Eva Theresa Jahn",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0765-1554",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0765-1554"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Eva Theresa Jahn",
+      "raw_affiliation_strings": [
+       "University of Siegen,Siegen,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Siegen,Siegen,Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5119804791",
+       "display_name": "Julia Renardias",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0000-4071-7135",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-4071-7135"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Julia Renardias",
+      "raw_affiliation_strings": [
+       "University of Siegen,Siegen,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Siegen,Siegen,Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5052570127",
+       "display_name": "Nora Anna Luise Hille",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9843-6173",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9843-6173"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nora Hille",
+      "raw_affiliation_strings": [
+       "University of Siegen,Siegen,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Siegen,Siegen,Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5029298396",
+       "display_name": "Ashita Ashok",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0000-1346-0629",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-1346-0629"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ashita Ashok",
+      "raw_affiliation_strings": [
+       "RPTU Kaiserslautern-Landau,Kaiserslautern,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "RPTU Kaiserslautern-Landau,Kaiserslautern,Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5123015460",
+       "display_name": "Mea-Sophie Edelmann",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0005-9101-9632",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-9101-9632"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mea-Sophie Edelmann",
+      "raw_affiliation_strings": [
+       "University of Siegen,Siegen,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Siegen,Siegen,Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5083033001",
+       "display_name": "Rainer Wieching",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4040-2544",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4040-2544"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Rainer Wieching",
+      "raw_affiliation_strings": [
+       "University of Siegen,Siegen,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Siegen,Siegen,Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5113804285",
+       "display_name": "David William Randall",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8613-3477",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8613-3477"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Dave Randall",
+      "raw_affiliation_strings": [
+       "University of Siegen,Siegen,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Siegen,Siegen,Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5027711778",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karsten Berns",
+      "raw_affiliation_strings": [
+       "RPTU Kaiserslautern-Landau,Kaiserslautern,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "RPTU Kaiserslautern-Landau,Kaiserslautern,Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5011933120",
+       "display_name": "Volker Wulf",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1214-1551",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1214-1551"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Volker Wulf",
+      "raw_affiliation_strings": [
+       "University of Siegen,Siegen,Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Siegen,Siegen,Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 2.3426,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 4,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.88082421,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 87,
+     "max": 89
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "788",
+     "last_page": "793"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9976000189781189,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10709",
+      "display_name": "Social Robot Interaction and HRI",
+      "score": 0.9976000189781189,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3207",
+       "display_name": "Social Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11977",
+      "display_name": "Technology Use by Older Adults",
+      "score": 0.0020000000949949026,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2717",
+       "display_name": "Geriatrics and Gerontology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12128",
+      "display_name": "AI in Service Interactions",
+      "score": 0.00019999999494757503,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1406",
+       "display_name": "Marketing"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/14",
+       "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/human-ai-interaction",
+      "display_name": "human-AI interaction",
+      "score": 0.8849999904632568
+     },
+     {
+      "id": "https://openalex.org/keywords/older-adults",
+      "display_name": "older adults",
+      "score": 0.7670000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/humanoid-robots",
+      "display_name": "humanoid robots",
+      "score": 0.828000009059906
+     },
+     {
+      "id": "https://openalex.org/keywords/avatars",
+      "display_name": "avatars",
+      "score": 0.781000018119812
+     },
+     {
+      "id": "https://openalex.org/keywords/embodiment",
+      "display_name": "embodiment",
+      "score": 0.9470000267028809
+     },
+     {
+      "id": "https://openalex.org/keywords/usability",
+      "display_name": "usability",
+      "score": 0.5600000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/user-acceptance",
+      "display_name": "user acceptance",
+      "score": 0.921999990940094
+     },
+     {
+      "id": "https://openalex.org/keywords/voice-perception",
+      "display_name": "voice perception",
+      "score": 0.5180000066757202
+     },
+     {
+      "id": "https://openalex.org/keywords/population-aging",
+      "display_name": "population aging",
+      "score": 0.39100000262260437
+     },
+     {
+      "id": "https://openalex.org/keywords/elderly-care",
+      "display_name": "elderly care",
+      "score": 0.7300000190734863
+     },
+     {
+      "id": "https://openalex.org/keywords/human-centered-ai",
+      "display_name": "human-centered AI",
+      "score": 0.8339999914169312
+     },
+     {
+      "id": "https://openalex.org/keywords/digital-coaching",
+      "display_name": "digital coaching",
+      "score": 0.375
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2777365542",
+      "wikidata": "https://www.wikidata.org/wiki/Q83090",
+      "display_name": "Avatar",
+      "level": 2,
+      "score": 0.588699996471405
+     },
+     {
+      "id": "https://openalex.org/C26760741",
+      "wikidata": "https://www.wikidata.org/wiki/Q160402",
+      "display_name": "Perception",
+      "level": 2,
+      "score": 0.5681999921798706
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.5616999864578247
+     },
+     {
+      "id": "https://openalex.org/C170130773",
+      "wikidata": "https://www.wikidata.org/wiki/Q216378",
+      "display_name": "Usability",
+      "level": 2,
+      "score": 0.5547000169754028
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.5383999943733215
+     },
+     {
+      "id": "https://openalex.org/C2779363792",
+      "wikidata": "https://www.wikidata.org/wiki/Q1104185",
+      "display_name": "Coaching",
+      "level": 2,
+      "score": 0.5159000158309937
+     },
+     {
+      "id": "https://openalex.org/C194995250",
+      "wikidata": "https://www.wikidata.org/wiki/Q531136",
+      "display_name": "Affordance",
+      "level": 2,
+      "score": 0.5113000273704529
+     },
+     {
+      "id": "https://openalex.org/C85973986",
+      "wikidata": "https://www.wikidata.org/wiki/Q1091731",
+      "display_name": "Exploratory research",
+      "level": 2,
+      "score": 0.483599990606308
+     },
+     {
+      "id": "https://openalex.org/C145460709",
+      "wikidata": "https://www.wikidata.org/wiki/Q859951",
+      "display_name": "Human–robot interaction",
+      "level": 3,
+      "score": 0.46059998869895935
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.45170000195503235
+     },
+     {
+      "id": "https://openalex.org/C162947575",
+      "wikidata": "https://www.wikidata.org/wiki/Q2005645",
+      "display_name": "Social robot",
+      "level": 5,
+      "score": 0.4447999894618988
+     },
+     {
+      "id": "https://openalex.org/C313442",
+      "wikidata": "https://www.wikidata.org/wiki/Q778556",
+      "display_name": "Persona",
+      "level": 2,
+      "score": 0.43479999899864197
+     },
+     {
+      "id": "https://openalex.org/C34413123",
+      "wikidata": "https://www.wikidata.org/wiki/Q170978",
+      "display_name": "Robotics",
+      "level": 3,
+      "score": 0.39329999685287476
+     },
+     {
+      "id": "https://openalex.org/C190248442",
+      "wikidata": "https://www.wikidata.org/wiki/Q839486",
+      "display_name": "Qualitative research",
+      "level": 2,
+      "score": 0.39010000228881836
+     },
+     {
+      "id": "https://openalex.org/C60692881",
+      "wikidata": "https://www.wikidata.org/wiki/Q584529",
+      "display_name": "Humanoid robot",
+      "level": 3,
+      "score": 0.388700008392334
+     },
+     {
+      "id": "https://openalex.org/C543847140",
+      "wikidata": "https://www.wikidata.org/wiki/Q2642826",
+      "display_name": "Realism",
+      "level": 2,
+      "score": 0.3564000129699707
+     },
+     {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.35510000586509705
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.3407999873161316
+     },
+     {
+      "id": "https://openalex.org/C75630572",
+      "wikidata": "https://www.wikidata.org/wiki/Q538904",
+      "display_name": "Applied psychology",
+      "level": 1,
+      "score": 0.337799996137619
+     },
+     {
+      "id": "https://openalex.org/C2365568",
+      "wikidata": "https://www.wikidata.org/wiki/Q844664",
+      "display_name": "Uncanny valley",
+      "level": 3,
+      "score": 0.33079999685287476
+     },
+     {
+      "id": "https://openalex.org/C180747234",
+      "wikidata": "https://www.wikidata.org/wiki/Q23373",
+      "display_name": "Cognitive psychology",
+      "level": 1,
+      "score": 0.3262999951839447
+     },
+     {
+      "id": "https://openalex.org/C130064352",
+      "wikidata": "https://www.wikidata.org/wiki/Q853725",
+      "display_name": "Social relation",
+      "level": 2,
+      "score": 0.27880001068115234
+     },
+     {
+      "id": "https://openalex.org/C89505385",
+      "wikidata": "https://www.wikidata.org/wiki/Q47146",
+      "display_name": "User interface",
+      "level": 2,
+      "score": 0.2705000042915344
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.25380000472068787
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1109/cyberscitech68397.2025.00120",
+      "doi": "https://doi.org/10.1109/cyberscitech68397.2025.00120",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/cyberscitech68397.2025.00120",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4363605495",
+       "display_name": "IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319808",
+       "host_organization_name": "Institute of Electrical and Electronics Engineers",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+       ],
+       "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+       ],
+       "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [
+     {
+      "score": 0.5683000087738037,
+      "display_name": "Good health and well-being",
+      "id": "https://metadata.un.org/sdg/3"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 33,
+    "referenced_works": [
+     "https://openalex.org/W1967507142",
+     "https://openalex.org/W1974413721",
+     "https://openalex.org/W2016671493",
+     "https://openalex.org/W2020524408",
+     "https://openalex.org/W2151215842",
+     "https://openalex.org/W2160604906",
+     "https://openalex.org/W2245843004",
+     "https://openalex.org/W2594087318",
+     "https://openalex.org/W2621001074",
+     "https://openalex.org/W2754425142",
+     "https://openalex.org/W2771487430",
+     "https://openalex.org/W3031172930",
+     "https://openalex.org/W3136585377",
+     "https://openalex.org/W4294680543",
+     "https://openalex.org/W4297997876",
+     "https://openalex.org/W4318830331",
+     "https://openalex.org/W4387022368",
+     "https://openalex.org/W4389282383",
+     "https://openalex.org/W4392721529",
+     "https://openalex.org/W4396916149",
+     "https://openalex.org/W4399801226",
+     "https://openalex.org/W4399801249",
+     "https://openalex.org/W4399801687",
+     "https://openalex.org/W4399802801",
+     "https://openalex.org/W4401236566",
+     "https://openalex.org/W4401878718",
+     "https://openalex.org/W4403458927",
+     "https://openalex.org/W4408673298",
+     "https://openalex.org/W4410297065",
+     "https://openalex.org/W4411006134",
+     "https://openalex.org/W4414089369",
+     "https://openalex.org/W4414724440",
+     "https://openalex.org/W6947663126"
+    ],
+    "related_works": [
+     "https://openalex.org/W7164531172",
+     "https://openalex.org/W6910450038",
+     "https://openalex.org/W2401969616",
+     "https://openalex.org/W4413065506",
+     "https://openalex.org/W4410938979",
+     "https://openalex.org/W4308798315",
+     "https://openalex.org/W2129242901",
+     "https://openalex.org/W4313327086",
+     "https://openalex.org/W4415821844"
+    ],
+    "abstract_inverted_index": {
+     "As": [
+      0
+     ],
+     "AI": [
+      1,
+      36,
+      164,
+      185
+     ],
+     "systems": [
+      2,
+      71,
+      197
+     ],
+     "become": [
+      3
+     ],
+     "more": [
+      4
+     ],
+     "prevalent": [
+      5
+     ],
+     "in": [
+      6,
+      64,
+      118
+     ],
+     "elderly": [
+      7
+     ],
+     "care,": [
+      8
+     ],
+     "their": [
+      9
+     ],
+     "form": [
+      10
+     ],
+     "of": [
+      11,
+      34,
+      57,
+      116,
+      127,
+      174,
+      192
+     ],
+     "embodiment,": [
+      12
+     ],
+     "robot": [
+      13
+     ],
+     "or": [
+      14
+     ],
+     "screen-based,": [
+      15
+     ],
+     "may": [
+      16
+     ],
+     "influence": [
+      17
+     ],
+     "user": [
+      18,
+      140
+     ],
+     "acceptance": [
+      19
+     ],
+     "and": [
+      20,
+      43,
+      61,
+      82,
+      90,
+      103,
+      110,
+      131,
+      150,
+      166,
+      186
+     ],
+     "engagement.": [
+      21
+     ],
+     "This": [
+      22,
+      156
+     ],
+     "exploratory": [
+      23
+     ],
+     "study": [
+      24,
+      177
+     ],
+     "examines": [
+      25
+     ],
+     "how": [
+      26
+     ],
+     "older": [
+      27
+     ],
+     "adults": [
+      28
+     ],
+     "interact": [
+      29
+     ],
+     "with": [
+      30,
+      51
+     ],
+     "two": [
+      31
+     ],
+     "distinct": [
+      32
+     ],
+     "embodiments": [
+      33
+     ],
+     "an": [
+      35
+     ],
+     "coaching": [
+      37,
+      196
+     ],
+     "system:": [
+      38
+     ],
+     "the": [
+      39,
+      44,
+      114,
+      125,
+      159,
+      171,
+      176,
+      180,
+      190,
+      199
+     ],
+     "2D": [
+      40
+     ],
+     "avatar": [
+      41
+     ],
+     "AnnSophie": [
+      42
+     ],
+     "humanoid": [
+      45
+     ],
+     "robot,": [
+      46
+     ],
+     "Ameca.": [
+      47
+     ],
+     "Through": [
+      48
+     ],
+     "qualitative": [
+      49
+     ],
+     "interviews": [
+      50
+     ],
+     "four": [
+      52
+     ],
+     "participants,": [
+      53,
+      175
+     ],
+     "we": [
+      54
+     ],
+     "examined": [
+      55
+     ],
+     "perceptions": [
+      56
+     ],
+     "appearance,": [
+      58
+     ],
+     "voice,": [
+      59
+     ],
+     "usability,": [
+      60
+     ],
+     "integration": [
+      62
+     ],
+     "potential": [
+      63
+     ],
+     "care": [
+      65
+     ],
+     "settings.": [
+      66
+     ],
+     "Participants": [
+      67
+     ],
+     "generally": [
+      68
+     ],
+     "accepted": [
+      69
+     ],
+     "both": [
+      70,
+      121
+     ],
+     "but": [
+      72,
+      142
+     ],
+     "noted": [
+      73
+     ],
+     "different": [
+      74
+     ],
+     "strengths.": [
+      75
+     ],
+     "Ann-Sophie": [
+      76
+     ],
+     "was": [
+      77
+     ],
+     "seen": [
+      78
+     ],
+     "as": [
+      79
+     ],
+     "visually": [
+      80
+     ],
+     "pleasant": [
+      81
+     ],
+     "approachable,": [
+      83
+     ],
+     "though": [
+      84
+     ],
+     "some": [
+      85
+     ],
+     "criticized": [
+      86
+     ],
+     "its": [
+      87,
+      101
+     ],
+     "limited": [
+      88,
+      172
+     ],
+     "expressiveness": [
+      89
+     ],
+     "conversational": [
+      91
+     ],
+     "depth.": [
+      92
+     ],
+     "Ameca": [
+      93
+     ],
+     "elicited": [
+      94
+     ],
+     "stronger": [
+      95
+     ],
+     "emotional": [
+      96
+     ],
+     "responses:": [
+      97
+     ],
+     "while": [
+      98
+     ],
+     "appreciated": [
+      99
+     ],
+     "for": [
+      100,
+      161,
+      189,
+      198
+     ],
+     "realism": [
+      102
+     ],
+     "social": [
+      104
+     ],
+     "cues,": [
+      105
+     ],
+     "it": [
+      106
+     ],
+     "occasionally": [
+      107
+     ],
+     "provoked": [
+      108
+     ],
+     "unease": [
+      109
+     ],
+     "prompted": [
+      111
+     ],
+     "reflections": [
+      112
+     ],
+     "on": [
+      113,
+      183
+     ],
+     "role": [
+      115
+     ],
+     "robotics": [
+      117
+     ],
+     "caregiving.": [
+      119
+     ],
+     "Across": [
+      120
+     ],
+     "systems,": [
+      122
+     ],
+     "participants": [
+      123
+     ],
+     "emphasized": [
+      124
+     ],
+     "importance": [
+      126
+     ],
+     "understandable": [
+      128
+     ],
+     "language,": [
+      129
+     ],
+     "personalization,": [
+      130
+     ],
+     "practical": [
+      132
+     ],
+     "benefits.": [
+      133
+     ],
+     "Our": [
+      134
+     ],
+     "findings": [
+      135
+     ],
+     "suggest": [
+      136
+     ],
+     "that": [
+      137
+     ],
+     "embodiment": [
+      138
+     ],
+     "influences": [
+      139
+     ],
+     "experience,": [
+      141
+     ],
+     "does": [
+      143
+     ],
+     "not": [
+      144
+     ],
+     "solely": [
+      145
+     ],
+     "determine": [
+      146
+     ],
+     "acceptance.": [
+      147
+     ],
+     "Context,": [
+      148
+     ],
+     "expectation,": [
+      149
+     ],
+     "perceived": [
+      151
+     ],
+     "usefulness": [
+      152
+     ],
+     "were": [
+      153
+     ],
+     "equally": [
+      154
+     ],
+     "decisive.": [
+      155
+     ],
+     "points": [
+      157
+     ],
+     "to": [
+      158,
+      179
+     ],
+     "need": [
+      160
+     ],
+     "adaptive,": [
+      162
+     ],
+     "context-aware": [
+      163
+     ],
+     "agents": [
+      165
+     ],
+     "user-centered": [
+      167
+     ],
+     "development": [
+      168
+     ],
+     "strategies.": [
+      169
+     ],
+     "Despite": [
+      170
+     ],
+     "number": [
+      173
+     ],
+     "contributes": [
+      178
+     ],
+     "ongoing": [
+      181
+     ],
+     "debate": [
+      182
+     ],
+     "human-centered": [
+      184
+     ],
+     "provides": [
+      187
+     ],
+     "insights": [
+      188
+     ],
+     "design": [
+      191
+     ],
+     "socially": [
+      193
+     ],
+     "acceptable": [
+      194
+     ],
+     "digital": [
+      195
+     ],
+     "aging": [
+      200
+     ],
+     "population.": [
+      201
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7124136409",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 4
+     }
+    ],
+    "updated_date": "2026-12-07T08:38:52.554165",
+    "created_date": "2026-01-15T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4409308193",
+    "doi": "https://doi.org/10.3389/fpsyg.2025.1569277",
+    "title": "From robots to chatbots: unveiling the dynamics of human-AI interaction",
+    "display_name": "From robots to chatbots: unveiling the dynamics of human-AI interaction",
+    "alternate_titles": [],
+    "relevance_score": 61.499676,
+    "publication_year": 2025,
+    "publication_date": "2025-04-09",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4409308193",
+     "doi": "https://doi.org/10.3389/fpsyg.2025.1569277",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/40271364",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12014614"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.3389/fpsyg.2025.1569277",
+     "doi": "https://doi.org/10.3389/fpsyg.2025.1569277",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3389/fpsyg.2025.1569277",
+     "pdf_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1569277/pdf",
+     "source": {
+      "id": "https://openalex.org/S9692511",
+      "display_name": "Frontiers in Psychology",
+      "issn_l": "1664-1078",
+      "issn": [
+       "1664-1078"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "erih-plus",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320527",
+      "host_organization_name": "Frontiers Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320527"
+      ],
+      "host_organization_lineage_names": [
+       "Frontiers Media"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Frontiers in Psychology",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4409308193"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "review",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1569277/pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5058727391",
+       "display_name": "Albert Łukasik",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7283-7999",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7283-7999"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I3019271933",
+        "display_name": "Nicolaus Copernicus University",
+        "ror": "https://ror.org/0102mm775",
+        "country_code": "PL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I3019271933"
+        ]
+       }
+      ],
+      "countries": [
+       "PL"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Albert Łukasik",
+      "raw_affiliation_strings": [
+       "Department of Cognitive Science, Doctoral School of Social Sciences, Nicolaus Copernicus University in Toruń, Toruń, Poland"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Cognitive Science, Doctoral School of Social Sciences, Nicolaus Copernicus University in Toruń, Toruń, Poland",
+        "institution_ids": [
+         "https://openalex.org/I3019271933"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5064267107",
+       "display_name": "Arkadiusz Gut",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3983-9474",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3983-9474"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I3019271933",
+        "display_name": "Nicolaus Copernicus University",
+        "ror": "https://ror.org/0102mm775",
+        "country_code": "PL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I3019271933"
+        ]
+       }
+      ],
+      "countries": [
+       "PL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Arkadiusz Gut",
+      "raw_affiliation_strings": [
+       "Department of Cognitive Science, Faculty of Philosophy and Social Sciences, Nicolaus Copernicus University in Toruń, Toruń, Poland"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Cognitive Science, Faculty of Philosophy and Social Sciences, Nicolaus Copernicus University in Toruń, Toruń, Poland",
+        "institution_ids": [
+         "https://openalex.org/I3019271933"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5058727391"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I3019271933"
+    ],
+    "apc_list": {
+     "value": 3150,
+     "currency": "CHF",
+     "value_usd": 3800
+    },
+    "apc_paid": {
+     "value": 3150,
+     "currency": "CHF",
+     "value_usd": 3800
+    },
+    "fwci": 7.5036,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 80,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.98394495,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 99,
+     "max": 100
+    },
+    "biblio": {
+     "volume": "16",
+     "issue": null,
+     "first_page": "1569277",
+     "last_page": "1569277"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9990000128746033,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10709",
+      "display_name": "Social Robot Interaction and HRI",
+      "score": 0.9990000128746033,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3207",
+       "display_name": "Social Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12128",
+      "display_name": "AI in Service Interactions",
+      "score": 0.0008999999845400453,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1406",
+       "display_name": "Marketing"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/14",
+       "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12031",
+      "display_name": "Speech and dialogue systems",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/human-ai-interaction",
+      "display_name": "human-AI interaction",
+      "score": 0.9980000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/chatbots",
+      "display_name": "chatbots",
+      "score": 0.7670000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/robots",
+      "display_name": "robots",
+      "score": 0.7940000295639038
+     },
+     {
+      "id": "https://openalex.org/keywords/avatars",
+      "display_name": "avatars",
+      "score": 0.8270000219345093
+     },
+     {
+      "id": "https://openalex.org/keywords/artificial-agents",
+      "display_name": "artificial agents",
+      "score": 0.847000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/social-interaction",
+      "display_name": "social interaction",
+      "score": 0.8050000071525574
+     },
+     {
+      "id": "https://openalex.org/keywords/mental-state-attribution",
+      "display_name": "mental state attribution",
+      "score": 0.7269999980926514
+     },
+     {
+      "id": "https://openalex.org/keywords/emotion-induction",
+      "display_name": "emotion induction",
+      "score": 0.6919999718666077
+     },
+     {
+      "id": "https://openalex.org/keywords/uncanny-valley",
+      "display_name": "uncanny valley",
+      "score": 0.8569999933242798
+     },
+     {
+      "id": "https://openalex.org/keywords/physical-appearance",
+      "display_name": "physical appearance",
+      "score": 0.8240000009536743
+     },
+     {
+      "id": "https://openalex.org/keywords/user-beliefs",
+      "display_name": "user beliefs",
+      "score": 0.5630000233650208
+     },
+     {
+      "id": "https://openalex.org/keywords/agent-design",
+      "display_name": "agent design",
+      "score": 0.37400001287460327
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.6256824731826782
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.5829265117645264
+     },
+     {
+      "id": "https://openalex.org/C145912823",
+      "wikidata": "https://www.wikidata.org/wiki/Q113558",
+      "display_name": "Dynamics (music)",
+      "level": 2,
+      "score": 0.5413894057273865
+     },
+     {
+      "id": "https://openalex.org/C188147891",
+      "wikidata": "https://www.wikidata.org/wiki/Q147638",
+      "display_name": "Cognitive science",
+      "level": 1,
+      "score": 0.5259183645248413
+     },
+     {
+      "id": "https://openalex.org/C145460709",
+      "wikidata": "https://www.wikidata.org/wiki/Q859951",
+      "display_name": "Human–robot interaction",
+      "level": 3,
+      "score": 0.47023719549179077
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.4121400713920593
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.369259774684906
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.21528449654579163
+     },
+     {
+      "id": "https://openalex.org/C19417346",
+      "wikidata": "https://www.wikidata.org/wiki/Q7922",
+      "display_name": "Pedagogy",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.3389/fpsyg.2025.1569277",
+      "doi": "https://doi.org/10.3389/fpsyg.2025.1569277",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3389/fpsyg.2025.1569277",
+      "pdf_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1569277/pdf",
+      "source": {
+       "id": "https://openalex.org/S9692511",
+       "display_name": "Frontiers in Psychology",
+       "issn_l": "1664-1078",
+       "issn": [
+        "1664-1078"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "erih-plus",
+        "jufo-1",
+        "ki-jl-1",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320527",
+       "host_organization_name": "Frontiers Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320527"
+       ],
+       "host_organization_lineage_names": [
+        "Frontiers Media"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in Psychology",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:12014614",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12014614/",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Front Psychol",
+      "raw_type": "Text"
+     },
+     {
+      "id": "pmid:40271364",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40271364",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in psychology",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:82bfcbef5d0b45aa9c279cd9a997cd17",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/82bfcbef5d0b45aa9c279cd9a997cd17",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in Psychology, Vol 16 (2025)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.3389/fpsyg.2025.1569277",
+     "doi": "https://doi.org/10.3389/fpsyg.2025.1569277",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3389/fpsyg.2025.1569277",
+     "pdf_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1569277/pdf",
+     "source": {
+      "id": "https://openalex.org/S9692511",
+      "display_name": "Frontiers in Psychology",
+      "issn_l": "1664-1078",
+      "issn": [
+       "1664-1078"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "erih-plus",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320527",
+      "host_organization_name": "Frontiers Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320527"
+      ],
+      "host_organization_lineage_names": [
+       "Frontiers Media"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Frontiers in Psychology",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4409308193.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4409308193.grobid-xml"
+    },
+    "referenced_works_count": 134,
+    "referenced_works": [
+     "https://openalex.org/W357786338",
+     "https://openalex.org/W1496253462",
+     "https://openalex.org/W1972361065",
+     "https://openalex.org/W1974413721",
+     "https://openalex.org/W1976921717",
+     "https://openalex.org/W1997233900",
+     "https://openalex.org/W2021247507",
+     "https://openalex.org/W2044663075",
+     "https://openalex.org/W2070441738",
+     "https://openalex.org/W2074134568",
+     "https://openalex.org/W2084235337",
+     "https://openalex.org/W2084260707",
+     "https://openalex.org/W2087396732",
+     "https://openalex.org/W2091193930",
+     "https://openalex.org/W2095719050",
+     "https://openalex.org/W2095953405",
+     "https://openalex.org/W2099019320",
+     "https://openalex.org/W2102453924",
+     "https://openalex.org/W2131227926",
+     "https://openalex.org/W2134165085",
+     "https://openalex.org/W2135907989",
+     "https://openalex.org/W2149556084",
+     "https://openalex.org/W2151363564",
+     "https://openalex.org/W2160144355",
+     "https://openalex.org/W2521535695",
+     "https://openalex.org/W2613947504",
+     "https://openalex.org/W2763083925",
+     "https://openalex.org/W2789995809",
+     "https://openalex.org/W2792467893",
+     "https://openalex.org/W2799638175",
+     "https://openalex.org/W2805957050",
+     "https://openalex.org/W2887260263",
+     "https://openalex.org/W2920375850",
+     "https://openalex.org/W2921568661",
+     "https://openalex.org/W2972439598",
+     "https://openalex.org/W2987917655",
+     "https://openalex.org/W2992873857",
+     "https://openalex.org/W3013998503",
+     "https://openalex.org/W3023711522",
+     "https://openalex.org/W3025665953",
+     "https://openalex.org/W3037705425",
+     "https://openalex.org/W3043934223",
+     "https://openalex.org/W3048539707",
+     "https://openalex.org/W3048825869",
+     "https://openalex.org/W3113222217",
+     "https://openalex.org/W3122158811",
+     "https://openalex.org/W3149101596",
+     "https://openalex.org/W3183300962",
+     "https://openalex.org/W3188263472",
+     "https://openalex.org/W3194963062",
+     "https://openalex.org/W3196970950",
+     "https://openalex.org/W3205443800",
+     "https://openalex.org/W3210664318",
+     "https://openalex.org/W3215722559",
+     "https://openalex.org/W4205463391",
+     "https://openalex.org/W4205559380",
+     "https://openalex.org/W4205828084",
+     "https://openalex.org/W4210485119",
+     "https://openalex.org/W4213272953",
+     "https://openalex.org/W4220685412",
+     "https://openalex.org/W4220882633",
+     "https://openalex.org/W4224000772",
+     "https://openalex.org/W4288068127",
+     "https://openalex.org/W4290617519",
+     "https://openalex.org/W4292177725",
+     "https://openalex.org/W4292756182",
+     "https://openalex.org/W4293216819",
+     "https://openalex.org/W4293860324",
+     "https://openalex.org/W4294817145",
+     "https://openalex.org/W4295665710",
+     "https://openalex.org/W4312107417",
+     "https://openalex.org/W4312204748",
+     "https://openalex.org/W4312292646",
+     "https://openalex.org/W4313429894",
+     "https://openalex.org/W4317213439",
+     "https://openalex.org/W4317396371",
+     "https://openalex.org/W4318822913",
+     "https://openalex.org/W4321788497",
+     "https://openalex.org/W4327946446",
+     "https://openalex.org/W4328048700",
+     "https://openalex.org/W4361215263",
+     "https://openalex.org/W4366527695",
+     "https://openalex.org/W4367310920",
+     "https://openalex.org/W4376877067",
+     "https://openalex.org/W4378746725",
+     "https://openalex.org/W4378807214",
+     "https://openalex.org/W4380027848",
+     "https://openalex.org/W4383473194",
+     "https://openalex.org/W4385571259",
+     "https://openalex.org/W4386137859",
+     "https://openalex.org/W4386254770",
+     "https://openalex.org/W4386714201",
+     "https://openalex.org/W4386820363",
+     "https://openalex.org/W4387372812",
+     "https://openalex.org/W4387578765",
+     "https://openalex.org/W4388419666",
+     "https://openalex.org/W4388799082",
+     "https://openalex.org/W4388944998",
+     "https://openalex.org/W4389386859",
+     "https://openalex.org/W4389517568",
+     "https://openalex.org/W4389795852",
+     "https://openalex.org/W4389949866",
+     "https://openalex.org/W4391224412",
+     "https://openalex.org/W4391508432",
+     "https://openalex.org/W4392028279",
+     "https://openalex.org/W4392230385",
+     "https://openalex.org/W4392360028",
+     "https://openalex.org/W4392405673",
+     "https://openalex.org/W4392633578",
+     "https://openalex.org/W4392645729",
+     "https://openalex.org/W4393091332",
+     "https://openalex.org/W4393169119",
+     "https://openalex.org/W4393180839",
+     "https://openalex.org/W4393231238",
+     "https://openalex.org/W4394630908",
+     "https://openalex.org/W4394763188",
+     "https://openalex.org/W4396936826",
+     "https://openalex.org/W4398143508",
+     "https://openalex.org/W4399053129",
+     "https://openalex.org/W4399554870",
+     "https://openalex.org/W4399802775",
+     "https://openalex.org/W4400249596",
+     "https://openalex.org/W4400694993",
+     "https://openalex.org/W4401077253",
+     "https://openalex.org/W4401101580",
+     "https://openalex.org/W4401183950",
+     "https://openalex.org/W4401650423",
+     "https://openalex.org/W4402496342",
+     "https://openalex.org/W4402859603",
+     "https://openalex.org/W4403081478",
+     "https://openalex.org/W4404481371",
+     "https://openalex.org/W4405417134",
+     "https://openalex.org/W4406223269",
+     "https://openalex.org/W4408615575"
+    ],
+    "related_works": [
+     "https://openalex.org/W7171613160",
+     "https://openalex.org/W4413133063",
+     "https://openalex.org/W7166570622",
+     "https://openalex.org/W7214914092",
+     "https://openalex.org/W3211705557",
+     "https://openalex.org/W6949757871",
+     "https://openalex.org/W4366086478",
+     "https://openalex.org/W4415975467",
+     "https://openalex.org/W4410786378",
+     "https://openalex.org/W2978532431"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0,
+      68,
+      94
+     ],
+     "rapid": [
+      1
+     ],
+     "integration": [
+      2
+     ],
+     "of": [
+      3,
+      16,
+      75,
+      96,
+      123,
+      148
+     ],
+     "artificial": [
+      4,
+      105,
+      132
+     ],
+     "agents-robots,": [
+      5
+     ],
+     "avatars,": [
+      6
+     ],
+     "and": [
+      7,
+      19,
+      36,
+      42,
+      63,
+      89,
+      91,
+      108,
+      120,
+      145,
+      151
+     ],
+     "chatbots-into": [
+      8
+     ],
+     "human": [
+      9,
+      64,
+      141
+     ],
+     "social": [
+      10,
+      23,
+      51,
+      82,
+      112,
+      149,
+      164
+     ],
+     "life": [
+      11
+     ],
+     "necessitates": [
+      12
+     ],
+     "a": [
+      13
+     ],
+     "deeper": [
+      14
+     ],
+     "understanding": [
+      15
+     ],
+     "human-AI": [
+      17
+     ],
+     "interactions": [
+      18
+     ],
+     "their": [
+      20,
+      46,
+      61
+     ],
+     "impact": [
+      21,
+      59
+     ],
+     "on": [
+      22
+     ],
+     "interaction.": [
+      24,
+      67
+     ],
+     "Artificial": [
+      25
+     ],
+     "agents": [
+      26,
+      77,
+      106
+     ],
+     "have": [
+      27,
+      156
+     ],
+     "become": [
+      28
+     ],
+     "integral": [
+      29
+     ],
+     "across": [
+      30
+     ],
+     "various": [
+      31,
+      56
+     ],
+     "domains,": [
+      32
+     ],
+     "including": [
+      33
+     ],
+     "healthcare,": [
+      34
+     ],
+     "education,": [
+      35
+     ],
+     "entertainment,": [
+      37
+     ],
+     "offering": [
+      38
+     ],
+     "enhanced": [
+      39
+     ],
+     "efficiency,": [
+      40
+     ],
+     "personalization,": [
+      41
+     ],
+     "emotional": [
+      43
+     ],
+     "connectivity.": [
+      44
+     ],
+     "However,": [
+      45
+     ],
+     "effectiveness": [
+      47
+     ],
+     "in": [
+      48,
+      111,
+      166
+     ],
+     "providing": [
+      49
+     ],
+     "successful": [
+      50
+     ],
+     "interaction": [
+      52,
+      165
+     ],
+     "is": [
+      53,
+      99
+     ],
+     "influenced": [
+      54
+     ],
+     "by": [
+      55
+     ],
+     "factors": [
+      57,
+      128,
+      160
+     ],
+     "that": [
+      58,
+      104,
+      161
+     ],
+     "both": [
+      60
+     ],
+     "reception": [
+      62
+     ],
+     "responses": [
+      65
+     ],
+     "during": [
+      66
+     ],
+     "present": [
+      69
+     ],
+     "article": [
+      70
+     ],
+     "explores": [
+      71
+     ],
+     "how": [
+      72
+     ],
+     "different": [
+      73
+     ],
+     "forms": [
+      74
+     ],
+     "these": [
+      76
+     ],
+     "influence": [
+      78,
+      163
+     ],
+     "processes": [
+      79
+     ],
+     "essential": [
+      80
+     ],
+     "for": [
+      81
+     ],
+     "interaction,": [
+      83
+     ],
+     "such": [
+      84,
+      135
+     ],
+     "as": [
+      85,
+      136,
+      159
+     ],
+     "attributing": [
+      86
+     ],
+     "mental": [
+      87
+     ],
+     "states": [
+      88
+     ],
+     "intentions": [
+      90
+     ],
+     "shaping": [
+      92
+     ],
+     "emotions.": [
+      93
+     ],
+     "goal": [
+      95
+     ],
+     "this": [
+      97
+     ],
+     "paper": [
+      98
+     ],
+     "to": [
+      100,
+      140
+     ],
+     "analyze": [
+      101
+     ],
+     "the": [
+      102,
+      114,
+      121,
+      131,
+      152
+     ],
+     "roles": [
+      103
+     ],
+     "can": [
+      107
+     ],
+     "cannot": [
+      109
+     ],
+     "assume": [
+      110
+     ],
+     "environments,": [
+      113
+     ],
+     "stances": [
+      115
+     ],
+     "humans": [
+      116
+     ],
+     "adopt": [
+      117
+     ],
+     "toward": [
+      118
+     ],
+     "them,": [
+      119
+     ],
+     "dynamics": [
+      122
+     ],
+     "human-artificial": [
+      124
+     ],
+     "agent": [
+      125
+     ],
+     "interactions.": [
+      126
+     ],
+     "Key": [
+      127
+     ],
+     "associated": [
+      129
+     ],
+     "with": [
+      130
+     ],
+     "agent's": [
+      133
+     ],
+     "design": [
+      134
+     ],
+     "physical": [
+      137
+     ],
+     "appearance,": [
+      138
+     ],
+     "adaptability": [
+      139
+     ],
+     "behavior,": [
+      142
+     ],
+     "user": [
+      143
+     ],
+     "beliefs": [
+      144
+     ],
+     "knowledge,": [
+      146
+     ],
+     "transparency": [
+      147
+     ],
+     "cues,": [
+      150
+     ],
+     "uncanny": [
+      153
+     ],
+     "valley": [
+      154
+     ],
+     "phenomenon": [
+      155
+     ],
+     "been": [
+      157
+     ],
+     "selected": [
+      158
+     ],
+     "significant": [
+      162
+     ],
+     "AI": [
+      167
+     ],
+     "contexts.": [
+      168
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409308193",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 68
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 12
+     }
+    ],
+    "updated_date": "2026-12-16T07:09:27.436939",
+    "created_date": "2025-04-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7164531172",
+    "doi": "https://doi.org/10.1145/3800645.3813040",
+    "title": "Embodied AI in the Wild: Comparing Older Adults’ Interactions with an Avatar and a Humanoid Robot in a Public Space",
+    "display_name": "Embodied AI in the Wild: Comparing Older Adults’ Interactions with an Avatar and a Humanoid Robot in a Public Space",
+    "alternate_titles": [],
+    "relevance_score": 52.807583,
+    "publication_year": 2026,
+    "publication_date": "2026-06-12",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7164531172",
+     "doi": "https://doi.org/10.1145/3800645.3813040"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1145/3800645.3813040",
+     "doi": "https://doi.org/10.1145/3800645.3813040",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3800645.3813040",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3800645.3813040",
+     "source": {
+      "id": "https://openalex.org/S4363608268",
+      "display_name": "Designing Interactive Systems Conference",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 2026 Designing Interactive Systems Conference",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W3081790547",
+      "display_name": "Proceedings of the 2019 on Designing Interactive Systems Conference",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W7164531172",
+     "https://openalex.org/W3081790547"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3800645.3813040",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5051056290",
+       "display_name": "Eva Theresa Jahn",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0765-1554",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0765-1554"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Eva Theresa Jahn",
+      "raw_affiliation_strings": [
+       "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-0765-1554",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5029298396",
+       "display_name": "Ashita Ashok",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0000-1346-0629",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-1346-0629"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ashita Ashok",
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Kaiserslautern-Landau, Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0000-1346-0629",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern-Landau, Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5123015460",
+       "display_name": "Mea-Sophie Edelmann",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0005-9101-9632",
+       "observed_orcids": [
+        "https://orcid.org/0009-0005-9101-9632"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mea-Sophie Edelmann",
+      "raw_affiliation_strings": [
+       "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0005-9101-9632",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5052570127",
+       "display_name": "Nora Anna Luise Hille",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9843-6173",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9843-6173"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nora Anna Luise Hille",
+      "raw_affiliation_strings": [
+       "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-9843-6173",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5056748909",
+       "display_name": "Mehrbod Manavi",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0865-8133",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0865-8133"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mehrbod Manavi",
+      "raw_affiliation_strings": [
+       "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-0865-8133",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5138540569",
+       "display_name": "Nadezhda Kushina",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0007-2598-1465",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-2598-1465"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nadezhda Kushina",
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Kaiserslautern-Landau, Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0007-2598-1465",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern-Landau, Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5083033001",
+       "display_name": "Rainer Wieching",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4040-2544",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4040-2544"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Rainer Wieching",
+      "raw_affiliation_strings": [
+       "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-4040-2544",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5113804285",
+       "display_name": "David William Randall",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8613-3477",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8613-3477"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Dave Randall",
+      "raw_affiliation_strings": [
+       "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-8613-3477",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5027711778",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karsten Berns",
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Kaiserslautern-Landau, Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-9080-1404",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern-Landau, Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5011933120",
+       "display_name": "Volker Wulf",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1214-1551",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1214-1551"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206895457",
+        "display_name": "University of Siegen",
+        "ror": "https://ror.org/02azyry73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Volker Wulf",
+      "raw_affiliation_strings": [
+       "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-1214-1551",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute for New Media & Information Systems, University of Siegen, Siegen, Germany",
+        "institution_ids": [
+         "https://openalex.org/I206895457"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 4.0871,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 2,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.9265233,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 95,
+     "max": 97
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "1331",
+     "last_page": "1347"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": true,
+    "ai_disclosure": "During manuscript preparation, the authors used ChatGPT (Ope-nAI, GPT-5.2) solely for language polishing. The authors reviewed and edited all text and accepted full responsibility for the manuscript.",
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9984999895095825,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10709",
+      "display_name": "Social Robot Interaction and HRI",
+      "score": 0.9984999895095825,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3207",
+       "display_name": "Social Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12128",
+      "display_name": "AI in Service Interactions",
+      "score": 0.000699999975040555,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1406",
+       "display_name": "Marketing"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/14",
+       "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10803",
+      "display_name": "Innovative Human-Technology Interaction",
+      "score": 9.999999747378752e-05,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1709",
+       "display_name": "Human-Computer Interaction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/embodied-ai",
+      "display_name": "embodied AI",
+      "score": 0.9639999866485596
+     },
+     {
+      "id": "https://openalex.org/keywords/older-adults",
+      "display_name": "older adults",
+      "score": 0.8920000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/humanoid-robots",
+      "display_name": "humanoid robots",
+      "score": 0.6420000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/avatars",
+      "display_name": "avatars",
+      "score": 0.7960000038146973
+     },
+     {
+      "id": "https://openalex.org/keywords/human-ai-interaction",
+      "display_name": "human-AI interaction",
+      "score": 0.7730000019073486
+     },
+     {
+      "id": "https://openalex.org/keywords/public-space",
+      "display_name": "public space",
+      "score": 0.6669999957084656
+     },
+     {
+      "id": "https://openalex.org/keywords/form-factors",
+      "display_name": "form factors",
+      "score": 0.6880000233650208
+     },
+     {
+      "id": "https://openalex.org/keywords/gaze-dynamics",
+      "display_name": "gaze dynamics",
+      "score": 0.7300000190734863
+     },
+     {
+      "id": "https://openalex.org/keywords/emotional-responses",
+      "display_name": "emotional responses",
+      "score": 0.8040000200271606
+     },
+     {
+      "id": "https://openalex.org/keywords/social-response",
+      "display_name": "social response",
+      "score": 0.6909999847412109
+     },
+     {
+      "id": "https://openalex.org/keywords/moral-consciousness",
+      "display_name": "moral consciousness",
+      "score": 0.6399999856948853
+     },
+     {
+      "id": "https://openalex.org/keywords/product-design-for-older-adults",
+      "display_name": "product design for older adults",
+      "score": 0.7310000061988831
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2777365542",
+      "wikidata": "https://www.wikidata.org/wiki/Q83090",
+      "display_name": "Avatar",
+      "level": 2,
+      "score": 0.7253000140190125
+     },
+     {
+      "id": "https://openalex.org/C100609095",
+      "wikidata": "https://www.wikidata.org/wiki/Q1335050",
+      "display_name": "Embodied cognition",
+      "level": 2,
+      "score": 0.6137999892234802
+     },
+     {
+      "id": "https://openalex.org/C60692881",
+      "wikidata": "https://www.wikidata.org/wiki/Q584529",
+      "display_name": "Humanoid robot",
+      "level": 3,
+      "score": 0.5461999773979187
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5195000171661377
+     },
+     {
+      "id": "https://openalex.org/C2778572836",
+      "wikidata": "https://www.wikidata.org/wiki/Q380933",
+      "display_name": "Space (punctuation)",
+      "level": 2,
+      "score": 0.486299991607666
+     },
+     {
+      "id": "https://openalex.org/C2984866010",
+      "wikidata": "https://www.wikidata.org/wiki/Q294440",
+      "display_name": "Public space",
+      "level": 2,
+      "score": 0.47920000553131104
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.44749999046325684
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.4169999957084656
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.40630000829696655
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.37770000100135803
+     },
+     {
+      "id": "https://openalex.org/C145460709",
+      "wikidata": "https://www.wikidata.org/wiki/Q859951",
+      "display_name": "Human–robot interaction",
+      "level": 3,
+      "score": 0.3727000057697296
+     },
+     {
+      "id": "https://openalex.org/C194995250",
+      "wikidata": "https://www.wikidata.org/wiki/Q531136",
+      "display_name": "Affordance",
+      "level": 2,
+      "score": 0.3449000120162964
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.3310000002384186
+     },
+     {
+      "id": "https://openalex.org/C104114177",
+      "wikidata": "https://www.wikidata.org/wiki/Q79782",
+      "display_name": "Motion (physics)",
+      "level": 2,
+      "score": 0.2897999882698059
+     },
+     {
+      "id": "https://openalex.org/C26517878",
+      "wikidata": "https://www.wikidata.org/wiki/Q228039",
+      "display_name": "Key (lock)",
+      "level": 2,
+      "score": 0.2863999903202057
+     },
+     {
+      "id": "https://openalex.org/C2780791683",
+      "wikidata": "https://www.wikidata.org/wiki/Q846785",
+      "display_name": "Action (physics)",
+      "level": 2,
+      "score": 0.28209999203681946
+     },
+     {
+      "id": "https://openalex.org/C46312422",
+      "wikidata": "https://www.wikidata.org/wiki/Q11024",
+      "display_name": "Communication",
+      "level": 1,
+      "score": 0.257999986410141
+     },
+     {
+      "id": "https://openalex.org/C162947575",
+      "wikidata": "https://www.wikidata.org/wiki/Q2005645",
+      "display_name": "Social robot",
+      "level": 5,
+      "score": 0.25450000166893005
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1145/3800645.3813040",
+      "doi": "https://doi.org/10.1145/3800645.3813040",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1145/3800645.3813040",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3800645.3813040",
+      "source": {
+       "id": "https://openalex.org/S4363608268",
+       "display_name": "Designing Interactive Systems Conference",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319798",
+       "host_organization_name": "Association for Computing Machinery",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319798"
+       ],
+       "host_organization_lineage_names": [
+        "Association for Computing Machinery"
+       ],
+       "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the 2026 Designing Interactive Systems Conference",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1145/3800645.3813040",
+     "doi": "https://doi.org/10.1145/3800645.3813040",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1145/3800645.3813040",
+     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3800645.3813040",
+     "source": {
+      "id": "https://openalex.org/S4363608268",
+      "display_name": "Designing Interactive Systems Conference",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 2026 Designing Interactive Systems Conference",
+     "raw_type": "proceedings-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7164531172.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7164531172.grobid-xml"
+    },
+    "referenced_works_count": 37,
+    "referenced_works": [
+     "https://openalex.org/W2557775640",
+     "https://openalex.org/W2610786345",
+     "https://openalex.org/W2779847851",
+     "https://openalex.org/W2808115171",
+     "https://openalex.org/W2808604369",
+     "https://openalex.org/W2950851300",
+     "https://openalex.org/W2951052310",
+     "https://openalex.org/W2960124774",
+     "https://openalex.org/W2988164270",
+     "https://openalex.org/W3033293603",
+     "https://openalex.org/W3091633080",
+     "https://openalex.org/W3125435840",
+     "https://openalex.org/W4211145030",
+     "https://openalex.org/W4281719634",
+     "https://openalex.org/W4304607881",
+     "https://openalex.org/W4312766350",
+     "https://openalex.org/W4383682849",
+     "https://openalex.org/W4399802801",
+     "https://openalex.org/W4400421815",
+     "https://openalex.org/W4402483573",
+     "https://openalex.org/W4408267896",
+     "https://openalex.org/W4410161359",
+     "https://openalex.org/W4410298262",
+     "https://openalex.org/W4412017442",
+     "https://openalex.org/W4412035557",
+     "https://openalex.org/W4412035782",
+     "https://openalex.org/W4412782265",
+     "https://openalex.org/W4415250165",
+     "https://openalex.org/W6910450038",
+     "https://openalex.org/W6941167188",
+     "https://openalex.org/W6947663126",
+     "https://openalex.org/W7077860453",
+     "https://openalex.org/W7124136409",
+     "https://openalex.org/W7135016942",
+     "https://openalex.org/W7135089050",
+     "https://openalex.org/W7165805879",
+     "https://openalex.org/W7249365874"
+    ],
+    "related_works": [
+     "https://openalex.org/W7124136409",
+     "https://openalex.org/W7161826689",
+     "https://openalex.org/W2401969616",
+     "https://openalex.org/W6910450038",
+     "https://openalex.org/W4308798315",
+     "https://openalex.org/W7162554265",
+     "https://openalex.org/W1505815090",
+     "https://openalex.org/W2557775640",
+     "https://openalex.org/W4393010829"
+    ],
+    "abstract_inverted_index": {
+     "Although": [
+      0
+     ],
+     "embodied": [
+      1,
+      90
+     ],
+     "AI": [
+      2,
+      40
+     ],
+     "systems": [
+      3
+     ],
+     "are": [
+      4,
+      44
+     ],
+     "increasingly": [
+      5
+     ],
+     "developed": [
+      6
+     ],
+     "and": [
+      7,
+      39,
+      76,
+      101,
+      107,
+      115,
+      137
+     ],
+     "tested": [
+      8
+     ],
+     "in": [
+      9,
+      61,
+      133,
+      140
+     ],
+     "public": [
+      10,
+      141
+     ],
+     "environments,": [
+      11
+     ],
+     "their": [
+      12
+     ],
+     "influence": [
+      13
+     ],
+     "on": [
+      14,
+      47,
+      89
+     ],
+     "the": [
+      15,
+      72,
+      77,
+      129
+     ],
+     "design": [
+      16
+     ],
+     "of": [
+      17,
+      29,
+      131
+     ],
+     "products": [
+      18
+     ],
+     "for": [
+      19
+     ],
+     "older": [
+      20
+     ],
+     "adults": [
+      21
+     ],
+     "remains": [
+      22
+     ],
+     "underexplored.": [
+      23
+     ],
+     "We": [
+      24
+     ],
+     "examine": [
+      25
+     ],
+     "how": [
+      26
+     ],
+     "different": [
+      27
+     ],
+     "types": [
+      28
+     ],
+     "embodiment,": [
+      30
+     ],
+     "or": [
+      31
+     ],
+     "form": [
+      32
+     ],
+     "factor,": [
+      33
+     ],
+     "shape": [
+      34
+     ],
+     "initial": [
+      35
+     ],
+     "encounters": [
+      36
+     ],
+     "between": [
+      37
+     ],
+     "humans": [
+      38
+     ],
+     "when": [
+      41
+     ],
+     "conversational": [
+      42
+     ],
+     "abilities": [
+      43
+     ],
+     "comparable.": [
+      45
+     ],
+     "Building": [
+      46
+     ],
+     "prior": [
+      48
+     ],
+     "work,": [
+      49
+     ],
+     "we": [
+      50
+     ],
+     "conducted": [
+      51
+     ],
+     "a": [
+      52,
+      57,
+      87
+     ],
+     "two-day": [
+      53
+     ],
+     "field": [
+      54
+     ],
+     "study": [
+      55
+     ],
+     "at": [
+      56
+     ],
+     "senior": [
+      58
+     ],
+     "citizens’": [
+      59
+     ],
+     "fair": [
+      60
+     ],
+     "Germany": [
+      62
+     ],
+     "(n": [
+      63
+     ],
+     "=": [
+      64
+     ],
+     "25,": [
+      65
+     ],
+     "age": [
+      66
+     ],
+     "24–90),": [
+      67
+     ],
+     "where": [
+      68
+     ],
+     "participants": [
+      69
+     ],
+     "interacted": [
+      70
+     ],
+     "with": [
+      71
+     ],
+     "screen-based": [
+      73
+     ],
+     "avatar": [
+      74
+     ],
+     "Ann-Sophie": [
+      75,
+      118
+     ],
+     "humanoid": [
+      78
+     ],
+     "robot": [
+      79
+     ],
+     "Ameca.": [
+      80
+     ],
+     "Both": [
+      81
+     ],
+     "used": [
+      82
+     ],
+     "LLM-based": [
+      83
+     ],
+     "dialogue": [
+      84
+     ],
+     "systems,": [
+      85
+     ],
+     "enabling": [
+      86
+     ],
+     "focus": [
+      88
+     ],
+     "interaction": [
+      91
+     ],
+     "rather": [
+      92
+     ],
+     "than": [
+      93
+     ],
+     "linguistic": [
+      94
+     ],
+     "performance.": [
+      95
+     ],
+     "Qualitative": [
+      96
+     ],
+     "results": [
+      97
+     ],
+     "show": [
+      98
+     ],
+     "contrasting": [
+      99
+     ],
+     "affective": [
+      100
+     ],
+     "social": [
+      102
+     ],
+     "responses:": [
+      103
+     ],
+     "Ameca’s": [
+      104
+     ],
+     "physical": [
+      105
+     ],
+     "presence": [
+      106
+     ],
+     "gaze": [
+      108
+     ],
+     "dynamics": [
+      109
+     ],
+     "were": [
+      110
+     ],
+     "described": [
+      111
+     ],
+     "as": [
+      112,
+      121
+     ],
+     "both": [
+      113
+     ],
+     "fascinating": [
+      114
+     ],
+     "unsettling,": [
+      116
+     ],
+     "while": [
+      117
+     ],
+     "was": [
+      119
+     ],
+     "perceived": [
+      120
+     ],
+     "warm": [
+      122
+     ],
+     "but": [
+      123
+     ],
+     "socially": [
+      124
+     ],
+     "limited.": [
+      125
+     ],
+     "These": [
+      126
+     ],
+     "findings": [
+      127
+     ],
+     "highlight": [
+      128
+     ],
+     "role": [
+      130
+     ],
+     "embodiment": [
+      132
+     ],
+     "shaping": [
+      134
+     ],
+     "comfort,": [
+      135
+     ],
+     "expectations,": [
+      136
+     ],
+     "ethical": [
+      138
+     ],
+     "awareness": [
+      139
+     ],
+     "human–AI": [
+      142
+     ],
+     "interaction.": [
+      143
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7164531172",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2026-06-13T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W3119676664",
+    "doi": "https://doi.org/10.1007/s11747-020-00762-y",
+    "title": "Understanding anthropomorphism in service provision: a meta-analysis of physical robots, chatbots, and other AI",
+    "display_name": "Understanding anthropomorphism in service provision: a meta-analysis of physical robots, chatbots, and other AI",
+    "alternate_titles": [],
+    "relevance_score": 46.388508,
+    "publication_year": 2021,
+    "publication_date": "2021-01-06",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W3119676664",
+     "doi": "https://doi.org/10.1007/s11747-020-00762-y",
+     "mag": "3119676664"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1007/s11747-020-00762-y",
+     "doi": "https://doi.org/10.1007/s11747-020-00762-y",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1007/s11747-020-00762-y",
+     "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11747-020-00762-y.pdf",
+     "source": {
+      "id": "https://openalex.org/S92522684",
+      "display_name": "Journal of the Academy of Marketing Science",
+      "issn_l": "0092-0703",
+      "issn": [
+       "0092-0703",
+       "1552-7824"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a-star",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "erih-plus",
+       "fnege-1",
+       "fnege-3",
+       "ft50",
+       "jufo-3",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of the Academy of Marketing Science",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W3119676664"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "review",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://link.springer.com/content/pdf/10.1007/s11747-020-00762-y.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5069924988",
+       "display_name": "Markus Blut",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0436-6846",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0436-6846"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I190082696",
+        "display_name": "Durham University",
+        "ror": "https://ror.org/01v29qb04",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I190082696"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Markus Blut",
+      "raw_affiliation_strings": [
+       "Durham University Business School, Durham University, Mill Hill Lane, Durham, DH1 3LB, UK"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-0436-6846",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Durham University Business School, Durham University, Mill Hill Lane, Durham, DH1 3LB, UK",
+        "institution_ids": [
+         "https://openalex.org/I190082696"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5100417008",
+       "display_name": "Cheng Wang",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5309-8115",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5309-8115"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I69356397",
+        "display_name": "Xi’an Jiaotong-Liverpool University",
+        "ror": "https://ror.org/03zmrmn05",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I69356397"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Cheng Wang",
+      "raw_affiliation_strings": [
+       "International Business School Suzhou, Xi’an Jiaotong-Liverpool University, 111 Ren Ai Road, Suzhou, 215123, Jiangsu, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "International Business School Suzhou, Xi’an Jiaotong-Liverpool University, 111 Ren Ai Road, Suzhou, 215123, Jiangsu, China",
+        "institution_ids": [
+         "https://openalex.org/I69356397"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5032520116",
+       "display_name": "Nancy V. Wünderlich",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3786-506X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3786-506X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I206945453",
+        "display_name": "Paderborn University",
+        "ror": "https://ror.org/058kzsd48",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I206945453"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nancy V. Wünderlich",
+      "raw_affiliation_strings": [
+       "Paderborn University, Warburger Str. 100, 33098, Paderborn, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Paderborn University, Warburger Str. 100, 33098, Paderborn, Germany",
+        "institution_ids": [
+         "https://openalex.org/I206945453"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5108502119",
+       "display_name": "Christian Brock",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4665924",
+        "display_name": "University of Rostock",
+        "ror": "https://ror.org/03zdwsf69",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4665924"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Christian Brock",
+      "raw_affiliation_strings": [
+       "University of Rostock, Ulmenstraße 69, 18057, Rostock, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Rostock, Ulmenstraße 69, 18057, Rostock, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4665924"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 3,
+    "institutions_distinct_count": 4,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5069924988"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I190082696"
+    ],
+    "apc_list": {
+     "value": 3860,
+     "currency": "USD",
+     "value_usd": 3860
+    },
+    "apc_paid": {
+     "value": 3860,
+     "currency": "USD",
+     "value_usd": 3860
+    },
+    "fwci": 14.8444,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 1609,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.99692308,
+     "is_in_top_1_percent": true,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 99,
+     "max": 100
+    },
+    "biblio": {
+     "volume": "49",
+     "issue": "4",
+     "first_page": "632",
+     "last_page": "658"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12128",
+     "display_name": "AI in Service Interactions",
+     "score": 0.9965999722480774,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1406",
+      "display_name": "Marketing"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/14",
+      "display_name": "Business, Management and Accounting"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12128",
+      "display_name": "AI in Service Interactions",
+      "score": 0.9965999722480774,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1406",
+       "display_name": "Marketing"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/14",
+       "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10709",
+      "display_name": "Social Robot Interaction and HRI",
+      "score": 0.003100000089034438,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3207",
+       "display_name": "Social Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10154",
+      "display_name": "Customer Service Quality and Loyalty",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1406",
+       "display_name": "Marketing"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/14",
+       "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/anthropomorphism",
+      "display_name": "anthropomorphism",
+      "score": 0.9599999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/service-robots",
+      "display_name": "service robots",
+      "score": 0.9900000095367432
+     },
+     {
+      "id": "https://openalex.org/keywords/chatbots",
+      "display_name": "chatbots",
+      "score": 0.9810000061988831
+     },
+     {
+      "id": "https://openalex.org/keywords/artificial-intelligence",
+      "display_name": "artificial intelligence",
+      "score": 0.5400000214576721
+     },
+     {
+      "id": "https://openalex.org/keywords/uncanny-valley",
+      "display_name": "uncanny valley",
+      "score": 0.7910000085830688
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-design",
+      "display_name": "robot design",
+      "score": 0.6690000295639038
+     },
+     {
+      "id": "https://openalex.org/keywords/computer-anxiety",
+      "display_name": "computer anxiety",
+      "score": 0.7739999890327454
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-intelligence",
+      "display_name": "robot intelligence",
+      "score": 0.5950000286102295
+     },
+     {
+      "id": "https://openalex.org/keywords/human-robot-interaction",
+      "display_name": "human-robot interaction",
+      "score": 0.5429999828338623
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2365568",
+      "wikidata": "https://www.wikidata.org/wiki/Q844664",
+      "display_name": "Uncanny valley",
+      "level": 3,
+      "score": 0.820976734161377
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.7691462635993958
+     },
+     {
+      "id": "https://openalex.org/C93225998",
+      "wikidata": "https://www.wikidata.org/wiki/Q1941972",
+      "display_name": "Moderation",
+      "level": 2,
+      "score": 0.6722894310951233
+     },
+     {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.5732652544975281
+     },
+     {
+      "id": "https://openalex.org/C2780378061",
+      "wikidata": "https://www.wikidata.org/wiki/Q25351891",
+      "display_name": "Service (business)",
+      "level": 2,
+      "score": 0.5510849356651306
+     },
+     {
+      "id": "https://openalex.org/C122980154",
+      "wikidata": "https://www.wikidata.org/wiki/Q205555",
+      "display_name": "Feeling",
+      "level": 2,
+      "score": 0.5009536743164062
+     },
+     {
+      "id": "https://openalex.org/C2776228582",
+      "wikidata": "https://www.wikidata.org/wiki/Q7455797",
+      "display_name": "Service robot",
+      "level": 3,
+      "score": 0.43541383743286133
+     },
+     {
+      "id": "https://openalex.org/C75630572",
+      "wikidata": "https://www.wikidata.org/wiki/Q538904",
+      "display_name": "Applied psychology",
+      "level": 1,
+      "score": 0.43428415060043335
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.39458000659942627
+     },
+     {
+      "id": "https://openalex.org/C77805123",
+      "wikidata": "https://www.wikidata.org/wiki/Q161272",
+      "display_name": "Social psychology",
+      "level": 1,
+      "score": 0.37085556983947754
+     },
+     {
+      "id": "https://openalex.org/C56739046",
+      "wikidata": "https://www.wikidata.org/wiki/Q192060",
+      "display_name": "Knowledge management",
+      "level": 1,
+      "score": 0.3468519151210785
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.3345274329185486
+     },
+     {
+      "id": "https://openalex.org/C180747234",
+      "wikidata": "https://www.wikidata.org/wiki/Q23373",
+      "display_name": "Cognitive psychology",
+      "level": 1,
+      "score": 0.33232882618904114
+     },
+     {
+      "id": "https://openalex.org/C162853370",
+      "wikidata": "https://www.wikidata.org/wiki/Q39809",
+      "display_name": "Marketing",
+      "level": 1,
+      "score": 0.27550017833709717
+     },
+     {
+      "id": "https://openalex.org/C144133560",
+      "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+      "display_name": "Business",
+      "level": 0,
+      "score": 0.2660398483276367
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.24775344133377075
+     }
+    ],
+    "mesh": [],
+    "locations_count": 5,
+    "locations": [
+     {
+      "id": "doi:10.1007/s11747-020-00762-y",
+      "doi": "https://doi.org/10.1007/s11747-020-00762-y",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1007/s11747-020-00762-y",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11747-020-00762-y.pdf",
+      "source": {
+       "id": "https://openalex.org/S92522684",
+       "display_name": "Journal of the Academy of Marketing Science",
+       "issn_l": "0092-0703",
+       "issn": [
+        "0092-0703",
+        "1552-7824"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "abdc-a-star",
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "erih-plus",
+        "fnege-1",
+        "fnege-3",
+        "ft50",
+        "jufo-3",
+        "norway-2",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319900",
+       "host_organization_name": "Springer Science+Business Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319900",
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "Springer Science+Business Media",
+        "Springer Nature"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of the Academy of Marketing Science",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:https://durham-repository.worktribe.com/:1255383",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://durham-repository.worktribe.com/output/1255383",
+      "pdf_url": "https://durham-repository.worktribe.com/file/1255383/1/Published%20Journal%20Article",
+      "source": {
+       "id": "https://openalex.org/S4306400188",
+       "display_name": "Durham Research Online (Durham University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I190082696",
+       "host_organization_name": "Durham University",
+       "host_organization_lineage": [
+        "https://openalex.org/I190082696"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": null,
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:dro.dur.ac.uk.OAI2:32352",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://dro.dur.ac.uk/32352/",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306400188",
+       "display_name": "Durham Research Online (Durham University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I190082696",
+       "host_organization_name": "Durham University",
+       "host_organization_lineage": [
+        "https://openalex.org/I190082696"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "acceptedVersion",
+      "is_accepted": true,
+      "is_published": false,
+      "raw_source_name": "Journal of the academy of marketing science, 2021, Vol.49, pp.632-658 [Peer Reviewed Journal]",
+      "raw_type": "Article"
+     },
+     {
+      "id": "pmh:oai:durham-repository.worktribe.com:1255383",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://durham-repository.worktribe.com/file/1255383/1/Published%20Journal%20Article",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306400188",
+       "display_name": "Durham Research Online (Durham University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I190082696",
+       "host_organization_name": "Durham University",
+       "host_organization_lineage": [
+        "https://openalex.org/I190082696"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "acceptedVersion",
+      "is_accepted": true,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:RePEc:spr:joamsc:v:49:y:2021:i:4:d:10.1007_s11747-020-00762-y",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://link.springer.com/10.1007/s11747-020-00762-y",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401271",
+       "display_name": "RePEc: Research Papers in Economics",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I77793887",
+       "host_organization_name": "Federal Reserve Bank of St. Louis",
+       "host_organization_lineage": [
+        "https://openalex.org/I77793887"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1007/s11747-020-00762-y",
+     "doi": "https://doi.org/10.1007/s11747-020-00762-y",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1007/s11747-020-00762-y",
+     "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11747-020-00762-y.pdf",
+     "source": {
+      "id": "https://openalex.org/S92522684",
+      "display_name": "Journal of the Academy of Marketing Science",
+      "issn_l": "0092-0703",
+      "issn": [
+       "0092-0703",
+       "1552-7824"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a-star",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "erih-plus",
+       "fnege-1",
+       "fnege-3",
+       "ft50",
+       "jufo-3",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of the Academy of Marketing Science",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [
+     {
+      "display_name": "Systematic Review",
+      "id": "https://openalex.org/study-designs/systematic-review"
+     },
+     {
+      "display_name": "Meta-Analysis",
+      "id": "https://openalex.org/study-designs/meta-analysis"
+     }
+    ],
+    "awards": [],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320320664",
+      "display_name": "Durham University",
+      "ror": "https://ror.org/01v29qb04"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W3119676664.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W3119676664.grobid-xml"
+    },
+    "referenced_works_count": 125,
+    "referenced_works": [
+     "https://openalex.org/W150663282",
+     "https://openalex.org/W160029702",
+     "https://openalex.org/W1498101430",
+     "https://openalex.org/W1559233588",
+     "https://openalex.org/W1578907434",
+     "https://openalex.org/W1587451402",
+     "https://openalex.org/W1965353730",
+     "https://openalex.org/W1967959522",
+     "https://openalex.org/W1976869056",
+     "https://openalex.org/W1982140406",
+     "https://openalex.org/W1983733512",
+     "https://openalex.org/W1985354288",
+     "https://openalex.org/W1990114866",
+     "https://openalex.org/W1991015565",
+     "https://openalex.org/W1992469324",
+     "https://openalex.org/W2006546769",
+     "https://openalex.org/W2010060754",
+     "https://openalex.org/W2018372581",
+     "https://openalex.org/W2018916919",
+     "https://openalex.org/W2019293151",
+     "https://openalex.org/W2021641437",
+     "https://openalex.org/W2032389101",
+     "https://openalex.org/W2032568497",
+     "https://openalex.org/W2033943395",
+     "https://openalex.org/W2034725519",
+     "https://openalex.org/W2039376592",
+     "https://openalex.org/W2039426506",
+     "https://openalex.org/W2045541992",
+     "https://openalex.org/W2046669440",
+     "https://openalex.org/W2064304167",
+     "https://openalex.org/W2068427777",
+     "https://openalex.org/W2072919217",
+     "https://openalex.org/W2073692684",
+     "https://openalex.org/W2074134568",
+     "https://openalex.org/W2076585508",
+     "https://openalex.org/W2079685522",
+     "https://openalex.org/W2085598843",
+     "https://openalex.org/W2088293065",
+     "https://openalex.org/W2088812272",
+     "https://openalex.org/W2089258758",
+     "https://openalex.org/W2090252028",
+     "https://openalex.org/W2094482505",
+     "https://openalex.org/W2095953405",
+     "https://openalex.org/W2099019320",
+     "https://openalex.org/W2102275605",
+     "https://openalex.org/W2102311936",
+     "https://openalex.org/W2103093506",
+     "https://openalex.org/W2110585328",
+     "https://openalex.org/W2115040353",
+     "https://openalex.org/W2116681652",
+     "https://openalex.org/W2118605853",
+     "https://openalex.org/W2119362110",
+     "https://openalex.org/W2132175441",
+     "https://openalex.org/W2135907989",
+     "https://openalex.org/W2139912445",
+     "https://openalex.org/W2143892618",
+     "https://openalex.org/W2148337272",
+     "https://openalex.org/W2148745435",
+     "https://openalex.org/W2151645026",
+     "https://openalex.org/W2158709003",
+     "https://openalex.org/W2165542916",
+     "https://openalex.org/W2166982098",
+     "https://openalex.org/W2170856026",
+     "https://openalex.org/W2236724419",
+     "https://openalex.org/W2251637402",
+     "https://openalex.org/W2260848322",
+     "https://openalex.org/W2282485379",
+     "https://openalex.org/W2288770040",
+     "https://openalex.org/W2303333900",
+     "https://openalex.org/W2313795493",
+     "https://openalex.org/W2322233365",
+     "https://openalex.org/W2346804704",
+     "https://openalex.org/W2476795977",
+     "https://openalex.org/W2489111096",
+     "https://openalex.org/W2490107957",
+     "https://openalex.org/W2498677278",
+     "https://openalex.org/W2499526086",
+     "https://openalex.org/W2511163921",
+     "https://openalex.org/W2538508767",
+     "https://openalex.org/W2558287871",
+     "https://openalex.org/W2574739206",
+     "https://openalex.org/W2593472787",
+     "https://openalex.org/W2593626965",
+     "https://openalex.org/W2594816543",
+     "https://openalex.org/W2595918117",
+     "https://openalex.org/W2617850508",
+     "https://openalex.org/W2622762743",
+     "https://openalex.org/W2622938941",
+     "https://openalex.org/W2751732097",
+     "https://openalex.org/W2767584250",
+     "https://openalex.org/W2774278867",
+     "https://openalex.org/W2786141192",
+     "https://openalex.org/W2789823503",
+     "https://openalex.org/W2794552013",
+     "https://openalex.org/W2808281222",
+     "https://openalex.org/W2811115421",
+     "https://openalex.org/W2884164084",
+     "https://openalex.org/W2890440186",
+     "https://openalex.org/W2894528744",
+     "https://openalex.org/W2895424969",
+     "https://openalex.org/W2899906340",
+     "https://openalex.org/W2903503469",
+     "https://openalex.org/W2903674904",
+     "https://openalex.org/W2908671910",
+     "https://openalex.org/W2910557979",
+     "https://openalex.org/W2911718048",
+     "https://openalex.org/W2922491945",
+     "https://openalex.org/W2940226795",
+     "https://openalex.org/W2941128398",
+     "https://openalex.org/W2942966180",
+     "https://openalex.org/W2947647794",
+     "https://openalex.org/W2953586260",
+     "https://openalex.org/W2962089696",
+     "https://openalex.org/W2963341140",
+     "https://openalex.org/W2966486455",
+     "https://openalex.org/W2966519442",
+     "https://openalex.org/W2973973735",
+     "https://openalex.org/W2978077952",
+     "https://openalex.org/W2986577019",
+     "https://openalex.org/W3008828973",
+     "https://openalex.org/W3027672271",
+     "https://openalex.org/W3114284325",
+     "https://openalex.org/W3125856483",
+     "https://openalex.org/W3125976894",
+     "https://openalex.org/W4232424055"
+    ],
+    "related_works": [
+     "https://openalex.org/W4407151275",
+     "https://openalex.org/W4412482498",
+     "https://openalex.org/W4417417914",
+     "https://openalex.org/W4213250041",
+     "https://openalex.org/W4210516688",
+     "https://openalex.org/W7167054088",
+     "https://openalex.org/W4389300116",
+     "https://openalex.org/W4290564463",
+     "https://openalex.org/W4407047652",
+     "https://openalex.org/W4295439999"
+    ],
+    "abstract_inverted_index": {
+     "An": [
+      0
+     ],
+     "increasing": [
+      1
+     ],
+     "number": [
+      2
+     ],
+     "of": [
+      3,
+      39,
+      59,
+      73,
+      110,
+      149
+     ],
+     "firms": [
+      4,
+      22
+     ],
+     "introduce": [
+      5
+     ],
+     "service": [
+      6,
+      67,
+      91,
+      205,
+      226
+     ],
+     "robots,": [
+      7
+     ],
+     "such": [
+      8
+     ],
+     "as": [
+      9,
+      147,
+      162,
+      173
+     ],
+     "physical": [
+      10
+     ],
+     "robots": [
+      11,
+      24,
+      45,
+      55,
+      74,
+      92,
+      227
+     ],
+     "and": [
+      12,
+      31,
+      107,
+      123,
+      126,
+      130,
+      138,
+      155,
+      204
+     ],
+     "virtual": [
+      13
+     ],
+     "chatbots,": [
+      14
+     ],
+     "to": [
+      15,
+      18,
+      34,
+      46,
+      103,
+      118,
+      186
+     ],
+     "provide": [
+      16
+     ],
+     "services": [
+      17
+     ],
+     "customers.": [
+      19
+     ],
+     "While": [
+      20
+     ],
+     "some": [
+      21
+     ],
+     "use": [
+      23,
+      37,
+      79,
+      187
+     ],
+     "that": [
+      25,
+      52,
+      194
+     ],
+     "resemble": [
+      26
+     ],
+     "human": [
+      27
+     ],
+     "beings": [
+      28
+     ],
+     "by": [
+      29
+     ],
+     "looking": [
+      30
+     ],
+     "acting": [
+      32
+     ],
+     "humanlike": [
+      33,
+      54
+     ],
+     "increase": [
+      35
+     ],
+     "customers’": [
+      36,
+      71
+     ],
+     "intention": [
+      38,
+      185
+     ],
+     "this": [
+      40,
+      105
+     ],
+     "technology,": [
+      41
+     ],
+     "others": [
+      42
+     ],
+     "employ": [
+      43
+     ],
+     "machinelike": [
+      44
+     ],
+     "avoid": [
+      47
+     ],
+     "uncanny": [
+      48
+     ],
+     "valley": [
+      49
+     ],
+     "effects,": [
+      50
+     ],
+     "assuming": [
+      51
+     ],
+     "very": [
+      53
+     ],
+     "may": [
+      56
+     ],
+     "induce": [
+      57
+     ],
+     "feelings": [
+      58
+     ],
+     "eeriness.": [
+      60
+     ],
+     "There": [
+      61
+     ],
+     "is": [
+      62
+     ],
+     "no": [
+      63
+     ],
+     "consensus": [
+      64
+     ],
+     "in": [
+      65,
+      94,
+      180,
+      228
+     ],
+     "the": [
+      66,
+      111,
+      195
+     ],
+     "literature": [
+      68
+     ],
+     "regarding": [
+      69
+     ],
+     "whether": [
+      70
+     ],
+     "anthropomorphism": [
+      72,
+      122,
+      182
+     ],
+     "facilitates": [
+      75
+     ],
+     "or": [
+      76
+     ],
+     "constrains": [
+      77
+     ],
+     "their": [
+      78
+     ],
+     "intention.": [
+      80
+     ],
+     "The": [
+      81,
+      98,
+      175,
+      190
+     ],
+     "present": [
+      82
+     ],
+     "meta-analysis": [
+      83
+     ],
+     "synthesizes": [
+      84,
+      100
+     ],
+     "data": [
+      85
+     ],
+     "from": [
+      86
+     ],
+     "11,053": [
+      87
+     ],
+     "individuals": [
+      88
+     ],
+     "interacting": [
+      89
+     ],
+     "with": [
+      90
+     ],
+     "reported": [
+      93
+     ],
+     "108": [
+      95
+     ],
+     "independent": [
+      96
+     ],
+     "samples.": [
+      97
+     ],
+     "study": [
+      99
+     ],
+     "previous": [
+      101
+     ],
+     "research": [
+      102,
+      224
+     ],
+     "clarify": [
+      104,
+      177
+     ],
+     "issue": [
+      106
+     ],
+     "enhance": [
+      108
+     ],
+     "understanding": [
+      109
+     ],
+     "construct.": [
+      112
+     ],
+     "We": [
+      113
+     ],
+     "develop": [
+      114,
+      218
+     ],
+     "a": [
+      115,
+      188,
+      219
+     ],
+     "comprehensive": [
+      116,
+      220
+     ],
+     "model": [
+      117
+     ],
+     "investigate": [
+      119
+     ],
+     "relationships": [
+      120
+     ],
+     "between": [
+      121
+     ],
+     "its": [
+      124
+     ],
+     "antecedents": [
+      125
+     ],
+     "consequences.": [
+      127
+     ],
+     "Customer": [
+      128
+     ],
+     "traits": [
+      129
+     ],
+     "predispositions": [
+      131
+     ],
+     "(e.g.,": [
+      132,
+      136,
+      142,
+      153,
+      158,
+      168
+     ],
+     "computer": [
+      133
+     ],
+     "anxiety),": [
+      134
+     ],
+     "sociodemographics": [
+      135
+     ],
+     "gender),": [
+      137
+     ],
+     "robot": [
+      139,
+      199,
+      202
+     ],
+     "design": [
+      140
+     ],
+     "features": [
+      141
+     ],
+     "physical,": [
+      143
+     ],
+     "nonphysical)": [
+      144
+     ],
+     "are": [
+      145,
+      160
+     ],
+     "identified": [
+      146,
+      161
+     ],
+     "triggers": [
+      148
+     ],
+     "anthropomorphism.": [
+      150
+     ],
+     "Robot": [
+      151
+     ],
+     "characteristics": [
+      152,
+      157,
+      167
+     ],
+     "intelligence)": [
+      154
+     ],
+     "functional": [
+      156
+     ],
+     "usefulness)": [
+      159
+     ],
+     "important": [
+      163
+     ],
+     "mediators,": [
+      164
+     ],
+     "although": [
+      165
+     ],
+     "relational": [
+      166
+     ],
+     "rapport)": [
+      169
+     ],
+     "receive": [
+      170
+     ],
+     "less": [
+      171
+     ],
+     "support": [
+      172
+     ],
+     "mediators.": [
+      174
+     ],
+     "findings": [
+      176
+     ],
+     "contextual": [
+      178
+     ],
+     "circumstances": [
+      179
+     ],
+     "which": [
+      181
+     ],
+     "impacts": [
+      183
+     ],
+     "customer": [
+      184
+     ],
+     "robot.": [
+      189
+     ],
+     "moderator": [
+      191
+     ],
+     "analysis": [
+      192
+     ],
+     "indicates": [
+      193
+     ],
+     "impact": [
+      196
+     ],
+     "depends": [
+      197
+     ],
+     "on": [
+      198,
+      214,
+      225
+     ],
+     "type": [
+      200,
+      206
+     ],
+     "(i.e.,": [
+      201,
+      207
+     ],
+     "gender)": [
+      203
+     ],
+     "possession-processing": [
+      208
+     ],
+     "service,": [
+      209
+     ],
+     "mental": [
+      210
+     ],
+     "stimulus-processing": [
+      211
+     ],
+     "service).": [
+      212
+     ],
+     "Based": [
+      213
+     ],
+     "these": [
+      215
+     ],
+     "findings,": [
+      216
+     ],
+     "we": [
+      217
+     ],
+     "agenda": [
+      221
+     ],
+     "for": [
+      222
+     ],
+     "future": [
+      223
+     ],
+     "marketing.": [
+      229
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3119676664",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 513
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 398
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 312
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 219
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 135
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 29
+     }
+    ],
+    "updated_date": "2026-12-16T07:09:27.436939",
+    "created_date": "2021-01-18T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4311597143",
+    "doi": "https://doi.org/10.1145/3570731",
+    "title": "Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review",
+    "display_name": "Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review",
+    "alternate_titles": [],
+    "relevance_score": 46.112442,
+    "publication_year": 2023,
+    "publication_date": "2023-02-16",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4311597143",
+     "doi": "https://doi.org/10.1145/3570731",
+     "arxiv": "https://arxiv.org/abs/2307.15363"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1145/3570731",
+     "doi": "https://doi.org/10.1145/3570731",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1145/3570731",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210193251",
+      "display_name": "ACM Transactions on Human-Robot Interaction",
+      "issn_l": "2573-9522",
+      "issn": [
+       "2573-9522"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "ccf-c",
+       "cwts-core",
+       "dongbi-c",
+       "jufo-1",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "ACM Transactions on Human-Robot Interaction",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4311597143"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "review",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/2307.15363",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5038581145",
+       "display_name": "Nicole Robinson",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7144-3082",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7144-3082"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I160993911",
+        "display_name": "Queensland University of Technology",
+        "ror": "https://ror.org/03pnv4752",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I160993911"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I56590836",
+        "display_name": "Monash University",
+        "ror": "https://ror.org/02bfwt286",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I56590836"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nicole Robinson",
+      "raw_affiliation_strings": [
+       "Queensland University of Technology and Monash University, Clayton, Victoria, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7144-3082",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Queensland University of Technology and Monash University, Clayton, Victoria, Australia",
+        "institution_ids": [
+         "https://openalex.org/I160993911",
+         "https://openalex.org/I56590836"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5014231573",
+       "display_name": "Brendan Tidd",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7721-7799",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7721-7799"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I160993911",
+        "display_name": "Queensland University of Technology",
+        "ror": "https://ror.org/03pnv4752",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I160993911"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Brendan Tidd",
+      "raw_affiliation_strings": [
+       "Queensland University of Technology, Brisbane, Queensland, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7721-7799",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Queensland University of Technology, Brisbane, Queensland, Australia",
+        "institution_ids": [
+         "https://openalex.org/I160993911"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5076567365",
+       "display_name": "Dylan Campbell",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4717-6850",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4717-6850"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I40120149",
+        "display_name": "University of Oxford",
+        "ror": "https://ror.org/052gg0110",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Dylan Campbell",
+      "raw_affiliation_strings": [
+       "University of Oxford, Oxford, Oxfordshire, UK"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-4717-6850",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Oxford, Oxford, Oxfordshire, UK",
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5072377971",
+       "display_name": "Dana Kulić",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4169-2141",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4169-2141"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I56590836",
+        "display_name": "Monash University",
+        "ror": "https://ror.org/02bfwt286",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I56590836"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Dana Kulić",
+      "raw_affiliation_strings": [
+       "Monash University, Clayton, Victoria, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-4169-2141",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Monash University, Clayton, Victoria, Australia",
+        "institution_ids": [
+         "https://openalex.org/I56590836"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5080187476",
+       "display_name": "Peter Corke",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6650-367X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6650-367X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I160993911",
+        "display_name": "Queensland University of Technology",
+        "ror": "https://ror.org/03pnv4752",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I160993911"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Peter Corke",
+      "raw_affiliation_strings": [
+       "Queensland University of Technology, Brisbane, Queensland, Australia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-6650-367X",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Queensland University of Technology, Brisbane, Queensland, Australia",
+        "institution_ids": [
+         "https://openalex.org/I160993911"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 3,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 6.1829,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 220,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.9832636,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 99,
+     "max": 100
+    },
+    "biblio": {
+     "volume": "12",
+     "issue": "1",
+     "first_page": "1",
+     "last_page": "66"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.5268999934196472,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10709",
+      "display_name": "Social Robot Interaction and HRI",
+      "score": 0.5268999934196472,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3207",
+       "display_name": "Social Psychology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/32",
+       "display_name": "Psychology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10653",
+      "display_name": "Robot Manipulation and Learning",
+      "score": 0.448199987411499,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11398",
+      "display_name": "Hand Gesture Recognition Systems",
+      "score": 0.009999999776482582,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1709",
+       "display_name": "Human-Computer Interaction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/robot-vision",
+      "display_name": "robot vision",
+      "score": 0.9909999966621399
+     },
+     {
+      "id": "https://openalex.org/keywords/human-robot-interaction",
+      "display_name": "human-robot interaction",
+      "score": 0.9610000252723694
+     },
+     {
+      "id": "https://openalex.org/keywords/human-robot-collaboration",
+      "display_name": "human-robot collaboration",
+      "score": 0.9110000133514404
+     },
+     {
+      "id": "https://openalex.org/keywords/human-action-recognition",
+      "display_name": "human action recognition",
+      "score": 0.8009999990463257
+     },
+     {
+      "id": "https://openalex.org/keywords/gesture-recognition",
+      "display_name": "gesture recognition",
+      "score": 0.9990000128746033
+     },
+     {
+      "id": "https://openalex.org/keywords/object-handover",
+      "display_name": "object handover",
+      "score": 0.9829999804496765
+     },
+     {
+      "id": "https://openalex.org/keywords/social-communication",
+      "display_name": "social communication",
+      "score": 0.6949999928474426
+     },
+     {
+      "id": "https://openalex.org/keywords/imitation-learning",
+      "display_name": "imitation learning",
+      "score": 0.9980000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/assistive-robots",
+      "display_name": "assistive robots",
+      "score": 0.7509999871253967
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-autonomy",
+      "display_name": "robot autonomy",
+      "score": 0.6449999809265137
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C145460709",
+      "wikidata": "https://www.wikidata.org/wiki/Q859951",
+      "display_name": "Human–robot interaction",
+      "level": 3,
+      "score": 0.6188841462135315
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.5490990281105042
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.514467716217041
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.40985798835754395
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.36927664279937744
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.1145/3570731",
+      "doi": "https://doi.org/10.1145/3570731",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1145/3570731",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4210193251",
+       "display_name": "ACM Transactions on Human-Robot Interaction",
+       "issn_l": "2573-9522",
+       "issn": [
+        "2573-9522"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "ccf-c",
+        "cwts-core",
+        "dongbi-c",
+        "jufo-1",
+        "norway-1",
+        "poland-20",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310319798",
+       "host_organization_name": "Association for Computing Machinery",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319798"
+       ],
+       "host_organization_lineage_names": [
+        "Association for Computing Machinery"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "ACM Transactions on Human-Robot Interaction",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:2307.15363",
+      "doi": "https://doi.org/10.48550/arxiv.2307.15363",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2307.15363",
+      "pdf_url": "https://arxiv.org/pdf/2307.15363",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     },
+     {
+      "id": "pmh:oai:openresearch-repository.anu.edu.au:1885/733753754",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://www.scopus.com/inward/record.url?scp=85147208152&partnerID=8YFLogxK",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306402539",
+       "display_name": "ANU Open Research (Australian National University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I118347636",
+       "host_organization_name": "Australian National University",
+       "host_organization_lineage": [
+        "https://openalex.org/I118347636"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "ACM Transactions on Human-Robot Interaction",
+      "raw_type": "Journal article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:2307.15363",
+     "doi": "https://doi.org/10.48550/arxiv.2307.15363",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2307.15363",
+     "pdf_url": "https://arxiv.org/pdf/2307.15363",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [
+     {
+      "display_name": "Systematic Review",
+      "id": "https://openalex.org/study-designs/systematic-review"
+     }
+    ],
+    "awards": [
+     {
+      "id": "https://openalex.org/G3800762947",
+      "display_name": "ARC Centre of Excellence for Robotic Vision",
+      "funder_award_id": "CE140100016",
+      "funder_id": "https://openalex.org/F4320334704",
+      "funder_display_name": "Australian Research Council"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320334704",
+      "display_name": "Australian Research Council",
+      "ror": "https://ror.org/05mmh0f86"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4311597143.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4311597143.grobid-xml"
+    },
+    "referenced_works_count": 493,
+    "referenced_works": [
+     "https://openalex.org/W117272253",
+     "https://openalex.org/W124613736",
+     "https://openalex.org/W134777641",
+     "https://openalex.org/W204008969",
+     "https://openalex.org/W205339080",
+     "https://openalex.org/W234802328",
+     "https://openalex.org/W612478963",
+     "https://openalex.org/W619311409",
+     "https://openalex.org/W966236943",
+     "https://openalex.org/W1050868963",
+     "https://openalex.org/W1483019628",
+     "https://openalex.org/W1483870316",
+     "https://openalex.org/W1498855234",
+     "https://openalex.org/W1500570186",
+     "https://openalex.org/W1500949853",
+     "https://openalex.org/W1506140673",
+     "https://openalex.org/W1536680647",
+     "https://openalex.org/W1545884927",
+     "https://openalex.org/W1556300816",
+     "https://openalex.org/W1578285471",
+     "https://openalex.org/W1584746056",
+     "https://openalex.org/W1599478661",
+     "https://openalex.org/W1640284191",
+     "https://openalex.org/W1655049012",
+     "https://openalex.org/W1655191480",
+     "https://openalex.org/W1755506531",
+     "https://openalex.org/W1766486746",
+     "https://openalex.org/W1901129140",
+     "https://openalex.org/W1925042358",
+     "https://openalex.org/W1933691875",
+     "https://openalex.org/W1964708881",
+     "https://openalex.org/W1964809999",
+     "https://openalex.org/W1966047554",
+     "https://openalex.org/W1967554269",
+     "https://openalex.org/W1970387420",
+     "https://openalex.org/W1971378412",
+     "https://openalex.org/W1974311059",
+     "https://openalex.org/W1977995219",
+     "https://openalex.org/W1980562860",
+     "https://openalex.org/W1980766860",
+     "https://openalex.org/W1982867232",
+     "https://openalex.org/W1984895738",
+     "https://openalex.org/W1985015768",
+     "https://openalex.org/W1985406432",
+     "https://openalex.org/W1986976163",
+     "https://openalex.org/W1988185522",
+     "https://openalex.org/W1988790447",
+     "https://openalex.org/W1989143974",
+     "https://openalex.org/W1989244681",
+     "https://openalex.org/W1989823960",
+     "https://openalex.org/W1991362689",
+     "https://openalex.org/W1991522319",
+     "https://openalex.org/W1992225177",
+     "https://openalex.org/W1993181171",
+     "https://openalex.org/W1994787318",
+     "https://openalex.org/W1995359336",
+     "https://openalex.org/W1995499521",
+     "https://openalex.org/W1996819900",
+     "https://openalex.org/W1997011019",
+     "https://openalex.org/W1997071834",
+     "https://openalex.org/W1997714027",
+     "https://openalex.org/W1997994200",
+     "https://openalex.org/W1998592823",
+     "https://openalex.org/W2001214421",
+     "https://openalex.org/W2001381166",
+     "https://openalex.org/W2004061819",
+     "https://openalex.org/W2004694098",
+     "https://openalex.org/W2004807375",
+     "https://openalex.org/W2005811490",
+     "https://openalex.org/W2007746869",
+     "https://openalex.org/W2009119496",
+     "https://openalex.org/W2015592016",
+     "https://openalex.org/W2017313218",
+     "https://openalex.org/W2017681870",
+     "https://openalex.org/W2019501527",
+     "https://openalex.org/W2021641437",
+     "https://openalex.org/W2023512120",
+     "https://openalex.org/W2025459463",
+     "https://openalex.org/W2028047862",
+     "https://openalex.org/W2029143333",
+     "https://openalex.org/W2030536784",
+     "https://openalex.org/W2033735801",
+     "https://openalex.org/W2034448364",
+     "https://openalex.org/W2040963007",
+     "https://openalex.org/W2041649634",
+     "https://openalex.org/W2043481376",
+     "https://openalex.org/W2043577469",
+     "https://openalex.org/W2043763017",
+     "https://openalex.org/W2043966164",
+     "https://openalex.org/W2044516739",
+     "https://openalex.org/W2044669884",
+     "https://openalex.org/W2045809700",
+     "https://openalex.org/W2047448918",
+     "https://openalex.org/W2047595738",
+     "https://openalex.org/W2051526183",
+     "https://openalex.org/W2053160459",
+     "https://openalex.org/W2053898302",
+     "https://openalex.org/W2054852564",
+     "https://openalex.org/W2055172340",
+     "https://openalex.org/W2056429590",
+     "https://openalex.org/W2060644015",
+     "https://openalex.org/W2064227864",
+     "https://openalex.org/W2064313675",
+     "https://openalex.org/W2065624956",
+     "https://openalex.org/W2065701625",
+     "https://openalex.org/W2067229366",
+     "https://openalex.org/W2067528992",
+     "https://openalex.org/W2067872766",
+     "https://openalex.org/W2068841257",
+     "https://openalex.org/W2070935310",
+     "https://openalex.org/W2072072450",
+     "https://openalex.org/W2078133588",
+     "https://openalex.org/W2079008507",
+     "https://openalex.org/W2079084210",
+     "https://openalex.org/W2079291298",
+     "https://openalex.org/W2080277340",
+     "https://openalex.org/W2081993906",
+     "https://openalex.org/W2082581021",
+     "https://openalex.org/W2084585990",
+     "https://openalex.org/W2085886280",
+     "https://openalex.org/W2086012981",
+     "https://openalex.org/W2087347434",
+     "https://openalex.org/W2090110089",
+     "https://openalex.org/W2091334255",
+     "https://openalex.org/W2092534626",
+     "https://openalex.org/W2093037264",
+     "https://openalex.org/W2097026069",
+     "https://openalex.org/W2097270000",
+     "https://openalex.org/W2097544529",
+     "https://openalex.org/W2099570340",
+     "https://openalex.org/W2099940712",
+     "https://openalex.org/W2101032778",
+     "https://openalex.org/W2102313314",
+     "https://openalex.org/W2102486715",
+     "https://openalex.org/W2103943262",
+     "https://openalex.org/W2106979486",
+     "https://openalex.org/W2108162040",
+     "https://openalex.org/W2108979867",
+     "https://openalex.org/W2109135966",
+     "https://openalex.org/W2110795172",
+     "https://openalex.org/W2111957821",
+     "https://openalex.org/W2112351554",
+     "https://openalex.org/W2114298915",
+     "https://openalex.org/W2114930007",
+     "https://openalex.org/W2116139612",
+     "https://openalex.org/W2116362072",
+     "https://openalex.org/W2116883614",
+     "https://openalex.org/W2118242609",
+     "https://openalex.org/W2118268883",
+     "https://openalex.org/W2118502634",
+     "https://openalex.org/W2118833203",
+     "https://openalex.org/W2118877769",
+     "https://openalex.org/W2119605622",
+     "https://openalex.org/W2121111728",
+     "https://openalex.org/W2124386111",
+     "https://openalex.org/W2125127226",
+     "https://openalex.org/W2126574503",
+     "https://openalex.org/W2128492742",
+     "https://openalex.org/W2134560453",
+     "https://openalex.org/W2135907989",
+     "https://openalex.org/W2136492166",
+     "https://openalex.org/W2137934534",
+     "https://openalex.org/W2138502298",
+     "https://openalex.org/W2139761653",
+     "https://openalex.org/W2142515858",
+     "https://openalex.org/W2143516773",
+     "https://openalex.org/W2143723638",
+     "https://openalex.org/W2144150874",
+     "https://openalex.org/W2144807120",
+     "https://openalex.org/W2146233343",
+     "https://openalex.org/W2146392153",
+     "https://openalex.org/W2147842777",
+     "https://openalex.org/W2150889185",
+     "https://openalex.org/W2151047074",
+     "https://openalex.org/W2151234635",
+     "https://openalex.org/W2153610887",
+     "https://openalex.org/W2154380757",
+     "https://openalex.org/W2154685090",
+     "https://openalex.org/W2154889144",
+     "https://openalex.org/W2155857626",
+     "https://openalex.org/W2158595296",
+     "https://openalex.org/W2159746087",
+     "https://openalex.org/W2161236525",
+     "https://openalex.org/W2161634108",
+     "https://openalex.org/W2161969291",
+     "https://openalex.org/W2163605009",
+     "https://openalex.org/W2165417550",
+     "https://openalex.org/W2168356304",
+     "https://openalex.org/W2173179171",
+     "https://openalex.org/W2181937613",
+     "https://openalex.org/W2182890653",
+     "https://openalex.org/W2193145675",
+     "https://openalex.org/W2194775991",
+     "https://openalex.org/W2198297579",
+     "https://openalex.org/W2200363494",
+     "https://openalex.org/W2204750386",
+     "https://openalex.org/W2206300637",
+     "https://openalex.org/W2209124607",
+     "https://openalex.org/W2215504211",
+     "https://openalex.org/W2215659146",
+     "https://openalex.org/W2240541372",
+     "https://openalex.org/W2241812408",
+     "https://openalex.org/W2288219901",
+     "https://openalex.org/W2289357936",
+     "https://openalex.org/W2290963341",
+     "https://openalex.org/W2291267138",
+     "https://openalex.org/W2291363677",
+     "https://openalex.org/W2292078036",
+     "https://openalex.org/W2293467699",
+     "https://openalex.org/W2327030709",
+     "https://openalex.org/W2339262366",
+     "https://openalex.org/W2340715858",
+     "https://openalex.org/W2395725405",
+     "https://openalex.org/W2398098909",
+     "https://openalex.org/W2399993142",
+     "https://openalex.org/W2404542013",
+     "https://openalex.org/W2406386541",
+     "https://openalex.org/W2406995715",
+     "https://openalex.org/W2411577903",
+     "https://openalex.org/W2416430367",
+     "https://openalex.org/W2462996230",
+     "https://openalex.org/W2465347661",
+     "https://openalex.org/W2492776338",
+     "https://openalex.org/W2494674473",
+     "https://openalex.org/W2501250055",
+     "https://openalex.org/W2504140158",
+     "https://openalex.org/W2505429664",
+     "https://openalex.org/W2506690178",
+     "https://openalex.org/W2508381004",
+     "https://openalex.org/W2512477282",
+     "https://openalex.org/W2518507531",
+     "https://openalex.org/W2522105192",
+     "https://openalex.org/W2527998549",
+     "https://openalex.org/W2528383574",
+     "https://openalex.org/W2528517087",
+     "https://openalex.org/W2528661252",
+     "https://openalex.org/W2536680313",
+     "https://openalex.org/W2541547767",
+     "https://openalex.org/W2542505220",
+     "https://openalex.org/W2549996373",
+     "https://openalex.org/W2553999615",
+     "https://openalex.org/W2555540282",
+     "https://openalex.org/W2559085405",
+     "https://openalex.org/W2560442047",
+     "https://openalex.org/W2561565026",
+     "https://openalex.org/W2563437674",
+     "https://openalex.org/W2563961952",
+     "https://openalex.org/W2564879008",
+     "https://openalex.org/W2565400975",
+     "https://openalex.org/W2566157251",
+     "https://openalex.org/W2567604508",
+     "https://openalex.org/W2568874306",
+     "https://openalex.org/W2573779815",
+     "https://openalex.org/W2591444004",
+     "https://openalex.org/W2592391419",
+     "https://openalex.org/W2592523922",
+     "https://openalex.org/W2594289679",
+     "https://openalex.org/W2598044457",
+     "https://openalex.org/W2602251334",
+     "https://openalex.org/W2604049780",
+     "https://openalex.org/W2612622881",
+     "https://openalex.org/W2613707067",
+     "https://openalex.org/W2619082050",
+     "https://openalex.org/W2626778328",
+     "https://openalex.org/W2728569675",
+     "https://openalex.org/W2728976606",
+     "https://openalex.org/W2735275921",
+     "https://openalex.org/W2736506089",
+     "https://openalex.org/W2737498812",
+     "https://openalex.org/W2737540556",
+     "https://openalex.org/W2741483448",
+     "https://openalex.org/W2743269192",
+     "https://openalex.org/W2745497104",
+     "https://openalex.org/W2746230258",
+     "https://openalex.org/W2754751811",
+     "https://openalex.org/W2761410208",
+     "https://openalex.org/W2765888274",
+     "https://openalex.org/W2766140862",
+     "https://openalex.org/W2767878363",
+     "https://openalex.org/W2773905628",
+     "https://openalex.org/W2774378377",
+     "https://openalex.org/W2774576207",
+     "https://openalex.org/W2774899833",
+     "https://openalex.org/W2782545884",
+     "https://openalex.org/W2783600217",
+     "https://openalex.org/W2785784811",
+     "https://openalex.org/W2787204025",
+     "https://openalex.org/W2789452092",
+     "https://openalex.org/W2789905221",
+     "https://openalex.org/W2790224091",
+     "https://openalex.org/W2791900569",
+     "https://openalex.org/W2792104766",
+     "https://openalex.org/W2792276029",
+     "https://openalex.org/W2793070406",
+     "https://openalex.org/W2793770025",
+     "https://openalex.org/W2795926808",
+     "https://openalex.org/W2796238456",
+     "https://openalex.org/W2796300642",
+     "https://openalex.org/W2797862905",
+     "https://openalex.org/W2798646183",
+     "https://openalex.org/W2800232514",
+     "https://openalex.org/W2801205581",
+     "https://openalex.org/W2802892321",
+     "https://openalex.org/W2803464683",
+     "https://openalex.org/W2810218410",
+     "https://openalex.org/W2810519341",
+     "https://openalex.org/W2856991417",
+     "https://openalex.org/W2887260263",
+     "https://openalex.org/W2888096830",
+     "https://openalex.org/W2888453440",
+     "https://openalex.org/W2890464845",
+     "https://openalex.org/W2890677764",
+     "https://openalex.org/W2892028513",
+     "https://openalex.org/W2897178127",
+     "https://openalex.org/W2898079736",
+     "https://openalex.org/W2899320132",
+     "https://openalex.org/W2899748892",
+     "https://openalex.org/W2900028939",
+     "https://openalex.org/W2900939350",
+     "https://openalex.org/W2901618302",
+     "https://openalex.org/W2901756528",
+     "https://openalex.org/W2902255868",
+     "https://openalex.org/W2902541409",
+     "https://openalex.org/W2902901605",
+     "https://openalex.org/W2903549000",
+     "https://openalex.org/W2905886862",
+     "https://openalex.org/W2907540519",
+     "https://openalex.org/W2908684875",
+     "https://openalex.org/W2909123235",
+     "https://openalex.org/W2909471391",
+     "https://openalex.org/W2910237648",
+     "https://openalex.org/W2910395230",
+     "https://openalex.org/W2910469939",
+     "https://openalex.org/W2911019620",
+     "https://openalex.org/W2911261841",
+     "https://openalex.org/W2912483755",
+     "https://openalex.org/W2912768079",
+     "https://openalex.org/W2913039105",
+     "https://openalex.org/W2913670883",
+     "https://openalex.org/W2914804970",
+     "https://openalex.org/W2915985333",
+     "https://openalex.org/W2917819557",
+     "https://openalex.org/W2920831845",
+     "https://openalex.org/W2922025390",
+     "https://openalex.org/W2922076842",
+     "https://openalex.org/W2922127468",
+     "https://openalex.org/W2922491534",
+     "https://openalex.org/W2927819804",
+     "https://openalex.org/W2931405311",
+     "https://openalex.org/W2932911580",
+     "https://openalex.org/W2935042390",
+     "https://openalex.org/W2943926189",
+     "https://openalex.org/W2943990982",
+     "https://openalex.org/W2946370926",
+     "https://openalex.org/W2946615175",
+     "https://openalex.org/W2953937638",
+     "https://openalex.org/W2954226176",
+     "https://openalex.org/W2954518970",
+     "https://openalex.org/W2954561288",
+     "https://openalex.org/W2955189310",
+     "https://openalex.org/W2958496937",
+     "https://openalex.org/W2962200824",
+     "https://openalex.org/W2962712356",
+     "https://openalex.org/W2963017537",
+     "https://openalex.org/W2963566548",
+     "https://openalex.org/W2963793792",
+     "https://openalex.org/W2963995996",
+     "https://openalex.org/W2964134613",
+     "https://openalex.org/W2964225075",
+     "https://openalex.org/W2964304707",
+     "https://openalex.org/W2965057984",
+     "https://openalex.org/W2966107991",
+     "https://openalex.org/W2966354237",
+     "https://openalex.org/W2969441691",
+     "https://openalex.org/W2969788084",
+     "https://openalex.org/W2969896603",
+     "https://openalex.org/W2970971158",
+     "https://openalex.org/W2971054297",
+     "https://openalex.org/W2971425874",
+     "https://openalex.org/W2971526700",
+     "https://openalex.org/W2972135887",
+     "https://openalex.org/W2975420824",
+     "https://openalex.org/W2976291213",
+     "https://openalex.org/W2976495252",
+     "https://openalex.org/W2979088337",
+     "https://openalex.org/W2979256425",
+     "https://openalex.org/W2980197563",
+     "https://openalex.org/W2980439114",
+     "https://openalex.org/W2983241640",
+     "https://openalex.org/W2988891295",
+     "https://openalex.org/W2989164579",
+     "https://openalex.org/W2990110127",
+     "https://openalex.org/W2990239129",
+     "https://openalex.org/W2990374270",
+     "https://openalex.org/W2990503944",
+     "https://openalex.org/W2990646518",
+     "https://openalex.org/W2990980466",
+     "https://openalex.org/W2991575677",
+     "https://openalex.org/W2993934536",
+     "https://openalex.org/W2995195933",
+     "https://openalex.org/W2995321487",
+     "https://openalex.org/W2995573314",
+     "https://openalex.org/W3000170031",
+     "https://openalex.org/W3001418026",
+     "https://openalex.org/W3002574225",
+     "https://openalex.org/W3002904623",
+     "https://openalex.org/W3003772610",
+     "https://openalex.org/W3003804651",
+     "https://openalex.org/W3004200304",
+     "https://openalex.org/W3005397124",
+     "https://openalex.org/W3006346611",
+     "https://openalex.org/W3006665558",
+     "https://openalex.org/W3008332005",
+     "https://openalex.org/W3008552394",
+     "https://openalex.org/W3009267794",
+     "https://openalex.org/W3009658738",
+     "https://openalex.org/W3009889372",
+     "https://openalex.org/W3010562906",
+     "https://openalex.org/W3010621561",
+     "https://openalex.org/W3010993956",
+     "https://openalex.org/W3011189923",
+     "https://openalex.org/W3014212548",
+     "https://openalex.org/W3014318282",
+     "https://openalex.org/W3014319327",
+     "https://openalex.org/W3026712604",
+     "https://openalex.org/W3030520226",
+     "https://openalex.org/W3034269985",
+     "https://openalex.org/W3035727176",
+     "https://openalex.org/W3036669944",
+     "https://openalex.org/W3037668789",
+     "https://openalex.org/W3041157121",
+     "https://openalex.org/W3044497112",
+     "https://openalex.org/W3045068663",
+     "https://openalex.org/W3045327253",
+     "https://openalex.org/W3049411219",
+     "https://openalex.org/W3074638173",
+     "https://openalex.org/W3080919647",
+     "https://openalex.org/W3081787043",
+     "https://openalex.org/W3082037674",
+     "https://openalex.org/W3089460590",
+     "https://openalex.org/W3089483243",
+     "https://openalex.org/W3089682350",
+     "https://openalex.org/W3090602253",
+     "https://openalex.org/W3094095502",
+     "https://openalex.org/W3094112700",
+     "https://openalex.org/W3094201160",
+     "https://openalex.org/W3094555747",
+     "https://openalex.org/W3097096317",
+     "https://openalex.org/W3097275026",
+     "https://openalex.org/W3105921989",
+     "https://openalex.org/W3106739298",
+     "https://openalex.org/W3107425696",
+     "https://openalex.org/W3111125318",
+     "https://openalex.org/W3115797526",
+     "https://openalex.org/W3119342527",
+     "https://openalex.org/W3119786062",
+     "https://openalex.org/W3122644245",
+     "https://openalex.org/W3126721948",
+     "https://openalex.org/W3128510346",
+     "https://openalex.org/W3129432647",
+     "https://openalex.org/W3131465540",
+     "https://openalex.org/W3133064118",
+     "https://openalex.org/W3142030220",
+     "https://openalex.org/W3143176953",
+     "https://openalex.org/W3143644036",
+     "https://openalex.org/W3146846116",
+     "https://openalex.org/W3147387781",
+     "https://openalex.org/W3147600416",
+     "https://openalex.org/W3151038801",
+     "https://openalex.org/W3151099711",
+     "https://openalex.org/W3152319399",
+     "https://openalex.org/W3153945974",
+     "https://openalex.org/W3156452611",
+     "https://openalex.org/W3172908893",
+     "https://openalex.org/W3190965961",
+     "https://openalex.org/W3195948678",
+     "https://openalex.org/W3196602375",
+     "https://openalex.org/W4229726131",
+     "https://openalex.org/W4235119899",
+     "https://openalex.org/W4242474395",
+     "https://openalex.org/W4242719112",
+     "https://openalex.org/W4251285346",
+     "https://openalex.org/W4252031641",
+     "https://openalex.org/W4252407247",
+     "https://openalex.org/W4253958328",
+     "https://openalex.org/W4294215472",
+     "https://openalex.org/W4312446811",
+     "https://openalex.org/W4318963850",
+     "https://openalex.org/W4407738107",
+     "https://openalex.org/W4407738906",
+     "https://openalex.org/W4407739247",
+     "https://openalex.org/W7100994131",
+     "https://openalex.org/W7225211874"
+    ],
+    "related_works": [
+     "https://openalex.org/W4412470771",
+     "https://openalex.org/W4399120797",
+     "https://openalex.org/W3174116250",
+     "https://openalex.org/W7147594122",
+     "https://openalex.org/W6991715655",
+     "https://openalex.org/W2767876615",
+     "https://openalex.org/W4401388439",
+     "https://openalex.org/W7151856182",
+     "https://openalex.org/W7161845817",
+     "https://openalex.org/W2594865990"
+    ],
+    "abstract_inverted_index": {
+     "Robotic": [
+      0,
+      133
+     ],
+     "vision,": [
+      1
+     ],
+     "otherwise": [
+      2
+     ],
+     "known": [
+      3
+     ],
+     "as": [
+      4
+     ],
+     "computer": [
+      5,
+      166
+     ],
+     "vision": [
+      6,
+      48,
+      92,
+      134,
+      167
+     ],
+     "for": [
+      7,
+      13,
+      93
+     ],
+     "robots,": [
+      8
+     ],
+     "is": [
+      9
+     ],
+     "a": [
+      10,
+      43,
+      61
+     ],
+     "critical": [
+      11
+     ],
+     "process": [
+      12
+     ],
+     "robots": [
+      14,
+      29,
+      84,
+      186
+     ],
+     "to": [
+      15,
+      22,
+      30,
+      35,
+      73,
+      99,
+      182,
+      187
+     ],
+     "collect": [
+      16
+     ],
+     "and": [
+      17,
+      26,
+      39,
+      52,
+      69,
+      75,
+      117,
+      122,
+      130,
+      140,
+      150,
+      155,
+      161,
+      184
+     ],
+     "interpret": [
+      18
+     ],
+     "detailed": [
+      19,
+      62
+     ],
+     "information": [
+      20
+     ],
+     "related": [
+      21
+     ],
+     "human": [
+      23,
+      146
+     ],
+     "actions,": [
+      24,
+      152
+     ],
+     "goals,": [
+      25
+     ],
+     "preferences,": [
+      27
+     ],
+     "enabling": [
+      28
+     ],
+     "provide": [
+      31
+     ],
+     "more": [
+      32
+     ],
+     "useful": [
+      33
+     ],
+     "services": [
+      34
+     ],
+     "people.": [
+      36,
+      104,
+      189
+     ],
+     "This": [
+      37,
+      105
+     ],
+     "survey": [
+      38
+     ],
+     "systematic": [
+      40,
+      67
+     ],
+     "review": [
+      41
+     ],
+     "presents": [
+      42
+     ],
+     "comprehensive": [
+      44
+     ],
+     "analysis": [
+      45,
+      110
+     ],
+     "on": [
+      46,
+      180
+     ],
+     "robotic": [
+      47,
+      91
+     ],
+     "in": [
+      49,
+      79,
+      138,
+      145
+     ],
+     "human-robot": [
+      50
+     ],
+     "interaction": [
+      51
+     ],
+     "collaboration": [
+      53
+     ],
+     "(HRI/C)": [
+      54
+     ],
+     "over": [
+      55
+     ],
+     "the": [
+      56,
+      165
+     ],
+     "past": [
+      57
+     ],
+     "10": [
+      58
+     ],
+     "years.": [
+      59
+     ],
+     "From": [
+      60
+     ],
+     "search": [
+      63
+     ],
+     "of": [
+      64,
+      88,
+      111
+     ],
+     "3,850": [
+      65
+     ],
+     "articles,": [
+      66
+     ],
+     "extraction": [
+      68
+     ],
+     "evaluation": [
+      70
+     ],
+     "was": [
+      71,
+      135
+     ],
+     "used": [
+      72,
+      137
+     ],
+     "identify": [
+      74
+     ],
+     "explore": [
+      76
+     ],
+     "310": [
+      77
+     ],
+     "papers": [
+      78,
+      82
+     ],
+     "depth.": [
+      80
+     ],
+     "These": [
+      81
+     ],
+     "described": [
+      83
+     ],
+     "with": [
+      85,
+      103
+     ],
+     "some": [
+      86
+     ],
+     "level": [
+      87
+     ],
+     "autonomy": [
+      89
+     ],
+     "using": [
+      90
+     ],
+     "locomotion,": [
+      94
+     ],
+     "manipulation,": [
+      95
+     ],
+     "and/or": [
+      96
+     ],
+     "visual": [
+      97
+     ],
+     "communication": [
+      98
+     ],
+     "collaborate": [
+      100
+     ],
+     "or": [
+      101
+     ],
+     "interact": [
+      102
+     ],
+     "article": [
+      106
+     ],
+     "provides": [
+      107
+     ],
+     "an": [
+      108
+     ],
+     "in-depth": [
+      109
+     ],
+     "current": [
+      112
+     ],
+     "trends,": [
+      113
+     ],
+     "common": [
+      114
+     ],
+     "domains,": [
+      115
+     ],
+     "methods": [
+      116
+     ],
+     "procedures,": [
+      118
+     ],
+     "technical": [
+      119
+     ],
+     "processes,": [
+      120
+     ],
+     "datasets": [
+      121
+     ],
+     "models,": [
+      123
+     ],
+     "experimental": [
+      124
+     ],
+     "testing,": [
+      125
+     ],
+     "sample": [
+      126
+     ],
+     "populations,": [
+      127
+     ],
+     "performance": [
+      128
+     ],
+     "metrics,": [
+      129
+     ],
+     "future": [
+      131
+     ],
+     "challenges.": [
+      132
+     ],
+     "often": [
+      136
+     ],
+     "action": [
+      139
+     ],
+     "gesture": [
+      141
+     ],
+     "recognition,": [
+      142
+     ],
+     "robot": [
+      143
+     ],
+     "movement": [
+      144
+     ],
+     "spaces,": [
+      147
+     ],
+     "object": [
+      148
+     ],
+     "handover": [
+      149
+     ],
+     "collaborative": [
+      151
+     ],
+     "social": [
+      153
+     ],
+     "communication,": [
+      154
+     ],
+     "learning": [
+      156
+     ],
+     "from": [
+      157,
+      164
+     ],
+     "demonstration.": [
+      158
+     ],
+     "Few": [
+      159
+     ],
+     "high-impact": [
+      160
+     ],
+     "novel": [
+      162
+     ],
+     "techniques": [
+      163
+     ],
+     "field": [
+      168
+     ],
+     "had": [
+      169
+     ],
+     "been": [
+      170,
+      178
+     ],
+     "translated": [
+      171
+     ],
+     "into": [
+      172
+     ],
+     "HRI/C.": [
+      173
+     ],
+     "Overall,": [
+      174
+     ],
+     "notable": [
+      175
+     ],
+     "advancements": [
+      176
+     ],
+     "have": [
+      177
+     ],
+     "made": [
+      179
+     ],
+     "how": [
+      181
+     ],
+     "develop": [
+      183
+     ],
+     "deploy": [
+      185
+     ],
+     "assist": [
+      188
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4311597143",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 92
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 77
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 31
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 20
+     }
+    ],
+    "updated_date": "2026-12-15T07:48:57.085620",
+    "created_date": "2022-12-27T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

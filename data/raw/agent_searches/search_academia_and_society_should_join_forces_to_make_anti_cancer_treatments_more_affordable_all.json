@@ -1,0 +1,4750 @@
+{
+ "query": "Academia and society should join forces to make anti‐cancer treatments more affordable",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 3600,
+   "db_response_time_ms": 150,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Academia \"and\" society should join forces to make anti‐cancer treatments more affordable) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Academia \"and\" society should join forces to make anti‐cancer treatments more affordable) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Academia and society should join forces to make anti‐cancer treatments more affordable",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Academia and society should join forces to make anti%E2%80%90cancer treatments more affordable&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4394920747",
+    "doi": "https://doi.org/10.1002/1878-0261.13651",
+    "title": "Academia and society should join forces to make anti‐cancer treatments more affordable",
+    "display_name": "Academia and society should join forces to make anti‐cancer treatments more affordable",
+    "alternate_titles": [],
+    "relevance_score": 417.37698,
+    "publication_year": 2024,
+    "publication_date": "2024-04-18",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4394920747",
+     "doi": "https://doi.org/10.1002/1878-0261.13651",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/38634213",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11161723"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1002/1878-0261.13651",
+     "doi": "https://doi.org/10.1002/1878-0261.13651",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/1878-0261.13651",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S80282989",
+      "display_name": "Molecular Oncology",
+      "issn_l": "1574-7891",
+      "issn": [
+       "1574-7891",
+       "1878-0261"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-2",
+       "oarl",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Molecular Oncology",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4394920747"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://doi.org/10.1002/1878-0261.13651",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5028894540",
+       "display_name": "Anton J. M. Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2194-1988",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2194-1988"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2898336195",
+        "display_name": "The Netherlands Cancer Institute",
+        "ror": "https://ror.org/03xqtf034",
+        "country_code": "NL",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I2898336195"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Anton Berns",
+      "raw_affiliation_strings": [
+       "Division of Molecular Genetics, The Netherlands Cancer Institute, Amsterdam, The Netherlands"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-2194-1988",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Division of Molecular Genetics, The Netherlands Cancer Institute, Amsterdam, The Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I2898336195"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5028894540"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I2898336195"
+    ],
+    "apc_list": {
+     "value": 3910,
+     "currency": "USD",
+     "value_usd": 3910
+    },
+    "apc_paid": {
+     "value": 3910,
+     "currency": "USD",
+     "value_usd": 3910
+    },
+    "fwci": 0.4293,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 2,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.60236144,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 64,
+     "max": 70
+    },
+    "biblio": {
+     "volume": "18",
+     "issue": "6",
+     "first_page": "1351",
+     "last_page": "1354"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11792",
+     "display_name": "Pharmaceutical Economics and Policy",
+     "score": 0.3917999863624573,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2002",
+      "display_name": "Economics and Econometrics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/20",
+      "display_name": "Economics, Econometrics and Finance"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11792",
+      "display_name": "Pharmaceutical Economics and Policy",
+      "score": 0.3917999863624573,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2002",
+       "display_name": "Economics and Econometrics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/20",
+       "display_name": "Economics, Econometrics and Finance"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12708",
+      "display_name": "Economic and Financial Impacts of Cancer",
+      "score": 0.2295999974012375,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2002",
+       "display_name": "Economics and Econometrics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/20",
+       "display_name": "Economics, Econometrics and Finance"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12168",
+      "display_name": "Health and Medical Research Impacts",
+      "score": 0.2257000058889389,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2739",
+       "display_name": "Public Health, Environmental and Occupational Health"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/drug-pricing",
+      "display_name": "drug pricing",
+      "score": 0.8009999990463257
+     },
+     {
+      "id": "https://openalex.org/keywords/comprehensive-cancer-center",
+      "display_name": "comprehensive cancer center",
+      "score": 0.7039999961853027
+     },
+     {
+      "id": "https://openalex.org/keywords/translational-cancer-research",
+      "display_name": "translational oncology",
+      "score": 0.8529999852180481
+     },
+     {
+      "id": "https://openalex.org/keywords/research-funding",
+      "display_name": "research funding",
+      "score": 0.5249999761581421
+     },
+     {
+      "id": "https://openalex.org/keywords/cancer-immunotherapy",
+      "display_name": "cancer immunotherapy",
+      "score": 0.8320000171661377
+     },
+     {
+      "id": "https://openalex.org/keywords/cell-therapy",
+      "display_name": "cell therapy",
+      "score": 0.6769999861717224
+     },
+     {
+      "id": "https://openalex.org/keywords/therapeutic-antibodies",
+      "display_name": "therapeutic antibodies",
+      "score": 0.5699999928474426
+     },
+     {
+      "id": "https://openalex.org/keywords/cancer-vaccines",
+      "display_name": "cancer vaccines",
+      "score": 0.6520000100135803
+     },
+     {
+      "id": "https://openalex.org/keywords/academia-industry-collaboration",
+      "display_name": "academia-industry collaboration",
+      "score": 0.753000020980835
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2776124973",
+      "wikidata": "https://www.wikidata.org/wiki/Q3183033",
+      "display_name": "Join (topology)",
+      "level": 2,
+      "score": 0.8431538343429565
+     },
+     {
+      "id": "https://openalex.org/C144133560",
+      "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+      "display_name": "Business",
+      "level": 0,
+      "score": 0.4391508996486664
+     },
+     {
+      "id": "https://openalex.org/C502942594",
+      "wikidata": "https://www.wikidata.org/wiki/Q3421914",
+      "display_name": "Cancer research",
+      "level": 1,
+      "score": 0.3374958336353302
+     },
+     {
+      "id": "https://openalex.org/C39549134",
+      "wikidata": "https://www.wikidata.org/wiki/Q133080",
+      "display_name": "Public relations",
+      "level": 1,
+      "score": 0.3227663040161133
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.31738537549972534
+     },
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.27786797285079956
+     },
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.09552985429763794
+     },
+     {
+      "id": "https://openalex.org/C114614502",
+      "wikidata": "https://www.wikidata.org/wiki/Q76592",
+      "display_name": "Combinatorics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D000097788",
+      "descriptor_name": "Academia",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D000970",
+      "descriptor_name": "Antineoplastic Agents",
+      "qualifier_ui": "Q000191",
+      "qualifier_name": "economics",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D000970",
+      "descriptor_name": "Antineoplastic Agents",
+      "qualifier_ui": "Q000627",
+      "qualifier_name": "therapeutic use",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000191",
+      "qualifier_name": "economics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000628",
+      "qualifier_name": "therapy",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D057170",
+      "descriptor_name": "Translational Research, Biomedical",
+      "qualifier_ui": "Q000191",
+      "qualifier_name": "economics",
+      "is_major_topic": false
+     }
+    ],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.1002/1878-0261.13651",
+      "doi": "https://doi.org/10.1002/1878-0261.13651",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1002/1878-0261.13651",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S80282989",
+       "display_name": "Molecular Oncology",
+       "issn_l": "1574-7891",
+       "issn": [
+        "1574-7891",
+        "1878-0261"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "dongbi-b",
+        "doyens",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-2",
+        "oarl",
+        "poland-140",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310320595",
+       "host_organization_name": "Wiley",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+       ],
+       "host_organization_lineage_names": [
+        "Wiley"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Molecular Oncology",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:11161723",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11161723",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11161723/pdf/MOL2-18-1351.pdf",
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Mol Oncol",
+      "raw_type": "Text"
+     },
+     {
+      "id": "pmid:38634213",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38634213",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Molecular oncology",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:0a607840a09e474d8951a003dd443c46",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/0a607840a09e474d8951a003dd443c46",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Molecular Oncology, Vol 18, Iss 6, Pp 1351-1354 (2024)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1002/1878-0261.13651",
+     "doi": "https://doi.org/10.1002/1878-0261.13651",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/1878-0261.13651",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S80282989",
+      "display_name": "Molecular Oncology",
+      "issn_l": "1574-7891",
+      "issn": [
+       "1574-7891",
+       "1878-0261"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-2",
+       "oarl",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Molecular Oncology",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/3",
+      "display_name": "Good health and well-being",
+      "score": 0.7246000170707703
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4394920747.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4394920747.grobid-xml"
+    },
+    "referenced_works_count": 14,
+    "referenced_works": [
+     "https://openalex.org/W2170503601",
+     "https://openalex.org/W2209700710",
+     "https://openalex.org/W2890812992",
+     "https://openalex.org/W2909493265",
+     "https://openalex.org/W3037996073",
+     "https://openalex.org/W3046312752",
+     "https://openalex.org/W3047382543",
+     "https://openalex.org/W3187855084",
+     "https://openalex.org/W3197635523",
+     "https://openalex.org/W3204835632",
+     "https://openalex.org/W4309340100",
+     "https://openalex.org/W4383262845",
+     "https://openalex.org/W4390144159",
+     "https://openalex.org/W4391348988"
+    ],
+    "related_works": [
+     "https://openalex.org/W4410581320",
+     "https://openalex.org/W4390144159",
+     "https://openalex.org/W2905221375",
+     "https://openalex.org/W2069968482",
+     "https://openalex.org/W2909999151",
+     "https://openalex.org/W2909493265",
+     "https://openalex.org/W2069834599",
+     "https://openalex.org/W2804263209",
+     "https://openalex.org/W2967278736"
+    ],
+    "abstract_inverted_index": {
+     "Discovery": [
+      0
+     ],
+     "research": [
+      1,
+      18,
+      27,
+      38,
+      124,
+      146
+     ],
+     "is": [
+      2,
+      148
+     ],
+     "the": [
+      3,
+      7,
+      99,
+      122,
+      141,
+      143
+     ],
+     "starting": [
+      4
+     ],
+     "point": [
+      5
+     ],
+     "for": [
+      6,
+      33
+     ],
+     "development": [
+      8
+     ],
+     "of": [
+      9,
+      58,
+      82,
+      87,
+      121,
+      140
+     ],
+     "more": [
+      10,
+      133
+     ],
+     "effective": [
+      11
+     ],
+     "anti-cancer": [
+      12,
+      83
+     ],
+     "treatments.": [
+      13
+     ],
+     "It": [
+      14
+     ],
+     "requires": [
+      15,
+      43
+     ],
+     "an": [
+      16,
+      78
+     ],
+     "interdisciplinary": [
+      17
+     ],
+     "environment": [
+      19
+     ],
+     "with": [
+      20
+     ],
+     "first-class": [
+      21
+     ],
+     "infrastructural": [
+      22
+     ],
+     "support": [
+      23
+     ],
+     "in": [
+      24,
+      74,
+      77,
+      107
+     ],
+     "which": [
+      25
+     ],
+     "curiosity-driven": [
+      26
+     ],
+     "can": [
+      28
+     ],
+     "lead": [
+      29
+     ],
+     "to": [
+      30,
+      40,
+      53,
+      128
+     ],
+     "new": [
+      31,
+      66
+     ],
+     "concepts": [
+      32,
+      100
+     ],
+     "treating": [
+      34
+     ],
+     "cancer.": [
+      35
+     ],
+     "Translating": [
+      36
+     ],
+     "such": [
+      37
+     ],
+     "findings": [
+      39
+     ],
+     "clinical": [
+      41,
+      50
+     ],
+     "practice": [
+      42
+     ],
+     "complementary": [
+      44
+     ],
+     "skills": [
+      45
+     ],
+     "and": [
+      46,
+      56,
+      90,
+      101
+     ],
+     "infrastructures,": [
+      47
+     ],
+     "including": [
+      48
+     ],
+     "high-quality": [
+      49
+     ],
+     "facilities,": [
+      51
+     ],
+     "access": [
+      52
+     ],
+     "patient": [
+      54
+     ],
+     "cohorts": [
+      55
+     ],
+     "participation": [
+      57
+     ],
+     "pharma.": [
+      59
+     ],
+     "This": [
+      60
+     ],
+     "complex": [
+      61
+     ],
+     "ecosystem": [
+      62
+     ],
+     "has": [
+      63
+     ],
+     "yielded": [
+      64
+     ],
+     "many": [
+      65
+     ],
+     "but": [
+      67,
+      135
+     ],
+     "also": [
+      68
+     ],
+     "\"me": [
+      69
+     ],
+     "too\"": [
+      70
+     ],
+     "treatment": [
+      71
+     ],
+     "regimens,": [
+      72
+     ],
+     "especially": [
+      73
+     ],
+     "immuno-oncology": [
+      75
+     ],
+     "resulting": [
+      76
+     ],
+     "extremely": [
+      79
+     ],
+     "high": [
+      80
+     ],
+     "pricing": [
+      81
+     ],
+     "agents.": [
+      84
+     ],
+     "The": [
+      85
+     ],
+     "costs": [
+      86
+     ],
+     "antibodies,": [
+      88
+     ],
+     "vaccines,": [
+      89
+     ],
+     "cell": [
+      91
+     ],
+     "therapies": [
+      92
+     ],
+     "charged": [
+      93
+     ],
+     "by": [
+      94
+     ],
+     "pharma": [
+      95
+     ],
+     "stand": [
+      96
+     ],
+     "out": [
+      97
+     ],
+     "although": [
+      98
+     ],
+     "methodologies": [
+      102
+     ],
+     "have": [
+      103
+     ],
+     "been": [
+      104
+     ],
+     "largely": [
+      105
+     ],
+     "developed": [
+      106
+     ],
+     "academia,": [
+      108
+     ],
+     "financed": [
+      109
+     ],
+     "from": [
+      110
+     ],
+     "public": [
+      111
+     ],
+     "funds.": [
+      112
+     ],
+     "Comprehensive": [
+      113
+     ],
+     "Cancer": [
+      114
+     ],
+     "Centres": [
+      115
+     ],
+     "(CCCs)": [
+      116
+     ],
+     "covering": [
+      117
+     ],
+     "a": [
+      118
+     ],
+     "coherent": [
+      119
+     ],
+     "stretch": [
+      120
+     ],
+     "cancer": [
+      123,
+      145
+     ],
+     "continuum": [
+      125,
+      147
+     ],
+     "are": [
+      126
+     ],
+     "well-positioned": [
+      127
+     ],
+     "make": [
+      129
+     ],
+     "these": [
+      130
+     ],
+     "personalized": [
+      131
+     ],
+     "treatments": [
+      132
+     ],
+     "affordable,": [
+      134
+     ],
+     "this": [
+      136
+     ],
+     "will": [
+      137
+     ],
+     "require": [
+      138
+     ],
+     "restructuring": [
+      139
+     ],
+     "way": [
+      142
+     ],
+     "translational": [
+      144
+     ],
+     "funded.": [
+      149
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4394920747",
+    "counts_by_year": [
+     {
+      "year": 2025,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2024-04-19T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4399463326",
+    "doi": "https://doi.org/10.1002/1878-0261.13460",
+    "title": "Issue Information",
+    "display_name": "Issue Information",
+    "alternate_titles": [],
+    "relevance_score": 63.522785,
+    "publication_year": 2024,
+    "publication_date": "2024-06-01",
+    "publication_date_precision": "month",
+    "ids": {
+     "openalex": "https://openalex.org/W4399463326",
+     "doi": "https://doi.org/10.1002/1878-0261.13460",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11474795"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1002/1878-0261.13460",
+     "doi": "https://doi.org/10.1002/1878-0261.13460",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/1878-0261.13460",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S80282989",
+      "display_name": "Molecular Oncology",
+      "issn_l": "1574-7891",
+      "issn": [
+       "1574-7891",
+       "1878-0261"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-2",
+       "oarl",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Molecular Oncology",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4399463326"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "paratext",
+    "is_traditional": false,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://doi.org/10.1002/1878-0261.13460",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": {
+     "value": 3910,
+     "currency": "USD",
+     "value_usd": 3910
+    },
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": "18",
+     "issue": "6",
+     "first_page": "1349",
+     "last_page": "1350"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": true,
+    "is_xpac": false,
+    "primary_topic": null,
+    "topics": [],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/cost-effectiveness",
+      "display_name": "cost-effectiveness",
+      "score": 0.6110000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/drug-development",
+      "display_name": "drug development",
+      "score": 0.8140000104904175
+     },
+     {
+      "id": "https://openalex.org/keywords/access-to-cancer-treatment",
+      "display_name": "access to cancer treatment",
+      "score": 0.7860000133514404
+     },
+     {
+      "id": "https://openalex.org/keywords/bladder-cancer",
+      "display_name": "bladder cancer",
+      "score": 0.5479999780654907
+     },
+     {
+      "id": "https://openalex.org/keywords/cell-migration",
+      "display_name": "cell migration",
+      "score": 0.800000011920929
+     },
+     {
+      "id": "https://openalex.org/keywords/actin-cytoskeleton",
+      "display_name": "actin cytoskeleton",
+      "score": 0.9919999837875366
+     },
+     {
+      "id": "https://openalex.org/keywords/focal-adhesions",
+      "display_name": "focal adhesions",
+      "score": 0.9179999828338623
+     },
+     {
+      "id": "https://openalex.org/keywords/mechanobiology",
+      "display_name": "mechanobiology",
+      "score": 0.9580000042915344
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.40525680780410767
+     },
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.3447333574295044
+     },
+     {
+      "id": "https://openalex.org/C70721500",
+      "wikidata": "https://www.wikidata.org/wiki/Q177005",
+      "display_name": "Computational biology",
+      "level": 1,
+      "score": 0.32794255018234253
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.269124299287796
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1002/1878-0261.13460",
+      "doi": "https://doi.org/10.1002/1878-0261.13460",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1002/1878-0261.13460",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S80282989",
+       "display_name": "Molecular Oncology",
+       "issn_l": "1574-7891",
+       "issn": [
+        "1574-7891",
+        "1878-0261"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "dongbi-b",
+        "doyens",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-2",
+        "oarl",
+        "poland-140",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310320595",
+       "host_organization_name": "Wiley",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+       ],
+       "host_organization_lineage_names": [
+        "Wiley"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Molecular Oncology",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:11474795",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11474795",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11474795/pdf/MOL2-18-1349.pdf",
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Mol Oncol",
+      "raw_type": "Text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1002/1878-0261.13460",
+     "doi": "https://doi.org/10.1002/1878-0261.13460",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/1878-0261.13460",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S80282989",
+      "display_name": "Molecular Oncology",
+      "issn_l": "1574-7891",
+      "issn": [
+       "1574-7891",
+       "1878-0261"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-2",
+       "oarl",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Molecular Oncology",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4399463326.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4399463326.grobid-xml"
+    },
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4394920747",
+     "https://openalex.org/W149381957",
+     "https://openalex.org/W2207302877",
+     "https://openalex.org/W2947772306",
+     "https://openalex.org/W3200458615",
+     "https://openalex.org/W4319062354",
+     "https://openalex.org/W2069834599",
+     "https://openalex.org/W3001914324",
+     "https://openalex.org/W4239489180",
+     "https://openalex.org/W4309048328"
+    ],
+    "abstract_inverted_index": {
+     "Although": [
+      0
+     ],
+     "discoveries": [
+      1
+     ],
+     "in": [
+      2,
+      65,
+      99
+     ],
+     "biomedical": [
+      3
+     ],
+     "research": [
+      4
+     ],
+     "power": [
+      5
+     ],
+     "the": [
+      6,
+      42,
+      69,
+      74,
+      90
+     ],
+     "development": [
+      7,
+      38
+     ],
+     "of": [
+      8,
+      73,
+      82,
+      111
+     ],
+     "personalised": [
+      9
+     ],
+     "and": [
+      10,
+      35,
+      39,
+      54,
+      78,
+      106
+     ],
+     "more": [
+      11,
+      63
+     ],
+     "effective": [
+      12
+     ],
+     "anti-cancer": [
+      13,
+      61
+     ],
+     "treatments,": [
+      14
+     ],
+     "access": [
+      15
+     ],
+     "to": [
+      16,
+      33,
+      59
+     ],
+     "these": [
+      17
+     ],
+     "treatments": [
+      18,
+      62
+     ],
+     "may": [
+      19
+     ],
+     "become": [
+      20
+     ],
+     "limited": [
+      21
+     ],
+     "especially": [
+      22
+     ],
+     "for": [
+      23
+     ],
+     "less": [
+      24
+     ],
+     "privileged": [
+      25
+     ],
+     "communities.": [
+      26
+     ],
+     "Thus,": [
+      27
+     ],
+     "there": [
+      28
+     ],
+     "is": [
+      29
+     ],
+     "an": [
+      30
+     ],
+     "urgent": [
+      31
+     ],
+     "need": [
+      32
+     ],
+     "re-organize": [
+      34
+     ],
+     "re-assess": [
+      36
+     ],
+     "drug": [
+      37
+     ],
+     "cost-effectiveness.": [
+      40
+     ],
+     "Read": [
+      41,
+      89
+     ],
+     "full": [
+      43,
+      91
+     ],
+     "EACR": [
+      44
+     ],
+     "Viewpoint": [
+      45
+     ],
+     "article": [
+      46,
+      92
+     ],
+     "by": [
+      47,
+      93
+     ],
+     "Anton": [
+      48
+     ],
+     "JM": [
+      49
+     ],
+     "Berns": [
+      50
+     ],
+     "on": [
+      51
+     ],
+     "how": [
+      52
+     ],
+     "academia": [
+      53
+     ],
+     "society": [
+      55
+     ],
+     "should": [
+      56
+     ],
+     "join": [
+      57
+     ],
+     "forces": [
+      58
+     ],
+     "make": [
+      60
+     ],
+     "affordable": [
+      64
+     ],
+     "pp.": [
+      66,
+      100
+     ],
+     "1351–1354.": [
+      67
+     ],
+     "On": [
+      68
+     ],
+     "cover:": [
+      70
+     ],
+     "Confocal": [
+      71
+     ],
+     "images": [
+      72
+     ],
+     "actin": [
+      75
+     ],
+     "cytoskeleton": [
+      76
+     ],
+     "(white)": [
+      77
+     ],
+     "focal": [
+      79
+     ],
+     "adhesions": [
+      80
+     ],
+     "(green)": [
+      81
+     ],
+     "SCaBER": [
+      83
+     ],
+     "bladder": [
+      84
+     ],
+     "cancer": [
+      85
+     ],
+     "cells": [
+      86
+     ],
+     "upon": [
+      87
+     ],
+     "migration.": [
+      88
+     ],
+     "Franziska": [
+      94
+     ],
+     "C.": [
+      95
+     ],
+     "Lammert": [
+      96
+     ],
+     "et": [
+      97
+     ],
+     "al.": [
+      98
+     ],
+     "1397–1416.": [
+      101
+     ],
+     "Illustration": [
+      102
+     ],
+     "credits:": [
+      103
+     ],
+     "Florian": [
+      104
+     ],
+     "Friedland": [
+      105
+     ],
+     "Dr.": [
+      107
+     ],
+     "Erik": [
+      108
+     ],
+     "Noetzel-Reiss,": [
+      109
+     ],
+     "Institute": [
+      110
+     ],
+     "Biological": [
+      112
+     ],
+     "Information": [
+      113
+     ],
+     "Processing": [
+      114
+     ],
+     "2,": [
+      115
+     ],
+     "Mechanobiology,": [
+      116
+     ],
+     "Forschungszentrum": [
+      117
+     ],
+     "Jülich": [
+      118
+     ],
+     "GmbH.": [
+      119
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4399463326",
+    "counts_by_year": [],
+    "updated_date": "2026-12-14T07:07:11.269271",
+    "created_date": "2024-06-09T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4410581320",
+    "doi": "https://doi.org/10.1002/1878-0261.70058",
+    "title": "Strategies to reduce the cancer burden and improve access to effective and affordable cancer interventions in Europe",
+    "display_name": "Strategies to reduce the cancer burden and improve access to effective and affordable cancer interventions in Europe",
+    "alternate_titles": [],
+    "relevance_score": 32.207363,
+    "publication_year": 2025,
+    "publication_date": "2025-05-21",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4410581320",
+     "doi": "https://doi.org/10.1002/1878-0261.70058",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/40397788",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12161469"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1002/1878-0261.70058",
+     "doi": "https://doi.org/10.1002/1878-0261.70058",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/1878-0261.70058",
+     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1878-0261.70058",
+     "source": {
+      "id": "https://openalex.org/S80282989",
+      "display_name": "Molecular Oncology",
+      "issn_l": "1574-7891",
+      "issn": [
+       "1574-7891",
+       "1878-0261"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-2",
+       "oarl",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Molecular Oncology",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4410581320"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1878-0261.70058",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5028894540",
+       "display_name": "Anton J. M. Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2194-1988",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2194-1988"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2898336195",
+        "display_name": "The Netherlands Cancer Institute",
+        "ror": "https://ror.org/03xqtf034",
+        "country_code": "NL",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I2898336195"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Anton Berns",
+      "raw_affiliation_strings": [
+       "Division of Molecular Genetics The Netherlands Cancer Institute  Amsterdam The Netherlands",
+       "European Academy of Cancer Sciences  Stockholm Sweden"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-2194-1988",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Division of Molecular Genetics The Netherlands Cancer Institute  Amsterdam The Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I2898336195"
+        ]
+       },
+       {
+        "raw_affiliation_string": "European Academy of Cancer Sciences  Stockholm Sweden",
+        "institution_ids": []
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5024477189",
+       "display_name": "Ulrik K. Ringborg",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1335113835",
+        "display_name": "Karolinska University Hospital",
+        "ror": "https://ror.org/00m8d6786",
+        "country_code": "SE",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1335113835"
+        ]
+       }
+      ],
+      "countries": [
+       "SE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ulrik Ringborg",
+      "raw_affiliation_strings": [
+       "Cancer Center Karolinska Karolinska University Hospital Solna  Stockholm Sweden",
+       "European Academy of Cancer Sciences  Stockholm Sweden"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Cancer Center Karolinska Karolinska University Hospital Solna  Stockholm Sweden",
+        "institution_ids": [
+         "https://openalex.org/I1335113835"
+        ]
+       },
+       {
+        "raw_affiliation_string": "European Academy of Cancer Sciences  Stockholm Sweden",
+        "institution_ids": []
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5110845500",
+       "display_name": "Julio E. Celis",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [
+       "SE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Julio Celis",
+      "raw_affiliation_strings": [
+       "European Academy of Cancer Sciences  Stockholm Sweden"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "European Academy of Cancer Sciences  Stockholm Sweden",
+        "institution_ids": []
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5045736313",
+       "display_name": "Bengt Jönsson",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7897-601X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7897-601X",
+        "https://orcid.org/0000-0002-0051-7785"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I180242103",
+        "display_name": "Stockholm School of Economics",
+        "ror": "https://ror.org/01s5jzh92",
+        "country_code": "SE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I180242103"
+        ]
+       }
+      ],
+      "countries": [
+       "SE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Bengt Jönsson",
+      "raw_affiliation_strings": [
+       "Department of Economics Stockholm School of Economics  Sweden",
+       "European Academy of Cancer Sciences  Stockholm Sweden"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-0051-7785",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Economics Stockholm School of Economics  Sweden",
+        "institution_ids": [
+         "https://openalex.org/I180242103"
+        ]
+       },
+       {
+        "raw_affiliation_string": "European Academy of Cancer Sciences  Stockholm Sweden",
+        "institution_ids": []
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5083101824",
+       "display_name": "Michael A. Baumann",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9340-974X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9340-974X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I17937529",
+        "display_name": "German Cancer Research Center",
+        "ror": "https://ror.org/04cdgtt98",
+        "country_code": "DE",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I1305996414",
+         "https://openalex.org/I17937529"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Michael Baumann",
+      "raw_affiliation_strings": [
+       "European Academy of Cancer Sciences  Stockholm Sweden",
+       "German Cancer Research Center (DKFZ)  Heidelberg Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-9340-974X",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "European Academy of Cancer Sciences  Stockholm Sweden",
+        "institution_ids": []
+       },
+       {
+        "raw_affiliation_string": "German Cancer Research Center (DKFZ)  Heidelberg Germany",
+        "institution_ids": [
+         "https://openalex.org/I17937529"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 3,
+    "institutions_distinct_count": 4,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5028894540"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I2898336195"
+    ],
+    "apc_list": {
+     "value": 4300,
+     "currency": "USD",
+     "value_usd": 4300
+    },
+    "apc_paid": {
+     "value": 4300,
+     "currency": "USD",
+     "value_usd": 4300
+    },
+    "fwci": 2.2908,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 5,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.87224723,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 89,
+     "max": 91
+    },
+    "biblio": {
+     "volume": "19",
+     "issue": "6",
+     "first_page": "1553",
+     "last_page": "1560"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12708",
+     "display_name": "Economic and Financial Impacts of Cancer",
+     "score": 0.4011000096797943,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2002",
+      "display_name": "Economics and Econometrics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/20",
+      "display_name": "Economics, Econometrics and Finance"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12708",
+      "display_name": "Economic and Financial Impacts of Cancer",
+      "score": 0.4011000096797943,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2002",
+       "display_name": "Economics and Econometrics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/20",
+       "display_name": "Economics, Econometrics and Finance"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T13656",
+      "display_name": "Science, Research, and Medicine",
+      "score": 0.27810001373291016,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1306",
+       "display_name": "Cancer Research"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/13",
+       "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11792",
+      "display_name": "Pharmaceutical Economics and Policy",
+      "score": 0.09790000319480896,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2002",
+       "display_name": "Economics and Econometrics"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/20",
+       "display_name": "Economics, Econometrics and Finance"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/cancer-burden-reduction",
+      "display_name": "cancer burden reduction",
+      "score": 0.8600000143051147
+     },
+     {
+      "id": "https://openalex.org/keywords/access-to-cancer-treatment",
+      "display_name": "access to cancer treatment",
+      "score": 0.843999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/cost-effectiveness",
+      "display_name": "cost-effectiveness",
+      "score": 0.6970000267028809
+     },
+     {
+      "id": "https://openalex.org/keywords/anticancer-drug-development",
+      "display_name": "anticancer drug development",
+      "score": 0.9269999861717224
+     },
+     {
+      "id": "https://openalex.org/keywords/dose-reduction",
+      "display_name": "dose reduction",
+      "score": 0.8009999990463257
+     },
+     {
+      "id": "https://openalex.org/keywords/drug-repurposing",
+      "display_name": "drug repurposing",
+      "score": 0.9369999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/pediatric-cancer",
+      "display_name": "childhood cancer",
+      "score": 0.9039999842643738
+     },
+     {
+      "id": "https://openalex.org/keywords/comprehensive-cancer-center",
+      "display_name": "comprehensive cancer center",
+      "score": 0.9350000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/accreditation",
+      "display_name": "accreditation",
+      "score": 0.6579999923706055
+     },
+     {
+      "id": "https://openalex.org/keywords/health-care-financing",
+      "display_name": "health care financing",
+      "score": 0.421999990940094
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.6079277992248535
+     },
+     {
+      "id": "https://openalex.org/C27415008",
+      "wikidata": "https://www.wikidata.org/wiki/Q7256382",
+      "display_name": "Psychological intervention",
+      "level": 2,
+      "score": 0.5613270401954651
+     },
+     {
+      "id": "https://openalex.org/C535046627",
+      "wikidata": "https://www.wikidata.org/wiki/Q30612",
+      "display_name": "Clinical trial",
+      "level": 2,
+      "score": 0.560454249382019
+     },
+     {
+      "id": "https://openalex.org/C61521584",
+      "wikidata": "https://www.wikidata.org/wiki/Q705899",
+      "display_name": "Accreditation",
+      "level": 2,
+      "score": 0.5263798832893372
+     },
+     {
+      "id": "https://openalex.org/C121608353",
+      "wikidata": "https://www.wikidata.org/wiki/Q12078",
+      "display_name": "Cancer",
+      "level": 2,
+      "score": 0.4622741639614105
+     },
+     {
+      "id": "https://openalex.org/C160735492",
+      "wikidata": "https://www.wikidata.org/wiki/Q31207",
+      "display_name": "Health care",
+      "level": 2,
+      "score": 0.4268467128276825
+     },
+     {
+      "id": "https://openalex.org/C144133560",
+      "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+      "display_name": "Business",
+      "level": 0,
+      "score": 0.33111149072647095
+     },
+     {
+      "id": "https://openalex.org/C50522688",
+      "wikidata": "https://www.wikidata.org/wiki/Q189833",
+      "display_name": "Economic growth",
+      "level": 1,
+      "score": 0.19623664021492004
+     },
+     {
+      "id": "https://openalex.org/C159110408",
+      "wikidata": "https://www.wikidata.org/wiki/Q121176",
+      "display_name": "Nursing",
+      "level": 1,
+      "score": 0.17842474579811096
+     },
+     {
+      "id": "https://openalex.org/C509550671",
+      "wikidata": "https://www.wikidata.org/wiki/Q126945",
+      "display_name": "Medical education",
+      "level": 1,
+      "score": 0.17603576183319092
+     },
+     {
+      "id": "https://openalex.org/C126322002",
+      "wikidata": "https://www.wikidata.org/wiki/Q11180",
+      "display_name": "Internal medicine",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C162324750",
+      "wikidata": "https://www.wikidata.org/wiki/Q8134",
+      "display_name": "Economics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C142724271",
+      "wikidata": "https://www.wikidata.org/wiki/Q7208",
+      "display_name": "Pathology",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D005060",
+      "descriptor_name": "Europe",
+      "qualifier_ui": "Q000453",
+      "qualifier_name": "epidemiology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006297",
+      "descriptor_name": "Health Services Accessibility",
+      "qualifier_ui": "Q000191",
+      "qualifier_name": "economics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000188",
+      "qualifier_name": "drug therapy",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000191",
+      "qualifier_name": "economics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000453",
+      "qualifier_name": "epidemiology",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000628",
+      "qualifier_name": "therapy",
+      "is_major_topic": true
+     }
+    ],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.1002/1878-0261.70058",
+      "doi": "https://doi.org/10.1002/1878-0261.70058",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1002/1878-0261.70058",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1878-0261.70058",
+      "source": {
+       "id": "https://openalex.org/S80282989",
+       "display_name": "Molecular Oncology",
+       "issn_l": "1574-7891",
+       "issn": [
+        "1574-7891",
+        "1878-0261"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "dongbi-b",
+        "doyens",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-2",
+        "oarl",
+        "poland-140",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310320595",
+       "host_organization_name": "Wiley",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+       ],
+       "host_organization_lineage_names": [
+        "Wiley"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Molecular Oncology",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:12161469",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12161469/",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Mol Oncol",
+      "raw_type": "Text"
+     },
+     {
+      "id": "pmid:40397788",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40397788",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Molecular oncology",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:e9aec9622c824b068d67d583ca4c9fae",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/e9aec9622c824b068d67d583ca4c9fae",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Molecular Oncology, Vol 19, Iss 6, Pp 1553-1560 (2025)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1002/1878-0261.70058",
+     "doi": "https://doi.org/10.1002/1878-0261.70058",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/1878-0261.70058",
+     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1878-0261.70058",
+     "source": {
+      "id": "https://openalex.org/S80282989",
+      "display_name": "Molecular Oncology",
+      "issn_l": "1574-7891",
+      "issn": [
+       "1574-7891",
+       "1878-0261"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-2",
+       "oarl",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Molecular Oncology",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/3",
+      "display_name": "Good health and well-being",
+      "score": 0.98580002784729
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4410581320.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4410581320.grobid-xml"
+    },
+    "referenced_works_count": 26,
+    "referenced_works": [
+     "https://openalex.org/W2170503601",
+     "https://openalex.org/W2209700710",
+     "https://openalex.org/W2761792472",
+     "https://openalex.org/W2775115920",
+     "https://openalex.org/W2908942033",
+     "https://openalex.org/W2909493265",
+     "https://openalex.org/W2909999151",
+     "https://openalex.org/W3008326445",
+     "https://openalex.org/W3034367669",
+     "https://openalex.org/W3094171178",
+     "https://openalex.org/W3187855084",
+     "https://openalex.org/W3187980261",
+     "https://openalex.org/W3204835632",
+     "https://openalex.org/W3206885067",
+     "https://openalex.org/W4328135909",
+     "https://openalex.org/W4362606390",
+     "https://openalex.org/W4378902070",
+     "https://openalex.org/W4379646084",
+     "https://openalex.org/W4386915712",
+     "https://openalex.org/W4389553831",
+     "https://openalex.org/W4390144159",
+     "https://openalex.org/W4391348988",
+     "https://openalex.org/W4392290764",
+     "https://openalex.org/W4392711869",
+     "https://openalex.org/W4394893537",
+     "https://openalex.org/W7113002520"
+    ],
+    "related_works": [
+     "https://openalex.org/W4417348262",
+     "https://openalex.org/W2790780917",
+     "https://openalex.org/W7153020930",
+     "https://openalex.org/W2909493265",
+     "https://openalex.org/W4394920747",
+     "https://openalex.org/W3128516683",
+     "https://openalex.org/W2603012398",
+     "https://openalex.org/W2915322326",
+     "https://openalex.org/W2197487792"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0
+     ],
+     "development": [
+      1,
+      68
+     ],
+     "of": [
+      2,
+      46,
+      51,
+      129
+     ],
+     "new": [
+      3,
+      52
+     ],
+     "anticancer": [
+      4
+     ],
+     "treatments,": [
+      5
+     ],
+     "their": [
+      6
+     ],
+     "clinical": [
+      7,
+      41
+     ],
+     "evaluation": [
+      8
+     ],
+     "and": [
+      9,
+      19,
+      35,
+      49,
+      55,
+      64,
+      85,
+      106,
+      159,
+      167
+     ],
+     "introduction": [
+      10
+     ],
+     "into": [
+      11
+     ],
+     "the": [
+      12,
+      47,
+      115,
+      122,
+      163
+     ],
+     "healthcare": [
+      13
+     ],
+     "system": [
+      14
+     ],
+     "need": [
+      15
+     ],
+     "improvement.": [
+      16
+     ],
+     "New": [
+      17
+     ],
+     "drugs": [
+      18
+     ],
+     "cell": [
+      20
+     ],
+     "therapies": [
+      21
+     ],
+     "often": [
+      22
+     ],
+     "come": [
+      23
+     ],
+     "with": [
+      24,
+      43,
+      76,
+      136
+     ],
+     "significant": [
+      25
+     ],
+     "costs": [
+      26
+     ],
+     "for": [
+      27,
+      126,
+      154,
+      174
+     ],
+     "society": [
+      28,
+      65
+     ],
+     "while": [
+      29
+     ],
+     "only": [
+      30
+     ],
+     "marginally": [
+      31
+     ],
+     "improving": [
+      32
+     ],
+     "patients'": [
+      33
+     ],
+     "survival": [
+      34
+     ],
+     "health-related": [
+      36
+     ],
+     "quality-of-life.": [
+      37
+     ],
+     "Therefore,": [
+      38
+     ],
+     "bold,": [
+      39
+     ],
+     "innovative": [
+      40
+     ],
+     "trials": [
+      42,
+      94
+     ],
+     "critical": [
+      44,
+      125
+     ],
+     "assessment": [
+      45
+     ],
+     "efficacy": [
+      48
+     ],
+     "cost-effectiveness": [
+      50
+     ],
+     "preventive": [
+      53
+     ],
+     "measures": [
+      54
+     ],
+     "medical": [
+      56
+     ],
+     "treatments": [
+      57
+     ],
+     "are": [
+      58,
+      124
+     ],
+     "needed": [
+      59
+     ],
+     "to": [
+      60,
+      104,
+      141
+     ],
+     "ensure": [
+      61,
+      142
+     ],
+     "that": [
+      62,
+      143,
+      152
+     ],
+     "patients": [
+      63
+     ],
+     "benefit.": [
+      66
+     ],
+     "Drug": [
+      67
+     ],
+     "programmes": [
+      69
+     ],
+     "controlled": [
+      70
+     ],
+     "by": [
+      71,
+      96,
+      162
+     ],
+     "pharma": [
+      72
+     ],
+     "should": [
+      73,
+      89,
+      101
+     ],
+     "be": [
+      74,
+      90,
+      102,
+      133
+     ],
+     "complemented": [
+      75
+     ],
+     "initiatives": [
+      77
+     ],
+     "such": [
+      78,
+      130
+     ],
+     "as": [
+      79
+     ],
+     "stop": [
+      80
+     ],
+     "studies,": [
+      81
+     ],
+     "dose": [
+      82
+     ],
+     "reduction,": [
+      83
+     ],
+     "combination": [
+      84
+     ],
+     "repurposing": [
+      86
+     ],
+     "trials.": [
+      87
+     ],
+     "These": [
+      88
+     ],
+     "validated": [
+      91
+     ],
+     "in": [
+      92
+     ],
+     "academia-initiated": [
+      93
+     ],
+     "supported": [
+      95
+     ],
+     "societal": [
+      97
+     ],
+     "funds.": [
+      98
+     ],
+     "Special": [
+      99
+     ],
+     "attention": [
+      100
+     ],
+     "devoted": [
+      103
+     ],
+     "paediatric": [
+      105
+     ],
+     "rare": [
+      107
+     ],
+     "adult": [
+      108
+     ],
+     "cancers.": [
+      109
+     ],
+     "Comprehensive": [
+      110
+     ],
+     "Cancer": [
+      111,
+      165,
+      170
+     ],
+     "Centres": [
+      112
+     ],
+     "(CCCs)": [
+      113
+     ],
+     "covering": [
+      114
+     ],
+     "entire": [
+      116
+     ],
+     "cancer": [
+      117
+     ],
+     "research": [
+      118
+     ],
+     "continuum,": [
+      119
+     ],
+     "present": [
+      120
+     ],
+     "throughout": [
+      121
+     ],
+     "EU,": [
+      123
+     ],
+     "this.": [
+      127
+     ],
+     "More": [
+      128
+     ],
+     "centres": [
+      131
+     ],
+     "must": [
+      132
+     ],
+     "established": [
+      134
+     ],
+     "concomitantly": [
+      135
+     ],
+     "a": [
+      137,
+      175
+     ],
+     "robust": [
+      138
+     ],
+     "accreditation": [
+      139
+     ],
+     "methodology": [
+      140
+     ],
+     "they": [
+      144
+     ],
+     "meet": [
+      145
+     ],
+     "appropriate": [
+      146
+     ],
+     "quality": [
+      147
+     ],
+     "standards.": [
+      148
+     ],
+     "It": [
+      149
+     ],
+     "is": [
+      150,
+      172
+     ],
+     "crucial": [
+      151
+     ],
+     "funding": [
+      153
+     ],
+     "these": [
+      155
+     ],
+     "initiatives,": [
+      156
+     ],
+     "now": [
+      157
+     ],
+     "temporarily": [
+      158
+     ],
+     "partially": [
+      160
+     ],
+     "provided": [
+      161
+     ],
+     "EU": [
+      164
+     ],
+     "Mission": [
+      166
+     ],
+     "Europe's": [
+      168
+     ],
+     "Beating": [
+      169
+     ],
+     "Plan,": [
+      171
+     ],
+     "secured": [
+      173
+     ],
+     "much": [
+      176
+     ],
+     "longer": [
+      177
+     ],
+     "period.": [
+      178
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4410581320",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 3
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2025-05-22T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W3088848130",
+    "doi": "https://doi.org/10.1590/s0104-59702020000300004",
+    "title": "The Anti-Cancer League and public outreach for cancer control in Peru",
+    "display_name": "The Anti-Cancer League and public outreach for cancer control in Peru",
+    "alternate_titles": [],
+    "relevance_score": 27.549994,
+    "publication_year": 2020,
+    "publication_date": "2020-09-01",
+    "publication_date_precision": "month",
+    "ids": {
+     "openalex": "https://openalex.org/W3088848130",
+     "doi": "https://doi.org/10.1590/s0104-59702020000300004",
+     "mag": "3088848130",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/32997057"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1590/s0104-59702020000300004",
+     "doi": "https://doi.org/10.1590/s0104-59702020000300004",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1590/s0104-59702020000300004",
+     "pdf_url": "https://www.scielo.br/j/hcsm/a/QhwKV7jVKpCMXMbK7dwZYSz/?format=pdf&lang=en",
+     "source": {
+      "id": "https://openalex.org/S176484869",
+      "display_name": "História Ciências Saúde-Manguinhos",
+      "issn_l": "0104-5970",
+      "issn": [
+       "0104-5970",
+       "1678-4758"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "medline",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-3",
+       "scielo"
+      ],
+      "host_organization": "https://openalex.org/P4310312000",
+      "host_organization_name": "Fundação Oswaldo Cruz, Casa de Oswaldo Cruz",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310312000"
+      ],
+      "host_organization_lineage_names": [
+       "Fundação Oswaldo Cruz, Casa de Oswaldo Cruz"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "História, Ciências, Saúde-Manguinhos",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W3088848130"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "diamond",
+     "oa_url": "https://www.scielo.br/j/hcsm/a/QhwKV7jVKpCMXMbK7dwZYSz/?format=pdf&lang=en",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5081469339",
+       "display_name": "Raúl Necochea López",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-6242-5130",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6242-5130"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I114027177",
+        "display_name": "University of North Carolina at Chapel Hill",
+        "ror": "https://ror.org/0130frc33",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I114027177"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Raúl Necochea López",
+      "raw_affiliation_strings": [
+       "University of North Carolina,  USA",
+       "Associate Professor, Department of Social Medicine/ University of North Carolina. Chapel Hill -NC -USA"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-6242-5130",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of North Carolina,  USA",
+        "institution_ids": []
+       },
+       {
+        "raw_affiliation_string": "Associate Professor, Department of Social Medicine/ University of North Carolina. Chapel Hill -NC -USA",
+        "institution_ids": [
+         "https://openalex.org/I114027177"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5081469339"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I114027177"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 1,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 51,
+     "max": 60
+    },
+    "biblio": {
+     "volume": "27",
+     "issue": "suppl 1",
+     "first_page": "49",
+     "last_page": "69"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12778",
+     "display_name": "History of Medicine and Tropical Health",
+     "score": 0.9926999807357788,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1202",
+      "display_name": "History"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12778",
+      "display_name": "History of Medicine and Tropical Health",
+      "score": 0.9926999807357788,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1202",
+       "display_name": "History"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T14475",
+      "display_name": "History of Science and Medicine",
+      "score": 0.0019000000320374966,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1207",
+       "display_name": "History and Philosophy of Science"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12990",
+      "display_name": "Medical History and Innovations",
+      "score": 0.00139999995008111,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1202",
+       "display_name": "History"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/cancer-control",
+      "display_name": "cancer control",
+      "score": 0.8410000205039978
+     },
+     {
+      "id": "https://openalex.org/keywords/public-outreach",
+      "display_name": "public outreach",
+      "score": 0.875
+     },
+     {
+      "id": "https://openalex.org/keywords/early-cancer-detection",
+      "display_name": "early cancer detection",
+      "score": 0.6690000295639038
+     },
+     {
+      "id": "https://openalex.org/keywords/health-campaigns",
+      "display_name": "health campaigns",
+      "score": 0.3799999952316284
+     },
+     {
+      "id": "https://openalex.org/keywords/cancer-hospitalization",
+      "display_name": "cancer hospitalization",
+      "score": 0.47699999809265137
+     },
+     {
+      "id": "https://openalex.org/keywords/peru",
+      "display_name": "Peru",
+      "score": 0.3720000088214874
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2781400479",
+      "wikidata": "https://www.wikidata.org/wiki/Q11640",
+      "display_name": "Outreach",
+      "level": 2,
+      "score": 0.9589570164680481
+     },
+     {
+      "id": "https://openalex.org/C207456731",
+      "wikidata": "https://www.wikidata.org/wiki/Q660818",
+      "display_name": "League",
+      "level": 2,
+      "score": 0.7015734910964966
+     },
+     {
+      "id": "https://openalex.org/C94625758",
+      "wikidata": "https://www.wikidata.org/wiki/Q7163",
+      "display_name": "Politics",
+      "level": 2,
+      "score": 0.6239214539527893
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.5335355997085571
+     },
+     {
+      "id": "https://openalex.org/C138816342",
+      "wikidata": "https://www.wikidata.org/wiki/Q189603",
+      "display_name": "Public health",
+      "level": 2,
+      "score": 0.5002856254577637
+     },
+     {
+      "id": "https://openalex.org/C48103436",
+      "wikidata": "https://www.wikidata.org/wiki/Q599031",
+      "display_name": "State (computer science)",
+      "level": 2,
+      "score": 0.4735633134841919
+     },
+     {
+      "id": "https://openalex.org/C121608353",
+      "wikidata": "https://www.wikidata.org/wiki/Q12078",
+      "display_name": "Cancer",
+      "level": 2,
+      "score": 0.4733441174030304
+     },
+     {
+      "id": "https://openalex.org/C2775924081",
+      "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+      "display_name": "Control (management)",
+      "level": 2,
+      "score": 0.45343345403671265
+     },
+     {
+      "id": "https://openalex.org/C3116431",
+      "wikidata": "https://www.wikidata.org/wiki/Q31728",
+      "display_name": "Public administration",
+      "level": 1,
+      "score": 0.3888675272464752
+     },
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.37521493434906006
+     },
+     {
+      "id": "https://openalex.org/C39549134",
+      "wikidata": "https://www.wikidata.org/wiki/Q133080",
+      "display_name": "Public relations",
+      "level": 1,
+      "score": 0.36416566371917725
+     },
+     {
+      "id": "https://openalex.org/C50522688",
+      "wikidata": "https://www.wikidata.org/wiki/Q189833",
+      "display_name": "Economic growth",
+      "level": 1,
+      "score": 0.3517225980758667
+     },
+     {
+      "id": "https://openalex.org/C159110408",
+      "wikidata": "https://www.wikidata.org/wiki/Q121176",
+      "display_name": "Nursing",
+      "level": 1,
+      "score": 0.190919429063797
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.13517820835113525
+     },
+     {
+      "id": "https://openalex.org/C162324750",
+      "wikidata": "https://www.wikidata.org/wiki/Q8134",
+      "display_name": "Economics",
+      "level": 0,
+      "score": 0.0956551730632782
+     },
+     {
+      "id": "https://openalex.org/C187736073",
+      "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+      "display_name": "Management",
+      "level": 1,
+      "score": 0.0852934718132019
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C11413529",
+      "wikidata": "https://www.wikidata.org/wiki/Q8366",
+      "display_name": "Algorithm",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C126322002",
+      "wikidata": "https://www.wikidata.org/wiki/Q11180",
+      "display_name": "Internal medicine",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C1276947",
+      "wikidata": "https://www.wikidata.org/wiki/Q333",
+      "display_name": "Astronomy",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D003159",
+      "descriptor_name": "Community-Institutional Relations",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D003906",
+      "descriptor_name": "Developing Countries",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006293",
+      "descriptor_name": "Health Promotion",
+      "qualifier_ui": "Q000266",
+      "qualifier_name": "history",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006760",
+      "descriptor_name": "Hospitalization",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000266",
+      "qualifier_name": "history",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000401",
+      "qualifier_name": "mortality",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000517",
+      "qualifier_name": "prevention & control",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D009369",
+      "descriptor_name": "Neoplasms",
+      "qualifier_ui": "Q000628",
+      "qualifier_name": "therapy",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D010568",
+      "descriptor_name": "Peru",
+      "qualifier_ui": "Q000453",
+      "qualifier_name": "epidemiology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D014837",
+      "descriptor_name": "Voluntary Health Agencies",
+      "qualifier_ui": "Q000266",
+      "qualifier_name": "history",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D015980",
+      "descriptor_name": "Public Health Practice",
+      "qualifier_ui": "Q000266",
+      "qualifier_name": "history",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D049673",
+      "descriptor_name": "History, 20th Century",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     }
+    ],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.1590/s0104-59702020000300004",
+      "doi": "https://doi.org/10.1590/s0104-59702020000300004",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1590/s0104-59702020000300004",
+      "pdf_url": "https://www.scielo.br/j/hcsm/a/QhwKV7jVKpCMXMbK7dwZYSz/?format=pdf&lang=en",
+      "source": {
+       "id": "https://openalex.org/S176484869",
+       "display_name": "História Ciências Saúde-Manguinhos",
+       "issn_l": "0104-5970",
+       "issn": [
+        "0104-5970",
+        "1678-4758"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "jufo-1",
+        "medline",
+        "norway-1",
+        "poland-40",
+        "russia-white-list-3",
+        "scielo"
+       ],
+       "host_organization": "https://openalex.org/P4310312000",
+       "host_organization_name": "Fundação Oswaldo Cruz, Casa de Oswaldo Cruz",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310312000"
+       ],
+       "host_organization_lineage_names": [
+        "Fundação Oswaldo Cruz, Casa de Oswaldo Cruz"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "História, Ciências, Saúde-Manguinhos",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmid:32997057",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/32997057",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Historia, ciencias, saude--Manguinhos",
+      "raw_type": "Historical Article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:e38b9f27121c4adcbc5fa8a6e29f21f7",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/e38b9f27121c4adcbc5fa8a6e29f21f7",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "História, Ciências, Saúde: Manguinhos",
+      "raw_type": "article"
+     },
+     {
+      "id": "pmh:oai:redalyc.org:386164741004",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://www.redalyc.org/articulo.oa?id=386164741004",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4377196100",
+       "display_name": "Redalyc (Universidad Autónoma del Estado de México)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I179647637",
+       "host_organization_name": "Universidad Autónoma del Estado de México",
+       "host_organization_lineage": [
+        "https://openalex.org/I179647637"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "História, Ciências, Saúde - Manguinhos (Brasil) Num.1 Vol.27",
+      "raw_type": "artículo científico"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1590/s0104-59702020000300004",
+     "doi": "https://doi.org/10.1590/s0104-59702020000300004",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1590/s0104-59702020000300004",
+     "pdf_url": "https://www.scielo.br/j/hcsm/a/QhwKV7jVKpCMXMbK7dwZYSz/?format=pdf&lang=en",
+     "source": {
+      "id": "https://openalex.org/S176484869",
+      "display_name": "História Ciências Saúde-Manguinhos",
+      "issn_l": "0104-5970",
+      "issn": [
+       "0104-5970",
+       "1678-4758"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "medline",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-3",
+       "scielo"
+      ],
+      "host_organization": "https://openalex.org/P4310312000",
+      "host_organization_name": "Fundação Oswaldo Cruz, Casa de Oswaldo Cruz",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310312000"
+      ],
+      "host_organization_lineage_names": [
+       "Fundação Oswaldo Cruz, Casa de Oswaldo Cruz"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "História, Ciências, Saúde-Manguinhos",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/3",
+      "display_name": "Good health and well-being",
+      "score": 0.9537000060081482
+     },
+     {
+      "id": "https://metadata.un.org/sdg/16",
+      "display_name": "Peace, justice, and strong institutions",
+      "score": 0.4399999976158142
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320320874",
+      "display_name": "Gerda Henkel Foundation",
+      "ror": "https://ror.org/0584kkb18"
+     },
+     {
+      "id": "https://openalex.org/F4320325373",
+      "display_name": "Universidad Nacional Mayor de San Marcos",
+      "ror": "https://ror.org/006vs7897"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W3088848130.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W3088848130.grobid-xml"
+    },
+    "referenced_works_count": 23,
+    "referenced_works": [
+     "https://openalex.org/W1492918261",
+     "https://openalex.org/W1518921159",
+     "https://openalex.org/W1532845692",
+     "https://openalex.org/W1537856382",
+     "https://openalex.org/W1549039433",
+     "https://openalex.org/W1967120624",
+     "https://openalex.org/W1990767018",
+     "https://openalex.org/W2024247160",
+     "https://openalex.org/W2073947084",
+     "https://openalex.org/W2094836797",
+     "https://openalex.org/W2153584585",
+     "https://openalex.org/W2159516075",
+     "https://openalex.org/W2317612307",
+     "https://openalex.org/W2471507837",
+     "https://openalex.org/W2584252423",
+     "https://openalex.org/W2612347347",
+     "https://openalex.org/W2756910307",
+     "https://openalex.org/W2796023271",
+     "https://openalex.org/W2798684379",
+     "https://openalex.org/W2944259609",
+     "https://openalex.org/W3110185690",
+     "https://openalex.org/W3160194377",
+     "https://openalex.org/W7034418542"
+    ],
+    "related_works": [
+     "https://openalex.org/W3216710284",
+     "https://openalex.org/W2981354447",
+     "https://openalex.org/W2893130480",
+     "https://openalex.org/W7133427032",
+     "https://openalex.org/W1983456447",
+     "https://openalex.org/W2048463475",
+     "https://openalex.org/W7155251831",
+     "https://openalex.org/W2085419303",
+     "https://openalex.org/W4207034624",
+     "https://openalex.org/W2758814120"
+    ],
+    "abstract_inverted_index": {
+     "Peru's": [
+      0
+     ],
+     "first": [
+      1
+     ],
+     "cancer": [
+      2,
+      83,
+      101,
+      107
+     ],
+     "control": [
+      3
+     ],
+     "public": [
+      4,
+      116
+     ],
+     "outreach": [
+      5
+     ],
+     "scheme": [
+      6
+     ],
+     "started": [
+      7
+     ],
+     "in": [
+      8,
+      22,
+      51
+     ],
+     "the": [
+      9,
+      25,
+      32,
+      64,
+      77,
+      86,
+      91,
+      96
+     ],
+     "1910s,": [
+      10
+     ],
+     "but": [
+      11
+     ],
+     "ground": [
+      12
+     ],
+     "to": [
+      13,
+      35,
+      39,
+      54,
+      95
+     ],
+     "a": [
+      14,
+      41,
+      52
+     ],
+     "standstill": [
+      15
+     ],
+     "as": [
+      16,
+      24,
+      61,
+      63,
+      115
+     ],
+     "it": [
+      17
+     ],
+     "attained": [
+      18
+     ],
+     "official": [
+      19
+     ],
+     "governmental": [
+      20
+     ],
+     "recognition": [
+      21
+     ],
+     "1926": [
+      23
+     ],
+     "Liga": [
+      26
+     ],
+     "Anti-Cancerosa": [
+      27
+     ],
+     "(LAC).": [
+      28
+     ],
+     "This": [
+      29
+     ],
+     "paper": [
+      30
+     ],
+     "explains": [
+      31
+     ],
+     "developments": [
+      33
+     ],
+     "leading": [
+      34
+     ],
+     "that": [
+      36,
+      98,
+      109
+     ],
+     "earliest": [
+      37
+     ],
+     "effort": [
+      38
+     ],
+     "enlist": [
+      40
+     ],
+     "coalition": [
+      42
+     ],
+     "of": [
+      43,
+      58,
+      72,
+      79,
+      90,
+      100,
+      106
+     ],
+     "State": [
+      44
+     ],
+     "health": [
+      45
+     ],
+     "agencies,": [
+      46
+     ],
+     "physicians,": [
+      47
+     ],
+     "and": [
+      48,
+      66,
+      70,
+      88
+     ],
+     "lay": [
+      49
+     ],
+     "people": [
+      50
+     ],
+     "campaign": [
+      53
+     ],
+     "publicize": [
+      55
+     ],
+     "early": [
+      56
+     ],
+     "signs": [
+      57
+     ],
+     "this": [
+      59
+     ],
+     "disease,": [
+      60
+     ],
+     "well": [
+      62
+     ],
+     "medical": [
+      65
+     ],
+     "political": [
+      67
+     ],
+     "reasons": [
+      68
+     ],
+     "for": [
+      69
+     ],
+     "implications": [
+      71
+     ],
+     "its": [
+      73
+     ],
+     "decline.": [
+      74
+     ],
+     "Besides": [
+      75
+     ],
+     "highlighting": [
+      76
+     ],
+     "importance": [
+      78
+     ],
+     "professional": [
+      80
+     ],
+     "initiatives": [
+      81
+     ],
+     "shaping": [
+      82
+     ],
+     "activism,": [
+      84
+     ],
+     "contextualizing": [
+      85
+     ],
+     "rise": [
+      87
+     ],
+     "fall": [
+      89
+     ],
+     "LAC": [
+      92
+     ],
+     "calls": [
+      93
+     ],
+     "attention": [
+      94
+     ],
+     "effects": [
+      97
+     ],
+     "hospitalization": [
+      99
+     ],
+     "treatment": [
+      102
+     ],
+     "had": [
+      103
+     ],
+     "on": [
+      104
+     ],
+     "aspects": [
+      105
+     ],
+     "care": [
+      108
+     ],
+     "were": [
+      110
+     ],
+     "not": [
+      111
+     ],
+     "directly": [
+      112
+     ],
+     "treatment-related,": [
+      113
+     ],
+     "such": [
+      114
+     ],
+     "outreach.": [
+      117
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3088848130",
+    "counts_by_year": [
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2020-10-01T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4386984435",
+    "doi": "https://doi.org/10.1057/978-1-349-96073-6_16350",
+    "title": "American Cancer Society (ACS)",
+    "display_name": "American Cancer Society (ACS)",
+    "alternate_titles": [],
+    "relevance_score": 24.04861,
+    "publication_year": 2023,
+    "publication_date": "2023-09-24",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4386984435",
+     "doi": "https://doi.org/10.1057/978-1-349-96073-6_16350"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1057/978-1-349-96073-6_16350",
+     "doi": "https://doi.org/10.1057/978-1-349-96073-6_16350",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1057/978-1-349-96073-6_16350",
+     "pdf_url": "https://link.springer.com/content/pdf/10.1057/978-1-349-96073-6_16350.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306463716",
+      "display_name": "Palgrave Macmillan UK eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319703",
+      "host_organization_name": "Palgrave Macmillan",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319703",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Palgrave Macmillan",
+       "Springer Nature"
+      ],
+      "type": "ebook platform"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Grants Register 2024",
+     "raw_type": "book-chapter"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4386985994",
+      "display_name": "The Grants Register 2024: The Complete Guide to Postgraduate Funding Worldwide",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4386984435",
+     "https://openalex.org/W4386985994"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "book-chapter",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "bronze",
+     "oa_url": "https://link.springer.com/content/pdf/10.1057/978-1-349-96073-6_16350.pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "53",
+     "last_page": "53"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12168",
+     "display_name": "Health and Medical Research Impacts",
+     "score": 0.46779999136924744,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2739",
+      "display_name": "Public Health, Environmental and Occupational Health"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12168",
+      "display_name": "Health and Medical Research Impacts",
+      "score": 0.46779999136924744,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2739",
+       "display_name": "Public Health, Environmental and Occupational Health"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T13656",
+      "display_name": "Science, Research, and Medicine",
+      "score": 0.2418999969959259,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1306",
+       "display_name": "Cancer Research"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/13",
+       "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10556",
+      "display_name": "Global Cancer Incidence and Screening",
+      "score": 0.09839999675750732,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/american-association-for-cancer-research",
+      "display_name": "American Association for Cancer Research",
+      "score": 0.9350000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/cancer-disparities",
+      "display_name": "cancer disparities",
+      "score": 0.6050000190734863
+     },
+     {
+      "id": "https://openalex.org/keywords/research-fellowships",
+      "display_name": "research fellowships",
+      "score": 0.8859999775886536
+     },
+     {
+      "id": "https://openalex.org/keywords/postdoctoral-research-funding",
+      "display_name": "postdoctoral research funding",
+      "score": 0.6890000104904175
+     },
+     {
+      "id": "https://openalex.org/keywords/cancer-research-careers",
+      "display_name": "cancer research careers",
+      "score": 0.460999995470047
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.39784109592437744
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.384222149848938
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1057/978-1-349-96073-6_16350",
+      "doi": "https://doi.org/10.1057/978-1-349-96073-6_16350",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1057/978-1-349-96073-6_16350",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1057/978-1-349-96073-6_16350.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306463716",
+       "display_name": "Palgrave Macmillan UK eBooks",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319703",
+       "host_organization_name": "Palgrave Macmillan",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319703",
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "Palgrave Macmillan",
+        "Springer Nature"
+       ],
+       "type": "ebook platform"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "The Grants Register 2024",
+      "raw_type": "book-chapter"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1057/978-1-349-96073-6_16350",
+     "doi": "https://doi.org/10.1057/978-1-349-96073-6_16350",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1057/978-1-349-96073-6_16350",
+     "pdf_url": "https://link.springer.com/content/pdf/10.1057/978-1-349-96073-6_16350.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306463716",
+      "display_name": "Palgrave Macmillan UK eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319703",
+      "host_organization_name": "Palgrave Macmillan",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319703",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Palgrave Macmillan",
+       "Springer Nature"
+      ],
+      "type": "ebook platform"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Grants Register 2024",
+     "raw_type": "book-chapter"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/3",
+      "display_name": "Good health and well-being",
+      "score": 0.6240000128746033
+     },
+     {
+      "id": "https://metadata.un.org/sdg/10",
+      "display_name": "Reduced inequalities",
+      "score": 0.5676000118255615
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320311233",
+      "display_name": "Adelphi University",
+      "ror": "https://ror.org/025n13r50"
+     },
+     {
+      "id": "https://openalex.org/F4320313791",
+      "display_name": "Long Island University",
+      "ror": "https://ror.org/0324fzh77"
+     },
+     {
+      "id": "https://openalex.org/F4320332161",
+      "display_name": "National Institutes of Health",
+      "ror": "https://ror.org/01cwqze88"
+     },
+     {
+      "id": "https://openalex.org/F4320332162",
+      "display_name": "Centers for Disease Control and Prevention",
+      "ror": "https://ror.org/042twtr12"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4386984435.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4386984435.grobid-xml"
+    },
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4250048489",
+     "https://openalex.org/W6903535188",
+     "https://openalex.org/W4242422694",
+     "https://openalex.org/W4289292318",
+     "https://openalex.org/W2031420484",
+     "https://openalex.org/W4376523958",
+     "https://openalex.org/W4256023876",
+     "https://openalex.org/W4240198344",
+     "https://openalex.org/W4244704659",
+     "https://openalex.org/W2320125416"
+    ],
+    "abstract_inverted_index": {
+     "From": [
+      0
+     ],
+     "the": [
+      1,
+      13,
+      19,
+      22,
+      25,
+      33
+     ],
+     "simple": [
+      2
+     ],
+     "beginning": [
+      3
+     ],
+     "of": [
+      4,
+      21,
+      28,
+      32,
+      35
+     ],
+     "a": [
+      5,
+      74
+     ],
+     "few": [
+      6
+     ],
+     "scientists": [
+      7
+     ],
+     "gathering": [
+      8
+     ],
+     "to": [
+      9,
+      12,
+      57,
+      66,
+      72,
+      102
+     ],
+     "share": [
+      10
+     ],
+     "information": [
+      11
+     ],
+     "multifaceted": [
+      14
+     ],
+     "organization": [
+      15
+     ],
+     "that": [
+      16
+     ],
+     "exists": [
+      17
+     ],
+     "today,": [
+      18
+     ],
+     "growth": [
+      20
+     ],
+     "AACR": [
+      23,
+      43,
+      49
+     ],
+     "reflects": [
+      24
+     ],
+     "increasing": [
+      26
+     ],
+     "complexity": [
+      27
+     ],
+     "our": [
+      29,
+      30
+     ],
+     "understanding": [
+      31
+     ],
+     "collection": [
+      34
+     ],
+     "devastating": [
+      36
+     ],
+     "diseases": [
+      37
+     ],
+     "we": [
+      38
+     ],
+     "now": [
+      39
+     ],
+     "know": [
+      40
+     ],
+     "as": [
+      41
+     ],
+     "cancer.": [
+      42
+     ],
+     "Cancer": [
+      44,
+      50
+     ],
+     "Disparities": [
+      45,
+      51
+     ],
+     "Research": [
+      46,
+      52
+     ],
+     "FellowshipsPurpose:": [
+      47
+     ],
+     "The": [
+      48,
+      81
+     ],
+     "Fellowships": [
+      53
+     ],
+     "represent": [
+      54
+     ],
+     "an": [
+      55
+     ],
+     "effort": [
+      56
+     ],
+     "encourage": [
+      58
+     ],
+     "and": [
+      59,
+      71,
+      95,
+      100
+     ],
+     "support": [
+      60
+     ],
+     "postdoctoral": [
+      61
+     ],
+     "or": [
+      62,
+      91
+     ],
+     "clinical": [
+      63
+     ],
+     "research": [
+      64,
+      70,
+      82
+     ],
+     "fellows": [
+      65
+     ],
+     "conduct": [
+      67
+     ],
+     "cancer": [
+      68,
+      103
+     ],
+     "disparities": [
+      69
+     ],
+     "establish": [
+      73
+     ],
+     "successful": [
+      75
+     ],
+     "career": [
+      76
+     ],
+     "path": [
+      77
+     ],
+     "in": [
+      78,
+      93
+     ],
+     "this": [
+      79
+     ],
+     "field.": [
+      80
+     ],
+     "proposed": [
+      83
+     ],
+     "for": [
+      84
+     ],
+     "funding": [
+      85
+     ],
+     "may": [
+      86
+     ],
+     "be": [
+      87
+     ],
+     "basic,": [
+      88
+     ],
+     "translational,": [
+      89
+     ],
+     "clinical,": [
+      90
+     ],
+     "epidemiological": [
+      92
+     ],
+     "nature": [
+      94
+     ],
+     "must": [
+      96
+     ],
+     "have": [
+      97
+     ],
+     "direct": [
+      98
+     ],
+     "applicability": [
+      99
+     ],
+     "relevance": [
+      101
+     ],
+     "disparities.": [
+      104
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4386984435",
+    "counts_by_year": [],
+    "updated_date": "2026-12-07T08:38:52.554165",
+    "created_date": "2023-09-24T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

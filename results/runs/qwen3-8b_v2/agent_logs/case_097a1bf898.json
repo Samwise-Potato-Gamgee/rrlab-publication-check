@@ -1,0 +1,404 @@
+{
+ "case_id": "case_097a1bf898",
+ "input": {
+  "problem": "extra",
+  "title": "Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis",
+  "first_author": "Vaneeza Mehmood",
+  "lab_year": "",
+  "openalex_year": "2023",
+  "venue": "Image and signal processing for remote sensing. Conference",
+  "doi": "10.1117/12.2683148",
+  "openalex_url": "https://openalex.org/W4387772145",
+  "other_authors": "Vaneeza Mehmood; Asad Imtiaz Malik; Zuhair Zafar; Muhammad Shahzad; Muhammad Moazam Fraz",
+  "case_id": "case_097a1bf898"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis\", \"first_author\": \"Vaneeza Mehmood\", \"lab_year\": \"\", \"openalex_year\": \"2023\", \"venue\": \"Image and signal processing for remote sensing. Conference\", \"doi\": \"10.1117/12.2683148\", \"openalex_url\": \"https://openalex.org/W4387772145\", \"other_authors\": \"Vaneeza Mehmood; Asad Imtiaz Malik; Zuhair Zafar; Muhammad Shahzad; Muhammad Moazam Fraz\", \"case_id\": \"case_097a1bf898\"}}\nFACTS:\n[C1] Crossref title: Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis\n[C2] Crossref author 1: Vaneeza Mehmood (no affiliation)\n[C3] Crossref author 2: Asad Imtiaz Malik (no affiliation)\n[C4] Crossref author 3: Zuhair Zafar (no affiliation)\n[C5] Crossref author 5: Karsten Berns (no affiliation)\n[C6] Crossref author 6: Muhammad Moazam Fraz (no affiliation)\n[C7] Crossref issued year: 2023\n[C8] Crossref print year: 2023\n[C9] Crossref container: Image and Signal Processing for Remote Sensing XXIX; type: proceedings-article\n[O1] OpenAlex title: Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis\n[O2] OpenAlex year: 2023; publication date: 2023-10-19\n[O3] OpenAlex author 1: Vaneeza Mehmood (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5033672449\n[O4] OpenAlex author 2: Asad Imtiaz Malik (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5101257654\n[O5] OpenAlex author 3: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250\n[O6] OpenAlex author 5: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778\n[O7] OpenAlex author 6: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474\n[O8] OpenAlex location: Image and signal processing for remote sensing. Conference; version: publishedVersion; DOI: 10.1117/12.2683148; landing page: https://doi.org/10.1117/12.2683148; primary: False\n[S1] OpenAlex search result 1 (local): Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis; year: 2023; DOI: 10.1117/12.2683148; authors: Vaneeza Mehmood, Asad Imtiaz Malik, Zuhair Zafar, Karsten Berns, Muhammad Moazam Fraz (6 authors); similarity: 1.0\n[L1] Lab list match 1 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2024; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 0.418\n[L2] Lab list match 2 (golden): QUANTIFIABLE ROBUSTNESS ESTIMATION FOR OBJECT DETECTION WITH CNNS USING INTRINSIC DIMENSIONALITY.; first author: Vierling; year: 2023; venue: Proceedings of the 30th International Conference on Image Processing (ICIP); similarity: 0.385\n[L3] Lab list match 3 (golden): Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.; first author: Keen; year: 2023; venue: Advances in Service and Industrial Robotics; similarity: 0.345"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1117/12.2683148",
+    "title": "Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis",
+    "author_count": 6,
+    "authors": [
+     {
+      "name": "Vaneeza Mehmood",
+      "given": "Vaneeza",
+      "family": "Mehmood",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Asad Imtiaz Malik",
+      "given": "Asad Imtiaz",
+      "family": "Malik",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "Zuhair Zafar",
+      "given": "Zuhair",
+      "family": "Zafar",
+      "position": 3,
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 5,
+      "affiliations": []
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "given": "Muhammad Moazam",
+      "family": "Fraz",
+      "position": 6,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2023,
+     "print": 2023,
+     "online": null
+    },
+    "conference_name": "Image and Signal Processing for Remote Sensing XXIX",
+    "conference_year": null,
+    "container_title": "Image and Signal Processing for Remote Sensing XXIX",
+    "type": "proceedings-article"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4387772145",
+    "title": "Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis",
+    "year": 2023,
+    "date": "2023-10-19",
+    "type": "conference-paper",
+    "author_count": 6,
+    "authors": [
+     {
+      "name": "Vaneeza Mehmood",
+      "family": "Mehmood",
+      "position": 1,
+      "author_id": "A5033672449",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Asad Imtiaz Malik",
+      "family": "Malik",
+      "position": 2,
+      "author_id": "A5101257654",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Zuhair Zafar",
+      "family": "Zafar",
+      "position": 3,
+      "author_id": "A5057145250",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 5,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "family": "Fraz",
+      "position": 6,
+      "author_id": "A5017459474",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Image and signal processing for remote sensing. Conference",
+      "landing_page_url": "https://doi.org/10.1117/12.2683148",
+      "doi": "10.1117/12.2683148",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4387772145",
+     "title": "Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis",
+     "year": 2023,
+     "doi": "10.1117/12.2683148",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 6,
+     "authors": [
+      "Vaneeza Mehmood",
+      "Asad Imtiaz Malik",
+      "Zuhair Zafar",
+      "Karsten Berns",
+      "Muhammad Moazam Fraz"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.",
+     "first_author": "Deoli",
+     "year": "2024",
+     "venue": "Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024)",
+     "similarity": 0.418
+    },
+    {
+     "source": "golden",
+     "title": "QUANTIFIABLE ROBUSTNESS ESTIMATION FOR OBJECT DETECTION WITH CNNS USING INTRINSIC DIMENSIONALITY.",
+     "first_author": "Vierling",
+     "year": "2023",
+     "venue": "Proceedings of the 30th International Conference on Image Processing (ICIP)",
+     "similarity": 0.385
+    },
+    {
+     "source": "golden",
+     "title": "Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.",
+     "first_author": "Keen",
+     "year": "2023",
+     "venue": "Advances in Service and Industrial Robotics",
+     "similarity": 0.345
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Vaneeza Mehmood (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Asad Imtiaz Malik (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Zuhair Zafar (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 5: Karsten Berns (no affiliation)",
+   "names_karsten": true
+  },
+  {
+   "id": "C6",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 6: Muhammad Moazam Fraz (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2023"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2023"
+  },
+  {
+   "id": "C9",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Image and Signal Processing for Remote Sensing XXIX; type: proceedings-article"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2023; publication date: 2023-10-19"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Vaneeza Mehmood (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5033672449",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Asad Imtiaz Malik (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5101257654",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 5: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 6: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474",
+   "names_karsten": false
+  },
+  {
+   "id": "O8",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Image and signal processing for remote sensing. Conference; version: publishedVersion; DOI: 10.1117/12.2683148; landing page: https://doi.org/10.1117/12.2683148; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Multi-year monitoring of wheat phenology and effect of climate change in the south Asian region using Sentinel-2 NDVI time series analysis; year: 2023; DOI: 10.1117/12.2683148; authors: Vaneeza Mehmood, Asad Imtiaz Malik, Zuhair Zafar, Karsten Berns, Muhammad Moazam Fraz (6 authors); similarity: 1.0"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2024; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 0.418"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): QUANTIFIABLE ROBUSTNESS ESTIMATION FOR OBJECT DETECTION WITH CNNS USING INTRINSIC DIMENSIONALITY.; first author: Vierling; year: 2023; venue: Proceedings of the 30th International Conference on Image Processing (ICIP); similarity: 0.385"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.; first author: Keen; year: 2023; venue: Advances in Service and Industrial Robotics; similarity: 0.345"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"real\", \"reason\": \"Karsten Berns is listed as an author affiliated with the University of Kaiserslautern in OpenAlex, but the lab list does not include this paper.\", \"evidence\": [\"O6\", \"L1\", \"L2\", \"L3\"]}"
+ ],
+ "answer": {
+  "verdict": "real",
+  "reason": "Karsten Berns is listed as an author affiliated with the University of Kaiserslautern in OpenAlex, but the lab list does not include this paper.",
+  "evidence": [
+   "O6",
+   "L1",
+   "L2",
+   "L3"
+  ],
+  "note": ""
+ },
+ "model": "qwen3:8b",
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "cost_usd": 0.0,
+ "elapsed_seconds": 10.263,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "7"
+}

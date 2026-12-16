@@ -1,0 +1,361 @@
+{
+ "case_id": "case_be70c63bcc",
+ "input": {
+  "problem": "extra",
+  "title": "Importance sampling method for Feldman-Cousins confidence intervals",
+  "first_author": "Lukas Berns",
+  "lab_year": "",
+  "openalex_year": "2024",
+  "venue": "Physical Review D",
+  "doi": "10.1103/physrevd.109.092002",
+  "openalex_url": "https://openalex.org/W4396734136",
+  "other_authors": "",
+  "case_id": "case_be70c63bcc"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Importance sampling method for Feldman-Cousins confidence intervals\", \"first_author\": \"Lukas Berns\", \"lab_year\": \"\", \"openalex_year\": \"2024\", \"venue\": \"Physical Review D\", \"doi\": \"10.1103/physrevd.109.092002\", \"openalex_url\": \"https://openalex.org/W4396734136\", \"other_authors\": \"\", \"case_id\": \"case_be70c63bcc\"}}\nFACTS:\n[C1] Crossref title: Importance sampling method for Feldman-Cousins confidence intervals\n[C2] Crossref author 1: Lukas Berns (Tohoku University)\n[C3] Crossref issued year: 2024\n[C4] Crossref online year: 2024\n[C5] Crossref container: Physical Review D; type: journal-article\n[O1] OpenAlex title: Importance sampling method for Feldman-Cousins confidence intervals\n[O2] OpenAlex year: 2024; publication date: 2024-05-08\n[O3] OpenAlex author 1: Lukas Berns (Tohoku University (https://ror.org/01dq60k83)); author ID: A5107908991\n[O4] OpenAlex location: Physical Review D; version: publishedVersion; DOI: 10.1103/physrevd.109.092002; landing page: http://dx.doi.org/10.1103/physrevd.109.092002; primary: False\n[O5] OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.2303.11290; landing page: http://arxiv.org/abs/2303.11290; primary: False\n[S1] OpenAlex search result 1 (default): Importance sampling method for Feldman-Cousins confidence intervals; year: 2024; DOI: 10.1103/physrevd.109.092002; authors: Lukas Berns (1 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Including systematic uncertainties in confidence interval construction for Poisson statistics; year: 2003; DOI: 10.1103/physrevd.67.012002; authors: J. Conrad, O. Botner, A. Hallgren, Carlos Pérez de los Heros (4 authors); similarity: 0.463\n[S3] OpenAlex search result 3 (default): Monte Carlo method for constructing confidence intervals with unconstrained and constrained nuisance parameters in the NOvA experiment; year: 2025; DOI: 10.1088/1748-0221/20/02/t02001; authors: M. A. Acero, B. Acharya, P. Adamson, S. Lin (100 authors); similarity: 0.448\n[S4] OpenAlex search result 4 (default): Combining neutrino oscillation experiments with the Feldman–Cousins method; year: 2012; DOI: 10.1088/1367-2630/14/6/063037; authors: A. V. Waldron, Martin Haigh, Alfons Weber (3 authors); similarity: 0.426\n[S5] OpenAlex search result 5 (default): Confidence Intervals from Realizations of Simulated Nuclear Data; year: 2017; DOI: 10.2172/1399727; authors: Lawrence Livermore National Lab. (LLNL), Livermore, CA (United States), W. Younes, USDOE, Jennifer Jo Ressler (5 authors); similarity: 0.305\n[L1] Lab list match 1 (neighbour): Harnessing Long-term Memory for Personalized Human-Robot Interactions.; first author: Paplu; year: 2022; venue: ; similarity: 0.485\n[L2] Lab list match 2 (golden): Outliers - Do Image and Feature Domain Outliers Coincide in Robotic Applications?.; first author: Vierling; year: 2024; venue: Proceedings of the 33rd International Conference on Robotics in Alpe-Adria-Danube Region (RAAD 2024); similarity: 0.414\n[L3] Lab list match 3 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2024; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 0.406"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1103/physrevd.109.092002",
+    "title": "Importance sampling method for Feldman-Cousins confidence intervals",
+    "author_count": 1,
+    "authors": [
+     {
+      "name": "Lukas Berns",
+      "given": "Lukas",
+      "family": "Berns",
+      "position": 1,
+      "affiliations": [
+       "Tohoku University"
+      ]
+     }
+    ],
+    "years": {
+     "issued": 2024,
+     "print": null,
+     "online": 2024
+    },
+    "conference_name": "",
+    "conference_year": null,
+    "container_title": "Physical Review D",
+    "type": "journal-article"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4396734136",
+    "title": "Importance sampling method for Feldman-Cousins confidence intervals",
+    "year": 2024,
+    "date": "2024-05-08",
+    "type": "article",
+    "author_count": 1,
+    "authors": [
+     {
+      "name": "Lukas Berns",
+      "family": "Berns",
+      "position": 1,
+      "author_id": "A5107908991",
+      "affiliations": [
+       {
+        "name": "Tohoku University",
+        "ror": "https://ror.org/01dq60k83"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Physical Review D",
+      "landing_page_url": "http://dx.doi.org/10.1103/physrevd.109.092002",
+      "doi": "10.1103/physrevd.109.092002",
+      "version": "publishedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "arXiv",
+      "landing_page_url": "http://arxiv.org/abs/2303.11290",
+      "doi": "10.48550/arxiv.2303.11290",
+      "version": "submittedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4396734136",
+     "title": "Importance sampling method for Feldman-Cousins confidence intervals",
+     "year": 2024,
+     "doi": "10.1103/physrevd.109.092002",
+     "source": "default",
+     "similarity": 1.0,
+     "author_count": 1,
+     "authors": [
+      "Lukas Berns"
+     ]
+    },
+    {
+     "openalex_id": "W2114834266",
+     "title": "Including systematic uncertainties in confidence interval construction for Poisson statistics",
+     "year": 2003,
+     "doi": "10.1103/physrevd.67.012002",
+     "source": "default",
+     "similarity": 0.463,
+     "author_count": 4,
+     "authors": [
+      "J. Conrad",
+      "O. Botner",
+      "A. Hallgren",
+      "Carlos Pérez de los Heros"
+     ]
+    },
+    {
+     "openalex_id": "W4407163492",
+     "title": "Monte Carlo method for constructing confidence intervals with unconstrained and constrained nuisance parameters in the NOvA experiment",
+     "year": 2025,
+     "doi": "10.1088/1748-0221/20/02/t02001",
+     "source": "default",
+     "similarity": 0.448,
+     "author_count": 100,
+     "authors": [
+      "M. A. Acero",
+      "B. Acharya",
+      "P. Adamson",
+      "S. Lin"
+     ]
+    },
+    {
+     "openalex_id": "W2007236727",
+     "title": "Combining neutrino oscillation experiments with the Feldman–Cousins method",
+     "year": 2012,
+     "doi": "10.1088/1367-2630/14/6/063037",
+     "source": "default",
+     "similarity": 0.426,
+     "author_count": 3,
+     "authors": [
+      "A. V. Waldron",
+      "Martin Haigh",
+      "Alfons Weber"
+     ]
+    },
+    {
+     "openalex_id": "W3159926229",
+     "title": "Confidence Intervals from Realizations of Simulated Nuclear Data",
+     "year": 2017,
+     "doi": "10.2172/1399727",
+     "source": "default",
+     "similarity": 0.305,
+     "author_count": 5,
+     "authors": [
+      "Lawrence Livermore National Lab. (LLNL), Livermore, CA (United States)",
+      "W. Younes",
+      "USDOE",
+      "Jennifer Jo Ressler"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "neighbour",
+     "title": "Harnessing Long-term Memory for Personalized Human-Robot Interactions.",
+     "first_author": "Paplu",
+     "year": "2022",
+     "venue": "",
+     "similarity": 0.485
+    },
+    {
+     "source": "golden",
+     "title": "Outliers - Do Image and Feature Domain Outliers Coincide in Robotic Applications?.",
+     "first_author": "Vierling",
+     "year": "2024",
+     "venue": "Proceedings of the 33rd International Conference on Robotics in Alpe-Adria-Danube Region (RAAD 2024)",
+     "similarity": 0.414
+    },
+    {
+     "source": "golden",
+     "title": "Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.",
+     "first_author": "Deoli",
+     "year": "2024",
+     "venue": "Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024)",
+     "similarity": 0.406
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Importance sampling method for Feldman-Cousins confidence intervals"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Lukas Berns (Tohoku University)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2024"
+  },
+  {
+   "id": "C4",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2024"
+  },
+  {
+   "id": "C5",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Physical Review D; type: journal-article"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Importance sampling method for Feldman-Cousins confidence intervals"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2024; publication date: 2024-05-08"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Lukas Berns (Tohoku University (https://ror.org/01dq60k83)); author ID: A5107908991",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Physical Review D; version: publishedVersion; DOI: 10.1103/physrevd.109.092002; landing page: http://dx.doi.org/10.1103/physrevd.109.092002; primary: False"
+  },
+  {
+   "id": "O5",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.2303.11290; landing page: http://arxiv.org/abs/2303.11290; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (default): Importance sampling method for Feldman-Cousins confidence intervals; year: 2024; DOI: 10.1103/physrevd.109.092002; authors: Lukas Berns (1 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (default): Including systematic uncertainties in confidence interval construction for Poisson statistics; year: 2003; DOI: 10.1103/physrevd.67.012002; authors: J. Conrad, O. Botner, A. Hallgren, Carlos Pérez de los Heros (4 authors); similarity: 0.463"
+  },
+  {
+   "id": "S3",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 3 (default): Monte Carlo method for constructing confidence intervals with unconstrained and constrained nuisance parameters in the NOvA experiment; year: 2025; DOI: 10.1088/1748-0221/20/02/t02001; authors: M. A. Acero, B. Acharya, P. Adamson, S. Lin (100 authors); similarity: 0.448"
+  },
+  {
+   "id": "S4",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 4 (default): Combining neutrino oscillation experiments with the Feldman–Cousins method; year: 2012; DOI: 10.1088/1367-2630/14/6/063037; authors: A. V. Waldron, Martin Haigh, Alfons Weber (3 authors); similarity: 0.426"
+  },
+  {
+   "id": "S5",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 5 (default): Confidence Intervals from Realizations of Simulated Nuclear Data; year: 2017; DOI: 10.2172/1399727; authors: Lawrence Livermore National Lab. (LLNL), Livermore, CA (United States), W. Younes, USDOE, Jennifer Jo Ressler (5 authors); similarity: 0.305"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (neighbour): Harnessing Long-term Memory for Personalized Human-Robot Interactions.; first author: Paplu; year: 2022; venue: ; similarity: 0.485"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Outliers - Do Image and Feature Domain Outliers Coincide in Robotic Applications?.; first author: Vierling; year: 2024; venue: Proceedings of the 33rd International Conference on Robotics in Alpe-Adria-Danube Region (RAAD 2024); similarity: 0.414"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Exploring Image Fusion Techniques for Off-Road Semantic Segmentation in Harsh Lighting Conditions. A Multispectral Imagery Analysis.; first author: Deoli; year: 2024; venue: Proceedings of the 21st International Conference on Ubiquotous Robots (UR2024); similarity: 0.406"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\":\"wrong_author\",\"reason\":\"The paper’s only author is Lukas Berns at Tohoku University, not Karsten Berns of the Robotics Research Lab. Thus it is not his publication.\",\"evidence\":[\"C2\",\"O3\"]}"
+ ],
+ "answer": {
+  "verdict": "wrong_author",
+  "reason": "The paper’s only author is Lukas Berns at Tohoku University, not Karsten Berns of the Robotics Research Lab. Thus it is not his publication.",
+  "evidence": [
+   "C2",
+   "O3"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1849,
+ "completion_tokens": 167,
+ "cost_usd": 0.0007551,
+ "elapsed_seconds": 1.128,
+ "completed": true,
+ "source": "trap",
+ "source_case_id": "trap_01"
+}

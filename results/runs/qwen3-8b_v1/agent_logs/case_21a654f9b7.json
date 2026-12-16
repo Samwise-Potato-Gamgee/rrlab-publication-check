@@ -1,0 +1,179 @@
+{
+  "case_id": "case_21a654f9b7",
+  "input": {
+    "problem": "missing",
+    "title": "Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz – Ein plattformbasierter Ansatz für Forschung und Industrie.",
+    "first_author": "Bosse",
+    "lab_year": "2023",
+    "openalex_year": "2023",
+    "crossref_years": "not in Crossref",
+    "venue": "OpenAgrar",
+    "doi": "10.13140/rg.2.2.17886.61766",
+    "openalex_url": "https://openalex.org/W6885043874",
+    "other_authors": "Sebastian Bosse; Bosch, Johannes; Jörg Dörr; Charles, Frederick; Eichhorn, Peter; Eisert; Fischer, Christoph; Eike Gassen; Michael Gerstenberger; Heike Gerighausen; Heil, Jonathan; Hilsmann, Anna; Jochen Hirth; Huber, Christopher; Mortesa Hussaini; Kasparick, Martin; Peter Kloke; Krause-Edler, Hartmut; Lukas Mackle; Magnusson, Jannes; Felix Möhrle; Möller, Markus; Pickel, Peter; Rautenberg, Clemens; Schotten, Hans Dieter; Slawomir Stanczak; Lars Thiele; Ücdemir, Henrik; Annett Wania; Stein, Anthony; Berns, Karsten",
+    "case_id": "case_21a654f9b7"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You investigate publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. Use the saved local tools. Do not guess: check titles, authors, affiliations, venues and dates.\nYou may call at most 6 tools. A tool call is JSON: {\"tool\": \"TOOL_NAME\", \"arguments\": {...}}.\nYou must call at least one tool and read its result before your final answer. Do not answer from the case fields alone.\nYour first response must be a tool call JSON object, not a final answer. Example tool call: {\"tool\": \"get_crossref\", \"arguments\": {\"doi\": \"10.0000/example\"}}.\nWait for the TOOL RESULT line, then decide your next tool call or final answer.\nEach TOOL RESULT is a list of short facts with unique IDs such as [C1], [O2], [S1] and [L1].\nTools and the facts they give:\n- get_crossref(doi): Crossref title, author facts with affiliations, date facts for issued/print/online/conference years, venue and type facts.\n- get_openalex(work_id): OpenAlex title, author facts with IDs and affiliations, date facts, and location facts.\n- search_openalex(title): search facts for the best 5 results from normal and extended data, or a fact saying that no similar title was found.\n- search_lab_list(title): lab list match facts with first author, year, venue and similarity.\nSome tool results shorten long author lists to the first 3, the last, and everyone named Berns.\nIf no author named Berns is found, the tool adds an author fact saying so. If a search finds no similar title, it adds a search fact saying so.\nThe input problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: Crossref or OpenAlex dates include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nEvidence must be 1 to 4 fact IDs that appear in this case's TOOL RESULT lines, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nIf you only called get_crossref, use only C IDs. Never cite an O, S or L ID unless that tool was called and returned it.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one search_openalex fact\n- outside_default_search and name_not_linked: one OpenAlex fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nFor wrong_year, always call get_crossref first with the case DOI, then compare lab_year and openalex_year with the Crossref date facts. lab_right means the lab list is right (lab_year is supported); openalex_right means OpenAlex is right (openalex_year is supported). Choose both_ok only if Crossref has a date for lab_year and a date for openalex_year; choose lab_right if Crossref has lab_year but not openalex_year; choose openalex_right if Crossref has openalex_year but not lab_year. OpenAlex date facts describe openalex_year but do not by themselves prove it right.\nFor verdict real, call search_lab_list and cite its L fact. For verdict other_version, cite an L fact or an OpenAlex location fact.\nFor missing cases, prefer not_his when author facts show nobody named Berns; use not_there only after search_openalex finds no similar title; use outside_default_search or name_not_linked only with an OpenAlex (O) work or author fact.\nThe answer schema restricts the verdict to the allowed list for this case.\nWhen you have enough evidence, answer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"missing\", \"title\": \"Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz – Ein plattformbasierter Ansatz für Forschung und Industrie.\", \"first_author\": \"Bosse\", \"lab_year\": \"2023\", \"openalex_year\": \"2023\", \"crossref_years\": \"not in Crossref\", \"venue\": \"OpenAgrar\", \"doi\": \"10.13140/rg.2.2.17886.61766\", \"openalex_url\": \"https://openalex.org/W6885043874\", \"other_authors\": \"Sebastian Bosse; Bosch, Johannes; Jörg Dörr; Charles, Frederick; Eichhorn, Peter; Eisert; Fischer, Christoph; Eike Gassen; Michael Gerstenberger; Heike Gerighausen; Heil, Jonathan; Hilsmann, Anna; Jochen Hirth; Huber, Christopher; Mortesa Hussaini; Kasparick, Martin; Peter Kloke; Krause-Edler, Hartmut; Lukas Mackle; Magnusson, Jannes; Felix Möhrle; Möller, Markus; Pickel, Peter; Rautenberg, Clemens; Schotten, Hans Dieter; Slawomir Stanczak; Lars Thiele; Ücdemir, Henrik; Annett Wania; Stein, Anthony; Berns, Karsten\", \"case_id\": \"case_21a654f9b7\"}}"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"tool\": \"get_openalex\", \"arguments\": {\"work_id\": \"W6885043874\"}}"
+    },
+    {
+      "role": "user",
+      "content": "TOOL RESULT get_openalex:\n[O1] OpenAlex title: Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz -ein plattformbasierter Ansatz für Forschung und Industrie\n[O2] OpenAlex year: 2023; publication date: 2023-01-01\n[O3] OpenAlex author 1: Sebastian Bosse (no affiliation); author ID: A5020506776\n[O4] OpenAlex author 2: Bosch, Johannes (no affiliation); author ID: none\n[O5] OpenAlex author 3: Jörg Dörr (no affiliation); author ID: A5074659776\n[O6] OpenAlex author 31: Berns, Karsten (no affiliation); author ID: none\n[O7] OpenAlex location: OpenAgrar; version: submittedVersion; DOI: none; landing page: https://www.openagrar.de/receive/openagrar_mods_00091653; primary: False\n[O8] OpenAlex location: unknown; version: unknown; DOI: 10.13140/rg.2.2.17886.61766; landing page: https://doi.org/10.13140/rg.2.2.17886.61766; primary: False"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_openalex",
+      "arguments": {
+        "work_id": "W6885043874"
+      },
+      "result": {
+        "found": true,
+        "work_id": "W6885043874",
+        "title": "Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz -ein plattformbasierter Ansatz für Forschung und Industrie",
+        "year": 2023,
+        "date": "2023-01-01",
+        "type": "article",
+        "author_count": 31,
+        "authors": [
+          {
+            "name": "Sebastian Bosse",
+            "family": "Bosse",
+            "position": 1,
+            "author_id": "A5020506776",
+            "affiliations": []
+          },
+          {
+            "name": "Bosch, Johannes",
+            "family": "Johannes",
+            "position": 2,
+            "author_id": "",
+            "affiliations": []
+          },
+          {
+            "name": "Jörg Dörr",
+            "family": "Dörr",
+            "position": 3,
+            "author_id": "A5074659776",
+            "affiliations": []
+          },
+          {
+            "name": "Berns, Karsten",
+            "family": "Karsten",
+            "position": 31,
+            "author_id": "",
+            "affiliations": []
+          }
+        ],
+        "locations": [
+          {
+            "source": "OpenAgrar",
+            "landing_page_url": "https://www.openagrar.de/receive/openagrar_mods_00091653",
+            "doi": "",
+            "version": "submittedVersion",
+            "is_primary": false
+          },
+          {
+            "source": "",
+            "landing_page_url": "https://doi.org/10.13140/rg.2.2.17886.61766",
+            "doi": "10.13140/rg.2.2.17886.61766",
+            "version": "",
+            "is_primary": false
+          }
+        ]
+      },
+      "result_text": "[O1] OpenAlex title: Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz -ein plattformbasierter Ansatz für Forschung und Industrie\n[O2] OpenAlex year: 2023; publication date: 2023-01-01\n[O3] OpenAlex author 1: Sebastian Bosse (no affiliation); author ID: A5020506776\n[O4] OpenAlex author 2: Bosch, Johannes (no affiliation); author ID: none\n[O5] OpenAlex author 3: Jörg Dörr (no affiliation); author ID: A5074659776\n[O6] OpenAlex author 31: Berns, Karsten (no affiliation); author ID: none\n[O7] OpenAlex location: OpenAgrar; version: submittedVersion; DOI: none; landing page: https://www.openagrar.de/receive/openagrar_mods_00091653; primary: False\n[O8] OpenAlex location: unknown; version: unknown; DOI: 10.13140/rg.2.2.17886.61766; landing page: https://doi.org/10.13140/rg.2.2.17886.61766; primary: False",
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz -ein plattformbasierter Ansatz für Forschung und Industrie"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2023; publication date: 2023-01-01"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Sebastian Bosse (no affiliation); author ID: A5020506776",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Bosch, Johannes (no affiliation); author ID: none",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Jörg Dörr (no affiliation); author ID: A5074659776",
+      "names_karsten": false
+    },
+    {
+      "id": "O6",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 31: Berns, Karsten (no affiliation); author ID: none",
+      "names_karsten": true
+    },
+    {
+      "id": "O7",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: OpenAgrar; version: submittedVersion; DOI: none; landing page: https://www.openagrar.de/receive/openagrar_mods_00091653; primary: False"
+    },
+    {
+      "id": "O8",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: unknown; version: unknown; DOI: 10.13140/rg.2.2.17886.61766; landing page: https://doi.org/10.13140/rg.2.2.17886.61766; primary: False"
+    }
+  ],
+  "raw_answers": [
+    "{\"tool\": \"get_openalex\", \"arguments\": {\"work_id\": \"W6885043874\"}}",
+    "{\"verdict\": \"outside_default_search\", \"reason\": \"The paper exists in OpenAlex but is not listed in Crossref, suggesting it's only available in extended data.\", \"evidence\": [\"O7\", \"O8\"]}"
+  ],
+  "answer": {
+    "verdict": "outside_default_search",
+    "reason": "The paper exists in OpenAlex but is not listed in Crossref, suggesting it's only available in extended data.",
+    "evidence": [
+      "O7",
+      "O8"
+    ],
+    "note": ""
+  },
+  "elapsed_seconds": 48.196,
+  "completed": true,
+  "source": "real",
+  "source_case_id": "2"
+}

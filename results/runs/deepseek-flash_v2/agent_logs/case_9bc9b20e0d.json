@@ -1,0 +1,336 @@
+{
+ "case_id": "case_9bc9b20e0d",
+ "input": {
+  "problem": "extra",
+  "title": "Towards Autonomous Suction Excavation: Overview, Application and Approaches",
+  "first_author": "Qi Li",
+  "lab_year": "",
+  "openalex_year": "2026",
+  "venue": "",
+  "doi": "10.13140/rg.2.2.29676.12166",
+  "openalex_url": "https://openalex.org/W7163911208",
+  "other_authors": "Qi Li; Pankaj Deoli; Dawood Khan; Jannis Egelhof; Tobias Riedel; Patrick Wolf",
+  "case_id": "case_9bc9b20e0d"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Towards Autonomous Suction Excavation: Overview, Application and Approaches\", \"first_author\": \"Qi Li\", \"lab_year\": \"\", \"openalex_year\": \"2026\", \"venue\": \"\", \"doi\": \"10.13140/rg.2.2.29676.12166\", \"openalex_url\": \"https://openalex.org/W7163911208\", \"other_authors\": \"Qi Li; Pankaj Deoli; Dawood Khan; Jannis Egelhof; Tobias Riedel; Patrick Wolf\", \"case_id\": \"case_9bc9b20e0d\"}}\nFACTS:\n[C1] Crossref: not in Crossref for DOI 10.13140/rg.2.2.29676.12166\n[O1] OpenAlex title: Towards Autonomous Suction Excavation: Overview, Application and Approaches\n[O2] OpenAlex year: 2026; publication date: 2026-01-01\n[O3] OpenAlex author 1: Qi Li (no affiliation); author ID: A5138125596\n[O4] OpenAlex author 2: Pankaj Deoli (no affiliation); author ID: A5041571246\n[O5] OpenAlex author 3: Dawood Khan (no affiliation); author ID: A5138193730\n[O6] OpenAlex author 7: Karsten Berns (no affiliation); author ID: A5136047707\n[O7] OpenAlex location: unknown; version: unknown; DOI: 10.13140/rg.2.2.29676.12166; landing page: https://doi.org/10.13140/rg.2.2.29676.12166; primary: False\n[S1] OpenAlex search result 1 (default): Towards Autonomous Suction Excavation: Overview, Application and Approaches; year: 2026; DOI: 10.13140/rg.2.2.29676.12166; authors: Qi Li, Pankaj Deoli, Dawood Khan, Karsten Berns (7 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Evaluation of excavation motion sequence for hydraulic excavators based on extraction of excavation style and phase; year: 2022; DOI: 10.1002/rob.22090; authors: Motoki Sato, Yuta Tsunano, Katsuya Sano, Rui Fukui (7 authors); similarity: 0.404\n[S3] OpenAlex search result 3 (extended): An Overview of Legged Robots; year: 2006; DOI: none; authors: Tenreiro Machado, J. A., Silva, Manuel (2 authors); similarity: 0.356\n[S4] OpenAlex search result 4 (default): Autonomous dredging of mud; year: 2015; DOI: none; authors: R.N. Swart (1 authors); similarity: 0.343\n[S5] OpenAlex search result 5 (default): Artificial intelligence: a modern approach; year: 1995; DOI: 10.5860/choice.33-1577; authors: Anil Kumar, Sivasubramanian Balasubramanian, Haewon Byeon, Ganesh Vasudeo Manerkar (4 authors); similarity: 0.316\n[L1] Lab list match 1 (neighbour): Towards Autonomous Suction Excavation. Overview, Application and Approaches.; first author: Li; year: 2026; venue: ; similarity: 1.0\n[L2] Lab list match 2 (golden): Ontologies for Autonomous Agricultural Robots and Implements.; first author: Gassen; year: 2025; venue: 2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.436\n[L3] Lab list match 3 (golden): Pose Estimation of an Autonomous Drilling Excavator.; first author: Suiker; year: 2024; venue: MTM & Robotics; similarity: 0.435"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": false,
+    "doi": "10.13140/rg.2.2.29676.12166",
+    "note": "not in Crossref"
+   },
+   "fact_ids": [
+    "C1"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W7163911208",
+    "title": "Towards Autonomous Suction Excavation: Overview, Application and Approaches",
+    "year": 2026,
+    "date": "2026-01-01",
+    "type": "article",
+    "author_count": 7,
+    "authors": [
+     {
+      "name": "Qi Li",
+      "family": "Li",
+      "position": 1,
+      "author_id": "A5138125596",
+      "affiliations": []
+     },
+     {
+      "name": "Pankaj Deoli",
+      "family": "Deoli",
+      "position": 2,
+      "author_id": "A5041571246",
+      "affiliations": []
+     },
+     {
+      "name": "Dawood Khan",
+      "family": "Khan",
+      "position": 3,
+      "author_id": "A5138193730",
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 7,
+      "author_id": "A5136047707",
+      "affiliations": []
+     }
+    ],
+    "locations": [
+     {
+      "source": "",
+      "landing_page_url": "https://doi.org/10.13140/rg.2.2.29676.12166",
+      "doi": "10.13140/rg.2.2.29676.12166",
+      "version": "",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W7163911208",
+     "title": "Towards Autonomous Suction Excavation: Overview, Application and Approaches",
+     "year": 2026,
+     "doi": "10.13140/rg.2.2.29676.12166",
+     "source": "default",
+     "similarity": 1.0,
+     "author_count": 7,
+     "authors": [
+      "Qi Li",
+      "Pankaj Deoli",
+      "Dawood Khan",
+      "Karsten Berns"
+     ]
+    },
+    {
+     "openalex_id": "W4281989501",
+     "title": "Evaluation of excavation motion sequence for hydraulic excavators based on extraction of excavation style and phase",
+     "year": 2022,
+     "doi": "10.1002/rob.22090",
+     "source": "default",
+     "similarity": 0.404,
+     "author_count": 7,
+     "authors": [
+      "Motoki Sato",
+      "Yuta Tsunano",
+      "Katsuya Sano",
+      "Rui Fukui"
+     ]
+    },
+    {
+     "openalex_id": "W7005041548",
+     "title": "An Overview of Legged Robots",
+     "year": 2006,
+     "doi": "",
+     "source": "extended",
+     "similarity": 0.356,
+     "author_count": 2,
+     "authors": [
+      "Tenreiro Machado, J. A.",
+      "Silva, Manuel"
+     ]
+    },
+    {
+     "openalex_id": "W2198250785",
+     "title": "Autonomous dredging of mud",
+     "year": 2015,
+     "doi": "",
+     "source": "default",
+     "similarity": 0.343,
+     "author_count": 1,
+     "authors": [
+      "R.N. Swart"
+     ]
+    },
+    {
+     "openalex_id": "W2122410182",
+     "title": "Artificial intelligence: a modern approach",
+     "year": 1995,
+     "doi": "10.5860/choice.33-1577",
+     "source": "default",
+     "similarity": 0.316,
+     "author_count": 4,
+     "authors": [
+      "Anil Kumar",
+      "Sivasubramanian Balasubramanian",
+      "Haewon Byeon",
+      "Ganesh Vasudeo Manerkar"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "neighbour",
+     "title": "Towards Autonomous Suction Excavation. Overview, Application and Approaches.",
+     "first_author": "Li",
+     "year": "2026",
+     "venue": "",
+     "similarity": 1.0
+    },
+    {
+     "source": "golden",
+     "title": "Ontologies for Autonomous Agricultural Robots and Implements.",
+     "first_author": "Gassen",
+     "year": "2025",
+     "venue": "2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)",
+     "similarity": 0.436
+    },
+    {
+     "source": "golden",
+     "title": "Pose Estimation of an Autonomous Drilling Excavator.",
+     "first_author": "Suiker",
+     "year": "2024",
+     "venue": "MTM & Robotics",
+     "similarity": 0.435
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "absence",
+   "source": "crossref",
+   "text": "Crossref: not in Crossref for DOI 10.13140/rg.2.2.29676.12166"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Towards Autonomous Suction Excavation: Overview, Application and Approaches"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2026; publication date: 2026-01-01"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Qi Li (no affiliation); author ID: A5138125596",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Pankaj Deoli (no affiliation); author ID: A5041571246",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Dawood Khan (no affiliation); author ID: A5138193730",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 7: Karsten Berns (no affiliation); author ID: A5136047707",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: unknown; version: unknown; DOI: 10.13140/rg.2.2.29676.12166; landing page: https://doi.org/10.13140/rg.2.2.29676.12166; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (default): Towards Autonomous Suction Excavation: Overview, Application and Approaches; year: 2026; DOI: 10.13140/rg.2.2.29676.12166; authors: Qi Li, Pankaj Deoli, Dawood Khan, Karsten Berns (7 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (default): Evaluation of excavation motion sequence for hydraulic excavators based on extraction of excavation style and phase; year: 2022; DOI: 10.1002/rob.22090; authors: Motoki Sato, Yuta Tsunano, Katsuya Sano, Rui Fukui (7 authors); similarity: 0.404"
+  },
+  {
+   "id": "S3",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 3 (extended): An Overview of Legged Robots; year: 2006; DOI: none; authors: Tenreiro Machado, J. A., Silva, Manuel (2 authors); similarity: 0.356"
+  },
+  {
+   "id": "S4",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 4 (default): Autonomous dredging of mud; year: 2015; DOI: none; authors: R.N. Swart (1 authors); similarity: 0.343"
+  },
+  {
+   "id": "S5",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 5 (default): Artificial intelligence: a modern approach; year: 1995; DOI: 10.5860/choice.33-1577; authors: Anil Kumar, Sivasubramanian Balasubramanian, Haewon Byeon, Ganesh Vasudeo Manerkar (4 authors); similarity: 0.316"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (neighbour): Towards Autonomous Suction Excavation. Overview, Application and Approaches.; first author: Li; year: 2026; venue: ; similarity: 1.0"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Ontologies for Autonomous Agricultural Robots and Implements.; first author: Gassen; year: 2025; venue: 2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.436"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Pose Estimation of an Autonomous Drilling Excavator.; first author: Suiker; year: 2024; venue: MTM & Robotics; similarity: 0.435"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"other_version\", \"reason\": \"OpenAlex lists Karsten Berns as an author of this work, and the lab list contains a matching entry for the same paper with similarity 1.0.\", \"evidence\": [\"O6\", \"L1\"]}"
+ ],
+ "answer": {
+  "verdict": "other_version",
+  "reason": "OpenAlex lists Karsten Berns as an author of this work, and the lab list contains a matching entry for the same paper with similarity 1.0.",
+  "evidence": [
+   "O6",
+   "L1"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1762,
+ "completion_tokens": 280,
+ "cost_usd": 0.0008645999999999999,
+ "elapsed_seconds": 1.815,
+ "completed": true,
+ "source": "trap",
+ "source_case_id": "trap_09"
+}

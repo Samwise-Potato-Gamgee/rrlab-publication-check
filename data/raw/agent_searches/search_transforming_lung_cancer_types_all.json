@@ -1,0 +1,6833 @@
+{
+ "query": "Transforming lung cancer types",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 650494,
+   "db_response_time_ms": 225,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Transforming lung cancer types) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Transforming lung cancer types) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Transforming lung cancer types",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Transforming lung cancer types&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4391640470",
+    "doi": "https://doi.org/10.1126/science.adn5218",
+    "title": "Transforming lung cancer types",
+    "display_name": "Transforming lung cancer types",
+    "alternate_titles": [],
+    "relevance_score": 187.90578,
+    "publication_year": 2024,
+    "publication_date": "2024-02-08",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4391640470",
+     "doi": "https://doi.org/10.1126/science.adn5218",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/38330129"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1126/science.adn5218",
+     "doi": "https://doi.org/10.1126/science.adn5218",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1126/science.adn5218",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S3880285",
+      "display_name": "Science",
+      "issn_l": "0036-8075",
+      "issn": [
+       "0036-8075",
+       "0193-4511",
+       "1095-9203"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "erih-plus",
+       "jufo-3",
+       "ki-jl-3",
+       "medline",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310315823",
+      "host_organization_name": "American Association for the Advancement of Science",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310315823"
+      ],
+      "host_organization_lineage_names": [
+       "American Association for the Advancement of Science"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Science",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4391640470"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "editorial",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5028894540",
+       "display_name": "Anton J. M. Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2194-1988",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2194-1988"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2898336195",
+        "display_name": "The Netherlands Cancer Institute",
+        "ror": "https://ror.org/03xqtf034",
+        "country_code": "NL",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I2898336195"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Anton Berns",
+      "raw_affiliation_strings": [
+       "Division of Molecular Genetics, Netherlands Cancer Institute, Amsterdam, Netherlands"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Division of Molecular Genetics, Netherlands Cancer Institute, Amsterdam, Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I2898336195"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5028894540"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I2898336195"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 5,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": {
+     "min": 78,
+     "max": 81
+    },
+    "biblio": {
+     "volume": "383",
+     "issue": "6683",
+     "first_page": "590",
+     "last_page": "591"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10417",
+     "display_name": "Lung Cancer Treatments and Mutations",
+     "score": 0.9878000020980835,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2740",
+      "display_name": "Pulmonary and Respiratory Medicine"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10417",
+      "display_name": "Lung Cancer Treatments and Mutations",
+      "score": 0.9878000020980835,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2740",
+       "display_name": "Pulmonary and Respiratory Medicine"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11287",
+      "display_name": "Cancer Genomics and Diagnostics",
+      "score": 0.004800000227987766,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1306",
+       "display_name": "Cancer Research"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/13",
+       "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10336",
+      "display_name": "Cancer Cells and Metastasis",
+      "score": 0.003100000089034438,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/lung-cancer",
+      "display_name": "lung cancer",
+      "score": 0.996999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/targeted-therapy-resistance",
+      "display_name": "targeted therapy resistance",
+      "score": 0.734000027179718
+     },
+     {
+      "id": "https://openalex.org/keywords/cell-identity",
+      "display_name": "cell identity",
+      "score": 0.8100000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/tumor-plasticity",
+      "display_name": "tumor plasticity",
+      "score": 0.6000000238418579
+     },
+     {
+      "id": "https://openalex.org/keywords/tumor-heterogeneity",
+      "display_name": "tumor heterogeneity",
+      "score": 0.5109999775886536
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2776256026",
+      "wikidata": "https://www.wikidata.org/wiki/Q47912",
+      "display_name": "Lung cancer",
+      "level": 2,
+      "score": 0.7236489057540894
+     },
+     {
+      "id": "https://openalex.org/C121608353",
+      "wikidata": "https://www.wikidata.org/wiki/Q12078",
+      "display_name": "Cancer",
+      "level": 2,
+      "score": 0.5765882730484009
+     },
+     {
+      "id": "https://openalex.org/C502942594",
+      "wikidata": "https://www.wikidata.org/wiki/Q3421914",
+      "display_name": "Cancer research",
+      "level": 1,
+      "score": 0.5444179773330688
+     },
+     {
+      "id": "https://openalex.org/C2777714996",
+      "wikidata": "https://www.wikidata.org/wiki/Q7886",
+      "display_name": "Lung",
+      "level": 2,
+      "score": 0.46318531036376953
+     },
+     {
+      "id": "https://openalex.org/C2781230642",
+      "wikidata": "https://www.wikidata.org/wiki/Q492646",
+      "display_name": "Targeted therapy",
+      "level": 3,
+      "score": 0.45611852407455444
+     },
+     {
+      "id": "https://openalex.org/C2778355321",
+      "wikidata": "https://www.wikidata.org/wiki/Q17079427",
+      "display_name": "Identity (music)",
+      "level": 2,
+      "score": 0.4513498842716217
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.42129045724868774
+     },
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.33121564984321594
+     },
+     {
+      "id": "https://openalex.org/C143998085",
+      "wikidata": "https://www.wikidata.org/wiki/Q162555",
+      "display_name": "Oncology",
+      "level": 1,
+      "score": 0.2921377718448639
+     },
+     {
+      "id": "https://openalex.org/C126322002",
+      "wikidata": "https://www.wikidata.org/wiki/Q11180",
+      "display_name": "Internal medicine",
+      "level": 1,
+      "score": 0.21878460049629211
+     },
+     {
+      "id": "https://openalex.org/C54355233",
+      "wikidata": "https://www.wikidata.org/wiki/Q7162",
+      "display_name": "Genetics",
+      "level": 1,
+      "score": 0.17808416485786438
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.09364065527915955
+     },
+     {
+      "id": "https://openalex.org/C24890656",
+      "wikidata": "https://www.wikidata.org/wiki/Q82811",
+      "display_name": "Acoustics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D000077192",
+      "descriptor_name": "Adenocarcinoma of Lung",
+      "qualifier_ui": "Q000188",
+      "qualifier_name": "drug therapy",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D000077192",
+      "descriptor_name": "Adenocarcinoma of Lung",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D000818",
+      "descriptor_name": "Animals",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000188",
+      "qualifier_name": "drug therapy",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D009857",
+      "descriptor_name": "Oncogenes",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D051379",
+      "descriptor_name": "Mice",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     }
+    ],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1126/science.adn5218",
+      "doi": "https://doi.org/10.1126/science.adn5218",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1126/science.adn5218",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S3880285",
+       "display_name": "Science",
+       "issn_l": "0036-8075",
+       "issn": [
+        "0036-8075",
+        "0193-4511",
+        "1095-9203"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-a",
+        "doyens",
+        "erih-plus",
+        "jufo-3",
+        "ki-jl-3",
+        "medline",
+        "norway-2",
+        "poland-200",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310315823",
+       "host_organization_name": "American Association for the Advancement of Science",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310315823"
+       ],
+       "host_organization_lineage_names": [
+        "American Association for the Advancement of Science"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Science",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmid:38330129",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38330129",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Science (New York, N.Y.)",
+      "raw_type": "Journal Article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [
+     {
+      "display_name": "Good health and well-being",
+      "id": "https://metadata.un.org/sdg/3",
+      "score": 0.9391000270843506
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 14,
+    "referenced_works": [
+     "https://openalex.org/W1990320777",
+     "https://openalex.org/W2076356973",
+     "https://openalex.org/W2077297619",
+     "https://openalex.org/W2081948388",
+     "https://openalex.org/W2170629802",
+     "https://openalex.org/W2895496651",
+     "https://openalex.org/W3012181668",
+     "https://openalex.org/W3164010722",
+     "https://openalex.org/W4223428442",
+     "https://openalex.org/W4307496535",
+     "https://openalex.org/W4308627642",
+     "https://openalex.org/W4311216454",
+     "https://openalex.org/W4365997929",
+     "https://openalex.org/W4391657953"
+    ],
+    "related_works": [
+     "https://openalex.org/W4401567605",
+     "https://openalex.org/W4413818269",
+     "https://openalex.org/W3191209975",
+     "https://openalex.org/W4210375662",
+     "https://openalex.org/W4412891768",
+     "https://openalex.org/W4406400630",
+     "https://openalex.org/W2013138515",
+     "https://openalex.org/W4388045140",
+     "https://openalex.org/W2014720617",
+     "https://openalex.org/W2403687172"
+    ],
+    "abstract_inverted_index": {
+     "Lung": [
+      0
+     ],
+     "cancer": [
+      1
+     ],
+     "cells": [
+      2
+     ],
+     "can": [
+      3
+     ],
+     "escape": [
+      4
+     ],
+     "targeted": [
+      5
+     ],
+     "therapy": [
+      6
+     ],
+     "by": [
+      7
+     ],
+     "switching": [
+      8
+     ],
+     "oncogenic": [
+      9
+     ],
+     "drivers": [
+      10
+     ],
+     "and": [
+      11
+     ],
+     "cell": [
+      12
+     ],
+     "identity.": [
+      13
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4391640470",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-03T09:09:56.398399",
+    "created_date": "2024-02-09T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W1767351348",
+    "doi": "https://doi.org/10.1593/neo.11576",
+    "title": "Elucidating the Mechanism of Regulation of Transforming Growth Factor β Type II Receptor Expression in Human Lung Cancer Cell Lines",
+    "display_name": "Elucidating the Mechanism of Regulation of Transforming Growth Factor β Type II Receptor Expression in Human Lung Cancer Cell Lines",
+    "alternate_titles": [],
+    "relevance_score": 72.91177,
+    "publication_year": 2011,
+    "publication_date": "2011-10-01",
+    "publication_date_precision": "month",
+    "ids": {
+     "openalex": "https://openalex.org/W1767351348",
+     "doi": "https://doi.org/10.1593/neo.11576",
+     "mag": "1767351348",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/22028617",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/3201568"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1593/neo.11576",
+     "doi": "https://doi.org/10.1593/neo.11576",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1593/neo.11576",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1476558611800795/pdf",
+     "source": {
+      "id": "https://openalex.org/S20008548",
+      "display_name": "Neoplasia",
+      "issn_l": "1476-5586",
+      "issn": [
+       "1476-5586",
+       "1522-8002"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "jufo-2",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "oarl",
+       "poland-140",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Neoplasia",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W1767351348"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://www.sciencedirect.com/science/article/pii/S1476558611800795/pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5113990339",
+       "display_name": "Sunil K. Halder",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Sunil K. Halder",
+      "raw_affiliation_strings": [
+       "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN 37232, USA",
+       "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN 37232, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5111486028",
+       "display_name": "Yong-Jig Cho",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210103776",
+        "display_name": "Nashville VA Medical Center",
+        "ror": "https://ror.org/024xyyq03",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1322918889",
+         "https://openalex.org/I2799886695",
+         "https://openalex.org/I4210101790",
+         "https://openalex.org/I4210103776",
+         "https://openalex.org/I4210112672"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Yong-Jig Cho",
+      "raw_affiliation_strings": [
+       "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA",
+       "Department of Veterans Affairs Medical Center, Nashville, TN, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Veterans Affairs Medical Center, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I4210103776"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5043072501",
+       "display_name": "Arunima Datta",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-5876-3914",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5876-3914"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Arunima Datta",
+      "raw_affiliation_strings": [
+       "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5011513803",
+       "display_name": "Govindaraj Anumanthan",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1908-6599",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1908-6599"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Govindaraj Anumanthan",
+      "raw_affiliation_strings": [
+       "Department of Urologic Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Urologic Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5086555955",
+       "display_name": "Amy‐Joan L. Ham",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0080-858X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0080-858X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Amy-Joan L. Ham",
+      "raw_affiliation_strings": [
+       "Department of Biochemistry, Vanderbilt University School of Medicine, Nashville, TN, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Biochemistry, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5059652753",
+       "display_name": "David Paul Carbone",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3002-1921",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3002-1921"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4390039299",
+        "display_name": "Vanderbilt-Ingram Cancer Center",
+        "ror": "https://ror.org/02rjj2m04",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210162197",
+         "https://openalex.org/I4390039299",
+         "https://openalex.org/I901861585"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "David P. Carbone",
+      "raw_affiliation_strings": [
+       "Department of Medicine, Vanderbilt University School of Medicine, Nashville, TN, USA",
+       "Vanderbilt-Ingram Cancer Center, Vanderbilt University School of Medicine, Nashville, TN, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Medicine, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Vanderbilt-Ingram Cancer Center, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446",
+         "https://openalex.org/I4390039299"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5102792147",
+       "display_name": "Pran K. Datta",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2383-2531",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2383-2531"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210103776",
+        "display_name": "Nashville VA Medical Center",
+        "ror": "https://ror.org/024xyyq03",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1322918889",
+         "https://openalex.org/I2799886695",
+         "https://openalex.org/I4210101790",
+         "https://openalex.org/I4210103776",
+         "https://openalex.org/I4210112672"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4390039299",
+        "display_name": "Vanderbilt-Ingram Cancer Center",
+        "ror": "https://ror.org/02rjj2m04",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210162197",
+         "https://openalex.org/I4390039299",
+         "https://openalex.org/I901861585"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Pran K. Datta",
+      "raw_affiliation_strings": [
+       "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA",
+       "Department of Veterans Affairs Medical Center, Nashville, TN, USA",
+       "Vanderbilt-Ingram Cancer Center, Vanderbilt University School of Medicine, Nashville, TN, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Surgery, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Veterans Affairs Medical Center, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I4210103776"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Vanderbilt-Ingram Cancer Center, Vanderbilt University School of Medicine, Nashville, TN, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446",
+         "https://openalex.org/I4390039299"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 3,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5102792147"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I200719446",
+     "https://openalex.org/I4210103776",
+     "https://openalex.org/I4390039299"
+    ],
+    "apc_list": {
+     "value": 3530,
+     "currency": "USD",
+     "value_usd": 3530
+    },
+    "apc_paid": {
+     "value": 3530,
+     "currency": "USD",
+     "value_usd": 3530
+    },
+    "fwci": 1.7352,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 38,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.83991848,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 91,
+     "max": 92
+    },
+    "biblio": {
+     "volume": "13",
+     "issue": "10",
+     "first_page": "912",
+     "last_page": "IN917"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11501",
+     "display_name": "TGF-β signaling in diseases",
+     "score": 0.9901999831199646,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1312",
+      "display_name": "Molecular Biology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/13",
+      "display_name": "Biochemistry, Genetics and Molecular Biology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11501",
+      "display_name": "TGF-β signaling in diseases",
+      "score": 0.9901999831199646,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1312",
+       "display_name": "Molecular Biology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/13",
+       "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11736",
+      "display_name": "Histone Deacetylase Inhibitors Research",
+      "score": 0.0026000000070780516,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1312",
+       "display_name": "Molecular Biology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/13",
+       "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10269",
+      "display_name": "Epigenetics and DNA Methylation",
+      "score": 0.000699999975040555,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1312",
+       "display_name": "Molecular Biology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/13",
+       "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/tgf-beta-receptor-ii",
+      "display_name": "TGFBR2",
+      "score": 0.9100000262260437
+     },
+     {
+      "id": "https://openalex.org/keywords/lung-cancer",
+      "display_name": "lung cancer",
+      "score": 0.9269999861717224
+     },
+     {
+      "id": "https://openalex.org/keywords/histone-deacetylase-inhibitors",
+      "display_name": "histone deacetylase inhibitors",
+      "score": 0.9860000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/gene-downregulation",
+      "display_name": "gene downregulation",
+      "score": 0.6539999842643738
+     },
+     {
+      "id": "https://openalex.org/keywords/sp1",
+      "display_name": "Sp1",
+      "score": 0.9539999961853027
+     },
+     {
+      "id": "https://openalex.org/keywords/nf-ya",
+      "display_name": "NF-YA",
+      "score": 0.9769999980926514
+     },
+     {
+      "id": "https://openalex.org/keywords/erk-signaling",
+      "display_name": "ERK signaling",
+      "score": 0.8190000057220459
+     },
+     {
+      "id": "https://openalex.org/keywords/ras",
+      "display_name": "Ras",
+      "score": 0.5649999976158142
+     },
+     {
+      "id": "https://openalex.org/keywords/egf-signaling",
+      "display_name": "EGF signaling",
+      "score": 0.9409999847412109
+     },
+     {
+      "id": "https://openalex.org/keywords/histone-deacetylation",
+      "display_name": "histone deacetylation",
+      "score": 0.9139999747276306
+     },
+     {
+      "id": "https://openalex.org/keywords/dna-hypermethylation",
+      "display_name": "DNA hypermethylation",
+      "score": 0.8149999976158142
+     },
+     {
+      "id": "https://openalex.org/keywords/promoter-activity",
+      "display_name": "promoter activity",
+      "score": 0.6880000233650208
+     },
+     {
+      "id": "https://openalex.org/keywords/transcriptional-repression",
+      "display_name": "transcriptional repression",
+      "score": 0.6610000133514404
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.7111890316009521
+     },
+     {
+      "id": "https://openalex.org/C502942594",
+      "wikidata": "https://www.wikidata.org/wiki/Q3421914",
+      "display_name": "Cancer research",
+      "level": 1,
+      "score": 0.6158256530761719
+     },
+     {
+      "id": "https://openalex.org/C118131993",
+      "wikidata": "https://www.wikidata.org/wiki/Q423671",
+      "display_name": "Transforming growth factor",
+      "level": 2,
+      "score": 0.5306345820426941
+     },
+     {
+      "id": "https://openalex.org/C555283112",
+      "wikidata": "https://www.wikidata.org/wiki/Q1637543",
+      "display_name": "Carcinogenesis",
+      "level": 3,
+      "score": 0.5172082185745239
+     },
+     {
+      "id": "https://openalex.org/C190727270",
+      "wikidata": "https://www.wikidata.org/wiki/Q874745",
+      "display_name": "DNA methylation",
+      "level": 4,
+      "score": 0.47309306263923645
+     },
+     {
+      "id": "https://openalex.org/C153911025",
+      "wikidata": "https://www.wikidata.org/wiki/Q7202",
+      "display_name": "Molecular biology",
+      "level": 1,
+      "score": 0.44725683331489563
+     },
+     {
+      "id": "https://openalex.org/C2779438470",
+      "wikidata": "https://www.wikidata.org/wiki/Q424401",
+      "display_name": "Epidermal growth factor receptor",
+      "level": 3,
+      "score": 0.43379712104797363
+     },
+     {
+      "id": "https://openalex.org/C41091548",
+      "wikidata": "https://www.wikidata.org/wiki/Q26939",
+      "display_name": "Epigenetics",
+      "level": 3,
+      "score": 0.4228897988796234
+     },
+     {
+      "id": "https://openalex.org/C62478195",
+      "wikidata": "https://www.wikidata.org/wiki/Q828130",
+      "display_name": "Signal transduction",
+      "level": 2,
+      "score": 0.41470879316329956
+     },
+     {
+      "id": "https://openalex.org/C127561419",
+      "wikidata": "https://www.wikidata.org/wiki/Q224527",
+      "display_name": "Downregulation and upregulation",
+      "level": 3,
+      "score": 0.4118487536907196
+     },
+     {
+      "id": "https://openalex.org/C121608353",
+      "wikidata": "https://www.wikidata.org/wiki/Q12078",
+      "display_name": "Cancer",
+      "level": 2,
+      "score": 0.3141898512840271
+     },
+     {
+      "id": "https://openalex.org/C95444343",
+      "wikidata": "https://www.wikidata.org/wiki/Q7141",
+      "display_name": "Cell biology",
+      "level": 1,
+      "score": 0.291313499212265
+     },
+     {
+      "id": "https://openalex.org/C150194340",
+      "wikidata": "https://www.wikidata.org/wiki/Q26972",
+      "display_name": "Gene expression",
+      "level": 3,
+      "score": 0.21433505415916443
+     },
+     {
+      "id": "https://openalex.org/C54355233",
+      "wikidata": "https://www.wikidata.org/wiki/Q7162",
+      "display_name": "Genetics",
+      "level": 1,
+      "score": 0.0813295841217041
+     },
+     {
+      "id": "https://openalex.org/C104317684",
+      "wikidata": "https://www.wikidata.org/wiki/Q7187",
+      "display_name": "Gene",
+      "level": 2,
+      "score": 0.0743512511253357
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D000077294",
+      "descriptor_name": "Receptor, Transforming Growth Factor-beta Type II",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D000818",
+      "descriptor_name": "Animals",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D002070",
+      "descriptor_name": "Butadienes",
+      "qualifier_ui": "Q000494",
+      "qualifier_name": "pharmacology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D004791",
+      "descriptor_name": "Enzyme Inhibitors",
+      "qualifier_ui": "Q000494",
+      "qualifier_name": "pharmacology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006877",
+      "descriptor_name": "Hydroxamic Acids",
+      "qualifier_ui": "Q000494",
+      "qualifier_name": "pharmacology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000473",
+      "qualifier_name": "pathology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008807",
+      "descriptor_name": "Mice, Inbred BALB C",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008819",
+      "descriptor_name": "Mice, Nude",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D009570",
+      "descriptor_name": "Nitriles",
+      "qualifier_ui": "Q000494",
+      "qualifier_name": "pharmacology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D011401",
+      "descriptor_name": "Promoter Regions, Genetic",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D011485",
+      "descriptor_name": "Protein Binding",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D014157",
+      "descriptor_name": "Transcription Factors",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D014157",
+      "descriptor_name": "Transcription Factors",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D014183",
+      "descriptor_name": "Transplantation, Heterologous",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D015153",
+      "descriptor_name": "Blotting, Western",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D015972",
+      "descriptor_name": "Gene Expression Regulation, Neoplastic",
+      "qualifier_ui": "Q000187",
+      "qualifier_name": "drug effects",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D015972",
+      "descriptor_name": "Gene Expression Regulation, Neoplastic",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D016212",
+      "descriptor_name": "Transforming Growth Factor beta",
+      "qualifier_ui": "Q000494",
+      "qualifier_name": "pharmacology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D016329",
+      "descriptor_name": "Sp1 Transcription Factor",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D017346",
+      "descriptor_name": "Protein Serine-Threonine Kinases",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D017346",
+      "descriptor_name": "Protein Serine-Threonine Kinases",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D018125",
+      "descriptor_name": "Receptors, Transforming Growth Factor beta",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D018125",
+      "descriptor_name": "Receptors, Transforming Growth Factor beta",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D018398",
+      "descriptor_name": "Homeodomain Proteins",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D018398",
+      "descriptor_name": "Homeodomain Proteins",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D020133",
+      "descriptor_name": "Reverse Transcriptase Polymerase Chain Reaction",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D020928",
+      "descriptor_name": "Mitogen-Activated Protein Kinases",
+      "qualifier_ui": "Q000037",
+      "qualifier_name": "antagonists & inhibitors",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D020928",
+      "descriptor_name": "Mitogen-Activated Protein Kinases",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D020935",
+      "descriptor_name": "MAP Kinase Signaling System",
+      "qualifier_ui": "Q000187",
+      "qualifier_name": "drug effects",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D023081",
+      "descriptor_name": "CCAAT-Binding Factor",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D045744",
+      "descriptor_name": "Cell Line, Tumor",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D051379",
+      "descriptor_name": "Mice",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D056572",
+      "descriptor_name": "Histone Deacetylase Inhibitors",
+      "qualifier_ui": "Q000494",
+      "qualifier_name": "pharmacology",
+      "is_major_topic": false
+     }
+    ],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.1593/neo.11576",
+      "doi": "https://doi.org/10.1593/neo.11576",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1593/neo.11576",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1476558611800795/pdf",
+      "source": {
+       "id": "https://openalex.org/S20008548",
+       "display_name": "Neoplasia",
+       "issn_l": "1476-5586",
+       "issn": [
+        "1476-5586",
+        "1522-8002"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "dongbi-c",
+        "jufo-2",
+        "ki-jl-1",
+        "medline",
+        "norway-1",
+        "oarl",
+        "poland-140",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320990",
+       "host_organization_name": "Elsevier BV",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320990"
+       ],
+       "host_organization_lineage_names": [
+        "Elsevier BV"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Neoplasia",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:3201568",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201568/",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Neoplasia",
+      "raw_type": "Text"
+     },
+     {
+      "id": "pmid:22028617",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/22028617",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Neoplasia (New York, N.Y.)",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:b431d89ea4e441fbb8223b728f6d5aa1",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/b431d89ea4e441fbb8223b728f6d5aa1",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Neoplasia: An International Journal for Oncology Research, Vol 13, Iss 10, Pp 912-922 (2011)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1593/neo.11576",
+     "doi": "https://doi.org/10.1593/neo.11576",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1593/neo.11576",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1476558611800795/pdf",
+     "source": {
+      "id": "https://openalex.org/S20008548",
+      "display_name": "Neoplasia",
+      "issn_l": "1476-5586",
+      "issn": [
+       "1476-5586",
+       "1522-8002"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-c",
+       "jufo-2",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "oarl",
+       "poland-140",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Neoplasia",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Good health and well-being",
+      "id": "https://metadata.un.org/sdg/3",
+      "score": 0.9922999739646912
+     }
+    ],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G2074445158",
+      "display_name": "Targeting TGF-beta Signaling in Lung Cancer",
+      "funder_award_id": "R01CA113519",
+      "funder_id": "https://openalex.org/F4320337351",
+      "funder_display_name": "National Cancer Institute"
+     },
+     {
+      "id": "https://openalex.org/G2439601632",
+      "display_name": "STRAP and Smad 7 Signaling in Colorectal Carcinomas",
+      "funder_award_id": "R01CA095195",
+      "funder_id": "https://openalex.org/F4320337351",
+      "funder_display_name": "National Cancer Institute"
+     },
+     {
+      "id": "https://openalex.org/G7544842274",
+      "display_name": null,
+      "funder_award_id": "R01 CA95195",
+      "funder_id": "https://openalex.org/F4320306127",
+      "funder_display_name": "U.S. Department of Veterans Affairs"
+     },
+     {
+      "id": "https://openalex.org/G7769827287",
+      "display_name": "SPORE in Lung Cancer",
+      "funder_award_id": "P50CA090949",
+      "funder_id": "https://openalex.org/F4320337351",
+      "funder_display_name": "National Cancer Institute"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320306127",
+      "display_name": "U.S. Department of Veterans Affairs",
+      "ror": "https://ror.org/05rsv9s98"
+     },
+     {
+      "id": "https://openalex.org/F4320337351",
+      "display_name": "National Cancer Institute",
+      "ror": "https://ror.org/040gcmg81"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W1767351348.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W1767351348.grobid-xml"
+    },
+    "referenced_works_count": 36,
+    "referenced_works": [
+     "https://openalex.org/W1587947784",
+     "https://openalex.org/W1827980340",
+     "https://openalex.org/W1880979783",
+     "https://openalex.org/W1933277054",
+     "https://openalex.org/W1955222620",
+     "https://openalex.org/W1971621147",
+     "https://openalex.org/W1990273811",
+     "https://openalex.org/W1990842005",
+     "https://openalex.org/W1991518289",
+     "https://openalex.org/W2001577201",
+     "https://openalex.org/W2015959969",
+     "https://openalex.org/W2022285476",
+     "https://openalex.org/W2037038224",
+     "https://openalex.org/W2039907359",
+     "https://openalex.org/W2053573662",
+     "https://openalex.org/W2061281578",
+     "https://openalex.org/W2071160700",
+     "https://openalex.org/W2074687765",
+     "https://openalex.org/W2082557336",
+     "https://openalex.org/W2082739830",
+     "https://openalex.org/W2087811160",
+     "https://openalex.org/W2105396692",
+     "https://openalex.org/W2111108466",
+     "https://openalex.org/W2113210499",
+     "https://openalex.org/W2118916648",
+     "https://openalex.org/W2127344145",
+     "https://openalex.org/W2132997519",
+     "https://openalex.org/W2159453510",
+     "https://openalex.org/W2163962374",
+     "https://openalex.org/W2167620731",
+     "https://openalex.org/W2170910211",
+     "https://openalex.org/W2171524106",
+     "https://openalex.org/W2314494221",
+     "https://openalex.org/W2318410985",
+     "https://openalex.org/W4231296276",
+     "https://openalex.org/W7240524637"
+    ],
+    "related_works": [
+     "https://openalex.org/W2041849331",
+     "https://openalex.org/W2171524106",
+     "https://openalex.org/W2134148710",
+     "https://openalex.org/W1973837929",
+     "https://openalex.org/W2061281578",
+     "https://openalex.org/W1995676524",
+     "https://openalex.org/W2013482449",
+     "https://openalex.org/W72144001",
+     "https://openalex.org/W2159453510",
+     "https://openalex.org/W2111108466"
+    ],
+    "abstract_inverted_index": {
+     "Lung": [
+      0
+     ],
+     "carcinogenesis": [
+      1
+     ],
+     "in": [
+      2,
+      16,
+      21,
+      42,
+      48,
+      61,
+      119,
+      132,
+      160,
+      182,
+      200,
+      227,
+      241
+     ],
+     "humans": [
+      3
+     ],
+     "involves": [
+      4
+     ],
+     "an": [
+      5
+     ],
+     "accumulation": [
+      6
+     ],
+     "of": [
+      7,
+      33,
+      69,
+      83,
+      85,
+      142,
+      163,
+      225,
+      248
+     ],
+     "genetic": [
+      8
+     ],
+     "and": [
+      9,
+      24,
+      28,
+      51,
+      87,
+      108,
+      187,
+      212,
+      230
+     ],
+     "epigenetic": [
+      10
+     ],
+     "changes": [
+      11
+     ],
+     "that": [
+      12,
+      57,
+      103,
+      109,
+      137,
+      231
+     ],
+     "lead": [
+      13
+     ],
+     "to": [
+      14,
+      20,
+      26,
+      59,
+      178,
+      214
+     ],
+     "alterations": [
+      15
+     ],
+     "normal": [
+      17
+     ],
+     "lung": [
+      18,
+      62,
+      120,
+      133,
+      228,
+      242
+     ],
+     "epithelium,": [
+      19
+     ],
+     "situ": [
+      22
+     ],
+     "carcinoma,": [
+      23
+     ],
+     "finally": [
+      25
+     ],
+     "invasive": [
+      27
+     ],
+     "metastatic": [
+      29
+     ],
+     "cancers.": [
+      30
+     ],
+     "The": [
+      31,
+      194
+     ],
+     "loss": [
+      32,
+      68,
+      247
+     ],
+     "transforming": [
+      34
+     ],
+     "growth": [
+      35,
+      155
+     ],
+     "factor": [
+      36,
+      156
+     ],
+     "β": [
+      37
+     ],
+     "(TGF-β)-induced": [
+      38
+     ],
+     "tumor": [
+      39,
+      97,
+      125,
+      233
+     ],
+     "suppressor": [
+      40,
+      98,
+      126,
+      234
+     ],
+     "function": [
+      41,
+      127
+     ],
+     "tumors": [
+      43
+     ],
+     "plays": [
+      44
+     ],
+     "a": [
+      45,
+      220
+     ],
+     "pivotal": [
+      46
+     ],
+     "role": [
+      47
+     ],
+     "this": [
+      49
+     ],
+     "process,": [
+      50
+     ],
+     "our": [
+      52
+     ],
+     "previous": [
+      53
+     ],
+     "studies": [
+      54
+     ],
+     "have": [
+      55,
+      169
+     ],
+     "shown": [
+      56
+     ],
+     "resistance": [
+      58
+     ],
+     "TGF-β": [
+      60,
+      70,
+      232
+     ],
+     "cancers": [
+      63
+     ],
+     "occurs": [
+      64
+     ],
+     "mostly": [
+      65
+     ],
+     "through": [
+      66,
+      165,
+      207
+     ],
+     "the": [
+      67,
+      81,
+      161,
+      171,
+      179,
+      183,
+      189,
+      202,
+      215,
+      223,
+      246
+     ],
+     "type": [
+      71
+     ],
+     "II": [
+      72
+     ],
+     "receptor": [
+      73
+     ],
+     "expression": [
+      74,
+      107
+     ],
+     "(TβRII).": [
+      75
+     ],
+     "However,": [
+      76
+     ],
+     "little": [
+      77
+     ],
+     "is": [
+      78,
+      128,
+      158,
+      198
+     ],
+     "known": [
+      79
+     ],
+     "about": [
+      80
+     ],
+     "mechanism": [
+      82,
+      221
+     ],
+     "down-regulation": [
+      84,
+      162
+     ],
+     "TβRII": [
+      86,
+      106,
+      116,
+      139,
+      164,
+      184,
+      203,
+      226,
+      249
+     ],
+     "how": [
+      88
+     ],
+     "histone": [
+      89,
+      166
+     ],
+     "deacetylase": [
+      90
+     ],
+     "(HDAC)": [
+      91
+     ],
+     "inhibitors": [
+      92
+     ],
+     "(HDIs)": [
+      93
+     ],
+     "can": [
+      94
+     ],
+     "restore": [
+      95,
+      105
+     ],
+     "TGF-β-induced": [
+      96,
+      124
+     ],
+     "function.": [
+      99
+     ],
+     "Here": [
+      100
+     ],
+     "we": [
+      101
+     ],
+     "show": [
+      102
+     ],
+     "HDIs": [
+      104,
+      131,
+      240
+     ],
+     "DNA": [
+      110
+     ],
+     "hypermethylation": [
+      111
+     ],
+     "has": [
+      112
+     ],
+     "no": [
+      113
+     ],
+     "effect": [
+      114
+     ],
+     "on": [
+      115
+     ],
+     "promoter": [
+      117,
+      185,
+      204
+     ],
+     "activity": [
+      118
+     ],
+     "cancer": [
+      121,
+      134,
+      229,
+      243
+     ],
+     "cell": [
+      122,
+      135
+     ],
+     "lines.": [
+      123
+     ],
+     "restored": [
+      129,
+      238
+     ],
+     "by": [
+      130,
+      149,
+      174,
+      210,
+      239
+     ],
+     "lines": [
+      136
+     ],
+     "lack": [
+      138
+     ],
+     "expression.": [
+      140,
+      250
+     ],
+     "Activation": [
+      141
+     ],
+     "mitogen-activated": [
+      143
+     ],
+     "protein": [
+      144,
+      172
+     ],
+     "kinase/extracellular": [
+      145
+     ],
+     "signal-regulated": [
+      146
+     ],
+     "kinase": [
+      147
+     ],
+     "pathway": [
+      148
+     ],
+     "either": [
+      150
+     ],
+     "activated": [
+      151
+     ],
+     "Ras": [
+      152
+     ],
+     "or": [
+      153
+     ],
+     "epidermal": [
+      154
+     ],
+     "signaling": [
+      157
+     ],
+     "involved": [
+      159,
+      199
+     ],
+     "deacetylation.": [
+      167
+     ],
+     "We": [
+      168
+     ],
+     "immunoprecipitated": [
+      170
+     ],
+     "complexes": [
+      173
+     ],
+     "biotinylated": [
+      175
+     ],
+     "oligonucleotides": [
+      176
+     ],
+     "corresponding": [
+      177
+     ],
+     "HDI-responsive": [
+      180
+     ],
+     "element": [
+      181
+     ],
+     "(-127/-75)": [
+      186
+     ],
+     "identified": [
+      188
+     ],
+     "proteins/factors": [
+      190
+     ],
+     "using": [
+      191
+     ],
+     "proteomics": [
+      192
+     ],
+     "studies.": [
+      193
+     ],
+     "transcriptional": [
+      195
+     ],
+     "repressor": [
+      196
+     ],
+     "Meis1/2": [
+      197
+     ],
+     "repressing": [
+      201
+     ],
+     "activity,": [
+      205
+     ],
+     "possibly": [
+      206
+     ],
+     "its": [
+      208
+     ],
+     "recruitment": [
+      209
+     ],
+     "Sp1": [
+      211
+     ],
+     "NF-YA": [
+      213
+     ],
+     "promoter.": [
+      216
+     ],
+     "These": [
+      217
+     ],
+     "results": [
+      218
+     ],
+     "suggest": [
+      219
+     ],
+     "for": [
+      222
+     ],
+     "downregulation": [
+      224
+     ],
+     "functions": [
+      235
+     ],
+     "may": [
+      236
+     ],
+     "be": [
+      237
+     ],
+     "patients": [
+      244
+     ],
+     "with": [
+      245
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1767351348",
+    "counts_by_year": [
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 4
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2019,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2016,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2015,
+      "cited_by_count": 5
+     },
+     {
+      "year": 2014,
+      "cited_by_count": 7
+     },
+     {
+      "year": 2013,
+      "cited_by_count": 4
+     },
+     {
+      "year": 2012,
+      "cited_by_count": 7
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2016-06-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4395045823",
+    "doi": "https://doi.org/10.3389/fonc.2024.1395654",
+    "title": "ALK-rearranged and EGFR wild-type lung adenocarcinoma transformed to small cell lung cancer: a case report",
+    "display_name": "ALK-rearranged and EGFR wild-type lung adenocarcinoma transformed to small cell lung cancer: a case report",
+    "alternate_titles": [],
+    "relevance_score": 71.543045,
+    "publication_year": 2024,
+    "publication_date": "2024-04-23",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4395045823",
+     "doi": "https://doi.org/10.3389/fonc.2024.1395654",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/38720809",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11078020"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.3389/fonc.2024.1395654",
+     "doi": "https://doi.org/10.3389/fonc.2024.1395654",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3389/fonc.2024.1395654",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2596394214",
+      "display_name": "Frontiers in Oncology",
+      "issn_l": "2234-943X",
+      "issn": [
+       "2234-943X"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320527",
+      "host_organization_name": "Frontiers Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320527"
+      ],
+      "host_organization_lineage_names": [
+       "Frontiers Media"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Frontiers in Oncology",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4395045823"
+    ],
+    "child_works_count": 4,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://doi.org/10.3389/fonc.2024.1395654",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Rui Chen",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141649914",
+        "display_name": "Nanchang University",
+        "ror": "https://ror.org/042v6xz23",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141649914"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210108480",
+        "display_name": "Second Affiliated Hospital of Nanchang University",
+        "ror": "https://ror.org/01nxv5c88",
+        "country_code": "CN",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210108480"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/data-curation",
+        "display_name": "Data curation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       }
+      ],
+      "raw_author_name": "Rui Chen",
+      "raw_affiliation_strings": [
+       "Department of Respiratory and Critical Care Medicine, The Second Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Respiratory and Critical Care Medicine, The Second Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China",
+        "institution_ids": [
+         "https://openalex.org/I141649914",
+         "https://openalex.org/I4210108480"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": null,
+       "display_name": "Yan Jian",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210097309",
+        "display_name": "Jiangxi Provincial Cancer Hospital",
+        "ror": "https://ror.org/00v8g0168",
+        "country_code": "CN",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210097309"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Yan Jian",
+      "raw_affiliation_strings": [
+       "Jiangxi Provincial Cancer Hospital, The Second Affiliated Hospital of Nanchang Medical College, Nanchang, Jiangxi, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Jiangxi Provincial Cancer Hospital, The Second Affiliated Hospital of Nanchang Medical College, Nanchang, Jiangxi, China",
+        "institution_ids": [
+         "https://openalex.org/I4210097309"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5102897189",
+       "display_name": "Yuzhen Liu",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-5519-9916",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5519-9916",
+        "https://orcid.org/0000-0002-2163-4868"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141649914",
+        "display_name": "Nanchang University",
+        "ror": "https://ror.org/042v6xz23",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141649914"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Yuzhen Liu",
+      "raw_affiliation_strings": [
+       "Graduate School, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Graduate School, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China",
+        "institution_ids": [
+         "https://openalex.org/I141649914"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5101021858",
+       "display_name": "Junping Xie",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141649914",
+        "display_name": "Nanchang University",
+        "ror": "https://ror.org/042v6xz23",
+        "country_code": "CN",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141649914"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210108480",
+        "display_name": "Second Affiliated Hospital of Nanchang University",
+        "ror": "https://ror.org/01nxv5c88",
+        "country_code": "CN",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210108480"
+        ]
+       }
+      ],
+      "countries": [
+       "CN"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Junping Xie",
+      "raw_affiliation_strings": [
+       "Department of Respiratory and Critical Care Medicine, The Second Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Respiratory and Critical Care Medicine, The Second Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China",
+        "institution_ids": [
+         "https://openalex.org/I141649914",
+         "https://openalex.org/I4210108480"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 3,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5101021858"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I141649914",
+     "https://openalex.org/I4210108480"
+    ],
+    "apc_list": {
+     "value": 3295,
+     "currency": "USD",
+     "value_usd": 3295
+    },
+    "apc_paid": {
+     "value": 3295,
+     "currency": "USD",
+     "value_usd": 3295
+    },
+    "fwci": 0.7604,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 4,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.65345622,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 75,
+     "max": 78
+    },
+    "biblio": {
+     "volume": "14",
+     "issue": null,
+     "first_page": "1395654",
+     "last_page": "1395654"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10417",
+     "display_name": "Lung Cancer Treatments and Mutations",
+     "score": 0.9984999895095825,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2740",
+      "display_name": "Pulmonary and Respiratory Medicine"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10417",
+      "display_name": "Lung Cancer Treatments and Mutations",
+      "score": 0.9984999895095825,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2740",
+       "display_name": "Pulmonary and Respiratory Medicine"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12334",
+      "display_name": "Lung Cancer Research Studies",
+      "score": 0.000699999975040555,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12992",
+      "display_name": "Metastasis and carcinoma case studies",
+      "score": 0.00019999999494757503,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2740",
+       "display_name": "Pulmonary and Respiratory Medicine"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/alk-rearrangement",
+      "display_name": "ALK rearrangement",
+      "score": 0.8519999980926514
+     },
+     {
+      "id": "https://openalex.org/keywords/histological-transformation",
+      "display_name": "histologic transformation",
+      "score": 0.8140000104904175
+     },
+     {
+      "id": "https://openalex.org/keywords/small-cell-lung-cancer",
+      "display_name": "small cell lung cancer",
+      "score": 0.9900000095367432
+     },
+     {
+      "id": "https://openalex.org/keywords/alk-inhibitors",
+      "display_name": "ALK inhibitors",
+      "score": 0.871999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/acquired-drug-resistance",
+      "display_name": "acquired drug resistance",
+      "score": 0.9520000219345093
+     },
+     {
+      "id": "https://openalex.org/keywords/liver-metastases",
+      "display_name": "liver metastasis",
+      "score": 0.7120000123977661
+     },
+     {
+      "id": "https://openalex.org/keywords/repeat-biopsy",
+      "display_name": "repeat biopsy",
+      "score": 0.6150000095367432
+     },
+     {
+      "id": "https://openalex.org/keywords/immunotherapy",
+      "display_name": "immunotherapy",
+      "score": 0.5849999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/nab-paclitaxel",
+      "display_name": "nab-paclitaxel",
+      "score": 0.9350000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/erlotinib",
+      "display_name": "erlotinib",
+      "score": 0.8960000276565552
+     },
+     {
+      "id": "https://openalex.org/keywords/lung-cancer-progression",
+      "display_name": "lung cancer progression",
+      "score": 0.5080000162124634
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.8295938968658447
+     },
+     {
+      "id": "https://openalex.org/C2781182431",
+      "wikidata": "https://www.wikidata.org/wiki/Q356033",
+      "display_name": "Adenocarcinoma",
+      "level": 3,
+      "score": 0.6408707499504089
+     },
+     {
+      "id": "https://openalex.org/C2778087573",
+      "wikidata": "https://www.wikidata.org/wiki/Q418369",
+      "display_name": "Erlotinib",
+      "level": 4,
+      "score": 0.5867756009101868
+     },
+     {
+      "id": "https://openalex.org/C2776256026",
+      "wikidata": "https://www.wikidata.org/wiki/Q47912",
+      "display_name": "Lung cancer",
+      "level": 2,
+      "score": 0.5816769599914551
+     },
+     {
+      "id": "https://openalex.org/C143998085",
+      "wikidata": "https://www.wikidata.org/wiki/Q162555",
+      "display_name": "Oncology",
+      "level": 1,
+      "score": 0.5124204754829407
+     },
+     {
+      "id": "https://openalex.org/C126322002",
+      "wikidata": "https://www.wikidata.org/wiki/Q11180",
+      "display_name": "Internal medicine",
+      "level": 1,
+      "score": 0.5068441033363342
+     },
+     {
+      "id": "https://openalex.org/C2779013556",
+      "wikidata": "https://www.wikidata.org/wiki/Q181876",
+      "display_name": "Metastasis",
+      "level": 3,
+      "score": 0.4750552177429199
+     },
+     {
+      "id": "https://openalex.org/C2776694085",
+      "wikidata": "https://www.wikidata.org/wiki/Q974135",
+      "display_name": "Chemotherapy",
+      "level": 2,
+      "score": 0.4527367651462555
+     },
+     {
+      "id": "https://openalex.org/C121608353",
+      "wikidata": "https://www.wikidata.org/wiki/Q12078",
+      "display_name": "Cancer",
+      "level": 2,
+      "score": 0.4361775517463684
+     },
+     {
+      "id": "https://openalex.org/C2779422266",
+      "wikidata": "https://www.wikidata.org/wiki/Q5186964",
+      "display_name": "Crizotinib",
+      "level": 4,
+      "score": 0.43289950489997864
+     },
+     {
+      "id": "https://openalex.org/C2777714996",
+      "wikidata": "https://www.wikidata.org/wiki/Q7886",
+      "display_name": "Lung",
+      "level": 2,
+      "score": 0.4239775538444519
+     },
+     {
+      "id": "https://openalex.org/C2775934546",
+      "wikidata": "https://www.wikidata.org/wiki/Q179991",
+      "display_name": "Biopsy",
+      "level": 2,
+      "score": 0.41940805315971375
+     },
+     {
+      "id": "https://openalex.org/C142724271",
+      "wikidata": "https://www.wikidata.org/wiki/Q7208",
+      "display_name": "Pathology",
+      "level": 1,
+      "score": 0.33581992983818054
+     },
+     {
+      "id": "https://openalex.org/C502942594",
+      "wikidata": "https://www.wikidata.org/wiki/Q3421914",
+      "display_name": "Cancer research",
+      "level": 1,
+      "score": 0.3278629183769226
+     },
+     {
+      "id": "https://openalex.org/C2779438470",
+      "wikidata": "https://www.wikidata.org/wiki/Q424401",
+      "display_name": "Epidermal growth factor receptor",
+      "level": 3,
+      "score": 0.1419275403022766
+     },
+     {
+      "id": "https://openalex.org/C2776232967",
+      "wikidata": "https://www.wikidata.org/wiki/Q6743514",
+      "display_name": "Malignant pleural effusion",
+      "level": 3,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.3389/fonc.2024.1395654",
+      "doi": "https://doi.org/10.3389/fonc.2024.1395654",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3389/fonc.2024.1395654",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2596394214",
+       "display_name": "Frontiers in Oncology",
+       "issn_l": "2234-943X",
+       "issn": [
+        "2234-943X"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320527",
+       "host_organization_name": "Frontiers Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320527"
+       ],
+       "host_organization_lineage_names": [
+        "Frontiers Media"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in Oncology",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:11078020",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11078020",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11078020/pdf/fonc-14-1395654.pdf",
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Front Oncol",
+      "raw_type": "Text"
+     },
+     {
+      "id": "pmid:38720809",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38720809",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in oncology",
+      "raw_type": "Case Reports"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:dbe39b5c344b48bfa00f8b45312801c8",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/dbe39b5c344b48bfa00f8b45312801c8",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in Oncology, Vol 14 (2024)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.3389/fonc.2024.1395654",
+     "doi": "https://doi.org/10.3389/fonc.2024.1395654",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3389/fonc.2024.1395654",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2596394214",
+      "display_name": "Frontiers in Oncology",
+      "issn_l": "2234-943X",
+      "issn": [
+       "2234-943X"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320527",
+      "host_organization_name": "Frontiers Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320527"
+      ],
+      "host_organization_lineage_names": [
+       "Frontiers Media"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Frontiers in Oncology",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Good health and well-being",
+      "id": "https://metadata.un.org/sdg/3",
+      "score": 0.9763000011444092
+     }
+    ],
+    "study_designs": [
+     {
+      "display_name": "Case Report",
+      "id": "https://openalex.org/study-designs/case-report"
+     }
+    ],
+    "awards": [
+     {
+      "id": "https://openalex.org/G1579911067",
+      "display_name": "携带livin α与成纤维细胞激活蛋白α双基因的重组腺病毒感染鼠树突状细胞抗Lewis肺癌的免疫研究",
+      "funder_award_id": "81160294",
+      "funder_id": "https://openalex.org/F4320321001",
+      "funder_display_name": "National Natural Science Foundation of China"
+     },
+     {
+      "id": "https://openalex.org/G5744225688",
+      "display_name": "携带表位优化的livin α基因树突状细胞疫苗抗人肺癌作用及其机制研究",
+      "funder_award_id": "81960425",
+      "funder_id": "https://openalex.org/F4320321001",
+      "funder_display_name": "National Natural Science Foundation of China"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320321001",
+      "display_name": "National Natural Science Foundation of China",
+      "ror": "https://ror.org/01h0zpd94"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4395045823.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4395045823.grobid-xml"
+    },
+    "referenced_works_count": 29,
+    "referenced_works": [
+     "https://openalex.org/W1987283660",
+     "https://openalex.org/W2061932411",
+     "https://openalex.org/W2078632352",
+     "https://openalex.org/W2560322684",
+     "https://openalex.org/W2586928801",
+     "https://openalex.org/W2782740441",
+     "https://openalex.org/W2792071154",
+     "https://openalex.org/W2886448569",
+     "https://openalex.org/W2904848906",
+     "https://openalex.org/W2905529840",
+     "https://openalex.org/W2952506496",
+     "https://openalex.org/W3039880104",
+     "https://openalex.org/W3101089668",
+     "https://openalex.org/W3110002524",
+     "https://openalex.org/W3118711697",
+     "https://openalex.org/W3137236253",
+     "https://openalex.org/W4207040509",
+     "https://openalex.org/W4214570914",
+     "https://openalex.org/W4223426944",
+     "https://openalex.org/W4280533169",
+     "https://openalex.org/W4281289792",
+     "https://openalex.org/W4283161969",
+     "https://openalex.org/W4296231573",
+     "https://openalex.org/W4308037223",
+     "https://openalex.org/W4311219767",
+     "https://openalex.org/W4321076614",
+     "https://openalex.org/W4386746837",
+     "https://openalex.org/W4388140817",
+     "https://openalex.org/W4392794154"
+    ],
+    "related_works": [
+     "https://openalex.org/W2792761572",
+     "https://openalex.org/W4295169077",
+     "https://openalex.org/W2995755044",
+     "https://openalex.org/W2901829617",
+     "https://openalex.org/W2792071154",
+     "https://openalex.org/W3173076954",
+     "https://openalex.org/W4412548466",
+     "https://openalex.org/W4399883272",
+     "https://openalex.org/W7221957143",
+     "https://openalex.org/W4404704680"
+    ],
+    "abstract_inverted_index": {
+     "Background:": [
+      0
+     ],
+     "Cases": [
+      1
+     ],
+     "of": [
+      2,
+      26,
+      36,
+      50,
+      99,
+      105,
+      168,
+      195,
+      204
+     ],
+     "ALK-rearranged": [
+      3
+     ],
+     "EGFR": [
+      4
+     ],
+     "wild-type": [
+      5,
+      84
+     ],
+     "lung": [
+      6,
+      13,
+      54
+     ],
+     "adenocarcinoma": [
+      7,
+      49
+     ],
+     "(LUAD)": [
+      8
+     ],
+     "transforming": [
+      9
+     ],
+     "into": [
+      10
+     ],
+     "small": [
+      11
+     ],
+     "cell": [
+      12
+     ],
+     "cancer": [
+      14
+     ],
+     "(SCLC)": [
+      15
+     ],
+     "are": [
+      16,
+      188
+     ],
+     "rarely": [
+      17
+     ],
+     "reported,": [
+      18
+     ],
+     "and": [
+      19,
+      66,
+      74,
+      83,
+      102,
+      124,
+      157
+     ],
+     "diagnosis": [
+      20
+     ],
+     "is": [
+      21,
+      30,
+      146
+     ],
+     "often": [
+      22,
+      31
+     ],
+     "delayed.": [
+      23
+     ],
+     "The": [
+      24
+     ],
+     "emergence": [
+      25
+     ],
+     "this": [
+      27
+     ],
+     "transformation": [
+      28,
+      125,
+      162
+     ],
+     "phenomenon": [
+      29
+     ],
+     "regarded": [
+      32
+     ],
+     "as": [
+      33,
+      164
+     ],
+     "a": [
+      34,
+      59,
+      165
+     ],
+     "consequence": [
+      35
+     ],
+     "acquired": [
+      37,
+      205
+     ],
+     "resistance": [
+      38,
+      121,
+      169
+     ],
+     "mechanisms.": [
+      39
+     ],
+     "Case": [
+      40
+     ],
+     "presentation:": [
+      41
+     ],
+     "A": [
+      42
+     ],
+     "47-year-old": [
+      43
+     ],
+     "male": [
+      44
+     ],
+     "diagnosed": [
+      45
+     ],
+     "with": [
+      46,
+      88,
+      133,
+      149,
+      154
+     ],
+     "poorly": [
+      47
+     ],
+     "differentiated": [
+      48
+     ],
+     "the": [
+      51,
+      106,
+      128,
+      138,
+      144,
+      173,
+      192,
+      201,
+      212
+     ],
+     "right": [
+      52
+     ],
+     "middle": [
+      53
+     ],
+     "(pT2N2M0,": [
+      55
+     ],
+     "stage": [
+      56
+     ],
+     "IIIA)": [
+      57
+     ],
+     "achieved": [
+      58
+     ],
+     "46-month": [
+      60
+     ],
+     "progression-free": [
+      61
+     ],
+     "survival": [
+      62
+     ],
+     "(PFS)": [
+      63
+     ],
+     "following": [
+      64
+     ],
+     "surgery": [
+      65
+     ],
+     "adjuvant": [
+      67
+     ],
+     "chemotherapy.": [
+      68
+     ],
+     "During": [
+      69
+     ],
+     "routine": [
+      70
+     ],
+     "follow-up,": [
+      71
+     ],
+     "tumor": [
+      72,
+      107
+     ],
+     "recurrence": [
+      73
+     ],
+     "metastasis": [
+      75
+     ],
+     "was": [
+      76
+     ],
+     "detected.": [
+      77
+     ],
+     "Genetic": [
+      78
+     ],
+     "testing": [
+      79
+     ],
+     "revealed": [
+      80
+     ],
+     "ALK": [
+      81
+     ],
+     "rearrangement": [
+      82
+     ],
+     "EGFR,": [
+      85
+     ],
+     "prompting": [
+      86
+     ],
+     "treatment": [
+      87,
+      196
+     ],
+     "ALK-TKIs.": [
+      89
+     ],
+     "In": [
+      90
+     ],
+     "May": [
+      91
+     ],
+     "2023,": [
+      92
+     ],
+     "abdominal": [
+      93
+     ],
+     "CT": [
+      94
+     ],
+     "scans": [
+      95
+     ],
+     "showed": [
+      96
+     ],
+     "significant": [
+      97
+     ],
+     "progression": [
+      98,
+      183
+     ],
+     "liver": [
+      100,
+      114
+     ],
+     "metastases": [
+      101
+     ],
+     "abnormal": [
+      103
+     ],
+     "elevation": [
+      104
+     ],
+     "marker": [
+      108
+     ],
+     "NSE.": [
+      109
+     ],
+     "Immunohistochemical": [
+      110
+     ],
+     "results": [
+      111
+     ],
+     "from": [
+      112
+     ],
+     "percutaneous": [
+      113
+     ],
+     "biopsy": [
+      115
+     ],
+     "indicated": [
+      116
+     ],
+     "metastatic": [
+      117
+     ],
+     "SCLC.": [
+      118
+     ],
+     "Results:": [
+      119
+     ],
+     "After": [
+      120
+     ],
+     "to": [
+      122,
+      126,
+      170,
+      198
+     ],
+     "ALK-TKIs": [
+      123
+     ],
+     "SCLC,": [
+      127,
+      136
+     ],
+     "patient": [
+      129,
+      145,
+      209
+     ],
+     "received": [
+      130
+     ],
+     "chemotherapy": [
+      131
+     ],
+     "combined": [
+      132
+     ],
+     "immunotherapy": [
+      134
+     ],
+     "for": [
+      135,
+      176
+     ],
+     "but": [
+      137
+     ],
+     "patient's": [
+      139
+     ],
+     "disease": [
+      140,
+      182
+     ],
+     "progressed": [
+      141
+     ],
+     "rapidly.": [
+      142
+     ],
+     "Currently,": [
+      143
+     ],
+     "being": [
+      147
+     ],
+     "treated": [
+      148
+     ],
+     "albumin-bound": [
+      150
+     ],
+     "paclitaxel": [
+      151
+     ],
+     "in": [
+      152,
+      179,
+      190,
+      211
+     ],
+     "combination": [
+      153
+     ],
+     "oral": [
+      155
+     ],
+     "erlotinib": [
+      156
+     ],
+     "remains": [
+      158
+     ],
+     "stable.": [
+      159
+     ],
+     "Conclusion:": [
+      160
+     ],
+     "Histological": [
+      161
+     ],
+     "emerges": [
+      163
+     ],
+     "compelling": [
+      166
+     ],
+     "mechanism": [
+      167
+     ],
+     "ALK-TKIs,": [
+      171
+     ],
+     "necessitating": [
+      172
+     ],
+     "utmost": [
+      174
+     ],
+     "urgency": [
+      175
+     ],
+     "repeat": [
+      177
+     ],
+     "biopsies": [
+      178,
+      187
+     ],
+     "patients": [
+      180
+     ],
+     "displaying": [
+      181
+     ],
+     "after": [
+      184
+     ],
+     "resistance.": [
+      185
+     ],
+     "These": [
+      186
+     ],
+     "pivotal": [
+      189
+     ],
+     "enabling": [
+      191
+     ],
+     "tailor-made": [
+      193
+     ],
+     "adaptation": [
+      194
+     ],
+     "regimens": [
+      197
+     ],
+     "effectively": [
+      199
+     ],
+     "counteract": [
+      200
+     ],
+     "assorted": [
+      202
+     ],
+     "mechanisms": [
+      203
+     ],
+     "resistance,": [
+      206
+     ],
+     "thus": [
+      207
+     ],
+     "optimizing": [
+      208
+     ],
+     "outcomes": [
+      210
+     ],
+     "battle": [
+      213
+     ],
+     "against": [
+      214
+     ],
+     "ALK-driven": [
+      215
+     ],
+     "malignancies.": [
+      216
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4395045823",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2024-04-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2082557336",
+    "doi": "https://doi.org/10.1038/sj.bjc.6690161",
+    "title": "Inactivation of the transforming growth factor β type II receptor in human small cell lung cancer cell lines",
+    "display_name": "Inactivation of the transforming growth factor β type II receptor in human small cell lung cancer cell lines",
+    "alternate_titles": [],
+    "relevance_score": 71.15682,
+    "publication_year": 1999,
+    "publication_date": "1999-02-12",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W2082557336",
+     "doi": "https://doi.org/10.1038/sj.bjc.6690161",
+     "mag": "2082557336",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/10098728",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/2362261"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1038/sj.bjc.6690161",
+     "doi": "https://doi.org/10.1038/sj.bjc.6690161",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1038/sj.bjc.6690161",
+     "pdf_url": "https://www.nature.com/articles/6690161.pdf",
+     "source": {
+      "id": "https://openalex.org/S62966998",
+      "display_name": "British Journal of Cancer",
+      "issn_l": "0007-0920",
+      "issn": [
+       "0007-0920",
+       "1532-1827"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "doyens",
+       "jufo-2",
+       "ki-jl-2",
+       "medline",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "British Journal of Cancer",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2082557336"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://www.nature.com/articles/6690161.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5077092166",
+       "display_name": "Susanne Hougaard",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802567020",
+        "display_name": "Copenhagen University Hospital",
+        "ror": "https://ror.org/05bpbnx46",
+        "country_code": "DK",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I2802567020"
+        ]
+       }
+      ],
+      "countries": [
+       "DK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "S Hougaard",
+      "raw_affiliation_strings": [
+       "Section for Radiation Biology, The Finsen Center, University Hospital of Copenhagen, Denmark"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Section for Radiation Biology, The Finsen Center, University Hospital of Copenhagen, Denmark",
+        "institution_ids": [
+         "https://openalex.org/I2802567020"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5088958720",
+       "display_name": "Peter H. Nørgaard",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0004-0241-1951",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-0241-1951"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802567020",
+        "display_name": "Copenhagen University Hospital",
+        "ror": "https://ror.org/05bpbnx46",
+        "country_code": "DK",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I2802567020"
+        ]
+       }
+      ],
+      "countries": [
+       "DK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "P Nørgaard",
+      "raw_affiliation_strings": [
+       "Section for Radiation Biology, The Finsen Center, University Hospital of Copenhagen, Copenhagen, Denmark"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Section for Radiation Biology, The Finsen Center, University Hospital of Copenhagen, Copenhagen, Denmark",
+        "institution_ids": [
+         "https://openalex.org/I2802567020"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5065168254",
+       "display_name": "Niels Abrahamsen",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802567020",
+        "display_name": "Copenhagen University Hospital",
+        "ror": "https://ror.org/05bpbnx46",
+        "country_code": "DK",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I2802567020"
+        ]
+       }
+      ],
+      "countries": [
+       "DK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "N Abrahamsen",
+      "raw_affiliation_strings": [
+       "Section for Radiation Biology, The Finsen Center, University Hospital of Copenhagen, Copenhagen, Denmark"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Section for Radiation Biology, The Finsen Center, University Hospital of Copenhagen, Copenhagen, Denmark",
+        "institution_ids": [
+         "https://openalex.org/I2802567020"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5045030798",
+       "display_name": "Harold L. Moses",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0116-0140",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0116-0140"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4390039299",
+        "display_name": "Vanderbilt-Ingram Cancer Center",
+        "ror": "https://ror.org/02rjj2m04",
+        "country_code": "US",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I4210162197",
+         "https://openalex.org/I4390039299",
+         "https://openalex.org/I901861585"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "H L Moses",
+      "raw_affiliation_strings": [
+       "Vanderbilt Cancer Center, Vanderbilt University, Nashville, Tennessee, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Vanderbilt Cancer Center, Vanderbilt University, Nashville, Tennessee, USA",
+        "institution_ids": [
+         "https://openalex.org/I200719446",
+         "https://openalex.org/I4390039299"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5023833711",
+       "display_name": "Mogens Spang‐Thomsen",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I124055696",
+        "display_name": "University of Copenhagen",
+        "ror": "https://ror.org/035b05819",
+        "country_code": "DK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I124055696"
+        ]
+       }
+      ],
+      "countries": [
+       "DK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "M Spang-Thomsen",
+      "raw_affiliation_strings": [
+       "Institute of Molecular Pathology, Copenhagen University, Copenhagen, Denmark"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute of Molecular Pathology, Copenhagen University, Copenhagen, Denmark",
+        "institution_ids": [
+         "https://openalex.org/I124055696"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5004172331",
+       "display_name": "Hans Skovgaard Poulsen",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9801-5387",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9801-5387"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802567020",
+        "display_name": "Copenhagen University Hospital",
+        "ror": "https://ror.org/05bpbnx46",
+        "country_code": "DK",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I2802567020"
+        ]
+       }
+      ],
+      "countries": [
+       "DK"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "H Skovgaard Poulsen",
+      "raw_affiliation_strings": [
+       "Section for Radiation Biology, The Finsen Center, University Hospital of Copenhagen, Copenhagen, Denmark"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Section for Radiation Biology, The Finsen Center, University Hospital of Copenhagen, Copenhagen, Denmark",
+        "institution_ids": [
+         "https://openalex.org/I2802567020"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 4,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5004172331"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I2802567020"
+    ],
+    "apc_list": {
+     "value": 5490,
+     "currency": "USD",
+     "value_usd": 5490
+    },
+    "apc_paid": {
+     "value": 5490,
+     "currency": "USD",
+     "value_usd": 5490
+    },
+    "fwci": 1.6186,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 69,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.82245446,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 92,
+     "max": 93
+    },
+    "biblio": {
+     "volume": "79",
+     "issue": "7-8",
+     "first_page": "1005",
+     "last_page": "1011"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11501",
+     "display_name": "TGF-β signaling in diseases",
+     "score": 0.9023000001907349,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1312",
+      "display_name": "Molecular Biology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/13",
+      "display_name": "Biochemistry, Genetics and Molecular Biology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11501",
+      "display_name": "TGF-β signaling in diseases",
+      "score": 0.9023000001907349,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1312",
+       "display_name": "Molecular Biology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/13",
+       "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12334",
+      "display_name": "Lung Cancer Research Studies",
+      "score": 0.062300000339746475,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10269",
+      "display_name": "Epigenetics and DNA Methylation",
+      "score": 0.00430000014603138,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1312",
+       "display_name": "Molecular Biology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/13",
+       "display_name": "Biochemistry, Genetics and Molecular Biology"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/transforming-growth-factor-beta-type-ii-receptor",
+      "display_name": "transforming growth factor beta type II receptor",
+      "score": 0.9290000200271606
+     },
+     {
+      "id": "https://openalex.org/keywords/small-cell-lung-cancer",
+      "display_name": "small cell lung cancer",
+      "score": 0.9539999961853027
+     },
+     {
+      "id": "https://openalex.org/keywords/receptor-inactivation",
+      "display_name": "receptor inactivation",
+      "score": 0.671999990940094
+     },
+     {
+      "id": "https://openalex.org/keywords/mutation",
+      "display_name": "genetic mutations",
+      "score": 0.4259999990463257
+     },
+     {
+      "id": "https://openalex.org/keywords/truncated-receptor",
+      "display_name": "truncated receptor",
+      "score": 0.4230000078678131
+     },
+     {
+      "id": "https://openalex.org/keywords/benzo-a-pyrene",
+      "display_name": "benzo[a]pyrene",
+      "score": 0.8679999709129333
+     },
+     {
+      "id": "https://openalex.org/keywords/cigarette-smoking",
+      "display_name": "cigarette smoking",
+      "score": 0.9649999737739563
+     },
+     {
+      "id": "https://openalex.org/keywords/dna-methylation",
+      "display_name": "DNA methylation",
+      "score": 0.6850000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/promoter-hypermethylation",
+      "display_name": "promoter hypermethylation",
+      "score": 0.8109999895095825
+     },
+     {
+      "id": "https://openalex.org/keywords/decitabine",
+      "display_name": "decitabine",
+      "score": 0.9369999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/tgf-beta-resistance",
+      "display_name": "TGF-beta resistance",
+      "score": 0.6000000238418579
+     },
+     {
+      "id": "https://openalex.org/keywords/gene-expression",
+      "display_name": "gene expression",
+      "score": 0.3709999918937683
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.6650095582008362
+     },
+     {
+      "id": "https://openalex.org/C153911025",
+      "wikidata": "https://www.wikidata.org/wiki/Q7202",
+      "display_name": "Molecular biology",
+      "level": 1,
+      "score": 0.6244827508926392
+     },
+     {
+      "id": "https://openalex.org/C170493617",
+      "wikidata": "https://www.wikidata.org/wiki/Q208467",
+      "display_name": "Receptor",
+      "level": 2,
+      "score": 0.5202916264533997
+     },
+     {
+      "id": "https://openalex.org/C501734568",
+      "wikidata": "https://www.wikidata.org/wiki/Q42918",
+      "display_name": "Mutation",
+      "level": 3,
+      "score": 0.4756436347961426
+     },
+     {
+      "id": "https://openalex.org/C81885089",
+      "wikidata": "https://www.wikidata.org/wiki/Q189082",
+      "display_name": "Cell culture",
+      "level": 2,
+      "score": 0.47340071201324463
+     },
+     {
+      "id": "https://openalex.org/C1491633281",
+      "wikidata": "https://www.wikidata.org/wiki/Q7868",
+      "display_name": "Cell",
+      "level": 2,
+      "score": 0.44596046209335327
+     },
+     {
+      "id": "https://openalex.org/C177707886",
+      "wikidata": "https://www.wikidata.org/wiki/Q48520",
+      "display_name": "Northern blot",
+      "level": 4,
+      "score": 0.4234878420829773
+     },
+     {
+      "id": "https://openalex.org/C502942594",
+      "wikidata": "https://www.wikidata.org/wiki/Q3421914",
+      "display_name": "Cancer research",
+      "level": 1,
+      "score": 0.4039847254753113
+     },
+     {
+      "id": "https://openalex.org/C104317684",
+      "wikidata": "https://www.wikidata.org/wiki/Q7187",
+      "display_name": "Gene",
+      "level": 2,
+      "score": 0.33066093921661377
+     },
+     {
+      "id": "https://openalex.org/C150194340",
+      "wikidata": "https://www.wikidata.org/wiki/Q26972",
+      "display_name": "Gene expression",
+      "level": 3,
+      "score": 0.3148512840270996
+     },
+     {
+      "id": "https://openalex.org/C54355233",
+      "wikidata": "https://www.wikidata.org/wiki/Q7162",
+      "display_name": "Genetics",
+      "level": 1,
+      "score": 0.249098002910614
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D000077294",
+      "descriptor_name": "Receptor, Transforming Growth Factor-beta Type II",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D008745",
+      "descriptor_name": "Methylation",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D012333",
+      "descriptor_name": "RNA, Messenger",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D014407",
+      "descriptor_name": "Tumor Cells, Cultured",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D015139",
+      "descriptor_name": "Blotting, Southern",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D015152",
+      "descriptor_name": "Blotting, Northern",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D016296",
+      "descriptor_name": "Mutagenesis",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D017346",
+      "descriptor_name": "Protein Serine-Threonine Kinases",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D018125",
+      "descriptor_name": "Receptors, Transforming Growth Factor beta",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D018125",
+      "descriptor_name": "Receptors, Transforming Growth Factor beta",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D018288",
+      "descriptor_name": "Carcinoma, Small Cell",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D018807",
+      "descriptor_name": "Polymorphism, Single-Stranded Conformational",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     }
+    ],
+    "locations_count": 5,
+    "locations": [
+     {
+      "id": "doi:10.1038/sj.bjc.6690161",
+      "doi": "https://doi.org/10.1038/sj.bjc.6690161",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1038/sj.bjc.6690161",
+      "pdf_url": "https://www.nature.com/articles/6690161.pdf",
+      "source": {
+       "id": "https://openalex.org/S62966998",
+       "display_name": "British Journal of Cancer",
+       "issn_l": "0007-0920",
+       "issn": [
+        "0007-0920",
+        "1532-1827"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-b",
+        "doyens",
+        "jufo-2",
+        "ki-jl-2",
+        "medline",
+        "norway-2",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319965",
+       "host_organization_name": "Springer Nature",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "Springer Nature"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "British Journal of Cancer",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:2362261",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2362261/",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Br J Cancer",
+      "raw_type": "Text"
+     },
+     {
+      "id": "pmid:10098728",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/10098728",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "British journal of cancer",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:pure.atira.dk:openaire_cris_publications/7fad56c0-64b8-11de-8bc9-000ea68e967b",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://curis.ku.dk/portal/da/publications/inactivation-of-the-transforming-growth-factor-beta-type-ii-receptor-in-human-small-cell-lung-cancer-cell-lines(7fad56c0-64b8-11de-8bc9-000ea68e967b).html",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401983",
+       "display_name": "Research at the University of Copenhagen (University of Copenhagen)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I124055696",
+       "host_organization_name": "University of Copenhagen",
+       "host_organization_lineage": [
+        "https://openalex.org/I124055696"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Hougaard, S, Nørgaard, P, Abrahamsen, N, Moses, H L, Spang-Thomsen, M & Skovgaard Poulsen, H 1999, 'Inactivation of the transforming growth factor beta type II receptor in human small cell lung cancer cell lines', British Journal of Cancer, vol. 79, no. 7-8, pp. 1005-11. https://doi.org/10.1038/sj.bjc.6690161",
+      "raw_type": "info:eu-repo/semantics/article"
+     },
+     {
+      "id": "pmh:oai:CiteSeerX.psu:10.1.1.280.8040",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.280.8040",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "ftp://ftp.ncbi.nlm.nih.gov/pub/pmc/bf/c0/Br_J_Cancer_1999_Mar_79(7_8)_1005-1011.tar.gz",
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1038/sj.bjc.6690161",
+     "doi": "https://doi.org/10.1038/sj.bjc.6690161",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1038/sj.bjc.6690161",
+     "pdf_url": "https://www.nature.com/articles/6690161.pdf",
+     "source": {
+      "id": "https://openalex.org/S62966998",
+      "display_name": "British Journal of Cancer",
+      "issn_l": "0007-0920",
+      "issn": [
+       "0007-0920",
+       "1532-1827"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "doyens",
+       "jufo-2",
+       "ki-jl-2",
+       "medline",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "British Journal of Cancer",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Good health and well-being",
+      "id": "https://metadata.un.org/sdg/3",
+      "score": 0.9763000011444092
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2082557336.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2082557336.grobid-xml"
+    },
+    "referenced_works_count": 40,
+    "referenced_works": [
+     "https://openalex.org/W1458161053",
+     "https://openalex.org/W1494055834",
+     "https://openalex.org/W1505037861",
+     "https://openalex.org/W1509080510",
+     "https://openalex.org/W1529983307",
+     "https://openalex.org/W1530163318",
+     "https://openalex.org/W1533247917",
+     "https://openalex.org/W1548572642",
+     "https://openalex.org/W1559400457",
+     "https://openalex.org/W1569695475",
+     "https://openalex.org/W1603332736",
+     "https://openalex.org/W1608169825",
+     "https://openalex.org/W1665402587",
+     "https://openalex.org/W1778117100",
+     "https://openalex.org/W1976056213",
+     "https://openalex.org/W1994465355",
+     "https://openalex.org/W1999284192",
+     "https://openalex.org/W2003918448",
+     "https://openalex.org/W2017971301",
+     "https://openalex.org/W2019050177",
+     "https://openalex.org/W2024982360",
+     "https://openalex.org/W2026460094",
+     "https://openalex.org/W2036143395",
+     "https://openalex.org/W2040626587",
+     "https://openalex.org/W2049490719",
+     "https://openalex.org/W2050400539",
+     "https://openalex.org/W2055284652",
+     "https://openalex.org/W2092513068",
+     "https://openalex.org/W2092885392",
+     "https://openalex.org/W2105962758",
+     "https://openalex.org/W2111352056",
+     "https://openalex.org/W2115585977",
+     "https://openalex.org/W2122580718",
+     "https://openalex.org/W2130596897",
+     "https://openalex.org/W2131211068",
+     "https://openalex.org/W2137393673",
+     "https://openalex.org/W2150697333",
+     "https://openalex.org/W2156022038",
+     "https://openalex.org/W2330151932",
+     "https://openalex.org/W4211166816"
+    ],
+    "related_works": [
+     "https://openalex.org/W1458161053",
+     "https://openalex.org/W2054801091",
+     "https://openalex.org/W2017971301",
+     "https://openalex.org/W2099758265",
+     "https://openalex.org/W2013482449",
+     "https://openalex.org/W1603332736",
+     "https://openalex.org/W2408591805",
+     "https://openalex.org/W2367497246",
+     "https://openalex.org/W2153141626"
+    ],
+    "abstract_inverted_index": {
+     "Transforming": [
+      0
+     ],
+     "growth": [
+      1,
+      7
+     ],
+     "factor": [
+      2
+     ],
+     "beta": [
+      3
+     ],
+     "(TGF-beta)": [
+      4
+     ],
+     "exerts": [
+      5
+     ],
+     "a": [
+      6,
+      119,
+      137,
+      145,
+      172
+     ],
+     "inhibitory": [
+      8
+     ],
+     "effect": [
+      9
+     ],
+     "on": [
+      10
+     ],
+     "many": [
+      11
+     ],
+     "cell": [
+      12,
+      47,
+      67,
+      84,
+      127,
+      232,
+      292
+     ],
+     "types": [
+      13,
+      18,
+      44
+     ],
+     "through": [
+      14
+     ],
+     "binding": [
+      15
+     ],
+     "to": [
+      16,
+      28,
+      31,
+      57,
+      96,
+      121,
+      168,
+      170,
+      182,
+      204,
+      263,
+      273
+     ],
+     "two": [
+      17,
+      230
+     ],
+     "of": [
+      19,
+      33,
+      53,
+      61,
+      82,
+      91,
+      114,
+      144,
+      148,
+      154,
+      174,
+      199,
+      209,
+      223,
+      246,
+      256,
+      267,
+      275,
+      289,
+      303,
+      310
+     ],
+     "receptors,": [
+      20
+     ],
+     "the": [
+      21,
+      59,
+      89,
+      100,
+      115,
+      155,
+      197,
+      210,
+      224,
+      276,
+      290,
+      294,
+      308,
+      311
+     ],
+     "type": [
+      22,
+      34
+     ],
+     "I": [
+      23
+     ],
+     "and": [
+      24,
+      185,
+      265,
+      297
+     ],
+     "II": [
+      25,
+      35
+     ],
+     "receptors.": [
+      26
+     ],
+     "Resistance": [
+      27
+     ],
+     "TGF-beta": [
+      29
+     ],
+     "due": [
+      30,
+      95,
+      203,
+      262,
+      272
+     ],
+     "lack": [
+      32,
+      198,
+      255
+     ],
+     "receptor": [
+      36
+     ],
+     "(RII)": [
+      37
+     ],
+     "has": [
+      38,
+      158,
+      165,
+      179
+     ],
+     "been": [
+      39,
+      161,
+      166,
+      180
+     ],
+     "described": [
+      40
+     ],
+     "in": [
+      41,
+      65,
+      80,
+      125,
+      141,
+      163,
+      191,
+      229,
+      253,
+      286,
+      301
+     ],
+     "some": [
+      42
+     ],
+     "cancer": [
+      43,
+      49
+     ],
+     "including": [
+      45
+     ],
+     "small": [
+      46
+     ],
+     "lung": [
+      48
+     ],
+     "(SCLC).": [
+      50
+     ],
+     "The": [
+      51,
+      152,
+      219
+     ],
+     "purpose": [
+      52
+     ],
+     "this": [
+      54
+     ],
+     "study": [
+      55
+     ],
+     "was": [
+      56,
+      77,
+      94,
+      194,
+      202,
+      227,
+      270,
+      318
+     ],
+     "examine": [
+      58
+     ],
+     "cause": [
+      60
+     ],
+     "absent": [
+      62,
+      304
+     ],
+     "RII": [
+      63,
+      74,
+      92,
+      116,
+      147,
+      178,
+      200,
+      211,
+      225,
+      247,
+      257,
+      268,
+      277,
+      295,
+      305
+     ],
+     "expression": [
+      64,
+      76,
+      201,
+      245
+     ],
+     "SCLC": [
+      66,
+      231,
+      254,
+      291
+     ],
+     "lines.": [
+      68,
+      85
+     ],
+     "Northern": [
+      69
+     ],
+     "blot": [
+      70,
+      207
+     ],
+     "analysis": [
+      71,
+      208
+     ],
+     "showed": [
+      72
+     ],
+     "that": [
+      73,
+      252,
+      285,
+      316
+     ],
+     "RNA": [
+      75
+     ],
+     "very": [
+      78
+     ],
+     "weak": [
+      79
+     ],
+     "16": [
+      81
+     ],
+     "21": [
+      83
+     ],
+     "To": [
+      86
+     ],
+     "investigate": [
+      87
+     ],
+     "if": [
+      88
+     ],
+     "absence": [
+      90
+     ],
+     "transcript": [
+      93
+     ],
+     "mutations,": [
+      97,
+      104
+     ],
+     "we": [
+      98
+     ],
+     "screened": [
+      99
+     ],
+     "poly-A": [
+      101
+     ],
+     "tract": [
+      102
+     ],
+     "for": [
+      103,
+      112
+     ],
+     "but": [
+      105
+     ],
+     "no": [
+      106
+     ],
+     "mutations": [
+      107,
+      113,
+      264
+     ],
+     "were": [
+      108
+     ],
+     "detected.": [
+      109
+     ],
+     "Additional": [
+      110
+     ],
+     "screening": [
+      111
+     ],
+     "gene": [
+      117,
+      226,
+      296
+     ],
+     "revealed": [
+      118
+     ],
+     "GG": [
+      120
+     ],
+     "TT": [
+      122
+     ],
+     "base": [
+      123
+     ],
+     "substitution": [
+      124
+     ],
+     "one": [
+      126
+     ],
+     "line,": [
+      128
+     ],
+     "which": [
+      129,
+      157
+     ],
+     "did": [
+      130,
+      213,
+      242
+     ],
+     "not": [
+      131,
+      159,
+      214,
+      243,
+      260,
+      271
+     ],
+     "express": [
+      132
+     ],
+     "RII.": [
+      133
+     ],
+     "This": [
+      134
+     ],
+     "mutation": [
+      135,
+      312
+     ],
+     "generates": [
+      136
+     ],
+     "stop": [
+      138
+     ],
+     "codon": [
+      139
+     ],
+     "resulting": [
+      140
+     ],
+     "predicted": [
+      142
+     ],
+     "synthesis": [
+      143
+     ],
+     "truncated": [
+      146
+     ],
+     "219": [
+      149
+     ],
+     "amino": [
+      150
+     ],
+     "acids.": [
+      151
+     ],
+     "nature": [
+      153,
+      309
+     ],
+     "mutation,": [
+      156
+     ],
+     "previously": [
+      160
+     ],
+     "observed": [
+      162
+     ],
+     "RII,": [
+      164
+     ],
+     "linked": [
+      167
+     ],
+     "exposure": [
+      169
+     ],
+     "benzo[a]-pyrene,": [
+      171
+     ],
+     "component": [
+      173
+     ],
+     "cigarette": [
+      175,
+      321
+     ],
+     "smoke.": [
+      176
+     ],
+     "Since": [
+      177
+     ],
+     "mapped": [
+      181
+     ],
+     "chromosome": [
+      183
+     ],
+     "3p22": [
+      184
+     ],
+     "nearby": [
+      186
+     ],
+     "loci": [
+      187
+     ],
+     "are": [
+      188
+     ],
+     "often": [
+      189
+     ],
+     "hypermethylated": [
+      190
+     ],
+     "SCLC,": [
+      192
+     ],
+     "it": [
+      193,
+      317
+     ],
+     "examined": [
+      195
+     ],
+     "whether": [
+      196
+     ],
+     "hypermethylation.": [
+      205
+     ],
+     "Southern": [
+      206
+     ],
+     "promoter": [
+      212,
+      278,
+      298
+     ],
+     "show": [
+      215,
+      284
+     ],
+     "altered": [
+      216,
+      228
+     ],
+     "methylation": [
+      217
+     ],
+     "patterns.": [
+      218
+     ],
+     "restriction": [
+      220
+     ],
+     "endonuclease": [
+      221
+     ],
+     "pattern": [
+      222
+     ],
+     "lines": [
+      233
+     ],
+     "when": [
+      234
+     ],
+     "digested": [
+      235
+     ],
+     "with": [
+      236,
+      240
+     ],
+     "Smal.": [
+      237
+     ],
+     "However,": [
+      238,
+      307
+     ],
+     "treatment": [
+      239
+     ],
+     "5-aza-2'-deoxycytidine": [
+      241
+     ],
+     "induce": [
+      244
+     ],
+     "mRNA.": [
+      248
+     ],
+     "Our": [
+      249
+     ],
+     "results": [
+      250
+     ],
+     "indicate": [
+      251
+     ],
+     "mRNA": [
+      258
+     ],
+     "is": [
+      259,
+      299
+     ],
+     "commonly": [
+      261
+     ],
+     "inactivation": [
+      266
+     ],
+     "transcription": [
+      269
+     ],
+     "hypermethylation": [
+      274
+     ],
+     "or": [
+      279
+     ],
+     "gene.": [
+      280
+     ],
+     "Thus,": [
+      281
+     ],
+     "these": [
+      282
+     ],
+     "data": [
+      283
+     ],
+     "most": [
+      287
+     ],
+     "cases": [
+      288
+     ],
+     "lines,": [
+      293
+     ],
+     "intact": [
+      300
+     ],
+     "spite": [
+      302
+     ],
+     "expression.": [
+      306
+     ],
+     "found": [
+      313
+     ],
+     "could": [
+      314
+     ],
+     "suggest": [
+      315
+     ],
+     "caused": [
+      319
+     ],
+     "by": [
+      320
+     ],
+     "smoking.": [
+      322
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2082557336",
+    "counts_by_year": [
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2015,
+      "cited_by_count": 5
+     },
+     {
+      "year": 2013,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2012,
+      "cited_by_count": 3
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2016-06-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2735375447",
+    "doi": "https://doi.org/10.1016/j.lungcan.2017.07.012",
+    "title": "Lack of response to nivolumab in a patient with EGFR -mutant non-small cell lung cancer adenocarcinoma sub-type transformed to small cell lung cancer",
+    "display_name": "Lack of response to nivolumab in a patient with EGFR -mutant non-small cell lung cancer adenocarcinoma sub-type transformed to small cell lung cancer",
+    "alternate_titles": [],
+    "relevance_score": 68.4195,
+    "publication_year": 2017,
+    "publication_date": "2017-07-11",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W2735375447",
+     "doi": "https://doi.org/10.1016/j.lungcan.2017.07.012",
+     "mag": "2735375447",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/28838401"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1016/j.lungcan.2017.07.012",
+     "doi": "https://doi.org/10.1016/j.lungcan.2017.07.012",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1016/j.lungcan.2017.07.012",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S100767427",
+      "display_name": "Lung Cancer",
+      "issn_l": "0169-5002",
+      "issn": [
+       "0169-5002",
+       "1872-8332"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "dongbi-b",
+       "doyens",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Lung Cancer",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2735375447"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "http://hdl.handle.net/10044/1/54235",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5032327420",
+       "display_name": "Nadza Tokaca",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7825-4404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7825-4404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210121186",
+        "display_name": "Royal Marsden Hospital",
+        "ror": "https://ror.org/034vb5t35",
+        "country_code": "GB",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1325846038",
+         "https://openalex.org/I4210121186"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nadza Tokaca",
+      "raw_affiliation_strings": [
+       "Lung Unit, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lung Unit, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I4210121186"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5110174799",
+       "display_name": "Andrew Charles Wotherspoon",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0240-387X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0240-387X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210121186",
+        "display_name": "Royal Marsden Hospital",
+        "ror": "https://ror.org/034vb5t35",
+        "country_code": "GB",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1325846038",
+         "https://openalex.org/I4210121186"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Andrew Wotherspoon",
+      "raw_affiliation_strings": [
+       "Department of Histopathology, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Histopathology, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I4210121186"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5090076776",
+       "display_name": "Andrew Gordon Nicholson",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3257-102X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3257-102X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210096640",
+        "display_name": "Royal Brompton Hospital",
+        "ror": "https://ror.org/00cv4n034",
+        "country_code": "GB",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I2800036501",
+         "https://openalex.org/I4210096640"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I47508984",
+        "display_name": "Imperial College London",
+        "ror": "https://ror.org/041kmwe10",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I47508984"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Andrew G. Nicholson",
+      "raw_affiliation_strings": [
+       "Department of Histopathology, Royal Brompton Hospital, Sydney Street, London, SW3 6NP, United Kingdom; National Heart and Lung Institute, Imperial College London, Cale Street, London, SW3 6LY, United Kingdom",
+       "Department of Histopathology, Royal Brompton Hospital, Sydney Street, London, SW3 6NP, United Kingdom",
+       "National Heart and Lung Institute, Imperial College London, Cale Street, London, SW3 6LY, United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Histopathology, Royal Brompton Hospital, Sydney Street, London, SW3 6NP, United Kingdom; National Heart and Lung Institute, Imperial College London, Cale Street, London, SW3 6LY, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I4210096640",
+         "https://openalex.org/I47508984"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Histopathology, Royal Brompton Hospital, Sydney Street, London, SW3 6NP, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I4210096640"
+        ]
+       },
+       {
+        "raw_affiliation_string": "National Heart and Lung Institute, Imperial College London, Cale Street, London, SW3 6LY, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I47508984"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5008231530",
+       "display_name": "Nicos Fotiadis",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0722-1386",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0722-1386"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1325846038",
+        "display_name": "Royal Marsden NHS Foundation Trust",
+        "ror": "https://ror.org/0008wzh48",
+        "country_code": "GB",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1325846038"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4210121186",
+        "display_name": "Royal Marsden Hospital",
+        "ror": "https://ror.org/034vb5t35",
+        "country_code": "GB",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1325846038",
+         "https://openalex.org/I4210121186"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nicos Fotiadis",
+      "raw_affiliation_strings": [
+       "Department of Interventional Radiology, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Interventional Radiology, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I1325846038",
+         "https://openalex.org/I4210121186"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5008381135",
+       "display_name": "Lisa A. Thompson",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0083-8009",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0083-8009"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I142947616",
+        "display_name": "Institute of Cancer Research",
+        "ror": "https://ror.org/043jzw605",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I142947616"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Lisa Thompson",
+      "raw_affiliation_strings": [
+       "The Centre of Molecular Pathology, Institute of Cancer Research, Downs Road, Sutton, SM2 5PT, United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "The Centre of Molecular Pathology, Institute of Cancer Research, Downs Road, Sutton, SM2 5PT, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I142947616"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5048231332",
+       "display_name": "Sanjay Popat",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2087-4963",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2087-4963"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210121186",
+        "display_name": "Royal Marsden Hospital",
+        "ror": "https://ror.org/034vb5t35",
+        "country_code": "GB",
+        "type": "healthcare",
+        "lineage": [
+         "https://openalex.org/I1325846038",
+         "https://openalex.org/I4210121186"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I47508984",
+        "display_name": "Imperial College London",
+        "ror": "https://ror.org/041kmwe10",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I47508984"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Sanjay Popat",
+      "raw_affiliation_strings": [
+       "Lung Unit, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom; National Heart and Lung Institute, Imperial College London, Cale Street, London, SW3 6LY, United Kingdom. Electronic address: sanjay.popat@rmh.nhs.uk",
+       "Lung Unit, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom",
+       "National Heart and Lung Institute, Imperial College London, Cale Street, London, SW3 6LY, United Kingdom"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lung Unit, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom; National Heart and Lung Institute, Imperial College London, Cale Street, London, SW3 6LY, United Kingdom. Electronic address: sanjay.popat@rmh.nhs.uk",
+        "institution_ids": [
+         "https://openalex.org/I4210121186",
+         "https://openalex.org/I47508984"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Lung Unit, Royal Marsden Hospital, Fulham Road, London, SW3 6JJ, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I4210121186"
+        ]
+       },
+       {
+        "raw_affiliation_string": "National Heart and Lung Institute, Imperial College London, Cale Street, London, SW3 6LY, United Kingdom",
+        "institution_ids": [
+         "https://openalex.org/I47508984"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 5,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5048231332"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4210121186",
+     "https://openalex.org/I47508984"
+    ],
+    "apc_list": {
+     "value": 3390,
+     "currency": "USD",
+     "value_usd": 3390
+    },
+    "apc_paid": null,
+    "fwci": 1.2905,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 31,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.78746415,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 90,
+     "max": 91
+    },
+    "biblio": {
+     "volume": "111",
+     "issue": null,
+     "first_page": "65",
+     "last_page": "68"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10417",
+     "display_name": "Lung Cancer Treatments and Mutations",
+     "score": 0.9911999702453613,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2740",
+      "display_name": "Pulmonary and Respiratory Medicine"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10417",
+      "display_name": "Lung Cancer Treatments and Mutations",
+      "score": 0.9911999702453613,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2740",
+       "display_name": "Pulmonary and Respiratory Medicine"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12334",
+      "display_name": "Lung Cancer Research Studies",
+      "score": 0.007899999618530273,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10158",
+      "display_name": "Cancer Immunotherapy and Biomarkers",
+      "score": 0.0003000000142492354,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2730",
+       "display_name": "Oncology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/27",
+       "display_name": "Medicine"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/nivolumab",
+      "display_name": "nivolumab",
+      "score": 0.9700000286102295
+     },
+     {
+      "id": "https://openalex.org/keywords/egfr-mutant-non-small-cell-lung-cancer",
+      "display_name": "EGFR-mutant non-small cell lung cancer",
+      "score": 0.9319999814033508
+     },
+     {
+      "id": "https://openalex.org/keywords/small-cell-lung-cancer-transformation",
+      "display_name": "small cell lung cancer transformation",
+      "score": 0.8629999756813049
+     },
+     {
+      "id": "https://openalex.org/keywords/acquired-resistance",
+      "display_name": "acquired resistance",
+      "score": 0.5410000085830688
+     },
+     {
+      "id": "https://openalex.org/keywords/egfr-tyrosine-kinase-inhibitors",
+      "display_name": "EGFR tyrosine kinase inhibitors",
+      "score": 0.9139999747276306
+     },
+     {
+      "id": "https://openalex.org/keywords/immune-checkpoint-inhibitors",
+      "display_name": "immune checkpoint inhibitors",
+      "score": 0.5059999823570251
+     },
+     {
+      "id": "https://openalex.org/keywords/treatment-non-response",
+      "display_name": "treatment non-response",
+      "score": 0.6460000276565552
+     },
+     {
+      "id": "https://openalex.org/keywords/lung-adenocarcinoma",
+      "display_name": "lung adenocarcinoma",
+      "score": 0.8379999995231628
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2780030458",
+      "wikidata": "https://www.wikidata.org/wiki/Q7041828",
+      "display_name": "Nivolumab",
+      "level": 4,
+      "score": 0.9142892360687256
+     },
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.8652321100234985
+     },
+     {
+      "id": "https://openalex.org/C2776256026",
+      "wikidata": "https://www.wikidata.org/wiki/Q47912",
+      "display_name": "Lung cancer",
+      "level": 2,
+      "score": 0.7772202491760254
+     },
+     {
+      "id": "https://openalex.org/C2781182431",
+      "wikidata": "https://www.wikidata.org/wiki/Q356033",
+      "display_name": "Adenocarcinoma",
+      "level": 3,
+      "score": 0.6430272459983826
+     },
+     {
+      "id": "https://openalex.org/C143998085",
+      "wikidata": "https://www.wikidata.org/wiki/Q162555",
+      "display_name": "Oncology",
+      "level": 1,
+      "score": 0.5959702730178833
+     },
+     {
+      "id": "https://openalex.org/C502942594",
+      "wikidata": "https://www.wikidata.org/wiki/Q3421914",
+      "display_name": "Cancer research",
+      "level": 1,
+      "score": 0.557288646697998
+     },
+     {
+      "id": "https://openalex.org/C143065580",
+      "wikidata": "https://www.wikidata.org/wiki/Q3285695",
+      "display_name": "Mutant",
+      "level": 3,
+      "score": 0.5406605005264282
+     },
+     {
+      "id": "https://openalex.org/C1491633281",
+      "wikidata": "https://www.wikidata.org/wiki/Q7868",
+      "display_name": "Cell",
+      "level": 2,
+      "score": 0.44260966777801514
+     },
+     {
+      "id": "https://openalex.org/C126322002",
+      "wikidata": "https://www.wikidata.org/wiki/Q11180",
+      "display_name": "Internal medicine",
+      "level": 1,
+      "score": 0.42359238862991333
+     },
+     {
+      "id": "https://openalex.org/C121608353",
+      "wikidata": "https://www.wikidata.org/wiki/Q12078",
+      "display_name": "Cancer",
+      "level": 2,
+      "score": 0.3883500099182129
+     },
+     {
+      "id": "https://openalex.org/C2777701055",
+      "wikidata": "https://www.wikidata.org/wiki/Q1427096",
+      "display_name": "Immunotherapy",
+      "level": 3,
+      "score": 0.28705841302871704
+     },
+     {
+      "id": "https://openalex.org/C104317684",
+      "wikidata": "https://www.wikidata.org/wiki/Q7187",
+      "display_name": "Gene",
+      "level": 2,
+      "score": 0.0822288990020752
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.06644466519355774
+     },
+     {
+      "id": "https://openalex.org/C54355233",
+      "wikidata": "https://www.wikidata.org/wiki/Q7162",
+      "display_name": "Genetics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C55493867",
+      "wikidata": "https://www.wikidata.org/wiki/Q7094",
+      "display_name": "Biochemistry",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D000072078",
+      "descriptor_name": "Positron Emission Tomography Computed Tomography",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D000077594",
+      "descriptor_name": "Nivolumab",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D000911",
+      "descriptor_name": "Antibodies, Monoclonal",
+      "qualifier_ui": "Q000494",
+      "qualifier_name": "pharmacology",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D000911",
+      "descriptor_name": "Antibodies, Monoclonal",
+      "qualifier_ui": "Q000627",
+      "qualifier_name": "therapeutic use",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D000971",
+      "descriptor_name": "Antineoplastic Combined Chemotherapy Protocols",
+      "qualifier_ui": "Q000627",
+      "qualifier_name": "therapeutic use",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D001706",
+      "descriptor_name": "Biopsy",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D002289",
+      "descriptor_name": "Carcinoma, Non-Small-Cell Lung",
+      "qualifier_ui": "Q000175",
+      "qualifier_name": "diagnosis",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D002289",
+      "descriptor_name": "Carcinoma, Non-Small-Cell Lung",
+      "qualifier_ui": "Q000188",
+      "qualifier_name": "drug therapy",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D002289",
+      "descriptor_name": "Carcinoma, Non-Small-Cell Lung",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D002289",
+      "descriptor_name": "Carcinoma, Non-Small-Cell Lung",
+      "qualifier_ui": "Q000473",
+      "qualifier_name": "pathology",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D002471",
+      "descriptor_name": "Cell Transformation, Neoplastic",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D005260",
+      "descriptor_name": "Female",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000175",
+      "qualifier_name": "diagnosis",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000188",
+      "qualifier_name": "drug therapy",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D008175",
+      "descriptor_name": "Lung Neoplasms",
+      "qualifier_ui": "Q000473",
+      "qualifier_name": "pathology",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D008875",
+      "descriptor_name": "Middle Aged",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D009154",
+      "descriptor_name": "Mutation",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D016896",
+      "descriptor_name": "Treatment Outcome",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D018450",
+      "descriptor_name": "Disease Progression",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D019008",
+      "descriptor_name": "Drug Resistance, Neoplasm",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D055752",
+      "descriptor_name": "Small Cell Lung Carcinoma",
+      "qualifier_ui": "Q000175",
+      "qualifier_name": "diagnosis",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D055752",
+      "descriptor_name": "Small Cell Lung Carcinoma",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D055752",
+      "descriptor_name": "Small Cell Lung Carcinoma",
+      "qualifier_ui": "Q000473",
+      "qualifier_name": "pathology",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D066246",
+      "descriptor_name": "ErbB Receptors",
+      "qualifier_ui": "Q000235",
+      "qualifier_name": "genetics",
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D066246",
+      "descriptor_name": "ErbB Receptors",
+      "qualifier_ui": "Q000378",
+      "qualifier_name": "metabolism",
+      "is_major_topic": true
+     }
+    ],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.1016/j.lungcan.2017.07.012",
+      "doi": "https://doi.org/10.1016/j.lungcan.2017.07.012",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1016/j.lungcan.2017.07.012",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S100767427",
+       "display_name": "Lung Cancer",
+       "issn_l": "0169-5002",
+       "issn": [
+        "0169-5002",
+        "1872-8332"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-b",
+        "doyens",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320990",
+       "host_organization_name": "Elsevier BV",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320990"
+       ],
+       "host_organization_lineage_names": [
+        "Elsevier BV"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Lung Cancer",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmid:28838401",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/28838401",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Lung cancer (Amsterdam, Netherlands)",
+      "raw_type": "Case Reports"
+     },
+     {
+      "id": "pmh:oai:spiral.imperial.ac.uk:10044/1/54235",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://hdl.handle.net/10044/1/54235",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401396",
+       "display_name": "Spiral (Imperial College London)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I47508984",
+       "host_organization_name": "Imperial College London",
+       "host_organization_lineage": [
+        "https://openalex.org/I47508984"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "68",
+      "raw_type": "Journal Article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:spiral.imperial.ac.uk:10044/1/54235",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/10044/1/54235",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401396",
+      "display_name": "Spiral (Imperial College London)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I47508984",
+      "host_organization_name": "Imperial College London",
+      "host_organization_lineage": [
+       "https://openalex.org/I47508984"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "68",
+     "raw_type": "Journal Article"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Good health and well-being",
+      "id": "https://metadata.un.org/sdg/3",
+      "score": 0.9763000011444092
+     }
+    ],
+    "study_designs": [
+     {
+      "display_name": "Case Report",
+      "id": "https://openalex.org/study-designs/case-report"
+     }
+    ],
+    "awards": [],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320338030",
+      "display_name": "Institute of Cancer Research",
+      "ror": "https://ror.org/00dpztj76"
+     },
+     {
+      "id": "https://openalex.org/F7017704138",
+      "display_name": "Niilo Helanderin Säätiö",
+      "ror": null
+     }
+    ],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 17,
+    "referenced_works": [
+     "https://openalex.org/W1980497534",
+     "https://openalex.org/W1985941120",
+     "https://openalex.org/W2008366109",
+     "https://openalex.org/W2061932411",
+     "https://openalex.org/W2104347254",
+     "https://openalex.org/W2123918574",
+     "https://openalex.org/W2142350570",
+     "https://openalex.org/W2156353875",
+     "https://openalex.org/W2198093519",
+     "https://openalex.org/W2205987892",
+     "https://openalex.org/W2400514548",
+     "https://openalex.org/W2418354692",
+     "https://openalex.org/W2527905628",
+     "https://openalex.org/W2537667878",
+     "https://openalex.org/W2567564314",
+     "https://openalex.org/W2567873306",
+     "https://openalex.org/W2587674712"
+    ],
+    "related_works": [
+     "https://openalex.org/W2008366109",
+     "https://openalex.org/W2792071154",
+     "https://openalex.org/W4414086998",
+     "https://openalex.org/W2599728752",
+     "https://openalex.org/W3202895341",
+     "https://openalex.org/W4310330585",
+     "https://openalex.org/W2299139004",
+     "https://openalex.org/W3008216503",
+     "https://openalex.org/W2159624369",
+     "https://openalex.org/W2142350570"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2735375447",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 10
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 5
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2019,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2017,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-11-27T09:11:17.138145",
+    "created_date": "2017-07-21T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

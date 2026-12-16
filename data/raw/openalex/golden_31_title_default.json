@@ -1,0 +1,637 @@
+{
+ "meta": {
+  "count": 1,
+  "db_response_time_ms": 183,
+  "page": 1,
+  "per_page": 25,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (aktuelle forschung im bereich des autonomen fahr und arbeitsbetriebs von nutzfahrzeugen) in the title, abstract, or full text",
+   "x_new_oql": "get works with (aktuelle forschung im bereich des autonomen fahr und arbeitsbetriebs von nutzfahrzeugen) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "aktuelle forschung im bereich des autonomen fahr und arbeitsbetriebs von nutzfahrzeugen",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:aktuelle forschung im bereich des autonomen fahr und arbeitsbetriebs von nutzfahrzeugen&per_page=25",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W2583487365",
+   "doi": "https://doi.org/10.5445/ksp/1000043578",
+   "title": "Beitrag zu einer universellen Baggerschnittstelle zur \u00dcbertragung elektrischer und hydraulischer Leistung sowie elektronischer Signale f\u00fcr komplexe Anbauger\u00e4te",
+   "display_name": "Beitrag zu einer universellen Baggerschnittstelle zur \u00dcbertragung elektrischer und hydraulischer Leistung sowie elektronischer Signale f\u00fcr komplexe Anbauger\u00e4te",
+   "alternate_titles": [],
+   "relevance_score": 18.955523,
+   "publication_year": 2014,
+   "publication_date": "2014-01-01",
+   "publication_date_precision": "year",
+   "ids": {
+    "openalex": "https://openalex.org/W2583487365",
+    "doi": "https://doi.org/10.5445/ksp/1000043578",
+    "mag": "2583487365"
+   },
+   "language": "de",
+   "primary_location": {
+    "id": "pmh:oai:EVASTAR-Karlsruhe.de:1000043578",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://publikationen.bibliothek.kit.edu/1000043578",
+    "pdf_url": "https://publikationen.bibliothek.kit.edu/1000043578/3283466",
+    "source": {
+     "id": "https://openalex.org/S4306401992",
+     "display_name": "Repository KITopen (Karlsruhe Institute of Technology)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I102335020",
+     "host_organization_name": "Karlsruhe Institute of Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/I102335020"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-sa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ISSN: 1869-6058",
+    "raw_type": "info:eu-repo/semantics/doctoralThesis"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2583487365"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "dissertation",
+   "is_traditional": true,
+   "indexed_in": [
+    "datacite"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://publikationen.bibliothek.kit.edu/1000043578/3283466",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5031993859",
+      "display_name": "Christian G\u00fcnter Georg Schwab",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1460-5313",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1460-5313"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I102335020",
+       "display_name": "Karlsruhe Institute of Technology",
+       "ror": "https://ror.org/04t3en479",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I102335020",
+        "https://openalex.org/I1305996414"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Schwab, Christian",
+     "raw_affiliation_strings": [
+      "Karlsruhe, Karlsruher Institut f\u00fcr Technologie (KIT)",
+      "None"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Karlsruhe, Karlsruher Institut f\u00fcr Technologie (KIT)",
+       "institution_ids": [
+        "https://openalex.org/I102335020"
+       ]
+      },
+      {
+       "raw_affiliation_string": "None",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5031993859"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I102335020"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 0,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T11372",
+    "display_name": "Hydraulic and Pneumatic Systems",
+    "score": 0.9775000214576721,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2210",
+     "display_name": "Mechanical Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T11372",
+     "display_name": "Hydraulic and Pneumatic Systems",
+     "score": 0.9775000214576721,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2210",
+      "display_name": "Mechanical Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T13344",
+     "display_name": "Industrial Automation and Control Systems",
+     "score": 0.013399999588727951,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T14474",
+     "display_name": "Industrial Technology and Control Systems",
+     "score": 0.0019000000320374966,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/excavator-attachment",
+     "display_name": "excavator attachment",
+     "score": 0.5929999947547913
+    },
+    {
+     "id": "https://openalex.org/keywords/hydraulic-transmission",
+     "display_name": "hydraulic transmission",
+     "score": 0.7559999823570251
+    },
+    {
+     "id": "https://openalex.org/keywords/electrical-power-transmission",
+     "display_name": "electrical power transmission",
+     "score": 0.9459999799728394
+    },
+    {
+     "id": "https://openalex.org/keywords/control-systems",
+     "display_name": "control systems",
+     "score": 0.5989999771118164
+    },
+    {
+     "id": "https://openalex.org/keywords/hydraulic-function",
+     "display_name": "hydraulic function",
+     "score": 0.5730000138282776
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C121332964",
+     "wikidata": "https://www.wikidata.org/wiki/Q413",
+     "display_name": "Physics",
+     "level": 0,
+     "score": 0.48358649015426636
+    }
+   ],
+   "mesh": [],
+   "locations_count": 6,
+   "locations": [
+    {
+     "id": "pmh:oai:EVASTAR-Karlsruhe.de:1000043578",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://publikationen.bibliothek.kit.edu/1000043578",
+     "pdf_url": "https://publikationen.bibliothek.kit.edu/1000043578/3283466",
+     "source": {
+      "id": "https://openalex.org/S4306401992",
+      "display_name": "Repository KITopen (Karlsruhe Institute of Technology)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I102335020",
+      "host_organization_name": "Karlsruhe Institute of Technology",
+      "host_organization_lineage": [
+       "https://openalex.org/I102335020"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "ISSN: 1869-6058",
+     "raw_type": "info:eu-repo/semantics/doctoralThesis"
+    },
+    {
+     "id": "pmh:oai:aleph.bib-bvb.de:BVB01-028110386",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "http://deposit.dnb.de/cgi-bin/dokserv?id=4824695&prov=M&dok_var=1&dok_ext=htm",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Hochschulschrift"
+    },
+    {
+     "id": "pmh:oai:aleph.bib-bvb.de:BVB01-036015452",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://directory.doabooks.org/handle/20.500.12854/41921",
+     "pdf_url": null,
+     "source": null,
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    {
+     "id": "pmh:oai:doab-books:34652",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://www.doabooks.org/doab?func=search&query=rid:34652",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400539",
+      "display_name": "Directory of Open access Books (OAPEN Foundation)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4387153118",
+      "host_organization_name": "OAPEN Foundation",
+      "host_organization_lineage": [
+       "https://openalex.org/I4387153118"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "book"
+    },
+    {
+     "id": "doi:10.5445/ksp/1000043578",
+     "doi": "https://doi.org/10.5445/ksp/1000043578",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5445/ksp/1000043578",
+     "pdf_url": "https://publikationen.bibliothek.kit.edu/1000043578/3283466",
+     "source": {
+      "id": "https://openalex.org/S7407052948",
+      "display_name": "KITopen",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I102335020",
+      "host_organization_name": "Karlsruhe Institute of Technology",
+      "host_organization_lineage": [
+       "https://openalex.org/I102335020"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "article-journal"
+    },
+    {
+     "id": "mag:2583487365",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://publikationen.bibliothek.kit.edu/1000043578",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:EVASTAR-Karlsruhe.de:1000043578",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://publikationen.bibliothek.kit.edu/1000043578",
+    "pdf_url": "https://publikationen.bibliothek.kit.edu/1000043578/3283466",
+    "source": {
+     "id": "https://openalex.org/S4306401992",
+     "display_name": "Repository KITopen (Karlsruhe Institute of Technology)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I102335020",
+     "host_organization_name": "Karlsruhe Institute of Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/I102335020"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-sa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ISSN: 1869-6058",
+    "raw_type": "info:eu-repo/semantics/doctoralThesis"
+   },
+   "sustainable_development_goals": [
+    {
+     "score": 0.7207000255584717,
+     "id": "https://metadata.un.org/sdg/9",
+     "display_name": "Industry, innovation and infrastructure"
+    }
+   ],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2583487365.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2583487365.grobid-xml"
+   },
+   "referenced_works_count": 8,
+   "referenced_works": [
+    "https://openalex.org/W2069430883",
+    "https://openalex.org/W2196089540",
+    "https://openalex.org/W2581760177",
+    "https://openalex.org/W2586114146",
+    "https://openalex.org/W4214528527",
+    "https://openalex.org/W4249850805",
+    "https://openalex.org/W6980199332",
+    "https://openalex.org/W6981574378"
+   ],
+   "related_works": [
+    "https://openalex.org/W2547931187",
+    "https://openalex.org/W7131584916",
+    "https://openalex.org/W7026459463",
+    "https://openalex.org/W7000037620",
+    "https://openalex.org/W7011319045",
+    "https://openalex.org/W2032671874",
+    "https://openalex.org/W2518007744",
+    "https://openalex.org/W3196446587",
+    "https://openalex.org/W7072422096",
+    "https://openalex.org/W6925668168"
+   ],
+   "abstract_inverted_index": {
+    "Bagger": [
+     0
+    ],
+    "erbringen": [
+     1
+    ],
+    "mit": [
+     2
+    ],
+    "spezialisierten": [
+     3
+    ],
+    "Anbauger\u00e4ten": [
+     4
+    ],
+    "eine": [
+     5,
+     20,
+     24
+    ],
+    "Vielzahl": [
+     6
+    ],
+    "von": [
+     7,
+     33
+    ],
+    "Arbeitsaufgaben.": [
+     8
+    ],
+    "Wird": [
+     9
+    ],
+    "die": [
+     10,
+     39
+    ],
+    "Anzahl": [
+     11
+    ],
+    "der": [
+     12
+    ],
+    "hydraulischen": [
+     13
+    ],
+    "Funktionen": [
+     14
+    ],
+    "jedoch": [
+     15
+    ],
+    "zu": [
+     16
+    ],
+    "gro\u00df,": [
+     17
+    ],
+    "oder": [
+     18
+    ],
+    "erfordern": [
+     19
+    ],
+    "genaue": [
+     21
+    ],
+    "Regelung,": [
+     22
+    ],
+    "ist": [
+     23
+    ],
+    "manuelle": [
+     25
+    ],
+    "Ansteuerung": [
+     26
+    ],
+    "nicht": [
+     27
+    ],
+    "mehr": [
+     28
+    ],
+    "m\u00f6glich.": [
+     29
+    ],
+    "Die": [
+     30
+    ],
+    "Arbeit": [
+     31
+    ],
+    "handelt": [
+     32
+    ],
+    "einem": [
+     34
+    ],
+    "Steuerungssystem": [
+     35
+    ],
+    "f\u00fcr": [
+     36
+    ],
+    "Baggeranbauger\u00e4te,": [
+     37
+    ],
+    "das": [
+     38
+    ],
+    "Steuerung": [
+     40
+    ],
+    "und": [
+     41
+    ],
+    "Regelung": [
+     42
+    ],
+    "komplexer": [
+     43
+    ],
+    "Anbauger\u00e4te": [
+     44
+    ],
+    "erm\u00f6glicht.": [
+     45
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2583487365",
+   "counts_by_year": [],
+   "updated_date": "2026-12-09T08:50:49.936800",
+   "created_date": "2017-02-10T00:00:00"
+  }
+ ],
+ "group_by": []
+}

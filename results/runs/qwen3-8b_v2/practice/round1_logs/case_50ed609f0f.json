@@ -1,0 +1,359 @@
+{
+  "case_id": "case_50ed609f0f",
+  "input": {
+    "problem": "wrong_year",
+    "title": "University CopyCat Game. Observational Learning with Robot Tutee.",
+    "first_author": "Ashok",
+    "lab_year": "2024",
+    "openalex_year": "2025",
+    "venue": "2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO)",
+    "doi": "10.1109/arso60199.2024.10557817",
+    "openalex_url": "https://openalex.org/W4399801249",
+    "other_authors": "Ashita Ashok; Vlatka Tolj",
+    "case_id": "case_50ed609f0f"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"University CopyCat Game. Observational Learning with Robot Tutee.\", \"first_author\": \"Ashok\", \"lab_year\": \"2024\", \"openalex_year\": \"2025\", \"venue\": \"2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO)\", \"doi\": \"10.1109/arso60199.2024.10557817\", \"openalex_url\": \"https://openalex.org/W4399801249\", \"other_authors\": \"Ashita Ashok; Vlatka Tolj\", \"case_id\": \"case_50ed609f0f\"}}\nFACTS:\n[C1] Crossref title: University CopyCat Game: Observational Learning with Robot Tutee\n[C2] Crossref author 1: Ashita Ashok (University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663)\n[C3] Crossref author 2: Vlatka Tolj (University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663)\n[C4] Crossref author 3: Karsten Berns (University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663)\n[C5] Crossref issued year: 2024\n[C6] Crossref print year: 2024\n[C7] Crossref container: 2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO); type: proceedings-article\n[O1] OpenAlex title: University CopyCat Game: Observational Learning with Robot Tutee\n[O2] OpenAlex year: 2025; publication date: 2025-05-20\n[O3] OpenAlex author 1: Ashita Ashok (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5029298396\n[O4] OpenAlex author 2: Vlatka Tolj (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5099268987\n[O5] OpenAlex author 3: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O6] OpenAlex location: IEEE Workshop on Advanced Robotics and its Social Impacts (ARSO); version: publishedVersion; DOI: 10.1109/arso60199.2024.10557817; landing page: https://doi.org/10.1109/arso60199.2024.10557817; primary: False\n[S1] OpenAlex search result 1 (default): University CopyCat Game: Observational Learning with Robot Tutee; year: 2025; DOI: 10.1109/arso60199.2024.10557817; authors: Ashita Ashok, Vlatka Tolj, Karsten Berns (3 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Exploring LLM-powered multi-session human-robot interactions with university students; year: 2025; DOI: 10.3389/frobt.2025.1585589; authors: Mauliana Mauliana, Ashita Ashok, Daniela Czernochowski, Karsten Berns (4 authors); similarity: 0.203\n[L1] Lab list match 1 (golden): University CopyCat Game. Observational Learning with Robot Tutee.; first author: Ashok; year: 2024; venue: 2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO); similarity: 1.0\n[L2] Lab list match 2 (golden): Social Perception and Scene Awareness in Human-Robot Interaction.; first author: Paplu; year: 2023; venue: Proceedings of the 15th International Conference on Social Robotics (ICSR2023); similarity: 0.441\n[L3] Lab list match 3 (golden): Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.; first author: Paplu; year: 2023; venue: Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids); similarity: 0.395"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.1109/arso60199.2024.10557817",
+        "title": "University CopyCat Game: Observational Learning with Robot Tutee",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Ashita Ashok",
+            "given": "Ashita",
+            "family": "Ashok",
+            "position": 1,
+            "affiliations": [
+              "University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663"
+            ]
+          },
+          {
+            "name": "Vlatka Tolj",
+            "given": "Vlatka",
+            "family": "Tolj",
+            "position": 2,
+            "affiliations": [
+              "University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663"
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "given": "Karsten",
+            "family": "Berns",
+            "position": 3,
+            "affiliations": [
+              "University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663"
+            ]
+          }
+        ],
+        "years": {
+          "issued": 2024,
+          "print": 2024,
+          "online": null
+        },
+        "conference_name": "2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO)",
+        "conference_year": null,
+        "container_title": "2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO)",
+        "type": "proceedings-article"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W4399801249",
+        "title": "University CopyCat Game: Observational Learning with Robot Tutee",
+        "year": 2025,
+        "date": "2025-05-20",
+        "type": "conference-paper",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Ashita Ashok",
+            "family": "Ashok",
+            "position": 1,
+            "author_id": "A5029298396",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Vlatka Tolj",
+            "family": "Tolj",
+            "position": 2,
+            "author_id": "A5099268987",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "family": "Berns",
+            "position": 3,
+            "author_id": "A5027711778",
+            "affiliations": [
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "IEEE Workshop on Advanced Robotics and its Social Impacts (ARSO)",
+            "landing_page_url": "https://doi.org/10.1109/arso60199.2024.10557817",
+            "doi": "10.1109/arso60199.2024.10557817",
+            "version": "publishedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W4399801249",
+          "title": "University CopyCat Game: Observational Learning with Robot Tutee",
+          "year": 2025,
+          "doi": "10.1109/arso60199.2024.10557817",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 3,
+          "authors": [
+            "Ashita Ashok",
+            "Vlatka Tolj",
+            "Karsten Berns"
+          ]
+        },
+        {
+          "openalex_id": "W4411006134",
+          "title": "Exploring LLM-powered multi-session human-robot interactions with university students",
+          "year": 2025,
+          "doi": "10.3389/frobt.2025.1585589",
+          "source": "default",
+          "similarity": 0.203,
+          "author_count": 4,
+          "authors": [
+            "Mauliana Mauliana",
+            "Ashita Ashok",
+            "Daniela Czernochowski",
+            "Karsten Berns"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "golden",
+          "title": "University CopyCat Game. Observational Learning with Robot Tutee.",
+          "first_author": "Ashok",
+          "year": "2024",
+          "venue": "2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO)",
+          "similarity": 1.0
+        },
+        {
+          "source": "golden",
+          "title": "Social Perception and Scene Awareness in Human-Robot Interaction.",
+          "first_author": "Paplu",
+          "year": "2023",
+          "venue": "Proceedings of the 15th International Conference on Social Robotics (ICSR2023)",
+          "similarity": 0.441
+        },
+        {
+          "source": "golden",
+          "title": "Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.",
+          "first_author": "Paplu",
+          "year": "2023",
+          "venue": "Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids)",
+          "similarity": 0.395
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: University CopyCat Game: Observational Learning with Robot Tutee"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Ashita Ashok (University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Vlatka Tolj (University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: Karsten Berns (University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany,67663)",
+      "names_karsten": true
+    },
+    {
+      "id": "C5",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2024"
+    },
+    {
+      "id": "C6",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref print year: 2024"
+    },
+    {
+      "id": "C7",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: 2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO); type: proceedings-article"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: University CopyCat Game: Observational Learning with Robot Tutee"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2025; publication date: 2025-05-20"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Ashita Ashok (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5029298396",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Vlatka Tolj (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5099268987",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+      "names_karsten": true
+    },
+    {
+      "id": "O6",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: IEEE Workshop on Advanced Robotics and its Social Impacts (ARSO); version: publishedVersion; DOI: 10.1109/arso60199.2024.10557817; landing page: https://doi.org/10.1109/arso60199.2024.10557817; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): University CopyCat Game: Observational Learning with Robot Tutee; year: 2025; DOI: 10.1109/arso60199.2024.10557817; authors: Ashita Ashok, Vlatka Tolj, Karsten Berns (3 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): Exploring LLM-powered multi-session human-robot interactions with university students; year: 2025; DOI: 10.3389/frobt.2025.1585589; authors: Mauliana Mauliana, Ashita Ashok, Daniela Czernochowski, Karsten Berns (4 authors); similarity: 0.203"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (golden): University CopyCat Game. Observational Learning with Robot Tutee.; first author: Ashok; year: 2024; venue: 2024 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO); similarity: 1.0"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (golden): Social Perception and Scene Awareness in Human-Robot Interaction.; first author: Paplu; year: 2023; venue: Proceedings of the 15th International Conference on Social Robotics (ICSR2023); similarity: 0.441"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (golden): Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.; first author: Paplu; year: 2023; venue: Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids); similarity: 0.395"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\": \"lab_right\", \"reason\": \"Crossref and lab list confirm 2024 publication, while OpenAlex incorrectly lists 2025.\", \"evidence\": [\"C5\", \"C6\", \"L1\"]}"
+  ],
+  "answer": {
+    "verdict": "lab_right",
+    "reason": "Crossref and lab list confirm 2024 publication, while OpenAlex incorrectly lists 2025.",
+    "evidence": [
+      "C5",
+      "C6",
+      "L1"
+    ],
+    "note": ""
+  },
+  "model": "qwen3:8b",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "cost_usd": 0.0,
+  "elapsed_seconds": 11.083,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_04"
+}

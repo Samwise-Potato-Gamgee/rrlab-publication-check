@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "count": 0,
+  "db_response_time_ms": 10,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get (A5029298396)'s works from 2015–2017",
+   "x_new_oql": "get (A5029298396)'s works from 2015–2017",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "authorships.author.id",
+      "value": "A5029298396"
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2015,
+      "operator": ">="
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2017,
+      "operator": "<="
+     }
+    ]
+   },
+   "url": "/works?filter=authorships.author.id:A5029298396,publication_year:2015-2017&per_page=50",
+   "order": "most cited (age-adjusted) first",
+   "order_default": true
+  },
+  "cost_usd": 0.0001
+ },
+ "results": [],
+ "group_by": []
+}

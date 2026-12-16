@@ -1,0 +1,283 @@
+{
+ "case_id": "case_c48976f608",
+ "input": {
+  "problem": "extra",
+  "title": "Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective",
+  "first_author": "Clarissa Sabrina Arlinghaus",
+  "lab_year": "",
+  "openalex_year": "2025",
+  "venue": "arXiv",
+  "doi": "10.48550/arxiv.2504.15886",
+  "openalex_url": "https://openalex.org/W4414634172",
+  "other_authors": "Clarissa Sabrina Arlinghaus; Ashita Ashok; Ashim Mandal; Günter W. Maier",
+  "case_id": "case_c48976f608"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective\", \"first_author\": \"Clarissa Sabrina Arlinghaus\", \"lab_year\": \"\", \"openalex_year\": \"2025\", \"venue\": \"arXiv\", \"doi\": \"10.48550/arxiv.2504.15886\", \"openalex_url\": \"https://openalex.org/W4414634172\", \"other_authors\": \"Clarissa Sabrina Arlinghaus; Ashita Ashok; Ashim Mandal; Günter W. Maier\", \"case_id\": \"case_c48976f608\"}}\nFACTS:\n[C1] Crossref: not in Crossref for DOI 10.48550/arxiv.2504.15886\n[O1] OpenAlex title: Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective\n[O2] OpenAlex year: 2025; publication date: 2025-04-22\n[O3] OpenAlex author 1: Clarissa Sabrina Arlinghaus (no affiliation); author ID: A5088850384\n[O4] OpenAlex author 2: Ashita Ashok (no affiliation); author ID: A5029298396\n[O5] OpenAlex author 3: Ashim Mandal (no affiliation); author ID: A5166020465\n[O6] OpenAlex author 4: Karsten Berns (no affiliation); author ID: A5027711778\n[O7] OpenAlex author 5: Günter W. Maier (no affiliation); author ID: A5028745340\n[O8] OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.2504.15886; landing page: http://arxiv.org/abs/2504.15886; primary: False\n[O9] OpenAlex location: Publikationen an der Universität Bielefeld (Universität Bielefeld); version: submittedVersion; DOI: none; landing page: https://pub.uni-bielefeld.de/record/3011180; primary: False\n[S1] OpenAlex search result 1 (local): Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective; year: 2025; DOI: 10.48550/arxiv.2504.15886; authors: Clarissa Sabrina Arlinghaus, Ashita Ashok, Ashim Mandal, Karsten Berns, Günter W. Maier (5 authors); similarity: 1.0\n[L1] Lab list match 1 (golden): Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.; first author: Jahn; year: 2025; venue: 2025 IEEE Cyber Science and Technology Congress (CyberSciTech); similarity: 0.392\n[L2] Lab list match 2 (neighbour): Waste-Container Lifting Using Residual Reinforcement Learning On Large-Scale Crane with Underactuated Tools.; first author: Li; year: 2026; venue: ; similarity: 0.386\n[L3] Lab list match 3 (neighbour): Embodied AI in the Wild. Comparing Older Adults’ Interactions with an Avatar and a Humanoid Robot in a Public Space.; first author: Jahn; year: 2026; venue: ; similarity: 0.385"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": false,
+    "doi": "10.48550/arxiv.2504.15886",
+    "note": "not in Crossref"
+   },
+   "fact_ids": [
+    "C1"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4414634172",
+    "title": "Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective",
+    "year": 2025,
+    "date": "2025-04-22",
+    "type": "preprint",
+    "author_count": 5,
+    "authors": [
+     {
+      "name": "Clarissa Sabrina Arlinghaus",
+      "family": "Arlinghaus",
+      "position": 1,
+      "author_id": "A5088850384",
+      "affiliations": []
+     },
+     {
+      "name": "Ashita Ashok",
+      "family": "Ashok",
+      "position": 2,
+      "author_id": "A5029298396",
+      "affiliations": []
+     },
+     {
+      "name": "Ashim Mandal",
+      "family": "Mandal",
+      "position": 3,
+      "author_id": "A5166020465",
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 4,
+      "author_id": "A5027711778",
+      "affiliations": []
+     },
+     {
+      "name": "Günter W. Maier",
+      "family": "Maier",
+      "position": 5,
+      "author_id": "A5028745340",
+      "affiliations": []
+     }
+    ],
+    "locations": [
+     {
+      "source": "arXiv",
+      "landing_page_url": "http://arxiv.org/abs/2504.15886",
+      "doi": "10.48550/arxiv.2504.15886",
+      "version": "submittedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "Publikationen an der Universität Bielefeld (Universität Bielefeld)",
+      "landing_page_url": "https://pub.uni-bielefeld.de/record/3011180",
+      "doi": "",
+      "version": "submittedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "O9"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4414634172",
+     "title": "Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective",
+     "year": 2025,
+     "doi": "10.48550/arxiv.2504.15886",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 5,
+     "authors": [
+      "Clarissa Sabrina Arlinghaus",
+      "Ashita Ashok",
+      "Ashim Mandal",
+      "Karsten Berns",
+      "Günter W. Maier"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.",
+     "first_author": "Jahn",
+     "year": "2025",
+     "venue": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+     "similarity": 0.392
+    },
+    {
+     "source": "neighbour",
+     "title": "Waste-Container Lifting Using Residual Reinforcement Learning On Large-Scale Crane with Underactuated Tools.",
+     "first_author": "Li",
+     "year": "2026",
+     "venue": "",
+     "similarity": 0.386
+    },
+    {
+     "source": "neighbour",
+     "title": "Embodied AI in the Wild. Comparing Older Adults’ Interactions with an Avatar and a Humanoid Robot in a Public Space.",
+     "first_author": "Jahn",
+     "year": "2026",
+     "venue": "",
+     "similarity": 0.385
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "absence",
+   "source": "crossref",
+   "text": "Crossref: not in Crossref for DOI 10.48550/arxiv.2504.15886"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2025; publication date: 2025-04-22"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Clarissa Sabrina Arlinghaus (no affiliation); author ID: A5088850384",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Ashita Ashok (no affiliation); author ID: A5029298396",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Ashim Mandal (no affiliation); author ID: A5166020465",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 4: Karsten Berns (no affiliation); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 5: Günter W. Maier (no affiliation); author ID: A5028745340",
+   "names_karsten": false
+  },
+  {
+   "id": "O8",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.2504.15886; landing page: http://arxiv.org/abs/2504.15886; primary: False"
+  },
+  {
+   "id": "O9",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Publikationen an der Universität Bielefeld (Universität Bielefeld); version: submittedVersion; DOI: none; landing page: https://pub.uni-bielefeld.de/record/3011180; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective; year: 2025; DOI: 10.48550/arxiv.2504.15886; authors: Clarissa Sabrina Arlinghaus, Ashita Ashok, Ashim Mandal, Karsten Berns, Günter W. Maier (5 authors); similarity: 1.0"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.; first author: Jahn; year: 2025; venue: 2025 IEEE Cyber Science and Technology Congress (CyberSciTech); similarity: 0.392"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (neighbour): Waste-Container Lifting Using Residual Reinforcement Learning On Large-Scale Crane with Underactuated Tools.; first author: Li; year: 2026; venue: ; similarity: 0.386"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (neighbour): Embodied AI in the Wild. Comparing Older Adults’ Interactions with an Avatar and a Humanoid Robot in a Public Space.; first author: Jahn; year: 2026; venue: ; similarity: 0.385"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\":\"real\",\"reason\":\"OpenAlex lists Karsten Berns among the authors, and none of the lab-list matches represents a version of this paper.\",\"evidence\":[\"O6\",\"L1\"]}"
+ ],
+ "answer": {
+  "verdict": "real",
+  "reason": "OpenAlex lists Karsten Berns among the authors, and none of the lab-list matches represents a version of this paper.",
+  "evidence": [
+   "O6",
+   "L1"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1597,
+ "completion_tokens": 1113,
+ "cost_usd": 0.0018146999999999998,
+ "elapsed_seconds": 5.373,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "33"
+}

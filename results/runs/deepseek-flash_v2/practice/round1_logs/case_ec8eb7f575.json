@@ -1,0 +1,432 @@
+{
+  "case_id": "case_ec8eb7f575",
+  "input": {
+    "problem": "wrong_year",
+    "title": "Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality",
+    "first_author": "Patrick Wolf",
+    "lab_year": "2017",
+    "openalex_year": "2019",
+    "venue": "Lecture notes in electrical engineering",
+    "doi": "10.1007/978-3-030-11292-9_39",
+    "openalex_url": "https://openalex.org/W2938060863",
+    "other_authors": "Patrick Wolf; Thorsten Ropertz",
+    "case_id": "case_ec8eb7f575"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality\", \"first_author\": \"Patrick Wolf\", \"lab_year\": \"2017\", \"openalex_year\": \"2019\", \"venue\": \"Lecture notes in electrical engineering\", \"doi\": \"10.1007/978-3-030-11292-9_39\", \"openalex_url\": \"https://openalex.org/W2938060863\", \"other_authors\": \"Patrick Wolf; Thorsten Ropertz\", \"case_id\": \"case_ec8eb7f575\"}}\nFACTS:\n[C1] Crossref title: Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality\n[C2] Crossref author 1: Patrick Wolf (no affiliation)\n[C3] Crossref author 2: Thorsten Ropertz (no affiliation)\n[C4] Crossref author 3: Karsten Berns (no affiliation)\n[C5] Crossref issued year: 2019\n[C6] Crossref print year: 2020\n[C7] Crossref online year: 2019\n[C8] Crossref conference year: 2017 (International Conference on Informatics in Control, Automation and Robotics)\n[C9] Crossref container: Lecture Notes in Electrical Engineering; type: book-chapter\n[O1] OpenAlex title: Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality\n[O2] OpenAlex year: 2019; publication date: 2019-04-18\n[O3] OpenAlex author 1: Patrick Wolf (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5080059941\n[O4] OpenAlex author 2: Thorsten Ropertz (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5018148620\n[O5] OpenAlex author 3: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778\n[O6] OpenAlex location: Lecture notes in electrical engineering; version: publishedVersion; DOI: 10.1007/978-3-030-11292-9_39; landing page: https://doi.org/10.1007/978-3-030-11292-9_39; primary: False\n[S1] OpenAlex search result 1 (default): Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality; year: 2019; DOI: 10.1007/978-3-030-11292-9_39; authors: Patrick Wolf, Thorsten Ropertz, Karsten Berns (3 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Automated Region of Interest-Based Data Augmentation for Fallen Person Detection in Off-Road Autonomous Agricultural Vehicles; year: 2024; DOI: 10.3390/s24072371; authors: Hwapyeong Baek, Seunghyun Yu, Seungwook Son, Yongwha Chung (5 authors); similarity: 0.481\n[S3] OpenAlex search result 3 (default): A Review of Vision-Based On-Board Obstacle Detection and Distance Estimation in Railways; year: 2021; DOI: 10.3390/s21103452; authors: Danijela Ristić–Durrant, Marten Franke, Kai Michels (3 authors); similarity: 0.433\n[S4] OpenAlex search result 4 (default): Obstacle Detection and Avoidance System Based on Monocular Camera and Size Expansion Algorithm for UAVs; year: 2017; DOI: 10.3390/s17051061; authors: Abdulla Al-Kaff, Fernando García, David Martín, José María Armingol (5 authors); similarity: 0.419\n[S5] OpenAlex search result 5 (default): A pilot study of road lighting, cycle lighting and obstacle detection; year: 2016; DOI: 10.1177/1477153515625103; authors: Steve A. Fotios, Hamzah Ali Qasem, C Cheal, Jim Uttley (4 authors); similarity: 0.305\n[L1] Lab list match 1 (neighbour): Disturbance and Particle Detection in LiDAR Data.; first author: Egelhof; year: 2022; venue: ; similarity: 0.504\n[L2] Lab list match 2 (golden): Navigating Off-roads. Using Deep neural Networks for Rock detection in off-road Autonomous Driving with Unimog.; first author: Deoli; year: 2023; venue: 20th International Conference on Ubiquitous Robots (UR 2023); similarity: 0.448\n[L3] Lab list match 3 (golden): Preliminary analysis of RGB-NIR Image registration techniques for off-road forestry environments.; first author: Deoli; year: 2025; venue: Proceddings of the 1st German Robotics Conference (To appear); similarity: 0.425"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.1007/978-3-030-11292-9_39",
+        "title": "Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Patrick Wolf",
+            "given": "Patrick",
+            "family": "Wolf",
+            "position": 1,
+            "affiliations": []
+          },
+          {
+            "name": "Thorsten Ropertz",
+            "given": "Thorsten",
+            "family": "Ropertz",
+            "position": 2,
+            "affiliations": []
+          },
+          {
+            "name": "Karsten Berns",
+            "given": "Karsten",
+            "family": "Berns",
+            "position": 3,
+            "affiliations": []
+          }
+        ],
+        "years": {
+          "issued": 2019,
+          "print": 2020,
+          "online": 2019
+        },
+        "conference_name": "International Conference on Informatics in Control, Automation and Robotics",
+        "conference_year": 2017,
+        "container_title": "Lecture Notes in Electrical Engineering",
+        "type": "book-chapter"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W2938060863",
+        "title": "Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality",
+        "year": 2019,
+        "date": "2019-04-18",
+        "type": "conference-paper",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Patrick Wolf",
+            "family": "Wolf",
+            "position": 1,
+            "author_id": "A5080059941",
+            "affiliations": [
+              {
+                "name": "University of Kaiserslautern",
+                "ror": "https://ror.org/04zrf7b53"
+              }
+            ]
+          },
+          {
+            "name": "Thorsten Ropertz",
+            "family": "Ropertz",
+            "position": 2,
+            "author_id": "A5018148620",
+            "affiliations": [
+              {
+                "name": "University of Kaiserslautern",
+                "ror": "https://ror.org/04zrf7b53"
+              }
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "family": "Berns",
+            "position": 3,
+            "author_id": "A5027711778",
+            "affiliations": [
+              {
+                "name": "University of Kaiserslautern",
+                "ror": "https://ror.org/04zrf7b53"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "Lecture notes in electrical engineering",
+            "landing_page_url": "https://doi.org/10.1007/978-3-030-11292-9_39",
+            "doi": "10.1007/978-3-030-11292-9_39",
+            "version": "publishedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W2938060863",
+          "title": "Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality",
+          "year": 2019,
+          "doi": "10.1007/978-3-030-11292-9_39",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 3,
+          "authors": [
+            "Patrick Wolf",
+            "Thorsten Ropertz",
+            "Karsten Berns"
+          ]
+        },
+        {
+          "openalex_id": "W4394568275",
+          "title": "Automated Region of Interest-Based Data Augmentation for Fallen Person Detection in Off-Road Autonomous Agricultural Vehicles",
+          "year": 2024,
+          "doi": "10.3390/s24072371",
+          "source": "default",
+          "similarity": 0.481,
+          "author_count": 5,
+          "authors": [
+            "Hwapyeong Baek",
+            "Seunghyun Yu",
+            "Seungwook Son",
+            "Yongwha Chung"
+          ]
+        },
+        {
+          "openalex_id": "W3160789703",
+          "title": "A Review of Vision-Based On-Board Obstacle Detection and Distance Estimation in Railways",
+          "year": 2021,
+          "doi": "10.3390/s21103452",
+          "source": "default",
+          "similarity": 0.433,
+          "author_count": 3,
+          "authors": [
+            "Danijela Ristić–Durrant",
+            "Marten Franke",
+            "Kai Michels"
+          ]
+        },
+        {
+          "openalex_id": "W2611290840",
+          "title": "Obstacle Detection and Avoidance System Based on Monocular Camera and Size Expansion Algorithm for UAVs",
+          "year": 2017,
+          "doi": "10.3390/s17051061",
+          "source": "default",
+          "similarity": 0.419,
+          "author_count": 5,
+          "authors": [
+            "Abdulla Al-Kaff",
+            "Fernando García",
+            "David Martín",
+            "José María Armingol"
+          ]
+        },
+        {
+          "openalex_id": "W2336252066",
+          "title": "A pilot study of road lighting, cycle lighting and obstacle detection",
+          "year": 2016,
+          "doi": "10.1177/1477153515625103",
+          "source": "default",
+          "similarity": 0.305,
+          "author_count": 4,
+          "authors": [
+            "Steve A. Fotios",
+            "Hamzah Ali Qasem",
+            "C Cheal",
+            "Jim Uttley"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "neighbour",
+          "title": "Disturbance and Particle Detection in LiDAR Data.",
+          "first_author": "Egelhof",
+          "year": "2022",
+          "venue": "",
+          "similarity": 0.504
+        },
+        {
+          "source": "golden",
+          "title": "Navigating Off-roads. Using Deep neural Networks for Rock detection in off-road Autonomous Driving with Unimog.",
+          "first_author": "Deoli",
+          "year": "2023",
+          "venue": "20th International Conference on Ubiquitous Robots (UR 2023)",
+          "similarity": 0.448
+        },
+        {
+          "source": "golden",
+          "title": "Preliminary analysis of RGB-NIR Image registration techniques for off-road forestry environments.",
+          "first_author": "Deoli",
+          "year": "2025",
+          "venue": "Proceddings of the 1st German Robotics Conference (To appear)",
+          "similarity": 0.425
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Patrick Wolf (no affiliation)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Thorsten Ropertz (no affiliation)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: Karsten Berns (no affiliation)",
+      "names_karsten": true
+    },
+    {
+      "id": "C5",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2019"
+    },
+    {
+      "id": "C6",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref print year: 2020"
+    },
+    {
+      "id": "C7",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref online year: 2019"
+    },
+    {
+      "id": "C8",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref conference year: 2017 (International Conference on Informatics in Control, Automation and Robotics)"
+    },
+    {
+      "id": "C9",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: Lecture Notes in Electrical Engineering; type: book-chapter"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2019; publication date: 2019-04-18"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Patrick Wolf (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5080059941",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Thorsten Ropertz (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5018148620",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778",
+      "names_karsten": true
+    },
+    {
+      "id": "O6",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: Lecture notes in electrical engineering; version: publishedVersion; DOI: 10.1007/978-3-030-11292-9_39; landing page: https://doi.org/10.1007/978-3-030-11292-9_39; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): Behavior-Based Obstacle Detection in Off-Road Environments Considering Data Quality; year: 2019; DOI: 10.1007/978-3-030-11292-9_39; authors: Patrick Wolf, Thorsten Ropertz, Karsten Berns (3 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): Automated Region of Interest-Based Data Augmentation for Fallen Person Detection in Off-Road Autonomous Agricultural Vehicles; year: 2024; DOI: 10.3390/s24072371; authors: Hwapyeong Baek, Seunghyun Yu, Seungwook Son, Yongwha Chung (5 authors); similarity: 0.481"
+    },
+    {
+      "id": "S3",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 3 (default): A Review of Vision-Based On-Board Obstacle Detection and Distance Estimation in Railways; year: 2021; DOI: 10.3390/s21103452; authors: Danijela Ristić–Durrant, Marten Franke, Kai Michels (3 authors); similarity: 0.433"
+    },
+    {
+      "id": "S4",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 4 (default): Obstacle Detection and Avoidance System Based on Monocular Camera and Size Expansion Algorithm for UAVs; year: 2017; DOI: 10.3390/s17051061; authors: Abdulla Al-Kaff, Fernando García, David Martín, José María Armingol (5 authors); similarity: 0.419"
+    },
+    {
+      "id": "S5",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 5 (default): A pilot study of road lighting, cycle lighting and obstacle detection; year: 2016; DOI: 10.1177/1477153515625103; authors: Steve A. Fotios, Hamzah Ali Qasem, C Cheal, Jim Uttley (4 authors); similarity: 0.305"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (neighbour): Disturbance and Particle Detection in LiDAR Data.; first author: Egelhof; year: 2022; venue: ; similarity: 0.504"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (golden): Navigating Off-roads. Using Deep neural Networks for Rock detection in off-road Autonomous Driving with Unimog.; first author: Deoli; year: 2023; venue: 20th International Conference on Ubiquitous Robots (UR 2023); similarity: 0.448"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (golden): Preliminary analysis of RGB-NIR Image registration techniques for off-road forestry environments.; first author: Deoli; year: 2025; venue: Proceddings of the 1st German Robotics Conference (To appear); similarity: 0.425"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\":\"both_ok\",\"reason\":\"The conference year 2017 supports the lab year, while the Crossref issued/online year 2019 supports the OpenAlex year. Thus both recorded years correspond to real dates associated with the work.\",\"evidence\":[\"C8\",\"C5\",\"C7\"]}"
+  ],
+  "answer": {
+    "verdict": "both_ok",
+    "reason": "The conference year 2017 supports the lab year, while the Crossref issued/online year 2019 supports the OpenAlex year. Thus both recorded years correspond to real dates associated with the work.",
+    "evidence": [
+      "C8",
+      "C5",
+      "C7"
+    ],
+    "note": ""
+  },
+  "model": "deepseek-flash",
+  "prompt_tokens": 1971,
+  "completion_tokens": 378,
+  "cost_usd": 0.0010449,
+  "elapsed_seconds": 1.99,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_12"
+}

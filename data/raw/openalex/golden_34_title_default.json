@@ -1,0 +1,5877 @@
+{
+ "meta": {
+  "count": 5,
+  "db_response_time_ms": 185,
+  "page": 1,
+  "per_page": 25,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (nachhaltige landwirtschaft mittels kunstlicher intelligenz ein plattformbasierter ansatz fur forschung und industrie) in the title, abstract, or full text",
+   "x_new_oql": "get works with (nachhaltige landwirtschaft mittels kunstlicher intelligenz ein plattformbasierter ansatz fur forschung und industrie) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "nachhaltige landwirtschaft mittels kunstlicher intelligenz ein plattformbasierter ansatz fur forschung und industrie",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:nachhaltige landwirtschaft mittels kunstlicher intelligenz ein plattformbasierter ansatz fur forschung und industrie&per_page=25",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W4415000693",
+   "doi": "https://doi.org/10.1007/978-3-662-71567-3_19",
+   "title": "K\u00fcnstliche Intelligenz in der Landwirtschaft: Integration, Herausforderungen und Transformationspotentiale",
+   "display_name": "K\u00fcnstliche Intelligenz in der Landwirtschaft: Integration, Herausforderungen und Transformationspotentiale",
+   "alternate_titles": [],
+   "relevance_score": 78.34611,
+   "publication_year": 2025,
+   "publication_date": "2025-10-10",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W4415000693",
+    "doi": "https://doi.org/10.1007/978-3-662-71567-3_19"
+   },
+   "language": "de",
+   "primary_location": {
+    "id": "doi:10.1007/978-3-662-71567-3_19",
+    "doi": "https://doi.org/10.1007/978-3-662-71567-3_19",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/978-3-662-71567-3_19",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-662-71567-3_19.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306463937",
+     "display_name": "Springer eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "ebook platform"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "K\u00fcnstliche Intelligenz und Wir",
+    "raw_type": "book-chapter"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4414974953",
+     "display_name": "K\u00fcnstliche Intelligenz und Wir: Stand, Nutzung und Herausforderungen der KI",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W4415000693",
+    "https://openalex.org/W4414974953"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "book-chapter",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-662-71567-3_19.pdf",
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5020506776",
+      "display_name": "Sebastian Bosse",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8104-3904",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8104-3904"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2800274787",
+       "display_name": "Fraunhofer Institute for Telecommunications, Heinrich Hertz Institute",
+       "ror": "https://ror.org/02tbr6331",
+       "country_code": "DE",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2800274787",
+        "https://openalex.org/I4923324"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Sebastian Bosse",
+     "raw_affiliation_strings": [
+      "Forschungsgruppe Interactive & Cognitive Systems, Fraunhofer Heinrich-Hertz-Institut (HHI), Berlin, Deutschland"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Forschungsgruppe Interactive & Cognitive Systems, Fraunhofer Heinrich-Hertz-Institut (HHI), Berlin, Deutschland",
+       "institution_ids": [
+        "https://openalex.org/I2800274787"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5020506776"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I2800274787"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.0,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 0,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.0,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "345",
+    "last_page": "364"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10616",
+    "display_name": "Smart Agriculture and AI",
+    "score": 0.9994999766349792,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1110",
+     "display_name": "Plant Science"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/11",
+     "display_name": "Agricultural and Biological Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10616",
+     "display_name": "Smart Agriculture and AI",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1110",
+      "display_name": "Plant Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12662",
+     "display_name": "Digitalization and Economic Development in Agriculture",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1408",
+      "display_name": "Strategy and Management"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/14",
+      "display_name": "Business, Management and Accounting"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T13904",
+     "display_name": "Artificial Intelligence Applications",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/artificial-intelligence-in-agriculture",
+     "display_name": "artificial intelligence in agriculture",
+     "score": 0.9980000257492065
+    },
+    {
+     "id": "https://openalex.org/keywords/agricultural-digitalization",
+     "display_name": "agricultural digitalization",
+     "score": 0.7590000033378601
+    },
+    {
+     "id": "https://openalex.org/keywords/agrarian-change",
+     "display_name": "agricultural transformation",
+     "score": 0.5699999928474426
+    },
+    {
+     "id": "https://openalex.org/keywords/climate-change-adaptation",
+     "display_name": "climate change adaptation",
+     "score": 0.6460000276565552
+    },
+    {
+     "id": "https://openalex.org/keywords/resource-constraints",
+     "display_name": "resource constraints",
+     "score": 0.9729999899864197
+    },
+    {
+     "id": "https://openalex.org/keywords/food-security",
+     "display_name": "food security",
+     "score": 1.0
+    },
+    {
+     "id": "https://openalex.org/keywords/ai-integration-challenges",
+     "display_name": "AI integration challenges",
+     "score": 0.7059999704360962
+    },
+    {
+     "id": "https://openalex.org/keywords/agricultural-economics",
+     "display_name": "agricultural economics",
+     "score": 0.42899999022483826
+    },
+    {
+     "id": "https://openalex.org/keywords/ai-regulation",
+     "display_name": "AI regulation",
+     "score": 0.7129999995231628
+    },
+    {
+     "id": "https://openalex.org/keywords/societal-impact-of-ai",
+     "display_name": "societal impact of AI",
+     "score": 0.7960000038146973
+    },
+    {
+     "id": "https://openalex.org/keywords/agricultural-history",
+     "display_name": "agricultural history",
+     "score": 0.8569999933242798
+    },
+    {
+     "id": "https://openalex.org/keywords/sustainable-agriculture",
+     "display_name": "sustainable agriculture",
+     "score": 0.5879999995231628
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C17744445",
+     "wikidata": "https://www.wikidata.org/wiki/Q36442",
+     "display_name": "Political science",
+     "level": 0,
+     "score": 0.5795000195503235
+    },
+    {
+     "id": "https://openalex.org/C138885662",
+     "wikidata": "https://www.wikidata.org/wiki/Q5891",
+     "display_name": "Philosophy",
+     "level": 0,
+     "score": 0.3328999876976013
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.23980000615119934
+    },
+    {
+     "id": "https://openalex.org/C15708023",
+     "wikidata": "https://www.wikidata.org/wiki/Q80083",
+     "display_name": "Humanities",
+     "level": 1,
+     "score": 0.19779999554157257
+    },
+    {
+     "id": "https://openalex.org/C142362112",
+     "wikidata": "https://www.wikidata.org/wiki/Q735",
+     "display_name": "Art",
+     "level": 0,
+     "score": 0.17970000207424164
+    },
+    {
+     "id": "https://openalex.org/C144133560",
+     "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+     "display_name": "Business",
+     "level": 0,
+     "score": 0.1688999980688095
+    },
+    {
+     "id": "https://openalex.org/C144024400",
+     "wikidata": "https://www.wikidata.org/wiki/Q21201",
+     "display_name": "Sociology",
+     "level": 0,
+     "score": 0.1543000042438507
+    },
+    {
+     "id": "https://openalex.org/C127413603",
+     "wikidata": "https://www.wikidata.org/wiki/Q11023",
+     "display_name": "Engineering",
+     "level": 0,
+     "score": 0.12939999997615814
+    },
+    {
+     "id": "https://openalex.org/C2780388633",
+     "wikidata": "https://www.wikidata.org/wiki/Q7834093",
+     "display_name": "Transformation processes",
+     "level": 2,
+     "score": 0.12229999899864197
+    },
+    {
+     "id": "https://openalex.org/C116834253",
+     "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+     "display_name": "Identification (biology)",
+     "level": 2,
+     "score": 0.10989999771118164
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1007/978-3-662-71567-3_19",
+     "doi": "https://doi.org/10.1007/978-3-662-71567-3_19",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1007/978-3-662-71567-3_19",
+     "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-662-71567-3_19.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306463937",
+      "display_name": "Springer eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319965",
+      "host_organization_name": "Springer Nature",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature"
+      ],
+      "type": "ebook platform"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "K\u00fcnstliche Intelligenz und Wir",
+     "raw_type": "book-chapter"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.1007/978-3-662-71567-3_19",
+    "doi": "https://doi.org/10.1007/978-3-662-71567-3_19",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/978-3-662-71567-3_19",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-662-71567-3_19.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306463937",
+     "display_name": "Springer eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "ebook platform"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "K\u00fcnstliche Intelligenz und Wir",
+    "raw_type": "book-chapter"
+   },
+   "sustainable_development_goals": [
+    {
+     "display_name": "Zero hunger",
+     "score": 0.958299994468689,
+     "id": "https://metadata.un.org/sdg/2"
+    },
+    {
+     "display_name": "Industry, innovation and infrastructure",
+     "score": 0.5378999710083008,
+     "id": "https://metadata.un.org/sdg/9"
+    }
+   ],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4415000693.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4415000693.grobid-xml"
+   },
+   "referenced_works_count": 40,
+   "referenced_works": [
+    "https://openalex.org/W1973514305",
+    "https://openalex.org/W1976696587",
+    "https://openalex.org/W2013414890",
+    "https://openalex.org/W2058993674",
+    "https://openalex.org/W2587466508",
+    "https://openalex.org/W2892176169",
+    "https://openalex.org/W2919115771",
+    "https://openalex.org/W2944766936",
+    "https://openalex.org/W2949642792",
+    "https://openalex.org/W2997809778",
+    "https://openalex.org/W3004479823",
+    "https://openalex.org/W3095032605",
+    "https://openalex.org/W3135675745",
+    "https://openalex.org/W3186111258",
+    "https://openalex.org/W3192862018",
+    "https://openalex.org/W4206674586",
+    "https://openalex.org/W4288514369",
+    "https://openalex.org/W4294673769",
+    "https://openalex.org/W4307556509",
+    "https://openalex.org/W4317498410",
+    "https://openalex.org/W4321492108",
+    "https://openalex.org/W4386252066",
+    "https://openalex.org/W4388736985",
+    "https://openalex.org/W4389237879",
+    "https://openalex.org/W4390227045",
+    "https://openalex.org/W4390897260",
+    "https://openalex.org/W4391168492",
+    "https://openalex.org/W4393979419",
+    "https://openalex.org/W4396506372",
+    "https://openalex.org/W4396897919",
+    "https://openalex.org/W4399350718",
+    "https://openalex.org/W4400051166",
+    "https://openalex.org/W4401325372",
+    "https://openalex.org/W4402262878",
+    "https://openalex.org/W4402519024",
+    "https://openalex.org/W4404141860",
+    "https://openalex.org/W4405851382",
+    "https://openalex.org/W4407108398",
+    "https://openalex.org/W6885043874",
+    "https://openalex.org/W7055801948"
+   ],
+   "related_works": [
+    "https://openalex.org/W4408156448",
+    "https://openalex.org/W4289140505",
+    "https://openalex.org/W7106320588",
+    "https://openalex.org/W6977518506",
+    "https://openalex.org/W6894133785",
+    "https://openalex.org/W3121544522",
+    "https://openalex.org/W4403567231",
+    "https://openalex.org/W4402807724",
+    "https://openalex.org/W3133560548",
+    "https://openalex.org/W4390354888"
+   ],
+   "abstract_inverted_index": {
+    "Das": [
+     0,
+     44,
+     95
+    ],
+    "vorliegende": [
+     1
+    ],
+    "Kapitel": [
+     2,
+     45,
+     96
+    ],
+    "bietet": [
+     3
+    ],
+    "einen": [
+     4
+    ],
+    "\u00dcberblick": [
+     5
+    ],
+    "\u00fcber": [
+     6,
+     30
+    ],
+    "die": [
+     7,
+     31,
+     59,
+     65,
+     76,
+     109
+    ],
+    "Anwendung": [
+     8,
+     77
+    ],
+    "von": [
+     9,
+     24,
+     78
+    ],
+    "KI": [
+     10,
+     49,
+     79
+    ],
+    "in": [
+     11,
+     80
+    ],
+    "der": [
+     12,
+     25,
+     28,
+     81,
+     87,
+     101,
+     114
+    ],
+    "Landwirtschaft": [
+     13,
+     29
+    ],
+    "sowie": [
+     14,
+     89
+    ],
+    "ihre": [
+     15
+    ],
+    "technologischen": [
+     16
+    ],
+    "Grundlagen,": [
+     17
+    ],
+    "praktischen": [
+     18
+    ],
+    "Anwendungen": [
+     19
+    ],
+    "und": [
+     20,
+     41,
+     83,
+     92,
+     103,
+     111
+    ],
+    "gesellschaftlichen": [
+     21
+    ],
+    "Auswirkungen.": [
+     22
+    ],
+    "Ausgehend": [
+     23
+    ],
+    "historischen": [
+     26
+    ],
+    "Entwicklung": [
+     27
+    ],
+    "Industrialisierung": [
+     32
+    ],
+    "bis": [
+     33
+    ],
+    "zur": [
+     34
+    ],
+    "Digitalisierung": [
+     35
+    ],
+    "werden": [
+     36,
+     58
+    ],
+    "Herausforderungen": [
+     37,
+     86
+    ],
+    "wie": [
+     38,
+     48
+    ],
+    "Klimawandel,": [
+     39
+    ],
+    "Ressourcenknappheit": [
+     40
+    ],
+    "Ern\u00e4hrungssicherheit": [
+     42
+    ],
+    "diskutiert.": [
+     43
+    ],
+    "zeigt": [
+     46
+    ],
+    "auf,": [
+     47
+    ],
+    "als": [
+     50
+    ],
+    "Schl\u00fcsseltechnologie": [
+     51
+    ],
+    "zu": [
+     52
+    ],
+    "deren": [
+     53
+    ],
+    "Bew\u00e4ltigung": [
+     54
+    ],
+    "beitragen": [
+     55
+    ],
+    "kann.": [
+     56
+    ],
+    "Dabei": [
+     57
+    ],
+    "besonderen": [
+     60
+    ],
+    "Charakteristika": [
+     61
+    ],
+    "des": [
+     62
+    ],
+    "Agrarsektors": [
+     63
+    ],
+    "ber\u00fccksichtigt,": [
+     64
+    ],
+    "spezifische": [
+     66
+    ],
+    "Anforderungen": [
+     67
+    ],
+    "an": [
+     68
+    ],
+    "KI-L\u00f6sungen": [
+     69
+    ],
+    "stellen.": [
+     70
+    ],
+    "Die": [
+     71
+    ],
+    "folgenden": [
+     72
+    ],
+    "Abschnitte": [
+     73
+    ],
+    "behandeln": [
+     74
+    ],
+    "systematisch": [
+     75
+    ],
+    "Au\u00dfen-": [
+     82
+    ],
+    "Innenwirtschaft,": [
+     84
+    ],
+    "technische": [
+     85
+    ],
+    "Integration": [
+     88
+    ],
+    "wirtschaftliche,": [
+     90
+    ],
+    "gesellschaftliche": [
+     91
+    ],
+    "regulatorische": [
+     93
+    ],
+    "Aspekte.": [
+     94
+    ],
+    "schlie\u00dft": [
+     97
+    ],
+    "mit": [
+     98
+    ],
+    "einer": [
+     99,
+     104
+    ],
+    "Analyse": [
+     100
+    ],
+    "Zukunftsperspektiven": [
+     102
+    ],
+    "Skizze": [
+     105
+    ],
+    "konkreter": [
+     106
+    ],
+    "Schritte": [
+     107
+    ],
+    "f\u00fcr": [
+     108
+    ],
+    "nachhaltige": [
+     110
+    ],
+    "digitale": [
+     112
+    ],
+    "Transformation": [
+     113
+    ],
+    "Landwirtschaft.": [
+     115
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415000693",
+   "counts_by_year": [],
+   "updated_date": "2026-12-07T08:38:52.554165",
+   "created_date": "2025-10-10T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2977786517",
+   "doi": null,
+   "title": "Gutachterliche Stellungnahme zu den Auswirkungen k\u00fcnstlicher Systeme im Speziellen und der Digitalisierung im Allgemeinen auf das kommunale Leben in Rheinland-Pfalz 2050",
+   "display_name": "Gutachterliche Stellungnahme zu den Auswirkungen k\u00fcnstlicher Systeme im Speziellen und der Digitalisierung im Allgemeinen auf das kommunale Leben in Rheinland-Pfalz 2050",
+   "alternate_titles": [],
+   "relevance_score": 38.9638,
+   "publication_year": 2019,
+   "publication_date": "2019-01-01",
+   "publication_date_precision": null,
+   "ids": {
+    "openalex": "https://openalex.org/W2977786517",
+    "mag": "2977786517"
+   },
+   "language": "de",
+   "primary_location": {
+    "id": "pmh:oai:kluedo.ub.uni-kl.de:5739",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-57395",
+    "pdf_url": "https://kluedo.ub.uni-kl.de/frontdoor/index/index/docId/5739",
+    "source": {
+     "id": "https://openalex.org/S4306402046",
+     "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I153267046",
+     "host_organization_name": "University of Kaiserslautern",
+     "host_organization_lineage": [
+      "https://openalex.org/I153267046"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "book"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2977786517"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "book",
+   "is_traditional": true,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://kluedo.ub.uni-kl.de/frontdoor/index/index/docId/5739",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5044605254",
+      "display_name": "Matthias Berg",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-8532-8651",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8532-8651"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Matthias Berg",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057887505",
+      "display_name": "Christoph Giehl",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Christoph Giehl",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5101062242",
+      "display_name": "Koch Matthias",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Koch Matthias",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5038253109",
+      "display_name": "Martin Memmel",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Martin Memmel",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5079880328",
+      "display_name": "Annette Spellerberg",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-6089-7708",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6089-7708"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Annette Spellerberg",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5000923279",
+      "display_name": "Ricarda Walter",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ricarda Walter",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 0,
+   "institutions_distinct_count": 0,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.3991,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 2,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.65789474,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 61,
+    "max": 66
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T11479",
+    "display_name": "Smart Cities and Technologies",
+    "score": 0.9663000106811523,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3322",
+     "display_name": "Urban Studies"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/33",
+     "display_name": "Social Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T11479",
+     "display_name": "Smart Cities and Technologies",
+     "score": 0.9663000106811523,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3322",
+      "display_name": "Urban Studies"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10953",
+     "display_name": "E-Government and Public Services",
+     "score": 0.02280000038444996,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3320",
+      "display_name": "Political Science and International Relations"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T13247",
+     "display_name": "Local Governance and Planning",
+     "score": 0.0020000000949949026,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3305",
+      "display_name": "Geography, Planning and Development"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/digitalization",
+     "display_name": "digitalization",
+     "score": 0.8579999804496765
+    },
+    {
+     "id": "https://openalex.org/keywords/artificial-intelligence",
+     "display_name": "artificial intelligence",
+     "score": 0.9139999747276306
+    },
+    {
+     "id": "https://openalex.org/keywords/municipal-government",
+     "display_name": "municipal government",
+     "score": 0.6589999794960022
+    },
+    {
+     "id": "https://openalex.org/keywords/digitalization-of-public-administration",
+     "display_name": "digitalization of public administration",
+     "score": 0.6759999990463257
+    },
+    {
+     "id": "https://openalex.org/keywords/urban-rural-digital-divide",
+     "display_name": "rural-urban digital divide",
+     "score": 0.6800000071525574
+    },
+    {
+     "id": "https://openalex.org/keywords/rhineland-palatinate",
+     "display_name": "Rhineland-Palatinate",
+     "score": 0.800000011920929
+    },
+    {
+     "id": "https://openalex.org/keywords/digital-village",
+     "display_name": "digital village",
+     "score": 0.5360000133514404
+    },
+    {
+     "id": "https://openalex.org/keywords/autonomous-driving",
+     "display_name": "autonomous driving",
+     "score": 0.7179999947547913
+    },
+    {
+     "id": "https://openalex.org/keywords/blockchain",
+     "display_name": "blockchain",
+     "score": 0.7289999723434448
+    },
+    {
+     "id": "https://openalex.org/keywords/machine-learning",
+     "display_name": "machine learning",
+     "score": 0.578000009059906
+    },
+    {
+     "id": "https://openalex.org/keywords/robotics",
+     "display_name": "robotics",
+     "score": 0.7319999933242798
+    },
+    {
+     "id": "https://openalex.org/keywords/data-mining",
+     "display_name": "data mining",
+     "score": 0.5950000286102295
+    },
+    {
+     "id": "https://openalex.org/keywords/digital-lifestyle",
+     "display_name": "digital lifestyle",
+     "score": 0.328000009059906
+    },
+    {
+     "id": "https://openalex.org/keywords/citizen-government-interaction",
+     "display_name": "citizen-government interaction",
+     "score": 0.31700000166893005
+    },
+    {
+     "id": "https://openalex.org/keywords/future-scenarios",
+     "display_name": "future scenarios",
+     "score": 0.4269999861717224
+    },
+    {
+     "id": "https://openalex.org/keywords/socio-technical-dynamics",
+     "display_name": "socio-technical dynamics",
+     "score": 0.7480000257492065
+    },
+    {
+     "id": "https://openalex.org/keywords/digitalization-of-politics",
+     "display_name": "digitalization of politics",
+     "score": 0.382999986410141
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C17744445",
+     "wikidata": "https://www.wikidata.org/wiki/Q36442",
+     "display_name": "Political science",
+     "level": 0,
+     "score": 0.7007414102554321
+    },
+    {
+     "id": "https://openalex.org/C15708023",
+     "wikidata": "https://www.wikidata.org/wiki/Q80083",
+     "display_name": "Humanities",
+     "level": 1,
+     "score": 0.4872223436832428
+    },
+    {
+     "id": "https://openalex.org/C142362112",
+     "wikidata": "https://www.wikidata.org/wiki/Q735",
+     "display_name": "Art",
+     "level": 0,
+     "score": 0.2835651636123657
+    }
+   ],
+   "mesh": [],
+   "locations_count": 4,
+   "locations": [
+    {
+     "id": "pmh:oai:kluedo.ub.uni-kl.de:5739",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-57395",
+     "pdf_url": "https://kluedo.ub.uni-kl.de/frontdoor/index/index/docId/5739",
+     "source": {
+      "id": "https://openalex.org/S4306402046",
+      "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I153267046",
+      "host_organization_name": "University of Kaiserslautern",
+      "host_organization_lineage": [
+       "https://openalex.org/I153267046"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "book"
+    },
+    {
+     "id": "pmh:oai:fraunhofer.de:N-572439",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://publica.fraunhofer.de/documents/N-572439.html",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400801",
+      "display_name": "Publikationsdatenbank der Fraunhofer-Gesellschaft (Fraunhofer-Gesellschaft)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4923324",
+      "host_organization_name": "Fraunhofer-Gesellschaft",
+      "host_organization_lineage": [
+       "https://openalex.org/I4923324"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Fraunhofer IESE",
+     "raw_type": "Book"
+    },
+    {
+     "id": "pmh:oai:publica.fraunhofer.de:publica/300025",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://publica.fraunhofer.de/handle/publica/300025",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306400318",
+      "display_name": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4923324",
+      "host_organization_name": "Fraunhofer-Gesellschaft",
+      "host_organization_lineage": [
+       "https://openalex.org/I4923324"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "book"
+    },
+    {
+     "id": "mag:2977786517",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://kluedo.ub.uni-kl.de/frontdoor/index/index/docId/5739",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:kluedo.ub.uni-kl.de:5739",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-57395",
+    "pdf_url": "https://kluedo.ub.uni-kl.de/frontdoor/index/index/docId/5739",
+    "source": {
+     "id": "https://openalex.org/S4306402046",
+     "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I153267046",
+     "host_organization_name": "University of Kaiserslautern",
+     "host_organization_lineage": [
+      "https://openalex.org/I153267046"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "book"
+   },
+   "sustainable_development_goals": [
+    {
+     "display_name": "Industry, innovation and infrastructure",
+     "score": 0.651199996471405,
+     "id": "https://metadata.un.org/sdg/9"
+    }
+   ],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2977786517.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2977786517.grobid-xml"
+   },
+   "referenced_works_count": 60,
+   "referenced_works": [
+    "https://openalex.org/W284796958",
+    "https://openalex.org/W587984158",
+    "https://openalex.org/W1569825458",
+    "https://openalex.org/W1981428972",
+    "https://openalex.org/W1986847617",
+    "https://openalex.org/W2085382555",
+    "https://openalex.org/W2111966261",
+    "https://openalex.org/W2122122381",
+    "https://openalex.org/W2126514505",
+    "https://openalex.org/W2184473669",
+    "https://openalex.org/W2187325417",
+    "https://openalex.org/W2282418167",
+    "https://openalex.org/W2284079786",
+    "https://openalex.org/W2290374054",
+    "https://openalex.org/W2510819396",
+    "https://openalex.org/W2512717284",
+    "https://openalex.org/W2571211573",
+    "https://openalex.org/W2605791058",
+    "https://openalex.org/W2622739145",
+    "https://openalex.org/W2690159732",
+    "https://openalex.org/W2736862961",
+    "https://openalex.org/W2746730335",
+    "https://openalex.org/W2751378934",
+    "https://openalex.org/W2761989484",
+    "https://openalex.org/W2773353646",
+    "https://openalex.org/W2782364273",
+    "https://openalex.org/W2790106359",
+    "https://openalex.org/W2793068162",
+    "https://openalex.org/W2793329147",
+    "https://openalex.org/W2800482274",
+    "https://openalex.org/W2807737710",
+    "https://openalex.org/W2808680289",
+    "https://openalex.org/W2834611000",
+    "https://openalex.org/W2887028955",
+    "https://openalex.org/W2890383958",
+    "https://openalex.org/W2898617502",
+    "https://openalex.org/W2899045081",
+    "https://openalex.org/W2899212050",
+    "https://openalex.org/W2919115771",
+    "https://openalex.org/W2959009717",
+    "https://openalex.org/W3040780363",
+    "https://openalex.org/W4233610423",
+    "https://openalex.org/W4235470024",
+    "https://openalex.org/W4242423995",
+    "https://openalex.org/W4246078130",
+    "https://openalex.org/W4253450625",
+    "https://openalex.org/W4321638679",
+    "https://openalex.org/W4361830376",
+    "https://openalex.org/W6888877005",
+    "https://openalex.org/W6982783157",
+    "https://openalex.org/W6997045272",
+    "https://openalex.org/W6999499365",
+    "https://openalex.org/W7025080855",
+    "https://openalex.org/W7029680561",
+    "https://openalex.org/W7033346378",
+    "https://openalex.org/W7052663939",
+    "https://openalex.org/W7054712017",
+    "https://openalex.org/W7055443657",
+    "https://openalex.org/W7074713250",
+    "https://openalex.org/W7223089161"
+   ],
+   "related_works": [
+    "https://openalex.org/W7014513170",
+    "https://openalex.org/W4396524806",
+    "https://openalex.org/W3158053291",
+    "https://openalex.org/W7124911808",
+    "https://openalex.org/W7165107313",
+    "https://openalex.org/W4252764148",
+    "https://openalex.org/W4389049411",
+    "https://openalex.org/W3044381474",
+    "https://openalex.org/W3164120817"
+   ],
+   "abstract_inverted_index": {
+    "Technische": [
+     0
+    ],
+    "und": [
+     1,
+     8,
+     29,
+     39,
+     59,
+     74,
+     95,
+     122,
+     184,
+     202,
+     220,
+     225,
+     230,
+     244,
+     267,
+     271,
+     278,
+     284,
+     294,
+     313,
+     324,
+     335,
+     343,
+     346,
+     349,
+     359,
+     366,
+     371,
+     381,
+     401,
+     411,
+     424,
+     440,
+     447,
+     468,
+     472,
+     480,
+     490,
+     493,
+     509,
+     533,
+     576,
+     590,
+     595,
+     600,
+     611,
+     622,
+     640,
+     654,
+     681,
+     689,
+     693,
+     707,
+     717,
+     726,
+     730,
+     739,
+     745,
+     756,
+     766
+    ],
+    "gesellschaftliche": [
+     2
+    ],
+    "Entwicklungen": [
+     3
+    ],
+    "im": [
+     4,
+     155,
+     273,
+     631,
+     748
+    ],
+    "Bereich": [
+     5,
+     749
+    ],
+    "der": [
+     6,
+     11,
+     16,
+     24,
+     54,
+     119,
+     123,
+     160,
+     208,
+     223,
+     232,
+     259,
+     265,
+     298,
+     304,
+     319,
+     357,
+     398,
+     510,
+     520,
+     526,
+     543,
+     548,
+     569,
+     584,
+     634,
+     685,
+     708,
+     737,
+     741
+    ],
+    "Digitalisierung": [
+     7,
+     58,
+     124,
+     641,
+     731
+    ],
+    "vor": [
+     9,
+     545,
+     556
+    ],
+    "allem": [
+     10
+    ],
+    "k\u00fcnstlichen": [
+     12
+    ],
+    "Systeme": [
+     13,
+     575
+    ],
+    "werden": [
+     14,
+     172,
+     384,
+     537,
+     613
+    ],
+    "in": [
+     15,
+     31,
+     71,
+     97,
+     138,
+     143,
+     159,
+     169,
+     177,
+     207,
+     252,
+     286,
+     289,
+     303,
+     391,
+     580,
+     583
+    ],
+    "gutachterlichen": [
+     17
+    ],
+    "Stellungnahme": [
+     18,
+     396
+    ],
+    "dargestellt.": [
+     19
+    ],
+    "Im": [
+     20
+    ],
+    "Mittelpunkt": [
+     21
+    ],
+    "stehen": [
+     22
+    ],
+    "Auswirkungen": [
+     23
+    ],
+    "digitalen": [
+     25,
+     149,
+     521,
+     549,
+     570
+    ],
+    "Transformation": [
+     26,
+     331,
+     420,
+     550,
+     571,
+     764
+    ],
+    "f\u00fcr": [
+     27,
+     165,
+     173,
+     240,
+     247,
+     280,
+     436,
+     588
+    ],
+    "Politik": [
+     28,
+     334
+    ],
+    "Verwaltung": [
+     30,
+     201,
+     209,
+     656
+    ],
+    "Rhein-land-Pfalz,": [
+     32
+    ],
+    "verschiedene": [
+     33,
+     255
+    ],
+    "technische": [
+     34,
+     406
+    ],
+    "L\u00f6sungen,": [
+     35
+    ],
+    "Divergenzen": [
+     36
+    ],
+    "zwischen": [
+     37
+    ],
+    "l\u00e4ndlichem": [
+     38
+    ],
+    "urbanen": [
+     40
+    ],
+    "R\u00e4umen": [
+     41
+    ],
+    "sowie": [
+     42,
+     187,
+     450,
+     687
+    ],
+    "Zukunftsvorstellungen.": [
+     43
+    ],
+    "Bei": [
+     44,
+     427,
+     633,
+     669
+    ],
+    "k\u00fcnstlicher": [
+     45
+    ],
+    "Intelligenz": [
+     46,
+     61,
+     121,
+     242
+    ],
+    "handelt": [
+     47
+    ],
+    "es": [
+     48,
+     82
+    ],
+    "sich": [
+     49,
+     503,
+     733
+    ],
+    "um": [
+     50,
+     486,
+     761
+    ],
+    "einen": [
+     51
+    ],
+    "spezifischen": [
+     52
+    ],
+    "Aspekt": [
+     53
+    ],
+    "Digitalisierung.": [
+     55
+    ],
+    "Beide": [
+     56
+    ],
+    "\u2013": [
+     57,
+     62,
+     141,
+     146,
+     444,
+     449
+    ],
+    "K\u00fcnstliche": [
+     60,
+     241
+    ],
+    "gehen": [
+     63
+    ],
+    "mit": [
+     64,
+     310,
+     386,
+     699
+    ],
+    "unterschiedlichen": [
+     65,
+     170,
+     282
+    ],
+    "Facetten": [
+     66
+    ],
+    "gesellschaftlichen": [
+     67,
+     86
+    ],
+    "Wandels": [
+     68
+    ],
+    "einher,": [
+     69
+    ],
+    "die": [
+     70,
+     85,
+     89,
+     114,
+     147,
+     174,
+     188,
+     198,
+     221,
+     281,
+     305,
+     405,
+     418,
+     432,
+     438,
+     476,
+     500,
+     541,
+     586,
+     649,
+     679,
+     713,
+     723,
+     752,
+     762
+    ],
+    "ihrer": [
+     72
+    ],
+    "orts-": [
+     73
+    ],
+    "regionalspezifischen": [
+     75
+    ],
+    "Einbettung": [
+     76
+    ],
+    "zu": [
+     77,
+     93,
+     194,
+     213,
+     363,
+     456,
+     474,
+     484,
+     488,
+     496,
+     551,
+     593,
+     645,
+     768
+    ],
+    "untersuchen": [
+     78
+    ],
+    "sind.": [
+     79
+    ],
+    "Dabei": [
+     80
+    ],
+    "ist": [
+     81,
+     404,
+     540,
+     554
+    ],
+    "unabdingbar,": [
+     83
+    ],
+    "sowohl": [
+     84,
+     431
+    ],
+    "als": [
+     87,
+     100,
+     434,
+     661
+    ],
+    "auch": [
+     88,
+     193,
+     425
+    ],
+    "technischen": [
+     90,
+     116
+    ],
+    "Innovationen": [
+     91
+    ],
+    "aufeinander": [
+     92
+    ],
+    "beziehen": [
+     94
+    ],
+    "diese": [
+     96,
+     395
+    ],
+    "ihren": [
+     98
+    ],
+    "Wechselwirkungen": [
+     99
+    ],
+    "eine": [
+     101,
+     218,
+     300,
+     321,
+     481,
+     652
+    ],
+    "sozio-technische": [
+     102
+    ],
+    "Dynamik": [
+     103
+    ],
+    "aufzufassen.": [
+     104
+    ],
+    "Auf": [
+     105
+    ],
+    "Grundlage": [
+     106
+    ],
+    "eines": [
+     107
+    ],
+    "umfassenden": [
+     108
+    ],
+    "Literaturreviews": [
+     109
+    ],
+    "wird": [
+     110,
+     332
+    ],
+    "ein": [
+     111
+    ],
+    "\u00dcberblick": [
+     112
+    ],
+    "\u00fcber": [
+     113,
+     466,
+     722
+    ],
+    "aktuellen": [
+     115
+    ],
+    "Anwendungen": [
+     117
+    ],
+    "bei": [
+     118,
+     163,
+     547
+    ],
+    "K\u00fcnstlichen": [
+     120
+    ],
+    "gegeben": [
+     125
+    ],
+    "(Maschinenlernen,": [
+     126
+    ],
+    "Robotics,": [
+     127
+    ],
+    "Deep": [
+     128
+    ],
+    "Learning,": [
+     129
+    ],
+    "Data": [
+     130
+    ],
+    "Mining,": [
+     131
+    ],
+    "Blockchain,": [
+     132
+    ],
+    "etc).": [
+     133
+    ],
+    "In": [
+     134,
+     743
+    ],
+    "den": [
+     135,
+     387
+    ],
+    "verschiedenen": [
+     136,
+     175
+    ],
+    "Siedlungsr\u00e4umen": [
+     137
+    ],
+    "Rheinland-Pfalz": [
+     139,
+     178,
+     287
+    ],
+    "kommen": [
+     140
+    ],
+    "teilweise": [
+     142
+    ],
+    "transdisziplin\u00e4ren": [
+     144
+    ],
+    "Forschungsprojekten": [
+     145
+    ],
+    "neuen": [
+     148
+    ],
+    "M\u00f6glichkeiten": [
+     150,
+     356
+    ],
+    "bereits": [
+     151
+    ],
+    "zum": [
+     152
+    ],
+    "Einsatz,": [
+     153
+    ],
+    "z.B.": [
+     154,
+     608
+    ],
+    "Projekt": [
+     156
+    ],
+    "Digitale": [
+     157
+    ],
+    "D\u00f6rfer,": [
+     158
+    ],
+    "Chemieindustrie": [
+     161
+    ],
+    "oder": [
+     162
+    ],
+    "Versuchen": [
+     164
+    ],
+    "autonomes": [
+     166
+    ],
+    "Fahren.": [
+     167
+    ],
+    "Anwendungsfelder": [
+     168
+    ],
+    "Lebensbereichen": [
+     171
+    ],
+    "Regionen": [
+     176,
+     283
+    ],
+    "aufgezeigt.": [
+     179
+    ],
+    "Das": [
+     180
+    ],
+    "Verschmelzen": [
+     181
+    ],
+    "von": [
+     182,
+     200,
+     205,
+     269,
+     307,
+     322,
+     408,
+     507,
+     563,
+     606,
+     617,
+     710,
+     728,
+     750
+    ],
+    "virtuellem": [
+     183
+    ],
+    "realem": [
+     185
+    ],
+    "Raum": [
+     186
+    ],
+    "Normalisierung": [
+     189
+    ],
+    "digitaler": [
+     190
+    ],
+    "Lebensstile": [
+     191
+    ],
+    "f\u00fchrt": [
+     192
+    ],
+    "wachsenden": [
+     195
+    ],
+    "Erwartungen": [
+     196,
+     650
+    ],
+    "an": [
+     197,
+     651
+    ],
+    "Digitalit\u00e4t": [
+     199
+    ],
+    "Politik.": [
+     203
+    ],
+    "Vorteile": [
+     204
+    ],
+    "KI": [
+     206,
+     272,
+     639,
+     666,
+     674,
+     729,
+     751
+    ],
+    "k\u00f6nnen": [
+     210
+    ],
+    "erleichterte": [
+     211
+    ],
+    "Kontakte": [
+     212
+    ],
+    "B\u00fcrgern,": [
+     214
+    ],
+    "schnellere": [
+     215
+    ],
+    "interne": [
+     216
+    ],
+    "Kommunikationswege,": [
+     217
+    ],
+    "Prozessoptimierung": [
+     219
+    ],
+    "Vernetzung": [
+     222
+    ],
+    "Abteilungen": [
+     224
+    ],
+    "Ressorts": [
+     226
+    ],
+    "sein.": [
+     227
+    ],
+    "Die": [
+     228,
+     276,
+     329,
+     458,
+     565
+    ],
+    "Autorinnen": [
+     229
+    ],
+    "Autoren": [
+     231
+    ],
+    "TU": [
+     233
+    ],
+    "Kaiserslautern,": [
+     234
+    ],
+    "Fachgebiet": [
+     235
+    ],
+    "Stadtsoziologie,": [
+     236
+    ],
+    "des": [
+     237,
+     245,
+     369,
+     559
+    ],
+    "Deut-schen": [
+     238
+    ],
+    "Forschungszentrums": [
+     239
+    ],
+    "DFKI": [
+     243
+    ],
+    "Fraunhofer-Instituts": [
+     246
+    ],
+    "Experimentelles": [
+     248
+    ],
+    "Software-Engineering": [
+     249
+    ],
+    "IESE": [
+     250
+    ],
+    "erarbeiteten": [
+     251
+    ],
+    "einem": [
+     253,
+     670
+    ],
+    "Expertenworkshop": [
+     254
+    ],
+    "Szenarien": [
+     256
+    ],
+    "zur": [
+     257
+    ],
+    "Darstellung": [
+     258
+    ],
+    "zuk\u00fcnftigen": [
+     260
+    ],
+    "Lebenssituationen": [
+     261
+    ],
+    "kommunaler": [
+     262
+    ],
+    "Gemeinschaften": [
+     263
+    ],
+    "unter": [
+     264
+    ],
+    "An-": [
+     266
+    ],
+    "Verwendung": [
+     268,
+     448
+    ],
+    "Digitalisierungstechnologien": [
+     270
+    ],
+    "Jahr": [
+     274
+    ],
+    "2050.": [
+     275
+    ],
+    "Chancen": [
+     277,
+     587
+    ],
+    "Risiken": [
+     279,
+     469
+    ],
+    "Lebens-bereiche": [
+     285
+    ],
+    "wurden": [
+     288
+    ],
+    "zwei": [
+     290
+    ],
+    "extremen": [
+     291
+    ],
+    "Varianten": [
+     292
+    ],
+    "skizziert": [
+     293
+    ],
+    "einander": [
+     295
+    ],
+    "gegen\u00fcbergestellt.": [
+     296
+    ],
+    "W\u00e4hrend": [
+     297
+    ],
+    "Dystopie-Zustand": [
+     299
+    ],
+    "Zukunft": [
+     301
+    ],
+    "zeichnet,": [
+     302
+    ],
+    "M\u00e4rkte": [
+     306
+    ],
+    "wenigen": [
+     308
+    ],
+    "Global-Playern": [
+     309
+    ],
+    "enormer": [
+     311
+    ],
+    "Datenhoheit": [
+     312,
+     342
+    ],
+    "aggressiven": [
+     314
+    ],
+    "Gesch\u00e4ftsmodellen": [
+     315
+    ],
+    "dominiert": [
+     316
+    ],
+    "wer-den,": [
+     317
+    ],
+    "zeigt": [
+     318
+    ],
+    "Utopie-Zustand": [
+     320
+    ],
+    "Teilhabe": [
+     323
+    ],
+    "Mitbestimmung": [
+     325
+    ],
+    "gepr\u00e4gte,": [
+     326
+    ],
+    "digitale": [
+     327,
+     330,
+     419,
+     763
+    ],
+    "Zukunft:": [
+     328
+    ],
+    "durch": [
+     333,
+     625
+    ],
+    "Gesellschaft": [
+     336
+    ],
+    "gleicherma\u00dfen": [
+     337
+    ],
+    "gesteuert,": [
+     338
+    ],
+    "B\u00fcrger": [
+     339
+    ],
+    "haben": [
+     340,
+     362
+    ],
+    "volle": [
+     341
+    ],
+    "bestimmen": [
+     344
+    ],
+    "individuell": [
+     345
+    ],
+    "situationsspezifisch,": [
+     347
+    ],
+    "wann": [
+     348
+    ],
+    "welche": [
+     350
+    ],
+    "Daten": [
+     351,
+     433,
+     700
+    ],
+    "sie": [
+     352,
+     578,
+     605
+    ],
+    "ver\u00f6ffentlichen": [
+     353
+    ],
+    "m\u00f6chten.": [
+     354
+    ],
+    "Neue": [
+     355
+    ],
+    "Arbeitsgestaltung": [
+     358
+    ],
+    "neue": [
+     360
+    ],
+    "Mobilit\u00e4tsformen": [
+     361
+    ],
+    "einer": [
+     364
+    ],
+    "Flexibilisierung": [
+     365
+    ],
+    "Attraktivit\u00e4tssteigerung": [
+     367
+    ],
+    "hinsichtlich": [
+     368,
+     684
+    ],
+    "Lebens": [
+     370
+    ],
+    "Arbeitens": [
+     372
+    ],
+    "auf": [
+     373,
+     531,
+     638,
+     667,
+     702
+    ],
+    "dem": [
+     374,
+     461,
+     557
+    ],
+    "Land": [
+     375,
+     627
+    ],
+    "beigetragen.": [
+     376
+    ],
+    "Ethische": [
+     377
+    ],
+    "Grundprinzipien,": [
+     378
+    ],
+    "gesellschaftliche,": [
+     379
+    ],
+    "wirtschaftliche": [
+     380
+    ],
+    "politische": [
+     382
+    ],
+    "Anforderungen": [
+     383
+    ],
+    "somit": [
+     385
+    ],
+    "technologischen": [
+     388
+    ],
+    "Potenzialen": [
+     389
+    ],
+    "optimal": [
+     390
+    ],
+    "Einklang": [
+     392
+    ],
+    "gebracht.": [
+     393
+    ],
+    "Wie": [
+     394
+    ],
+    "anhand": [
+     397
+    ],
+    "entworfenen": [
+     399
+    ],
+    "Utopie": [
+     400
+    ],
+    "Dystopie": [
+     402
+    ],
+    "illustriert,": [
+     403
+    ],
+    "Entwicklung": [
+     407,
+     446,
+     725
+    ],
+    "gesellschaftlicher": [
+     409
+    ],
+    "Steuerung": [
+     410
+    ],
+    "Regulierung": [
+     412
+    ],
+    "abh\u00e4ngig.": [
+     413
+    ],
+    "Vor": [
+     414
+    ],
+    "diesem": [
+     415
+    ],
+    "Hintergrund": [
+     416,
+     558
+    ],
+    "erfordert": [
+     417
+    ],
+    "Gestaltungswillen,": [
+     421
+    ],
+    "spezifische": [
+     422
+    ],
+    "Kenntnisse": [
+     423
+    ],
+    "Regulierung.": [
+     426
+    ],
+    "Letzterem": [
+     428
+    ],
+    "gilt": [
+     429,
+     517
+    ],
+    "es,": [
+     430
+    ],
+    "Rohmaterial": [
+     435
+    ],
+    "KI,": [
+     437
+    ],
+    "(digitale": [
+     439
+    ],
+    "KI-)": [
+     441
+    ],
+    "Technologien": [
+     442,
+     683
+    ],
+    "selbst": [
+     443
+    ],
+    "ihre": [
+     445,
+     596
+    ],
+    "daraus": [
+     451
+    ],
+    "resultierende": [
+     452
+    ],
+    "Informationen": [
+     453,
+     465
+    ],
+    "bzw.": [
+     454,
+     619
+    ],
+    "Wissen": [
+     455
+    ],
+    "unterscheiden.": [
+     457
+    ],
+    "Empfehlung": [
+     459
+    ],
+    "aus": [
+     460,
+     525
+    ],
+    "Gutachten": [
+     462
+    ],
+    "lautet": [
+     463
+    ],
+    "daher,": [
+     464
+    ],
+    "Potenziale": [
+     467
+    ],
+    "transparent": [
+     470
+    ],
+    "zug\u00e4nglich": [
+     471
+    ],
+    "bekannt": [
+     473
+    ],
+    "machen,": [
+     475
+    ],
+    "Bev\u00f6lkerung": [
+     477,
+     635
+    ],
+    "aktiv": [
+     478
+    ],
+    "einzubinden": [
+     479
+    ],
+    "strukturierte": [
+     482
+    ],
+    "F\u00f6rderung": [
+     483
+    ],
+    "leisten,": [
+     485
+    ],
+    "Insell\u00f6sungen": [
+     487
+    ],
+    "\u00fcberwinden": [
+     489
+    ],
+    "stattdessen": [
+     491
+    ],
+    "Standards": [
+     492
+    ],
+    "offene": [
+     494
+    ],
+    "Infrastrukturen": [
+     495
+    ],
+    "schaffen.": [
+     497
+    ],
+    "Es": [
+     498
+    ],
+    "besteht": [
+     499
+    ],
+    "Gefahr,": [
+     501
+    ],
+    "dass": [
+     502,
+     523
+    ],
+    "beim": [
+     504,
+     518
+    ],
+    "Einf\u00fchrungsprozess": [
+     505
+    ],
+    "nicht-legitimierte,": [
+     506
+    ],
+    "Spezialisten": [
+     508
+    ],
+    "Privatwirtschaft": [
+     511
+    ],
+    "dominierte": [
+     512
+    ],
+    "Strukturen": [
+     513,
+     758
+    ],
+    "(Meta-Governance)": [
+     514
+    ],
+    "etablieren.": [
+     515
+    ],
+    "Insgesamt": [
+     516
+    ],
+    "Prozess": [
+     519
+    ],
+    "Transformation,": [
+     522
+    ],
+    "L\u00f6sungen": [
+     524
+    ],
+    "vor-digitalen": [
+     527
+    ],
+    "\u00c4ra": [
+     528
+    ],
+    "nicht": [
+     529,
+     734
+    ],
+    "einfach": [
+     530
+    ],
+    "heutige": [
+     532
+    ],
+    "zuk\u00fcnftige": [
+     534
+    ],
+    "Probleme": [
+     535
+    ],
+    "angewendet": [
+     536
+    ],
+    "k\u00f6nnen.": [
+     538,
+     614
+    ],
+    "Ferner": [
+     539
+    ],
+    "Diversit\u00e4t": [
+     542
+    ],
+    "Situationen": [
+     544
+    ],
+    "Ort": [
+     546
+    ],
+    "ber\u00fccksichtigen.": [
+     552
+    ],
+    "Dies": [
+     553
+    ],
+    "insbesondere": [
+     555,
+     660
+    ],
+    "l\u00e4ndlich": [
+     560
+    ],
+    "gepr\u00e4gten": [
+     561
+    ],
+    "Rhein-land-Pfalz": [
+     562
+    ],
+    "Bedeutung.": [
+     564
+    ],
+    "\u00f6rtlichen": [
+     566
+    ],
+    "Verwaltungen": [
+     567
+    ],
+    "unterliegen": [
+     568
+    ],
+    "ebenso": [
+     572
+    ],
+    "wie": [
+     573,
+     665
+    ],
+    "andere": [
+     574
+    ],
+    "Lebensbereiche,": [
+     577
+    ],
+    "sind": [
+     579,
+     636
+    ],
+    "unterschiedlichem": [
+     581
+    ],
+    "Ma\u00dfe": [
+     582
+    ],
+    "Lage,": [
+     585
+    ],
+    "lokale": [
+     589
+    ],
+    "regionale": [
+     591
+    ],
+    "Interessen": [
+     592,
+     597
+    ],
+    "nutzen": [
+     594
+    ],
+    "durchzusetzen.": [
+     598
+    ],
+    "Kommunen": [
+     599
+    ],
+    "Landkreise": [
+     601
+    ],
+    "ben\u00f6tigen": [
+     602
+    ],
+    "Unterst\u00fctzung,": [
+     603
+    ],
+    "damit": [
+     604
+    ],
+    "anderen,": [
+     607
+    ],
+    "Leuchtturm-Projekten,": [
+     609
+    ],
+    "lernen": [
+     610
+    ],
+    "beraten": [
+     612
+    ],
+    "Ein": [
+     615,
+     696
+    ],
+    "Gegenstromprinzip": [
+     616
+    ],
+    "zivilgesellschaftlichen": [
+     618
+    ],
+    "lokalen": [
+     620
+    ],
+    "Bottom-up-Prozessen": [
+     621
+    ],
+    "Top-down-": [
+     623
+    ],
+    "Unterst\u00fctzung": [
+     624,
+     709
+    ],
+    "das": [
+     626
+    ],
+    "erscheint": [
+     628
+    ],
+    "zielf\u00fchrend": [
+     629
+    ],
+    "(z.B.": [
+     630
+    ],
+    "Tourismus).": [
+     632
+    ],
+    "bezogen": [
+     637
+    ],
+    "aktuell": [
+     642
+    ],
+    "gegens\u00e4tzliche": [
+     643
+    ],
+    "Tendenzen": [
+     644
+    ],
+    "verzeichnen:": [
+     646
+    ],
+    "Einerseits": [
+     647
+    ],
+    "nehmen": [
+     648
+    ],
+    "digitalisierte": [
+     653
+    ],
+    "moderne": [
+     655
+    ],
+    "zu.": [
+     657
+    ],
+    "Andererseits": [
+     658
+    ],
+    "sto\u00dfen": [
+     659
+    ],
+    "komplexer": [
+     662
+    ],
+    "wahrgenommene": [
+     663
+    ],
+    "Aspekte": [
+     664
+    ],
+    "Vorbehalte.": [
+     668
+    ],
+    "verantwortungsvollen": [
+     671
+    ],
+    "Umgang": [
+     672,
+     698
+    ],
+    "kann": [
+     673
+    ],
+    "ihr": [
+     675
+    ],
+    "Potenzial": [
+     676
+    ],
+    "entfalten,": [
+     677
+    ],
+    "indem": [
+     678
+    ],
+    "Algorithmen": [
+     680
+    ],
+    "eingef\u00fchrte": [
+     682
+    ],
+    "Gesetzeslage": [
+     686
+    ],
+    "ethischer": [
+     688
+    ],
+    "moralischer": [
+     690
+    ],
+    "\u00dcberlegungen": [
+     691
+    ],
+    "\u00fcberwacht": [
+     692
+    ],
+    "gesteuert": [
+     694
+    ],
+    "wer-den.": [
+     695
+    ],
+    "verantwortungsvoller": [
+     697
+    ],
+    "basiert": [
+     701
+    ],
+    "aufgekl\u00e4rten": [
+     703
+    ],
+    "Entscheidern,": [
+     704
+    ],
+    "informierten": [
+     705
+    ],
+    "B\u00fcrgern": [
+     706
+    ],
+    "\u201eb\u00fcrgersch\u00fctzenden": [
+     711
+    ],
+    "Regeln\u201d,": [
+     712
+    ],
+    "Miss-brauch": [
+     714
+    ],
+    "grunds\u00e4tzlich": [
+     715
+    ],
+    "erschweren": [
+     716
+    ],
+    "Verst\u00f6\u00dfe": [
+     718
+    ],
+    "ahnden.": [
+     719
+    ],
+    "Langfristige": [
+     720
+    ],
+    "Aussagen": [
+     721
+    ],
+    "konkrete": [
+     724
+    ],
+    "Auswirkung": [
+     727
+    ],
+    "lassen": [
+     732
+    ],
+    "treffen": [
+     735
+    ],
+    "aufgrund": [
+     736
+    ],
+    "Geschwindigkeit": [
+     738
+    ],
+    "Sprunghaftigkeit": [
+     740
+    ],
+    "Entwicklungen.": [
+     742
+    ],
+    "Bildung": [
+     744
+    ],
+    "Wissenschaft": [
+     746
+    ],
+    "sollten": [
+     747
+    ],
+    "Interdisziplinarit\u00e4t": [
+     753
+    ],
+    "gest\u00e4rkt,": [
+     754
+    ],
+    "nachhaltige": [
+     755
+    ],
+    "langfristige": [
+     757
+    ],
+    "geschaffen": [
+     759
+    ],
+    "werden,": [
+     760
+    ],
+    "begleitend": [
+     765
+    ],
+    "aktivierend": [
+     767
+    ],
+    "erforschen.": [
+     769
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2977786517",
+   "counts_by_year": [
+    {
+     "year": 2021,
+     "cited_by_count": 2
+    }
+   ],
+   "updated_date": "2026-11-21T10:27:49.728292",
+   "created_date": "2019-10-10T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W3129234927",
+   "doi": "https://doi.org/10.5771/9783748924111-e",
+   "title": "Einf\u00fchrung zum DiDaT Wei\u00dfbuch: Sozial Robuste Orientierungen f\u00fcr einen verantwortungsvollen Umgang mit digitalen Daten: Zielsetzung, Vorgehen, Ergebnisse und Perspektiven",
+   "display_name": "Einf\u00fchrung zum DiDaT Wei\u00dfbuch: Sozial Robuste Orientierungen f\u00fcr einen verantwortungsvollen Umgang mit digitalen Daten: Zielsetzung, Vorgehen, Ergebnisse und Perspektiven",
+   "alternate_titles": [],
+   "relevance_score": 32.817917,
+   "publication_year": 2021,
+   "publication_date": "2021-01-01",
+   "publication_date_precision": "year",
+   "ids": {
+    "openalex": "https://openalex.org/W3129234927",
+    "doi": "https://doi.org/10.5771/9783748924111-e",
+    "mag": "3129234927"
+   },
+   "language": "de",
+   "primary_location": {
+    "id": "doi:10.5771/9783748924111-e",
+    "doi": "https://doi.org/10.5771/9783748924111-e",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5771/9783748924111-e",
+    "pdf_url": "https://www.nomos-elibrary.de/10.5771/9783748924111-E.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306463667",
+     "display_name": "Nomos Verlagsgesellschaft mbH & Co. KG eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319939",
+     "host_organization_name": "Nomos",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319939"
+     ],
+     "host_organization_lineage_names": [
+      "Nomos"
+     ],
+     "type": "ebook platform"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "DiDaT Wei\u00dfbuch",
+    "raw_type": "book-chapter"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W3158444085",
+     "display_name": "DiDaT Wei\u00dfbuch: Verantwortungsvoller Umgang mit digitalen Daten \u2013 Orientierungen eines transdisziplin\u00e4ren Prozesses",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W3129234927",
+    "https://openalex.org/W3158444085"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "book-chapter",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://www.nomos-elibrary.de/10.5771/9783748924111-E.pdf",
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5020171024",
+      "display_name": "Roland Werner Scholz",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2506-3254",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2506-3254"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I177802217",
+       "display_name": "University of Mannheim",
+       "ror": "https://ror.org/031bsb921",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I177802217"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I39343248",
+       "display_name": "Humboldt-Universit\u00e4t zu Berlin",
+       "ror": "https://ror.org/01hcx6992",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I39343248"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4577782",
+       "display_name": "Technische Universit\u00e4t Berlin",
+       "ror": "https://ror.org/03v4gjf40",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4577782"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I51783024",
+       "display_name": "Brandenburg University of Technology Cottbus-Senftenberg",
+       "ror": "https://ror.org/02wxx3e24",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I51783024"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Roland W. Scholz",
+     "raw_affiliation_strings": [
+      "( BTU Cottbus-Senftenberg) , Ortwin Renn (IASS) , Roland Scholz (IASS und DUK) und Dirk Marx (Projektkoordinator , BTU Cottbus-Senftenberg",
+      "(University of Callifornia), H. A. Mieg (HU Berlin), T. Santarius (TU Berlin), U",
+      "External Support Groups Science Experts DiDaT MdB Monitoring Group",
+      "Schneidewind (Wuppertal Ins\u019ftut), D. Wruk (Uni Mannheim), K. Zweig (Uni Kaiserslautern"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "( BTU Cottbus-Senftenberg) , Ortwin Renn (IASS) , Roland Scholz (IASS und DUK) und Dirk Marx (Projektkoordinator , BTU Cottbus-Senftenberg",
+       "institution_ids": [
+        "https://openalex.org/I51783024"
+       ]
+      },
+      {
+       "raw_affiliation_string": "(University of Callifornia), H. A. Mieg (HU Berlin), T. Santarius (TU Berlin), U",
+       "institution_ids": [
+        "https://openalex.org/I39343248",
+        "https://openalex.org/I4577782"
+       ]
+      },
+      {
+       "raw_affiliation_string": "External Support Groups Science Experts DiDaT MdB Monitoring Group",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "Schneidewind (Wuppertal Ins\u019ftut), D. Wruk (Uni Mannheim), K. Zweig (Uni Kaiserslautern",
+       "institution_ids": [
+        "https://openalex.org/I177802217"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5039068439",
+      "display_name": "Markus Beckedahl",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I177802217",
+       "display_name": "University of Mannheim",
+       "ror": "https://ror.org/031bsb921",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I177802217"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I39343248",
+       "display_name": "Humboldt-Universit\u00e4t zu Berlin",
+       "ror": "https://ror.org/01hcx6992",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I39343248"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4577782",
+       "display_name": "Technische Universit\u00e4t Berlin",
+       "ror": "https://ror.org/03v4gjf40",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4577782"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I51783024",
+       "display_name": "Brandenburg University of Technology Cottbus-Senftenberg",
+       "ror": "https://ror.org/02wxx3e24",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I51783024"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Markus Beckedahl",
+     "raw_affiliation_strings": [
+      "( BTU Cottbus-Senftenberg) , Ortwin Renn (IASS) , Roland Scholz (IASS und DUK) und Dirk Marx (Projektkoordinator , BTU Cottbus-Senftenberg",
+      "(University of Callifornia), H. A. Mieg (HU Berlin), T. Santarius (TU Berlin), U",
+      "External Support Groups Science Experts DiDaT MdB Monitoring Group",
+      "Schneidewind (Wuppertal Ins\u019ftut), D. Wruk (Uni Mannheim), K. Zweig (Uni Kaiserslautern"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "( BTU Cottbus-Senftenberg) , Ortwin Renn (IASS) , Roland Scholz (IASS und DUK) und Dirk Marx (Projektkoordinator , BTU Cottbus-Senftenberg",
+       "institution_ids": [
+        "https://openalex.org/I51783024"
+       ]
+      },
+      {
+       "raw_affiliation_string": "(University of Callifornia), H. A. Mieg (HU Berlin), T. Santarius (TU Berlin), U",
+       "institution_ids": [
+        "https://openalex.org/I39343248",
+        "https://openalex.org/I4577782"
+       ]
+      },
+      {
+       "raw_affiliation_string": "External Support Groups Science Experts DiDaT MdB Monitoring Group",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "Schneidewind (Wuppertal Ins\u019ftut), D. Wruk (Uni Mannheim), K. Zweig (Uni Kaiserslautern",
+       "institution_ids": [
+        "https://openalex.org/I177802217"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5081268500",
+      "display_name": "Stephan Noller",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I177802217",
+       "display_name": "University of Mannheim",
+       "ror": "https://ror.org/031bsb921",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I177802217"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I39343248",
+       "display_name": "Humboldt-Universit\u00e4t zu Berlin",
+       "ror": "https://ror.org/01hcx6992",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I39343248"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4577782",
+       "display_name": "Technische Universit\u00e4t Berlin",
+       "ror": "https://ror.org/03v4gjf40",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4577782"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I51783024",
+       "display_name": "Brandenburg University of Technology Cottbus-Senftenberg",
+       "ror": "https://ror.org/02wxx3e24",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I51783024"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Stephan Noller",
+     "raw_affiliation_strings": [
+      "( BTU Cottbus-Senftenberg) , Ortwin Renn (IASS) , Roland Scholz (IASS und DUK) und Dirk Marx (Projektkoordinator , BTU Cottbus-Senftenberg",
+      "(University of Callifornia), H. A. Mieg (HU Berlin), T. Santarius (TU Berlin), U",
+      "External Support Groups Science Experts DiDaT MdB Monitoring Group",
+      "Schneidewind (Wuppertal Ins\u019ftut), D. Wruk (Uni Mannheim), K. Zweig (Uni Kaiserslautern"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "( BTU Cottbus-Senftenberg) , Ortwin Renn (IASS) , Roland Scholz (IASS und DUK) und Dirk Marx (Projektkoordinator , BTU Cottbus-Senftenberg",
+       "institution_ids": [
+        "https://openalex.org/I51783024"
+       ]
+      },
+      {
+       "raw_affiliation_string": "(University of Callifornia), H. A. Mieg (HU Berlin), T. Santarius (TU Berlin), U",
+       "institution_ids": [
+        "https://openalex.org/I39343248",
+        "https://openalex.org/I4577782"
+       ]
+      },
+      {
+       "raw_affiliation_string": "External Support Groups Science Experts DiDaT MdB Monitoring Group",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "Schneidewind (Wuppertal Ins\u019ftut), D. Wruk (Uni Mannheim), K. Zweig (Uni Kaiserslautern",
+       "institution_ids": [
+        "https://openalex.org/I177802217"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5062372435",
+      "display_name": "Ortwin Renn",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-2283-4247",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2283-4247"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I177802217",
+       "display_name": "University of Mannheim",
+       "ror": "https://ror.org/031bsb921",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I177802217"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I39343248",
+       "display_name": "Humboldt-Universit\u00e4t zu Berlin",
+       "ror": "https://ror.org/01hcx6992",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I39343248"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4577782",
+       "display_name": "Technische Universit\u00e4t Berlin",
+       "ror": "https://ror.org/03v4gjf40",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4577782"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ortwin Renn",
+     "raw_affiliation_strings": [
+      "(University of Callifornia), H. A. Mieg (HU Berlin), T. Santarius (TU Berlin), U",
+      "External Support Groups Science Experts DiDaT MdB Monitoring Group",
+      "Schneidewind (Wuppertal Ins\u019ftut), D. Wruk (Uni Mannheim), K. Zweig (Uni Kaiserslautern"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "(University of Callifornia), H. A. Mieg (HU Berlin), T. Santarius (TU Berlin), U",
+       "institution_ids": [
+        "https://openalex.org/I39343248",
+        "https://openalex.org/I4577782"
+       ]
+      },
+      {
+       "raw_affiliation_string": "External Support Groups Science Experts DiDaT MdB Monitoring Group",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "Schneidewind (Wuppertal Ins\u019ftut), D. Wruk (Uni Mannheim), K. Zweig (Uni Kaiserslautern",
+       "institution_ids": [
+        "https://openalex.org/I177802217"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 4,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 1.5398,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 6,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.84152077,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 73,
+    "max": 75
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "68"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10883",
+    "display_name": "Ethics and Social Impacts of AI",
+    "score": 0.5360999703407288,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1702",
+     "display_name": "Artificial Intelligence"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10883",
+     "display_name": "Ethics and Social Impacts of AI",
+     "score": 0.5360999703407288,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T13364",
+     "display_name": "Digitalization, Law, and Regulation",
+     "score": 0.3190999925136566,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3308",
+      "display_name": "Law"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T14389",
+     "display_name": "Innovation, Technology, and Society",
+     "score": 0.045899998396635056,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3312",
+      "display_name": "Sociology and Political Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/responsible-data-use",
+     "display_name": "responsible data use",
+     "score": 0.5870000123977661
+    },
+    {
+     "id": "https://openalex.org/keywords/digital-data",
+     "display_name": "digital data",
+     "score": 0.8759999871253967
+    },
+    {
+     "id": "https://openalex.org/keywords/digital-transformation",
+     "display_name": "digital transformation",
+     "score": 0.9459999799728394
+    },
+    {
+     "id": "https://openalex.org/keywords/sustainable-action",
+     "display_name": "sustainable action",
+     "score": 0.6349999904632568
+    },
+    {
+     "id": "https://openalex.org/keywords/data-ethics",
+     "display_name": "data ethics",
+     "score": 0.5450000166893005
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C17744445",
+     "wikidata": "https://www.wikidata.org/wiki/Q36442",
+     "display_name": "Political science",
+     "level": 0,
+     "score": 0.5456945300102234
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.5771/9783748924111-e",
+     "doi": "https://doi.org/10.5771/9783748924111-e",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5771/9783748924111-e",
+     "pdf_url": "https://www.nomos-elibrary.de/10.5771/9783748924111-E.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306463667",
+      "display_name": "Nomos Verlagsgesellschaft mbH & Co. KG eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319939",
+      "host_organization_name": "Nomos",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319939"
+      ],
+      "host_organization_lineage_names": [
+       "Nomos"
+      ],
+      "type": "ebook platform"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "DiDaT Wei\u00dfbuch",
+     "raw_type": "book-chapter"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.5771/9783748924111-e",
+    "doi": "https://doi.org/10.5771/9783748924111-e",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5771/9783748924111-e",
+    "pdf_url": "https://www.nomos-elibrary.de/10.5771/9783748924111-E.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306463667",
+     "display_name": "Nomos Verlagsgesellschaft mbH & Co. KG eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319939",
+     "host_organization_name": "Nomos",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319939"
+     ],
+     "host_organization_lineage_names": [
+      "Nomos"
+     ],
+     "type": "ebook platform"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "DiDaT Wei\u00dfbuch",
+    "raw_type": "book-chapter"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W3129234927.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W3129234927.grobid-xml"
+   },
+   "referenced_works_count": 79,
+   "referenced_works": [
+    "https://openalex.org/W100138691",
+    "https://openalex.org/W129870078",
+    "https://openalex.org/W201093207",
+    "https://openalex.org/W614305356",
+    "https://openalex.org/W618947797",
+    "https://openalex.org/W1442129841",
+    "https://openalex.org/W1578268555",
+    "https://openalex.org/W1681017331",
+    "https://openalex.org/W1958907339",
+    "https://openalex.org/W1976824807",
+    "https://openalex.org/W2011325105",
+    "https://openalex.org/W2013006317",
+    "https://openalex.org/W2018881137",
+    "https://openalex.org/W2028609658",
+    "https://openalex.org/W2038782607",
+    "https://openalex.org/W2076257979",
+    "https://openalex.org/W2082279638",
+    "https://openalex.org/W2105028011",
+    "https://openalex.org/W2131715540",
+    "https://openalex.org/W2137124858",
+    "https://openalex.org/W2137866717",
+    "https://openalex.org/W2150980121",
+    "https://openalex.org/W2272969119",
+    "https://openalex.org/W2346365606",
+    "https://openalex.org/W2410439081",
+    "https://openalex.org/W2485984289",
+    "https://openalex.org/W2486291793",
+    "https://openalex.org/W2512379685",
+    "https://openalex.org/W2531870683",
+    "https://openalex.org/W2586516881",
+    "https://openalex.org/W2604054164",
+    "https://openalex.org/W2622569585",
+    "https://openalex.org/W2735589681",
+    "https://openalex.org/W2768644754",
+    "https://openalex.org/W2782281891",
+    "https://openalex.org/W2783543682",
+    "https://openalex.org/W2808491842",
+    "https://openalex.org/W2881652353",
+    "https://openalex.org/W2888884935",
+    "https://openalex.org/W2893365863",
+    "https://openalex.org/W2904573504",
+    "https://openalex.org/W2908034892",
+    "https://openalex.org/W2912717503",
+    "https://openalex.org/W2958793707",
+    "https://openalex.org/W2959459586",
+    "https://openalex.org/W2962900647",
+    "https://openalex.org/W2966906878",
+    "https://openalex.org/W2967634994",
+    "https://openalex.org/W2973294597",
+    "https://openalex.org/W2989890797",
+    "https://openalex.org/W2999389268",
+    "https://openalex.org/W2999541183",
+    "https://openalex.org/W3003722559",
+    "https://openalex.org/W3005939059",
+    "https://openalex.org/W3006685213",
+    "https://openalex.org/W3089647347",
+    "https://openalex.org/W3095278486",
+    "https://openalex.org/W3115307203",
+    "https://openalex.org/W3117201405",
+    "https://openalex.org/W3129665154",
+    "https://openalex.org/W3130661436",
+    "https://openalex.org/W3132138014",
+    "https://openalex.org/W3132566557",
+    "https://openalex.org/W3132583880",
+    "https://openalex.org/W4231763564",
+    "https://openalex.org/W4233283252",
+    "https://openalex.org/W4244483655",
+    "https://openalex.org/W4247581770",
+    "https://openalex.org/W4248136227",
+    "https://openalex.org/W4412217902",
+    "https://openalex.org/W6907447527",
+    "https://openalex.org/W6980082452",
+    "https://openalex.org/W6987048395",
+    "https://openalex.org/W6987648827",
+    "https://openalex.org/W7037458664",
+    "https://openalex.org/W7037748427",
+    "https://openalex.org/W7052199109",
+    "https://openalex.org/W7062682461",
+    "https://openalex.org/W7064984437"
+   ],
+   "related_works": [
+    "https://openalex.org/W6990414489",
+    "https://openalex.org/W7015331343",
+    "https://openalex.org/W3158444085",
+    "https://openalex.org/W4388856854",
+    "https://openalex.org/W1546821789",
+    "https://openalex.org/W7140299980",
+    "https://openalex.org/W7169966426",
+    "https://openalex.org/W3400995",
+    "https://openalex.org/W4285228693",
+    "https://openalex.org/W2973218472"
+   ],
+   "abstract_inverted_index": {
+    "DiDaT": [
+     0,
+     2,
+     64
+    ],
+    "RoadmapDie": [
+     1
+    ],
+    "Roadmap": [
+     3,
+     65
+    ],
+    "besteht": [
+     4
+    ],
+    "aus": [
+     5,
+     24
+    ],
+    "zehn": [
+     6
+    ],
+    "Wegweisern": [
+     7
+    ],
+    "zu": [
+     8,
+     44,
+     68
+    ],
+    "einem": [
+     9
+    ],
+    "verantwortungsvollen": [
+     10
+    ],
+    "Umgang": [
+     11
+    ],
+    "mit": [
+     12
+    ],
+    "digitalen": [
+     13,
+     37
+    ],
+    "Daten.": [
+     14
+    ],
+    "Diese": [
+     15
+    ],
+    "Wegweiser": [
+     16
+    ],
+    "bauen": [
+     17
+    ],
+    "auf": [
+     18
+    ],
+    "den": [
+     19,
+     25,
+     34
+    ],
+    "vierundzwanzig": [
+     20
+    ],
+    "Sozial": [
+     21
+    ],
+    "Robusten": [
+     22
+    ],
+    "Orientierungen": [
+     23,
+     50
+    ],
+    "Kapiteln": [
+     26
+    ],
+    "1-5": [
+     27
+    ],
+    "und": [
+     28,
+     33
+    ],
+    "siebzehn": [
+     29
+    ],
+    "Grundaussagen": [
+     30
+    ],
+    "zum": [
+     31
+    ],
+    "Wesen": [
+     32
+    ],
+    "Herausforderungen": [
+     35
+    ],
+    "der": [
+     36,
+     42,
+     61
+    ],
+    "Transformation": [
+     38
+    ],
+    "auf,": [
+     39
+    ],
+    "die": [
+     40,
+     48,
+     63
+    ],
+    "in": [
+     41
+    ],
+    "Einf\u00fchrung": [
+     43
+    ],
+    "finden": [
+     45
+    ],
+    "sind.": [
+     46
+    ],
+    "LeserInnen,": [
+     47
+    ],
+    "an": [
+     49
+    ],
+    "f\u00fcr": [
+     51
+    ],
+    "ein": [
+     52
+    ],
+    "nachhaltiges": [
+     53
+    ],
+    "Handeln": [
+     54
+    ],
+    "interessiert": [
+     55
+    ],
+    "sind,": [
+     56
+    ],
+    "wird": [
+     57
+    ],
+    "empfohlen,": [
+     58
+    ],
+    "nach": [
+     59
+    ],
+    "Lekt\u00fcre": [
+     60
+    ],
+    "Zielsetzung": [
+     62
+    ],
+    "(S.": [
+     66
+    ],
+    "52-60)": [
+     67
+    ],
+    "lesen.": [
+     69
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3129234927",
+   "counts_by_year": [
+    {
+     "year": 2025,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-11T08:11:17.765722",
+   "created_date": "2021-03-01T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4405185752",
+   "doi": "https://doi.org/10.3390/fi16120463",
+   "title": "Gaia-X-Med: Experiences with Building Dataspaces for Medical Applications",
+   "display_name": "Gaia-X-Med: Experiences with Building Dataspaces for Medical Applications",
+   "alternate_titles": [],
+   "relevance_score": 23.811422,
+   "publication_year": 2024,
+   "publication_date": "2024-12-09",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W4405185752",
+    "doi": "https://doi.org/10.3390/fi16120463"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.3390/fi16120463",
+    "doi": "https://doi.org/10.3390/fi16120463",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/fi16120463",
+    "pdf_url": "https://www.mdpi.com/1999-5903/16/12/463/pdf?version=1733742302",
+    "source": {
+     "id": "https://openalex.org/S34838331",
+     "display_name": "Future Internet",
+     "issn_l": "1999-5903",
+     "issn": [
+      "1999-5903"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Future Internet",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W4405185752"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "article",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref",
+    "doaj"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1999-5903/16/12/463/pdf?version=1733742302",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5078308374",
+      "display_name": "Bennet Gerlach",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1037-3404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1037-3404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9341345",
+       "display_name": "University of L\u00fcbeck",
+       "ror": "https://ror.org/00t3r8h32",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9341345"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/investigation",
+       "display_name": "Investigation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/validation",
+       "display_name": "Validation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/visualization",
+       "display_name": "Visualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing \u2013 original draft"
+      }
+     ],
+     "raw_author_name": "Bennet Gerlach",
+     "raw_affiliation_strings": [
+      "Institute of Telematics, University of L\u00fcbeck, 23562 L\u00fcbeck, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-1037-3404",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Telematics, University of L\u00fcbeck, 23562 L\u00fcbeck, Germany",
+       "institution_ids": [
+        "https://openalex.org/I9341345"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5114308690",
+      "display_name": "Hannes Hesse",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0004-3707-3307",
+      "observed_orcids": [
+       "https://orcid.org/0009-0004-3707-3307"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/investigation",
+       "display_name": "Investigation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/software",
+       "display_name": "Software"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/validation",
+       "display_name": "Validation"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/visualization",
+       "display_name": "Visualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-original-draft",
+       "display_name": "Writing \u2013 original draft"
+      }
+     ],
+     "raw_author_name": "Hannes Hesse",
+     "raw_affiliation_strings": [
+      "Unitransferklinik L\u00fcbeck, 23562 L\u00fcbeck, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0004-3707-3307",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Unitransferklinik L\u00fcbeck, 23562 L\u00fcbeck, Germany",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5101595672",
+      "display_name": "Stefan Fischer",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1292-8925",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1292-8925"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9341345",
+       "display_name": "University of L\u00fcbeck",
+       "ror": "https://ror.org/00t3r8h32",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9341345"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/funding-acquisition",
+       "display_name": "Funding acquisition"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/project-administration",
+       "display_name": "Project administration"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing \u2013 review & editing"
+      }
+     ],
+     "raw_author_name": "Stefan Fischer",
+     "raw_affiliation_strings": [
+      "Institute of Telematics, University of L\u00fcbeck, 23562 L\u00fcbeck, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1292-8925",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Telematics, University of L\u00fcbeck, 23562 L\u00fcbeck, Germany",
+       "institution_ids": [
+        "https://openalex.org/I9341345"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5002397514",
+      "display_name": "Martin Leucker",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-3696-9222",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3696-9222"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9341345",
+       "display_name": "University of L\u00fcbeck",
+       "ror": "https://ror.org/00t3r8h32",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9341345"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [
+      {
+       "id": "https://openalex.org/contributor-roles/conceptualization",
+       "display_name": "Conceptualization"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/funding-acquisition",
+       "display_name": "Funding acquisition"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/methodology",
+       "display_name": "Methodology"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/project-administration",
+       "display_name": "Project administration"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/supervision",
+       "display_name": "Supervision"
+      },
+      {
+       "id": "https://openalex.org/contributor-roles/writing-review-editing",
+       "display_name": "Writing \u2013 review & editing"
+      }
+     ],
+     "raw_author_name": "Martin Leucker",
+     "raw_affiliation_strings": [
+      "Institute of Software Engineering and Programming Languages, University of L\u00fcbeck, 23562 L\u00fcbeck, Germany",
+      "Unitransferklinik L\u00fcbeck, 23562 L\u00fcbeck, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-3696-9222",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Software Engineering and Programming Languages, University of L\u00fcbeck, 23562 L\u00fcbeck, Germany",
+       "institution_ids": [
+        "https://openalex.org/I9341345"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Unitransferklinik L\u00fcbeck, 23562 L\u00fcbeck, Germany",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5101595672"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I9341345"
+   ],
+   "apc_list": {
+    "value": 1600,
+    "currency": "CHF",
+    "value_usd": 1819
+   },
+   "apc_paid": {
+    "value": 1600,
+    "currency": "CHF",
+    "value_usd": 1819
+   },
+   "fwci": 1.3748,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 8,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.81594548,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 85,
+    "max": 86
+   },
+   "biblio": {
+    "volume": "16",
+    "issue": "12",
+    "first_page": "463",
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": true,
+   "ai_disclosure": "The authors used generative AI to make some of the descriptions more concise and streamlined.",
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10270",
+    "display_name": "Blockchain Technology Applications and Security",
+    "score": 0.6929000020027161,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1710",
+     "display_name": "Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10270",
+     "display_name": "Blockchain Technology Applications and Security",
+     "score": 0.6929000020027161,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10927",
+     "display_name": "Access Control and Trust",
+     "score": 0.11469999700784683,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1705",
+      "display_name": "Computer Networks and Communications"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T13364",
+     "display_name": "Digitalization, Law, and Regulation",
+     "score": 0.03460000082850456,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3308",
+      "display_name": "Law"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/gaia-x",
+     "display_name": "Gaia-X",
+     "score": 0.9980000257492065
+    },
+    {
+     "id": "https://openalex.org/keywords/data-spaces",
+     "display_name": "data spaces",
+     "score": 0.7829999923706055
+    },
+    {
+     "id": "https://openalex.org/keywords/digital-sovereignty",
+     "display_name": "digital sovereignty",
+     "score": 0.9269999861717224
+    },
+    {
+     "id": "https://openalex.org/keywords/health-data",
+     "display_name": "health data",
+     "score": 0.597000002861023
+    },
+    {
+     "id": "https://openalex.org/keywords/trust-based-authentication",
+     "display_name": "trust-based authentication",
+     "score": 0.640999972820282
+    },
+    {
+     "id": "https://openalex.org/keywords/consent-management",
+     "display_name": "consent management",
+     "score": 0.7120000123977661
+    },
+    {
+     "id": "https://openalex.org/keywords/electronic-contracts",
+     "display_name": "electronic contracts",
+     "score": 0.7730000019073486
+    },
+    {
+     "id": "https://openalex.org/keywords/privacy-regulation",
+     "display_name": "privacy regulation",
+     "score": 0.6000000238418579
+    },
+    {
+     "id": "https://openalex.org/keywords/service-ecosystems",
+     "display_name": "service ecosystems",
+     "score": 0.4490000009536743
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.8586753010749817
+    }
+   ],
+   "mesh": [],
+   "locations_count": 4,
+   "locations": [
+    {
+     "id": "doi:10.3390/fi16120463",
+     "doi": "https://doi.org/10.3390/fi16120463",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3390/fi16120463",
+     "pdf_url": "https://www.mdpi.com/1999-5903/16/12/463/pdf?version=1733742302",
+     "source": {
+      "id": "https://openalex.org/S34838331",
+      "display_name": "Future Internet",
+      "issn_l": "1999-5903",
+      "issn": [
+       "1999-5903"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Future Internet",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "doi:10.20944/preprints202410.1403.v1",
+     "doi": "https://doi.org/10.20944/preprints202410.1403.v1",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.20944/preprints202410.1403.v1",
+     "pdf_url": "https://www.preprints.org/manuscript/202410.1403/v1/download",
+     "source": {
+      "id": "https://openalex.org/S6309402219",
+      "display_name": "Preprints.org",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "posted-content"
+    },
+    {
+     "id": "pmh:oai:RePEc:gam:jftint:v:16:y:2024:i:12:p:463-:d:1539708",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://www.mdpi.com/1999-5903/16/12/463/",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401271",
+      "display_name": "RePEc: Research Papers in Economics",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I77793887",
+      "host_organization_name": "Federal Reserve Bank of St. Louis",
+      "host_organization_lineage": [
+       "https://openalex.org/I77793887"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "article"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:cabc638a74ee49c2b1898ee71557a25b",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/cabc638a74ee49c2b1898ee71557a25b",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Future Internet, Vol 16, Iss 12, p 463 (2024)",
+     "raw_type": "article"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.3390/fi16120463",
+    "doi": "https://doi.org/10.3390/fi16120463",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/fi16120463",
+    "pdf_url": "https://www.mdpi.com/1999-5903/16/12/463/pdf?version=1733742302",
+    "source": {
+     "id": "https://openalex.org/S34838331",
+     "display_name": "Future Internet",
+     "issn_l": "1999-5903",
+     "issn": [
+      "1999-5903"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Future Internet",
+    "raw_type": "journal-article"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [
+    {
+     "id": "https://openalex.org/F8219290459",
+     "display_name": "Schleswig-Holstein",
+     "ror": null
+    }
+   ],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4405185752.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4405185752.grobid-xml"
+   },
+   "referenced_works_count": 19,
+   "referenced_works": [
+    "https://openalex.org/W2970044597",
+    "https://openalex.org/W3172260675",
+    "https://openalex.org/W4280587433",
+    "https://openalex.org/W4285212294",
+    "https://openalex.org/W4286543797",
+    "https://openalex.org/W4310433586",
+    "https://openalex.org/W4313137107",
+    "https://openalex.org/W4367052810",
+    "https://openalex.org/W4385688188",
+    "https://openalex.org/W4390724467",
+    "https://openalex.org/W4398762666",
+    "https://openalex.org/W4401020791",
+    "https://openalex.org/W4401820896",
+    "https://openalex.org/W6885043874",
+    "https://openalex.org/W6889938369",
+    "https://openalex.org/W6962540899",
+    "https://openalex.org/W6962927113",
+    "https://openalex.org/W6963344926",
+    "https://openalex.org/W7017631621"
+   ],
+   "related_works": [
+    "https://openalex.org/W4242524854",
+    "https://openalex.org/W7135042342",
+    "https://openalex.org/W6980720497",
+    "https://openalex.org/W4220974691",
+    "https://openalex.org/W4411377093",
+    "https://openalex.org/W7111143235",
+    "https://openalex.org/W4396231389",
+    "https://openalex.org/W4321488738",
+    "https://openalex.org/W7223109385",
+    "https://openalex.org/W7171779292"
+   ],
+   "abstract_inverted_index": {
+    "Gaia-X,": [
+     0
+    ],
+    "a": [
+     1,
+     7,
+     34,
+     49
+    ],
+    "European": [
+     2,
+     87
+    ],
+    "initiative,": [
+     3
+    ],
+    "aims": [
+     4,
+     110
+    ],
+    "to": [
+     5,
+     20,
+     32,
+     54,
+     63,
+     81,
+     92,
+     111,
+     113
+    ],
+    "create": [
+     6
+    ],
+    "digital": [
+     8,
+     59,
+     119
+    ],
+    "sovereignty": [
+     9,
+     120
+    ],
+    "framework": [
+     10
+    ],
+    "for": [
+     11,
+     37
+    ],
+    "service": [
+     12
+    ],
+    "ecosystems": [
+     13
+    ],
+    "in": [
+     14,
+     26,
+     104
+    ],
+    "the": [
+     15,
+     21,
+     27,
+     55,
+     68,
+     73,
+     76,
+     82,
+     86,
+     99,
+     105,
+     114,
+     118
+    ],
+    "future": [
+     16,
+     132
+    ],
+    "Internet.": [
+     17
+    ],
+    "Its": [
+     18
+    ],
+    "applicability": [
+     19
+    ],
+    "health": [
+     22
+    ],
+    "domain": [
+     23,
+     89
+    ],
+    "was": [
+     24
+    ],
+    "explored": [
+     25
+    ],
+    "Gaia-X-Med": [
+     28
+    ],
+    "project,": [
+     29
+    ],
+    "which": [
+     30
+    ],
+    "aimed": [
+     31
+    ],
+    "establish": [
+     33
+    ],
+    "common": [
+     35
+    ],
+    "dataspace": [
+     36
+    ],
+    "various": [
+     38
+    ],
+    "medical": [
+     39
+    ],
+    "use": [
+     40
+    ],
+    "cases": [
+     41
+    ],
+    "based": [
+     42
+    ],
+    "on": [
+     43
+    ],
+    "Gaia-X": [
+     44,
+     77,
+     103
+    ],
+    "principles.": [
+     45
+    ],
+    "This": [
+     46
+    ],
+    "paper": [
+     47,
+     109
+    ],
+    "presents": [
+     48
+    ],
+    "trust-": [
+     50
+    ],
+    "and": [
+     51,
+     58,
+     66,
+     94,
+     124
+    ],
+    "consent-based": [
+     52
+    ],
+    "approach": [
+     53
+    ],
+    "secure": [
+     56
+    ],
+    "authentication": [
+     57
+    ],
+    "contract": [
+     60
+    ],
+    "negotiation": [
+     61
+    ],
+    "central": [
+     62
+    ],
+    "this": [
+     64,
+     108
+    ],
+    "endeavor": [
+     65
+    ],
+    "discusses": [
+     67
+    ],
+    "challenges": [
+     69
+    ],
+    "that": [
+     70
+    ],
+    "arose": [
+     71
+    ],
+    "during": [
+     72
+    ],
+    "adoption": [
+     74
+    ],
+    "of": [
+     75,
+     85,
+     102,
+     121
+    ],
+    "framework,": [
+     78
+    ],
+    "particularly": [
+     79
+    ],
+    "relating": [
+     80
+    ],
+    "strict": [
+     83
+    ],
+    "requirements": [
+     84
+    ],
+    "healthcare": [
+     88,
+     106
+    ],
+    "with": [
+     90
+    ],
+    "regards": [
+     91
+    ],
+    "privacy": [
+     93
+    ],
+    "consent": [
+     95
+    ],
+    "regulations.": [
+     96
+    ],
+    "By": [
+     97
+    ],
+    "exploring": [
+     98
+    ],
+    "practical": [
+     100
+    ],
+    "implications": [
+     101
+    ],
+    "context,": [
+     107
+    ],
+    "contribute": [
+     112
+    ],
+    "ongoing": [
+     115
+    ],
+    "discussions": [
+     116
+    ],
+    "surrounding": [
+     117
+    ],
+    "both": [
+     122
+    ],
+    "citizens": [
+     123
+    ],
+    "corporations,": [
+     125
+    ],
+    "as": [
+     126,
+     128
+    ],
+    "well": [
+     127
+    ],
+    "its": [
+     129
+    ],
+    "realization": [
+     130
+    ],
+    "via": [
+     131
+    ],
+    "Internet": [
+     133
+    ],
+    "technologies.": [
+     134
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4405185752",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 3
+    }
+   ],
+   "updated_date": "2026-12-13T07:27:06.082647",
+   "created_date": "2024-12-10T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W3200407526",
+   "doi": "https://doi.org/10.5445/ir/1000131256",
+   "title": "Das TAB im Jahr 2018. T\u00e4tigkeitsbericht",
+   "display_name": "Das TAB im Jahr 2018. T\u00e4tigkeitsbericht",
+   "alternate_titles": [],
+   "relevance_score": 17.626701,
+   "publication_year": 2019,
+   "publication_date": "2019-01-01",
+   "publication_date_precision": "year",
+   "ids": {
+    "openalex": "https://openalex.org/W3200407526",
+    "doi": "https://doi.org/10.5445/ir/1000131256",
+    "mag": "3200407526"
+   },
+   "language": "de",
+   "primary_location": {
+    "id": "pmh:oai:EVASTAR-Karlsruhe.de:1000131256",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://publikationen.bibliothek.kit.edu/1000131256",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401992",
+     "display_name": "Repository KITopen (Karlsruhe Institute of Technology)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I102335020",
+     "host_organization_name": "Karlsruhe Institute of Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/I102335020"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ISSN: 2364-2599",
+    "raw_type": "info:eu-repo/semantics/book"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W3200407526"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "book",
+   "is_traditional": true,
+   "indexed_in": [
+    "datacite"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://publikationen.bibliothek.kit.edu/1000131256/122591443",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5068163158",
+      "display_name": "Tab",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "TAB [Hrsg.]",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 0,
+   "institutions_distinct_count": 0,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5068163158"
+   ],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.0,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 0,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.0,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T14185",
+    "display_name": "Research, Science, and Academia",
+    "score": 0.263700008392334,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1405",
+     "display_name": "Management of Technology and Innovation"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T14185",
+     "display_name": "Research, Science, and Academia",
+     "score": 0.263700008392334,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1405",
+      "display_name": "Management of Technology and Innovation"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/14",
+      "display_name": "Business, Management and Accounting"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12227",
+     "display_name": "Environmental and Social Impact Assessments",
+     "score": 0.1842000037431717,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2308",
+      "display_name": "Management, Monitoring, Policy and Law"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T14306",
+     "display_name": "Technology Assessment and Management",
+     "score": 0.050200000405311584,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1405",
+      "display_name": "Management of Technology and Innovation"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/14",
+      "display_name": "Business, Management and Accounting"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/technology-assessment",
+     "display_name": "technology assessment",
+     "score": 0.5249999761581421
+    },
+    {
+     "id": "https://openalex.org/keywords/innovation-analysis",
+     "display_name": "innovation analysis",
+     "score": 0.9010000228881836
+    },
+    {
+     "id": "https://openalex.org/keywords/horizon-scanning",
+     "display_name": "horizon scanning",
+     "score": 0.6690000295639038
+    },
+    {
+     "id": "https://openalex.org/keywords/stakeholder-engagement",
+     "display_name": "stakeholder engagement",
+     "score": 0.6539999842643738
+    },
+    {
+     "id": "https://openalex.org/keywords/bundestag",
+     "display_name": "Bundestag",
+     "score": 0.7360000014305115
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C17744445",
+     "wikidata": "https://www.wikidata.org/wiki/Q36442",
+     "display_name": "Political science",
+     "level": 0,
+     "score": 0.6234910488128662
+    },
+    {
+     "id": "https://openalex.org/C15708023",
+     "wikidata": "https://www.wikidata.org/wiki/Q80083",
+     "display_name": "Humanities",
+     "level": 1,
+     "score": 0.36899906396865845
+    },
+    {
+     "id": "https://openalex.org/C142362112",
+     "wikidata": "https://www.wikidata.org/wiki/Q735",
+     "display_name": "Art",
+     "level": 0,
+     "score": 0.22361904382705688
+    }
+   ],
+   "mesh": [],
+   "locations_count": 3,
+   "locations": [
+    {
+     "id": "pmh:oai:EVASTAR-Karlsruhe.de:1000131256",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://publikationen.bibliothek.kit.edu/1000131256",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401992",
+      "display_name": "Repository KITopen (Karlsruhe Institute of Technology)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I102335020",
+      "host_organization_name": "Karlsruhe Institute of Technology",
+      "host_organization_lineage": [
+       "https://openalex.org/I102335020"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "ISSN: 2364-2599",
+     "raw_type": "info:eu-repo/semantics/book"
+    },
+    {
+     "id": "doi:10.5445/ir/1000131256",
+     "doi": "https://doi.org/10.5445/ir/1000131256",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5445/ir/1000131256",
+     "pdf_url": "https://publikationen.bibliothek.kit.edu/1000131256/122591443",
+     "source": {
+      "id": "https://openalex.org/S7407052948",
+      "display_name": "KITopen",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I102335020",
+      "host_organization_name": "Karlsruhe Institute of Technology",
+      "host_organization_lineage": [
+       "https://openalex.org/I102335020"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "report"
+    },
+    {
+     "id": "mag:3200407526",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://publikationen.bibliothek.kit.edu/1000131256",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.5445/ir/1000131256",
+    "doi": "https://doi.org/10.5445/ir/1000131256",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5445/ir/1000131256",
+    "pdf_url": "https://publikationen.bibliothek.kit.edu/1000131256/122591443",
+    "source": {
+     "id": "https://openalex.org/S7407052948",
+     "display_name": "KITopen",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I102335020",
+     "host_organization_name": "Karlsruhe Institute of Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/I102335020"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "report"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W3200407526.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W3200407526.grobid-xml"
+   },
+   "referenced_works_count": 0,
+   "referenced_works": [],
+   "related_works": [
+    "https://openalex.org/W3202164316",
+    "https://openalex.org/W6931892905",
+    "https://openalex.org/W3163293385",
+    "https://openalex.org/W3199292684",
+    "https://openalex.org/W7055651830",
+    "https://openalex.org/W4233846122",
+    "https://openalex.org/W7113097843",
+    "https://openalex.org/W3118552132",
+    "https://openalex.org/W6894309164",
+    "https://openalex.org/W6950455698"
+   ],
+   "abstract_inverted_index": {
+    "Mit": [
+     0
+    ],
+    "dem": [
+     1
+    ],
+    "T\u00e4tigkeitsbericht": [
+     2
+    ],
+    "2018": [
+     3,
+     36,
+     87
+    ],
+    "kehrt": [
+     4
+    ],
+    "das": [
+     5
+    ],
+    "TAB": [
+     6,
+     32,
+     69
+    ],
+    "wieder": [
+     7
+    ],
+    "zur": [
+     8
+    ],
+    "j\u00e4hrlichen": [
+     9
+    ],
+    "Kurzberichterstattung": [
+     10
+    ],
+    "\u00fcber": [
+     11
+    ],
+    "Aktivit\u00e4ten": [
+     12
+    ],
+    "und": [
+     13,
+     45,
+     55
+    ],
+    "Untersuchungsergebnisse": [
+     14
+    ],
+    "zur\u00fcck.": [
+     15
+    ],
+    "Der": [
+     16
+    ],
+    "Bericht": [
+     17
+    ],
+    "res\u00fcmiert": [
+     18
+    ],
+    "die": [
+     19,
+     34,
+     41,
+     71,
+     86,
+     109
+    ],
+    "Neuaufstellung": [
+     20
+    ],
+    "des": [
+     21,
+     27,
+     31,
+     68
+    ],
+    "Betreiberkonsortiums": [
+     22
+    ],
+    "nach": [
+     23
+    ],
+    "der": [
+     24,
+     43,
+     51,
+     56,
+     58,
+     61,
+     95,
+     101,
+     106
+    ],
+    "erfolgreichen": [
+     25
+    ],
+    "Wiedereinwerbung": [
+     26
+    ],
+    "Auftrags": [
+     28
+    ],
+    "zum": [
+     29
+    ],
+    "Betrieb": [
+     30
+    ],
+    "f\u00fcr": [
+     33
+    ],
+    "Jahre": [
+     35
+    ],
+    "bis": [
+     37
+    ],
+    "2023.": [
+     38
+    ],
+    "Beschrieben": [
+     39
+    ],
+    "wird": [
+     40,
+     80
+    ],
+    "Weiterentwicklung": [
+     42
+    ],
+    "Beratungsangebote": [
+     44
+    ],
+    "-formate": [
+     46
+    ],
+    "im": [
+     47,
+     63,
+     97
+    ],
+    "Bereich": [
+     48
+    ],
+    "Horizon-Scanning,": [
+     49
+    ],
+    "bei": [
+     50
+    ],
+    "Einbindung": [
+     52
+    ],
+    "gesellschaftlicher": [
+     53
+    ],
+    "Akteure": [
+     54
+    ],
+    "Erh\u00f6hung": [
+     57
+    ],
+    "\u00f6ffentlichen": [
+     59
+    ],
+    "Sichtbarkeit": [
+     60
+    ],
+    "TA": [
+     62
+    ],
+    "Deutschen": [
+     64
+    ],
+    "Bundestag.": [
+     65
+    ],
+    "Die": [
+     66
+    ],
+    "Kernaufgabe": [
+     67
+    ],
+    "\u2013": [
+     70,
+     79
+    ],
+    "Durchf\u00fchrung": [
+     72
+    ],
+    "von": [
+     73,
+     83
+    ],
+    "TA-Projekten,": [
+     74
+    ],
+    "Innovationsanalysen,": [
+     75
+    ],
+    "Monitoringvorhaben": [
+     76
+    ],
+    "sowie": [
+     77,
+     103
+    ],
+    "TA-Kurzstudien": [
+     78
+    ],
+    "durch": [
+     81
+    ],
+    "Kurzsteckbriefe": [
+     82
+    ],
+    "14": [
+     84
+    ],
+    "Themen,": [
+     85
+    ],
+    "abgeschlossen": [
+     88
+    ],
+    "oder": [
+     89
+    ],
+    "fortgef\u00fchrt": [
+     90
+    ],
+    "wurden,": [
+     91
+    ],
+    "dokumentiert.": [
+     92
+    ],
+    "Eine": [
+     93
+    ],
+    "Skizzierung": [
+     94
+    ],
+    "TAB-Aktivit\u00e4ten": [
+     96
+    ],
+    "EPTA-Netzwerk,": [
+     98
+    ],
+    "ein": [
+     99
+    ],
+    "Verzeichnis": [
+     100
+    ],
+    "Ver\u00f6ffentlichungen": [
+     102
+    ],
+    "eine": [
+     104
+    ],
+    "Kurzvorstellung": [
+     105
+    ],
+    "Konsortialpartner": [
+     107
+    ],
+    "runden": [
+     108
+    ],
+    "Brosch\u00fcre": [
+     110
+    ],
+    "ab.": [
+     111
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3200407526",
+   "counts_by_year": [],
+   "updated_date": "2026-11-20T13:11:24.684918",
+   "created_date": "2021-09-27T00:00:00"
+  }
+ ],
+ "group_by": []
+}

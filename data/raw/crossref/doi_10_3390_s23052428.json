@@ -1,0 +1,634 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     16
+    ]
+   ],
+   "date-time": "2025-10-16T01:32:48Z",
+   "timestamp": 1760578368318,
+   "version": "build-2065373602"
+  },
+  "reference-count": 54,
+  "publisher": "MDPI AG",
+  "issue": "5",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       2,
+       22
+      ]
+     ],
+     "date-time": "2023-02-22T00:00:00Z",
+     "timestamp": 1677024000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sensors"
+  ],
+  "DOI": "10.3390/s23052428",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     2,
+     23
+    ]
+   ],
+   "date-time": "2023-02-23T02:01:25Z",
+   "timestamp": 1677117685000
+  },
+  "page": "2428",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+   "Muscular Damping Distribution Strategy for Bio-Inspired, Soft Motion Control at Variable Precision"
+  ],
+  "prefix": "10.3390",
+  "volume": "23",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-3829-867X",
+    "authenticated-orcid": false,
+    "given": "Patrick",
+    "family": "Vonwirth",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science, RPTU Kaiserslautern-Landau, 67663 Kaiserslautern, Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science, RPTU Kaiserslautern-Landau, 67663 Kaiserslautern, Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "1968",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     2,
+     22
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref_1",
+    "doi-asserted-by": "crossref",
+    "first-page": "42",
+    "DOI": "10.1007/978-3-031-15226-9_7",
+    "article-title": "Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs",
+    "volume": "Volume 530",
+    "author": "Cascalho",
+    "year": "2023",
+    "journal-title": "Proceedings of the Robotics in Natural Settings, CLAWAR 2022"
+   },
+   {
+    "key": "ref_2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Pratt, J., Carff, J., Drakunov, S., and Goswami, A. (2006, January 4\u20136). Capture Point: A Step toward Humanoid Push Recovery. Proceedings of the 2006 6th IEEE-RAS International Conference on Humanoid Robots, Genova, Italy.",
+    "DOI": "10.1109/ICHR.2006.321385"
+   },
+   {
+    "key": "ref_3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Englsberger, J., Ott, C., and Albu-Sch\u00e4ffer, A. (2013, January 3\u20137). Three-Dimensional Bipedal Walking Control Using Divergent Component of Motion. Proceedings of the 2013 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Tokyo, Japan.",
+    "DOI": "10.1109/IROS.2013.6696723"
+   },
+   {
+    "key": "ref_4",
+    "doi-asserted-by": "crossref",
+    "first-page": "355",
+    "DOI": "10.1109/TRO.2015.2405592",
+    "article-title": "Three-Dimensional Bipedal Walking Control Based on Divergent Component of Motion",
+    "volume": "31",
+    "author": "Englsberger",
+    "year": "2015",
+    "journal-title": "IEEE Trans. Robot."
+   },
+   {
+    "key": "ref_5",
+    "doi-asserted-by": "crossref",
+    "first-page": "778",
+    "DOI": "10.1080/01691864.2018.1503095",
+    "article-title": "The DCM Generalized Inverse: Efficient Body-Wrench Distribution in Multi-Contact Balance Control",
+    "volume": "32",
+    "author": "Hosokawa",
+    "year": "2018",
+    "journal-title": "Adv. Robot."
+   },
+   {
+    "key": "ref_6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1170",
+    "DOI": "10.1177/0278364910379882",
+    "article-title": "A Compliant Hybrid Zero Dynamics Controller for Stable, Efficient and Fast Bipedal Walking on MABEL",
+    "volume": "30",
+    "author": "Sreenath",
+    "year": "2011",
+    "journal-title": "Int. J. Robot. Res."
+   },
+   {
+    "key": "ref_7",
+    "doi-asserted-by": "crossref",
+    "first-page": "1115",
+    "DOI": "10.1109/TAC.2014.2299342",
+    "article-title": "Human-Inspired Control of Bipedal Walking Robots",
+    "volume": "59",
+    "author": "Ames",
+    "year": "2014",
+    "journal-title": "IEEE Trans. Autom. Control"
+   },
+   {
+    "key": "ref_8",
+    "doi-asserted-by": "crossref",
+    "first-page": "1955",
+    "DOI": "10.1016/j.automatica.2014.04.021",
+    "article-title": "Models, Feedback Control, and Open Problems of 3D Bipedal Robotic Walking",
+    "volume": "50",
+    "author": "Grizzle",
+    "year": "2014",
+    "journal-title": "Automatica"
+   },
+   {
+    "key": "ref_9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nguyen, Q., Hereid, A., Grizzle, J.W., Ames, A.D., and Sreenath, K. (2016, January 12\u201314). 3D Dynamic Walking on Stepping Stones with Control Barrier Functions. Proceedings of the IEEE International Conference on Decision and Control (CDC), Las Vegas, NV, USA.",
+    "DOI": "10.1109/CDC.2016.7798370"
+   },
+   {
+    "key": "ref_10",
+    "doi-asserted-by": "crossref",
+    "first-page": "263",
+    "DOI": "10.1109/TNSRE.2010.2047592",
+    "article-title": "A Muscle-Reflex Model That Encodes Principles of Legged Mechanics Produces Human Walking Dynamics and Muscle Activities",
+    "volume": "18",
+    "author": "Geyer",
+    "year": "2010",
+    "journal-title": "IEEE Trans. Neural Syst. Rehabil. Eng."
+   },
+   {
+    "key": "ref_11",
+    "doi-asserted-by": "crossref",
+    "first-page": "3493",
+    "DOI": "10.1113/JP270228",
+    "article-title": "A Neural Circuitry That Emphasizes Spinal Feedback Generates Diverse Behaviours of Human Locomotion",
+    "volume": "593",
+    "author": "Song",
+    "year": "2015",
+    "journal-title": "J. Physiol."
+   },
+   {
+    "key": "ref_12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Batts, Z., Song, S., and Geyer, H. (October, January 28). Toward a Virtual Neuromuscular Control for Robust Walking in Bipedal Robots. Proceedings of the 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hamburg, Germany.",
+    "DOI": "10.1109/IROS.2015.7354279"
+   },
+   {
+    "key": "ref_13",
+    "doi-asserted-by": "crossref",
+    "first-page": "206:1",
+    "DOI": "10.1145/2508363.2508399",
+    "article-title": "Flexible Muscle-based Locomotion for Bipedal Creatures",
+    "volume": "32",
+    "author": "Geijtenbeek",
+    "year": "2013",
+    "journal-title": "ACM Trans. Graph."
+   },
+   {
+    "key": "ref_14",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Li, Z., Cheng, X., Peng, X.B., Abbeel, P., Levine, S., Berseth, G., and Sreenath, K. (2021). Reinforcement Learning for Robust Parameterized Locomotion Control of Bipedal Robots. arXiv.",
+    "DOI": "10.1109/ICRA48506.2021.9560769"
+   },
+   {
+    "key": "ref_15",
+    "unstructured": "Luksch, T., and Berns, K. (2010, January 14\u201316). Control of Bipedal Walking Exploiting Postural Reflexes and Passive Dynamics. Proceedings of the IEEE International Conference on Applied Bionics and Biomechanics (ICABB), Venice, Italy."
+   },
+   {
+    "key": "ref_16",
+    "unstructured": "Luksch, T. (2010). Human-like Control of Dynamically Walking Bipedal Robots, Verlag Dr. Hut. RRLab Dissertations."
+   },
+   {
+    "key": "ref_17",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhao, J., Liu, Q., Sch\u00fctz, S., and Berns, K. (2015, January 6\u20139). A Bio-inspired Behavior Based Bipedal Locomotion Control\u2014B4LC Method for Bipedal Upslope Walking. Proceedings of the 18th International Conference on Climbing and Walking Robots (CLAWAR), Hangzhou, China.",
+    "DOI": "10.1142/9789814725248_0021"
+   },
+   {
+    "key": "ref_18",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Seok, S., Wang, A., Chuah, M.Y., Otten, D., Lang, J., and Kim, S. (2013, January 6\u201310). Design Principles for Highly Efficient Quadrupeds and Implementation on the MIT Cheetah Robot. Proceedings of the 2013 IEEE International Conference on Robotics and Automation, Karlsruhe, Germany.",
+    "DOI": "10.1109/ICRA.2013.6631038"
+   },
+   {
+    "key": "ref_19",
+    "doi-asserted-by": "crossref",
+    "first-page": "1117",
+    "DOI": "10.1109/TMECH.2014.2339013",
+    "article-title": "Design Principles for Energy-Efficient Legged Locomotion and Implementation on the MIT Cheetah Robot",
+    "volume": "20",
+    "author": "Seok",
+    "year": "2015",
+    "journal-title": "IEEE/ASME Trans. Mechatronics"
+   },
+   {
+    "key": "ref_20",
+    "first-page": "831",
+    "article-title": "Design of HyQ\u2014A Hydraulically and Electrically Actuated Quadruped Robot",
+    "volume": "225",
+    "author": "Semini",
+    "year": "2011",
+    "journal-title": "Proc. Inst. Mech. Eng. Part I J. Syst. Control Eng."
+   },
+   {
+    "key": "ref_21",
+    "doi-asserted-by": "crossref",
+    "first-page": "1003",
+    "DOI": "10.1177/0278364915578839",
+    "article-title": "Towards Versatile Legged Robots through Active Impedance Control",
+    "volume": "34",
+    "author": "Semini",
+    "year": "2015",
+    "journal-title": "Int. J. Robot. Res."
+   },
+   {
+    "key": "ref_22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hutter, M., Gehring, C., Jud, D., Lauber, A., Bellicoso, C.D., Tsounis, V., Hwangbo, J., Bodie, K., Fankhauser, P., and Bloesch, M. (2016, January 9\u201314). ANYmal\u2014A Highly Mobile and Dynamic Quadrupedal Robot. Proceedings of the 2016 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Daejeon, Republic of Korea.",
+    "DOI": "10.1109/IROS.2016.7758092"
+   },
+   {
+    "key": "ref_23",
+    "first-page": "54",
+    "article-title": "ANYmal: A Unique Quadruped Robot Conquering Harsh Environments",
+    "volume": "126",
+    "author": "Fankhauser",
+    "year": "2018",
+    "journal-title": "Res. Featur."
+   },
+   {
+    "key": "ref_24",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bouman, A., Ginting, M.F., Alatur, N., Palieri, M., Fan, D.D., Touma, T., Pailevanian, T., Kim, S.K., Otsu, K., and Burdick, J. (2020\u201324, January 24). Autonomous Spot: Long-Range Autonomous Exploration of Extreme Environments with Legged Locomotion. Proceedings of the 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Las Vegas, NV, USA.",
+    "DOI": "10.1109/IROS45743.2020.9341361"
+   },
+   {
+    "key": "ref_25",
+    "doi-asserted-by": "crossref",
+    "first-page": "201",
+    "DOI": "10.1007/s43154-021-00050-9",
+    "article-title": "Bipedal Humanoid Hardware Design: A Technology Review",
+    "volume": "2",
+    "author": "Ficht",
+    "year": "2021",
+    "journal-title": "Curr. Robot. Rep."
+   },
+   {
+    "key": "ref_26",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Best, C.M., Wilson, J.P., and Killpack, M.D. (2015, January 3\u20135). Control of a Pneumatically Actuated, Fully Inflatable, Fabric-Based, Humanoid Robot. Proceedings of the 2015 IEEE-RAS 15th International Conference on Humanoid Robots (Humanoids), Seoul, Republic of Korea.",
+    "DOI": "10.1109/HUMANOIDS.2015.7363495"
+   },
+   {
+    "key": "ref_27",
+    "doi-asserted-by": "crossref",
+    "first-page": "51",
+    "DOI": "10.3389/frobt.2018.00051",
+    "article-title": "Highly-Integrated Hydraulic Smart Actuators and Smart Manifolds for High-Bandwidth Force Control",
+    "volume": "5",
+    "author": "Barasuol",
+    "year": "2018",
+    "journal-title": "Front. Robot. AI"
+   },
+   {
+    "key": "ref_28",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Seok, S., Wang, A., Otten, D., and Kim, S. (2012, January 7\u201312). Actuator Design for High Force Proprioceptive Control in Fast Legged Locomotion. Proceedings of the 2012 IEEE/RSJ International Conference on Intelligent Robots and Systems, Vilamoura-Algarve, Portugal.",
+    "DOI": "10.1109/IROS.2012.6386252"
+   },
+   {
+    "key": "ref_29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sch\u00fctz, S., Nejadfard, A., Mianowski, K., Vonwirth, P., and Berns, K. (2017, January 15\u201317). CARL\u2014A Compliant Robotic Leg Featuring Mono- and Biarticular Actuation. Proceedings of the IEEE-RAS International Conference on Humanoid Robots, Birmingham, UK.",
+    "DOI": "10.1109/HUMANOIDS.2017.8246888"
+   },
+   {
+    "key": "ref_30",
+    "doi-asserted-by": "crossref",
+    "first-page": "066002",
+    "DOI": "10.1088/1748-3190/ab3896",
+    "article-title": "Design of the Musculoskeletal Leg CARL Based on the Physiology of Mono-Articular and Biarticular Muscles in the Human Leg",
+    "volume": "14",
+    "author": "Nejadfard",
+    "year": "2019",
+    "journal-title": "Bioinspir. Biomimetics"
+   },
+   {
+    "key": "ref_31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sch\u00fctz, S., Mianowski, K., Kotting, C., Nejadfard, A., Reichardt, M., and Berns, K. (2016, January 12\u201315). RRLAB SEA\u2014A Highly Integrated Compliant Actuator with Minimised Reflected Inertia. Proceedings of the 2016 IEEE International Conference on Advanced Intelligent Mechatronics (AIM), Banff, AB, Canada.",
+    "DOI": "10.1109/AIM.2016.7576775"
+   },
+   {
+    "key": "ref_32",
+    "doi-asserted-by": "crossref",
+    "first-page": "22",
+    "DOI": "10.1007/s10846-022-01631-2",
+    "article-title": "Bioinspired Legged Robot Design via Blended Physical and Virtual Impedance Control",
+    "volume": "105",
+    "author": "Mohseni",
+    "year": "2022",
+    "journal-title": "J. Intell. Robot. Syst."
+   },
+   {
+    "key": "ref_33",
+    "doi-asserted-by": "crossref",
+    "first-page": "1704407",
+    "DOI": "10.1002/adma.201704407",
+    "article-title": "Artificial Muscles: Mechanisms, Applications, and Challenges",
+    "volume": "30",
+    "author": "Mirvakili",
+    "year": "2018",
+    "journal-title": "Adv. Mater."
+   },
+   {
+    "key": "ref_34",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liu, Q., Zhao, J., Sch\u00fctz, S., and Berns, K. (October, January 28). Adaptive Motor Patterns and Reflexes for Bipedal Locomotion on Rough Terrain. Proceedings of the 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hamburg, Germany.",
+    "DOI": "10.1109/IROS.2015.7353919"
+   },
+   {
+    "key": "ref_35",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liu, Q., Zhao, J., and Berns, K. (2016, January 12\u201314). Dynamically Stepping Over Large Obstacle Utilizing PSO Optimization in the B4LC System. Proceedings of the Advances in Cooperative Robotics: Proceedings of the 19th International Conference on Clawar 2016, London, UK.",
+    "DOI": "10.1142/9789813149137_0051"
+   },
+   {
+    "key": "ref_36",
+    "unstructured": "Sch\u00fctz, S. (2020). CARL\u2014A Compliant Robotic Leg Designed for Human-like Bipedal Locomotion. [Ph.D. Thesis, University of Kaiserslautern]."
+   },
+   {
+    "key": "ref_37",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Reher, J., Cousineau, E.A., Hereid, A., Hubicki, C.M., and Ames, A.D. (2016, January 16\u201321). Realizing Dynamic and Efficient Bipedal Locomotion on the Humanoid Robot DURUS. Proceedings of the 2016 IEEE International Conference on Robotics and Automation (ICRA), Stockholm, Sweden.",
+    "DOI": "10.1109/ICRA.2016.7487325"
+   },
+   {
+    "key": "ref_38",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hereid, A., Cousineau, E.A., Hubicki, C.M., and Ames, A.D. (2016, January 16\u201321). 3D Dynamic Walking with Underactuated Humanoid Robots: A Direct Collocation Framework for Optimizing Hybrid Zero Dynamics. Proceedings of the IEEE International Conference on Robotics and Automation (ICRA), Stockholm, Sweden.",
+    "DOI": "10.1109/ICRA.2016.7487279"
+   },
+   {
+    "key": "ref_39",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sch\u00fctz, S., Nejadfard, A., K\u00f6tting, C., and Berns, K. (2016, January 22\u201324). An Intuitive and Comprehensive Two-Load Model for Series Elastic Actuators. Proceedings of the 2016 IEEE 14th International Workshop on Advanced Motion Control (AMC), Auckland, New Zealand.",
+    "DOI": "10.1109/AMC.2016.7496411"
+   },
+   {
+    "key": "ref_40",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sch\u00fctz, S., Nejadfard, A., and Berns, K. (2016, January 3\u20137). Influence of Loads and Design Parameters on the Closed-Loop Performance of Series Elastic Actuators. Proceedings of the 2016 IEEE International Conference on Robotics and Biomimetics (ROBIO), Qingdao, China.",
+    "DOI": "10.1109/ROBIO.2016.7866635"
+   },
+   {
+    "key": "ref_41",
+    "unstructured": "Nejadfard, A., Berns, K., and Vonwirth, P. Technical Advantages and Disadvantages of Biarticular Actuators in Bipedal Robots. Proceedings of the Robots in Human Life\u2013Proceedings of the 23rd International Conference on Climbing and Walking Robots and the Support Technologies for Mobile Machines."
+   },
+   {
+    "key": "ref_42",
+    "unstructured": "Mihailoff, G., and Haines, D. (2018). Fundamental Neuroscience for Basic and Clinical Applications, Elsevier. [5th ed.]."
+   },
+   {
+    "key": "ref_43",
+    "doi-asserted-by": "crossref",
+    "first-page": "2732",
+    "DOI": "10.1523/JNEUROSCI.05-10-02732.1985",
+    "article-title": "Neural, Mechanical, and Geometric Factors Subserving Arm Posture in Humans",
+    "volume": "5",
+    "author": "Hogan",
+    "year": "1985",
+    "journal-title": "J. Neurosci."
+   },
+   {
+    "key": "ref_44",
+    "doi-asserted-by": "crossref",
+    "first-page": "77",
+    "DOI": "10.3389/frobt.2020.00077",
+    "article-title": "Muscles Reduce Neuronal Information Load: Quantification of Control Effort in Biological vs. Robotic Pointing and Walking",
+    "volume": "7",
+    "author": "Haeufle",
+    "year": "2020",
+    "journal-title": "Front. Robot. AI"
+   },
+   {
+    "key": "ref_45",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Winters, J.M., and Crago, P.E. (2000). Biomechanics and Neural Control of Posture and Movement, Springer New York.",
+    "DOI": "10.1007/978-1-4612-2104-3"
+   },
+   {
+    "key": "ref_46",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Winter, D.A. (2009). Biomechanics and Motor Control of Human Movement, John Wiley & Sons. [4th ed.].",
+    "DOI": "10.1002/9780470549148"
+   },
+   {
+    "key": "ref_47",
+    "doi-asserted-by": "crossref",
+    "first-page": "406",
+    "DOI": "10.1007/s00221-002-1001-4",
+    "article-title": "Adaptation to Destabilizing Dynamics by Means of Muscle Cocontraction",
+    "volume": "143",
+    "author": "Milner",
+    "year": "2002",
+    "journal-title": "Exp. Brain Res."
+   },
+   {
+    "key": "ref_48",
+    "doi-asserted-by": "crossref",
+    "first-page": "2396",
+    "DOI": "10.1152/jn.01020.2002",
+    "article-title": "Role of Cocontraction in Arm Movement Accuracy",
+    "volume": "89",
+    "author": "Gribble",
+    "year": "2003",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "ref_49",
+    "doi-asserted-by": "crossref",
+    "first-page": "621",
+    "DOI": "10.1016/j.jbiomech.2014.12.053",
+    "article-title": "Increase in Joint Stability at the Expense of Energy Efficiency Correlates with Force Variability during a Fatiguing Task",
+    "volume": "48",
+    "author": "Cashaback",
+    "year": "2015",
+    "journal-title": "J. Biomech."
+   },
+   {
+    "key": "ref_50",
+    "doi-asserted-by": "crossref",
+    "first-page": "378",
+    "DOI": "10.1002/rob.21556",
+    "article-title": "Actuator Control for the NASA-JSC Valkyrie Humanoid Robot: A Decoupled Dynamics Approach for Torque Control of Series Elastic Robots",
+    "volume": "32",
+    "author": "Paine",
+    "year": "2015",
+    "journal-title": "J. Field Robot."
+   },
+   {
+    "key": "ref_51",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nejadfard, A., Sch\u00fctz, S., Vonwirth, P., Mianowski, K., and Berns, K. (2018, January 9\u201312). Coordination of the Biarticular Actuators Based on Instant Power in an Explosive Jump Experiment. Proceedings of the IEEE International Conference on Advanced Intelligent Mechatronics (AIM), Auckland, New Zealand.",
+    "DOI": "10.1109/AIM.2018.8452290"
+   },
+   {
+    "key": "ref_52",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nejadfard, A., Sch\u00fctz, S., Vonwirth, P., Mianowski, K., and Karsten, B. (2018, January 17\u201320). Moment Arm Analysis of the Biarticular Actuators in Compliant Robotic Leg CARL. Proceedings of the Conference on Biomimetic and Biohybrid Systems, Paris, France.",
+    "DOI": "10.1007/978-3-319-95972-6_37"
+   },
+   {
+    "key": "ref_53",
+    "doi-asserted-by": "crossref",
+    "first-page": "20180413",
+    "DOI": "10.1098/rsif.2018.0413",
+    "article-title": "Biarticular Muscles in Light of Template Models, Experiments and Robotics: A Review",
+    "volume": "17",
+    "author": "Schumacher",
+    "year": "2020",
+    "journal-title": "J. R. Soc. Interface"
+   },
+   {
+    "key": "ref_54",
+    "doi-asserted-by": "crossref",
+    "first-page": "046003",
+    "DOI": "10.1088/1748-3190/11/4/046003",
+    "article-title": "A New Biarticular Actuator Design Facilitates Control of Leg Function in BioBiped3",
+    "volume": "11",
+    "author": "Sharbafi",
+    "year": "2016",
+    "journal-title": "Bioinspir. Biomimetics"
+   }
+  ],
+  "container-title": [
+   "Sensors"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/1424-8220/23/5/2428/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     10
+    ]
+   ],
+   "date-time": "2025-10-10T18:39:20Z",
+   "timestamp": 1760121560000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.mdpi.com/1424-8220/23/5/2428"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     2,
+     22
+    ]
+   ]
+  },
+  "references-count": 54,
+  "journal-issue": {
+   "issue": "5",
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      3
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "s23052428"
+  ],
+  "URL": "https://doi.org/10.3390/s23052428",
+  "relation": {},
+  "ISSN": [
+   "1424-8220"
+  ],
+  "issn-type": [
+   {
+    "type": "electronic",
+    "value": "1424-8220"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     2,
+     22
+    ]
+   ]
+  }
+ }
+}

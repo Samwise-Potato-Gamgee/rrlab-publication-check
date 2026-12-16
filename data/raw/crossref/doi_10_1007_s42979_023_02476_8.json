@@ -1,0 +1,612 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     31
+    ]
+   ],
+   "date-time": "2026-10-31T23:36:05Z",
+   "timestamp": 1793489765335,
+   "version": "4.5.0"
+  },
+  "reference-count": 44,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       27
+      ]
+     ],
+     "date-time": "2024-01-27T00:00:00Z",
+     "timestamp": 1706313600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       27
+      ]
+     ],
+     "date-time": "2024-01-27T00:00:00Z",
+     "timestamp": 1706313600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Rheinland-Pf\u00e4lzische Technische Universit\u00e4t Kaiserslautern-Landau"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "SN COMPUT. SCI."
+  ],
+  "DOI": "10.1007/s42979-023-02476-8",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     27
+    ]
+   ],
+   "date-time": "2024-01-27T10:02:23Z",
+   "timestamp": 1706349743000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+   "Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM"
+  ],
+  "prefix": "10.1007",
+  "volume": "5",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5169-4776",
+    "authenticated-orcid": false,
+    "given": "Qazi Hamza",
+    "family": "Jan",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yogitha Sai",
+    "family": "Badella",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     27
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2476_CR1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jan QH, Kleen JMA, Berns K. Self-aware pedestrians modeling for testing autonomous vehicles in simulation. In: VEHITS, 2020; 577\u2013584.",
+    "DOI": "10.5220/0009377505770584"
+   },
+   {
+    "key": "2476_CR2",
+    "unstructured": "Pr\u00e9dhumeau M. Simulating realistic pedestrian behaviors in the context of autonomous vehicles in shared spaces. In: 20th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2021). 2021."
+   },
+   {
+    "key": "2476_CR3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Tran TTM, Parker C, Tomitsch M. A review of virtual reality studies on autonomous vehicle\u2013pedestrian interaction. IEEE Transactions on Human-Machine Systems. 2021.",
+    "DOI": "10.1109/THMS.2021.3107517"
+   },
+   {
+    "key": "2476_CR4",
+    "unstructured": "Jan QH, Wolf P, Berns K, Reich J, Wellstein M. Integration of human skeleton posture models into reaction for realizing dynamic risk management"
+   },
+   {
+    "key": "2476_CR5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jan QH, Berns K. Safety-configuration of autonomous bus in pedestrian zone. In: VEHITS, 2021; 698\u2013705.",
+    "DOI": "10.5220/0010526106980705"
+   },
+   {
+    "key": "2476_CR6",
+    "unstructured": "Matthews M, Chowdhary G, Kieson E. Intent communication between autonomous vehicles and pedestrians. arXiv preprint arXiv:1708.07123. 2017."
+   },
+   {
+    "key": "2476_CR7",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Mahadevan K, Somanath S, Sharlin E. Communicating awareness and intent in autonomous vehicle-pedestrian interaction. In: Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems, 2018; 1\u201312.",
+    "DOI": "10.1145/3173574.3174003"
+   },
+   {
+    "issue": "3",
+    "key": "2476_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "900",
+    "DOI": "10.1109/TITS.2019.2901817",
+    "volume": "21",
+    "author": "A Rasouli",
+    "year": "2019",
+    "unstructured": "Rasouli A, Tsotsos JK. Autonomous vehicles that interact with pedestrians: a survey of theory and practice. IEEE Trans Intell Transp Syst. 2019;21(3):900\u201318.",
+    "journal-title": "IEEE Trans Intell Transp Syst"
+   },
+   {
+    "key": "2476_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Keen HE, Jan QH, Berns K. Drive on pedestrian walk. tuk campus dataset. In: 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2021; 3822\u20133828. IEEE",
+    "DOI": "10.1109/IROS51168.2021.9636848"
+   },
+   {
+    "key": "2476_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jan QH, Klein S, Berns K. Safe and efficient navigation of an autonomous shuttle in a pedestrian zone. In: International Conference on Robotics in Alpe-Adria Danube Region, 2019; 267\u2013274. Springer",
+    "DOI": "10.1007/978-3-030-19648-6_31"
+   },
+   {
+    "key": "2476_CR11",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jan QH, Baddela YS, Berns K. Pedestrian activity recognition from 3d skeleton data using long short term memory units. In: VEHITS. 2022; 368\u2013375.",
+    "DOI": "10.5220/0011075700003191"
+   },
+   {
+    "key": "2476_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wei S-E, Ramakrishna V, Kanade T, Sheikh Y. Convolutional pose machines. In: CVPR. 2016.",
+    "DOI": "10.1109/CVPR.2016.511"
+   },
+   {
+    "key": "2476_CR13",
+    "unstructured": "Cao Z, Hidalgo Martinez G, Simon T, Wei S, Sheikh YA. Openpose: Realtime multi-person 2d pose estimation using part affinity fields. IEEE Transactions on Pattern Analysis and Machine Intelligence. 2019."
+   },
+   {
+    "key": "2476_CR14",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Babiker M, Khalifa OO, Htike KK, Hassan A, Zaharadeen M. Automated daily human activity recognition for video surveillance using neural network. In: 2017 IEEE 4th International Conference on Smart Instrumentation, Measurement and Application (ICSIMA), 2017; 1\u20135. IEEE",
+    "DOI": "10.1109/ICSIMA.2017.8312024"
+   },
+   {
+    "issue": "1",
+    "key": "2476_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "565",
+    "DOI": "10.1007/s00521-016-2363-z",
+    "volume": "28",
+    "author": "M Al-Nawashi",
+    "year": "2017",
+    "unstructured": "Al-Nawashi M, Al-Hazaimeh OM, Saraee M. A novel framework for intelligent surveillance system based on abnormal human activity detection in academic environments. Neural Comput Appl. 2017;28(1):565\u201372.",
+    "journal-title": "Neural Comput Appl"
+   },
+   {
+    "key": "2476_CR16",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Davis L, Fejes S, Harwood D, Yacoob Y, Hariatoglu I, Black MJ. Visual surveillance of human activity. In: Asian Conference on Computer Vision, 1998; 267\u2013274. Springer",
+    "DOI": "10.1007/3-540-63931-4_226"
+   },
+   {
+    "key": "2476_CR17",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sun K, Xiao B, Liu D, Wang J. Deep high-resolution representation learning for human pose estimation. In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2019; 5693\u20135703.",
+    "DOI": "10.1109/CVPR.2019.00584"
+   },
+   {
+    "key": "2476_CR18",
+    "unstructured": "Kishore PSR, Das S, Mukherjee PS, Bhattacharya U. Cluenet: a deep framework for occluded pedestrian pose estimation. In: BMVC, 2019; 245."
+   },
+   {
+    "key": "2476_CR19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Li F, Fan S, Chen P, Li X. Pedestrian motion state estimation from 2d pose. In: 2020 IEEE Intelligent Vehicles Symposium (IV), 2020; 1682\u20131687. IEEE",
+    "DOI": "10.1109/IV47402.2020.9304784"
+   },
+   {
+    "key": "2476_CR20",
+    "unstructured": "Li Z, Cai J, He S, Zhao H. Seq2seq dependency parsing. In: Proceedings of the 27th International Conference on Computational Linguistics, 2018; 3203\u20133214."
+   },
+   {
+    "issue": "11",
+    "key": "2476_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "4773",
+    "DOI": "10.1109/TITS.2019.2946642",
+    "volume": "21",
+    "author": "Z Fang",
+    "year": "2019",
+    "unstructured": "Fang Z, L\u00f3pez AM. Intention recognition of pedestrians and cyclists by 2d pose estimation. IEEE Trans Intell Transp Syst. 2019;21(11):4773\u201383.",
+    "journal-title": "IEEE Trans Intell Transp Syst"
+   },
+   {
+    "issue": "10",
+    "key": "2476_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "5145",
+    "DOI": "10.3390/app12105145",
+    "volume": "12",
+    "author": "Y Kamkova",
+    "year": "2022",
+    "unstructured": "Kamkova Y, Pelanis E, Bj\u00f8rnerud A, Edwin B, Elle OJ, Kumar RP. A fast method for whole liver-and colorectal liver metastasis segmentations from MRI using 3d FCNN networks. Appl Sci. 2022;12(10):5145.",
+    "journal-title": "Appl Sci"
+   },
+   {
+    "key": "2476_CR23",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Grzeszick R, Lenk JM, Rueda FM, Fink GA, Feldhorst S, Ten\u00a0Hompel M. Deep neural network based human activity recognition for the order picking process. In: Proceedings of the 4th International Workshop on Sensor-based Activity Recognition and Interaction, 2017; 1\u20136.",
+    "DOI": "10.1145/3134230.3134231"
+   },
+   {
+    "issue": "4",
+    "key": "2476_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "857",
+    "DOI": "10.1109/TMC.2018.2841905",
+    "volume": "18",
+    "author": "P Bharti",
+    "year": "2018",
+    "unstructured": "Bharti P, De D, Chellappan S, Das SK. Human: complex activity recognition with multi-modal multi-positional body sensing. IEEE Trans Mob Comput. 2018;18(4):857\u201370.",
+    "journal-title": "IEEE Trans Mob Comput"
+   },
+   {
+    "key": "2476_CR25",
+    "unstructured": "Botache D, Dandan L, Bieshaar M, Sick B. Early pedestrian movement detection using smart devices based on human activity recognition. In: INFORMATIK 2019: 50 Jahre Gesellschaft F\u00fcr Informatik\u2013Informatik F\u00fcr Gesellschaft (Workshop-Beitr\u00e4ge). 2019. Gesellschaft f\u00fcr Informatik eV"
+   },
+   {
+    "issue": "3",
+    "key": "2476_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1145/2499621",
+    "volume": "46",
+    "author": "A Bulling",
+    "year": "2014",
+    "unstructured": "Bulling A, Blanke U, Schiele B. A tutorial on human activity recognition using body-worn inertial sensors. ACM Comput Surv (CSUR). 2014;46(3):1\u201333.",
+    "journal-title": "ACM Comput Surv (CSUR)"
+   },
+   {
+    "key": "2476_CR27",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Proetzsch M, Luksch T, Berns K. The behaviour-based control architecture ib2c for complex robotic systems. In: Annual Conference on Artificial Intelligence, 2007; 494\u2013497. Springer",
+    "DOI": "10.1007/978-3-540-74565-5_48"
+   },
+   {
+    "key": "2476_CR28",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lin T-Y, Maire M, Belongie S, Hays J, Perona P, Ramanan D, Doll\u00e1r P, Zitnick CL. Microsoft coco: common objects in context. In: European Conference on Computer Vision, 2014; 740\u2013755. Springer",
+    "DOI": "10.1007/978-3-319-10602-1_48"
+   },
+   {
+    "key": "2476_CR29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Geiger A, Lenz P, Urtasun R. Are we ready for autonomous driving? The kitti vision benchmark suite. In: 2012 IEEE Conference on Computer Vision and Pattern Recognition, 2012; 3354\u20133361. IEEE",
+    "DOI": "10.1109/CVPR.2012.6248074"
+   },
+   {
+    "key": "2476_CR30",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Keller CG, Enzweiler M, Gavrila DM. A new benchmark for stereo-based pedestrian detection. In: 2011 IEEE Intelligent Vehicles Symposium (IV), 2011; 691\u2013696. IEEE",
+    "DOI": "10.1109/IVS.2011.5940480"
+   },
+   {
+    "key": "2476_CR31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Andriluka M, Roth S, Schiele B. Monocular 3d pose estimation and tracking by detection. In: 2010 IEEE Computer Society Conference on Computer Vision and Pattern Recognition, 2010; 623\u2013630. IEEE",
+    "DOI": "10.1109/CVPR.2010.5540156"
+   },
+   {
+    "key": "2476_CR32",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hwang S, Park J, Kim N, Choi Y, So\u00a0Kweon I. Multispectral pedestrian detection: Benchmark dataset and baseline. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, 2015; 1037\u20131045",
+    "DOI": "10.1109/CVPR.2015.7298706"
+   },
+   {
+    "key": "2476_CR33",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Keen HE, Berns K. Generation of elevation maps for planning and navigation of vehicles in rough natural terrain. In: International Conference on Robotics in Alpe-Adria Danube Region, 2019; 488\u2013495. Springer",
+    "DOI": "10.1007/978-3-030-19648-6_56"
+   },
+   {
+    "issue": "4",
+    "key": "2476_CR34",
+    "doi-asserted-by": "publisher",
+    "first-page": "567",
+    "DOI": "10.3390/rs13040567",
+    "volume": "13",
+    "author": "N Luo",
+    "year": "2021",
+    "unstructured": "Luo N, Huang L, Wang Q, Liu G. An improved algorithm robust to illumination variations for reconstructing point cloud models from images. Remote Sens. 2021;13(4):567.",
+    "journal-title": "Remote Sens"
+   },
+   {
+    "key": "2476_CR35",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chan D-Y, Chiu T-Y, Wu X-W. A causality-attentive stereo matching method for shape-preserved depth map. Multidimensional Systems and Signal Processing. 2022; 1\u201317.",
+    "DOI": "10.1007/s11045-022-00838-8"
+   },
+   {
+    "key": "2476_CR36",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hu Y, Wang W, Yu H, Zhen W, Scherer S. Orstereo: Occlusion-aware recurrent stereo matching for 4k-resolution images. In: 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2021; 5671\u20135678. IEEE",
+    "DOI": "10.1109/IROS51168.2021.9635869"
+   },
+   {
+    "issue": "1",
+    "key": "2476_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "1545",
+    "DOI": "10.1007/s11042-020-09767-9",
+    "volume": "80",
+    "author": "S-S Lin",
+    "year": "2021",
+    "unstructured": "Lin S-S, Le TNH, Wu P-Y, Lee T-Y. Content-and-disparity-aware stereoscopic video stabilization. Multimed Tools Appl. 2021;80(1):1545\u201364.",
+    "journal-title": "Multimed Tools Appl"
+   },
+   {
+    "key": "2476_CR38",
+    "unstructured": "Reichardt M, F\u00f6hst T, Berns K. Introducing finroc: a convenient real-time framework for robotics based on a systematic design approach. Robotics Research Lab: Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany, Technical Report; 2012."
+   },
+   {
+    "issue": "6",
+    "key": "2476_CR39",
+    "doi-asserted-by": "publisher",
+    "first-page": "2378",
+    "DOI": "10.1021/acs.iecr.9b04737",
+    "volume": "59",
+    "author": "P Agarwal",
+    "year": "2019",
+    "unstructured": "Agarwal P, Tamer M, Sahraei MH, Budman H. Deep learning for classification of profit-based operating regions in industrial processes. Ind Eng Chem Res. 2019;59(6):2378\u201395.",
+    "journal-title": "Ind Eng Chem Res"
+   },
+   {
+    "issue": "12",
+    "key": "2476_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "4928",
+    "DOI": "10.1109/TITS.2019.2949915",
+    "volume": "21",
+    "author": "AM Nascimento",
+    "year": "2019",
+    "unstructured": "Nascimento AM, Vismari LF, Molina CBST, Cugnasca PS, Camargo JB, de Almeida JR, Inam R, Fersman E, Marquezini MV, Hata AY. A systematic literature review about the impact of artificial intelligence on autonomous vehicle safety. IEEE Trans Intell Transp Syst. 2019;21(12):4928\u201346.",
+    "journal-title": "IEEE Trans Intell Transp Syst"
+   },
+   {
+    "issue": "2",
+    "key": "2476_CR41",
+    "doi-asserted-by": "publisher",
+    "first-page": "315",
+    "DOI": "10.1109/JAS.2020.1003021",
+    "volume": "7",
+    "author": "Y Ma",
+    "year": "2020",
+    "unstructured": "Ma Y, Wang Z, Yang H, Yang L. Artificial intelligence applications in the development of autonomous vehicles: a survey. IEEE/CAA J Autom Sinica. 2020;7(2):315\u201329.",
+    "journal-title": "IEEE/CAA J Autom Sinica"
+   },
+   {
+    "issue": "2",
+    "key": "2476_CR42",
+    "doi-asserted-by": "publisher",
+    "first-page": "877",
+    "DOI": "10.1007/s00500-021-06238-7",
+    "volume": "26",
+    "author": "SK Yadav",
+    "year": "2022",
+    "unstructured": "Yadav SK, Tiwari K, Pandey HM, Akbar SA. Skeleton-based human activity recognition using convlstm and guided feature learning. Soft Comput. 2022;26(2):877\u201390.",
+    "journal-title": "Soft Comput"
+   },
+   {
+    "key": "2476_CR43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.imavis.2021.104214",
+    "volume": "112",
+    "author": "J Chen",
+    "year": "2021",
+    "unstructured": "Chen J, Samuel RDJ, Poovendran P. Lstm with bio inspired algorithm for action recognition in sports videos. Image Vis Comput. 2021;112: 104214.",
+    "journal-title": "Image Vis Comput"
+   },
+   {
+    "issue": "18",
+    "key": "2476_CR44",
+    "doi-asserted-by": "publisher",
+    "first-page": "8641",
+    "DOI": "10.3390/app11188641",
+    "volume": "11",
+    "author": "J Guo",
+    "year": "2021",
+    "unstructured": "Guo J, Liu H, Li X, Xu D, Zhang Y. An attention enhanced spatial-temporal graph convolutional lstm network for action recognition in karate. Appl Sci. 2021;11(18):8641.",
+    "journal-title": "Appl Sci"
+   }
+  ],
+  "container-title": [
+   "SN Computer Science"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s42979-023-02476-8.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1007/s42979-023-02476-8/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s42979-023-02476-8.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     9
+    ]
+   ],
+   "date-time": "2024-11-09T09:07:33Z",
+   "timestamp": 1731143253000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://link.springer.com/10.1007/s42979-023-02476-8"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     27
+    ]
+   ]
+  },
+  "references-count": 44,
+  "journal-issue": {
+   "issue": "2",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "2476"
+  ],
+  "URL": "https://doi.org/10.1007/s42979-023-02476-8",
+  "relation": {},
+  "ISSN": [
+   "2661-8907"
+  ],
+  "issn-type": [
+   {
+    "value": "2661-8907",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     27
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "31 August 2022",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "5 November 2023",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "27 January 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "On behalf of all authors, the corresponding author states that there is no conflict of interest.",
+    "order": 2,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Conflict of Interest"
+    }
+   }
+  ],
+  "article-number": "242"
+ }
+}

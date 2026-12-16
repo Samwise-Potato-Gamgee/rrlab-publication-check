@@ -1,0 +1,663 @@
+{
+ "query": "SPOTifying the Sentinel-2 Imagery: Harnessing the Power of Attention in Real World Single Image Super-Resolution",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 1,
+   "db_response_time_ms": 133,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (SPOTifying the Sentinel-2 Imagery: Harnessing the Power of Attention in Real World Single Image Super-Resolution) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (SPOTifying the Sentinel-2 Imagery: Harnessing the Power of Attention in Real World Single Image Super-Resolution) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "SPOTifying the Sentinel-2 Imagery: Harnessing the Power of Attention in Real World Single Image Super-Resolution",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:SPOTifying the Sentinel-2 Imagery: Harnessing the Power of Attention in Real World Single Image Super-Resolution&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4409815544",
+    "doi": "https://doi.org/10.1007/978-3-031-89813-6_2",
+    "title": "SPOTifying the Sentinel-2 Imagery: Harnessing the Power of Attention in Real World Single Image Super-Resolution",
+    "display_name": "SPOTifying the Sentinel-2 Imagery: Harnessing the Power of Attention in Real World Single Image Super-Resolution",
+    "alternate_titles": [],
+    "relevance_score": 492.21762,
+    "publication_year": 2025,
+    "publication_date": "2025-04-26",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4409815544",
+     "doi": "https://doi.org/10.1007/978-3-031-89813-6_2"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1007/978-3-031-89813-6_2",
+     "doi": "https://doi.org/10.1007/978-3-031-89813-6_2",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/978-3-031-89813-6_2",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2764900261",
+      "display_name": "Communications in computer and information science",
+      "issn_l": "1865-0929",
+      "issn": [
+       "1865-0929",
+       "1865-0937"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "book series"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Communications in Computer and Information Science",
+     "raw_type": "book-chapter"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4409815545",
+      "display_name": "Asia Pacific Advanced Network: Second International Conference, APANConf 2024, Islamabad, Pakistan, August 26–30, 2024, Revised Selected Papers",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4409815544",
+     "https://openalex.org/W4409815545"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5085588333",
+       "display_name": "Usama Aleem Shami",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Usama Aleem Shami",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5014757798",
+       "display_name": "Bostan Khan",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0004-3541-4542",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-3541-4542"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Bostan Khan",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5035133891",
+       "display_name": "Nazia Perwaiz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0614-3788",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0614-3788"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nazia Perwaiz",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5057145250",
+       "display_name": "Zuhair Zafar",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2330-4384",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2330-4384"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Zuhair Zafar",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5017459474",
+       "display_name": "Muhammad Moazam Fraz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0495-463X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0495-463X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Muhammad Moazam Fraz",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5017459474"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I929597975"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "13",
+     "last_page": "28"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11105",
+     "display_name": "Advanced Image Processing Techniques",
+     "score": 0.9932000041007996,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11105",
+      "display_name": "Advanced Image Processing Techniques",
+      "score": 0.9932000041007996,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12983",
+      "display_name": "Satellite Image Processing and Photogrammetry",
+      "score": 0.0013000000035390258,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11019",
+      "display_name": "Image Enhancement Techniques",
+      "score": 0.0008999999845400453,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/single-image-super-resolution",
+      "display_name": "single image super-resolution",
+      "score": 0.9959999918937683
+     },
+     {
+      "id": "https://openalex.org/keywords/sentinel-2",
+      "display_name": "Sentinel-2",
+      "score": 0.7160000205039978
+     },
+     {
+      "id": "https://openalex.org/keywords/satellite-imagery",
+      "display_name": "satellite imagery",
+      "score": 0.6740000247955322
+     },
+     {
+      "id": "https://openalex.org/keywords/attention-mechanism",
+      "display_name": "attention mechanism",
+      "score": 0.6639999747276306
+     },
+     {
+      "id": "https://openalex.org/keywords/generative-adversarial-networks",
+      "display_name": "generative adversarial networks",
+      "score": 0.7179999947547913
+     },
+     {
+      "id": "https://openalex.org/keywords/weighted-loss-function",
+      "display_name": "weighted loss function",
+      "score": 0.6909999847412109
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C141239990",
+      "wikidata": "https://www.wikidata.org/wiki/Q957423",
+      "display_name": "Superresolution",
+      "level": 3,
+      "score": 0.6298192739486694
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.506278395652771
+     },
+     {
+      "id": "https://openalex.org/C115961682",
+      "wikidata": "https://www.wikidata.org/wiki/Q860623",
+      "display_name": "Image (mathematics)",
+      "level": 2,
+      "score": 0.5039991736412048
+     },
+     {
+      "id": "https://openalex.org/C138268822",
+      "wikidata": "https://www.wikidata.org/wiki/Q1051925",
+      "display_name": "Resolution (logic)",
+      "level": 2,
+      "score": 0.49225082993507385
+     },
+     {
+      "id": "https://openalex.org/C163258240",
+      "wikidata": "https://www.wikidata.org/wiki/Q25342",
+      "display_name": "Power (physics)",
+      "level": 2,
+      "score": 0.48929592967033386
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.3669806718826294
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.3463018536567688
+     },
+     {
+      "id": "https://openalex.org/C62649853",
+      "wikidata": "https://www.wikidata.org/wiki/Q199687",
+      "display_name": "Remote sensing",
+      "level": 1,
+      "score": 0.3250463008880615
+     },
+     {
+      "id": "https://openalex.org/C205649164",
+      "wikidata": "https://www.wikidata.org/wiki/Q1071",
+      "display_name": "Geography",
+      "level": 0,
+      "score": 0.2634102702140808
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.09828680753707886
+     },
+     {
+      "id": "https://openalex.org/C62520636",
+      "wikidata": "https://www.wikidata.org/wiki/Q944",
+      "display_name": "Quantum mechanics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1007/978-3-031-89813-6_2",
+      "doi": "https://doi.org/10.1007/978-3-031-89813-6_2",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1007/978-3-031-89813-6_2",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2764900261",
+       "display_name": "Communications in computer and information science",
+       "issn_l": "1865-0929",
+       "issn": [
+        "1865-0929",
+        "1865-0937"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "jufo-1",
+        "norway-1"
+       ],
+       "host_organization": "https://openalex.org/P4310319900",
+       "host_organization_name": "Springer Science+Business Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319900",
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "Springer Science+Business Media",
+        "Springer Nature"
+       ],
+       "type": "book series"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Communications in Computer and Information Science",
+      "raw_type": "book-chapter"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320324282",
+      "display_name": "National University of Sciences and Technology",
+      "ror": "https://ror.org/03w2j5y17"
+     }
+    ],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 32,
+    "referenced_works": [
+     "https://openalex.org/W1522046140",
+     "https://openalex.org/W1861492603",
+     "https://openalex.org/W1885185971",
+     "https://openalex.org/W1980038761",
+     "https://openalex.org/W2102332952",
+     "https://openalex.org/W2735224642",
+     "https://openalex.org/W2741137940",
+     "https://openalex.org/W2866634454",
+     "https://openalex.org/W2891158090",
+     "https://openalex.org/W2962749812",
+     "https://openalex.org/W2963470893",
+     "https://openalex.org/W3096739052",
+     "https://openalex.org/W3122060216",
+     "https://openalex.org/W3166571290",
+     "https://openalex.org/W3207918547",
+     "https://openalex.org/W4211042570",
+     "https://openalex.org/W4283031556",
+     "https://openalex.org/W4284886326",
+     "https://openalex.org/W4285393792",
+     "https://openalex.org/W4294225111",
+     "https://openalex.org/W4308535788",
+     "https://openalex.org/W4311327526",
+     "https://openalex.org/W4312443924",
+     "https://openalex.org/W4319068761",
+     "https://openalex.org/W4363621005",
+     "https://openalex.org/W4386886052",
+     "https://openalex.org/W4387772145",
+     "https://openalex.org/W4387829084",
+     "https://openalex.org/W4387903377",
+     "https://openalex.org/W4393662220",
+     "https://openalex.org/W4397030928",
+     "https://openalex.org/W7133198624"
+    ],
+    "related_works": [
+     "https://openalex.org/W4404180363",
+     "https://openalex.org/W3046020299",
+     "https://openalex.org/W7207717060",
+     "https://openalex.org/W7124278762",
+     "https://openalex.org/W4283031556",
+     "https://openalex.org/W4307290911",
+     "https://openalex.org/W3156542800",
+     "https://openalex.org/W2973569081",
+     "https://openalex.org/W4405361717",
+     "https://openalex.org/W3046385984"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409815544",
+    "counts_by_year": [],
+    "updated_date": "2026-12-07T08:38:52.554165",
+    "created_date": "2025-04-26T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

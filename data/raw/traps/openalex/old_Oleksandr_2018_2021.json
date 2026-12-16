@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "count": 0,
+  "db_response_time_ms": 10,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get (A5081340691)'s works from 2018–2021",
+   "x_new_oql": "get (A5081340691)'s works from 2018–2021",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "authorships.author.id",
+      "value": "A5081340691"
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2018,
+      "operator": ">="
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2021,
+      "operator": "<="
+     }
+    ]
+   },
+   "url": "/works?filter=authorships.author.id:A5081340691,publication_year:2018-2021&per_page=50",
+   "order": "most cited (age-adjusted) first",
+   "order_default": true
+  },
+  "cost_usd": 0.0001
+ },
+ "results": [],
+ "group_by": []
+}

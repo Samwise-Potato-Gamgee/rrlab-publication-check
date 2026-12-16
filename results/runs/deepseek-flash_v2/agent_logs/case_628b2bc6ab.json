@@ -1,0 +1,274 @@
+{
+ "case_id": "case_628b2bc6ab",
+ "input": {
+  "problem": "extra",
+  "title": "Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale",
+  "first_author": "Sarah Berns",
+  "lab_year": "",
+  "openalex_year": "2024",
+  "venue": "theses.fr (ABES)",
+  "doi": "10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+  "openalex_url": "https://openalex.org/W7151741689",
+  "other_authors": "",
+  "case_id": "case_628b2bc6ab"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale\", \"first_author\": \"Sarah Berns\", \"lab_year\": \"\", \"openalex_year\": \"2024\", \"venue\": \"theses.fr (ABES)\", \"doi\": \"10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08\", \"openalex_url\": \"https://openalex.org/W7151741689\", \"other_authors\": \"\", \"case_id\": \"case_628b2bc6ab\"}}\nFACTS:\n[C1] Crossref title: Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale\n[C2] Crossref author 1: Sarah Berns (Université de Lorraine)\n[C3] Crossref container: unknown; type: dissertation\n[O1] OpenAlex title: Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale\n[O2] OpenAlex year: 2024; publication date: 2024-09-24\n[O3] OpenAlex author 1: Sarah Berns (Université de Lorraine (https://ror.org/04vfs2w97)); author ID: A5093460336\n[O4] OpenAlex location: theses.fr (ABES); version: publishedVersion; DOI: 10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08; landing page: https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08; primary: False\n[O5] OpenAlex location: HAL; version: submittedVersion; DOI: none; landing page: https://hal.univ-lorraine.fr/tel-04929480; primary: False\n[O6] OpenAlex location: theses.fr (ABES); version: submittedVersion; DOI: none; landing page: http://www.theses.fr/2024LORR0142/document; primary: False\n[S1] OpenAlex search result 1 (default): Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale; year: 2024; DOI: 10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08; authors: Sarah Berns (1 authors); similarity: 1.0\n[L1] Lab list match 1 (golden): Social Perception and Scene Awareness in Human-Robot Interaction.; first author: Paplu; year: 2023; venue: Proceedings of the 15th International Conference on Social Robotics (ICSR2023); similarity: 0.423\n[L2] Lab list match 2 (golden): Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.; first author: Keen; year: 2023; venue: Advances in Service and Industrial Robotics; similarity: 0.391\n[L3] Lab list match 3 (neighbour): When Imagination Meets Reality. Embodiment Order Effects in Human-Robot Interaction.; first author: Majumder; year: 2026; venue: ; similarity: 0.391"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+    "title": "Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale",
+    "author_count": 1,
+    "authors": [
+     {
+      "name": "Sarah Berns",
+      "given": "Sarah",
+      "family": "Berns",
+      "position": 1,
+      "affiliations": [
+       "Université de Lorraine"
+      ]
+     }
+    ],
+    "years": {
+     "issued": null,
+     "print": null,
+     "online": null
+    },
+    "conference_name": "",
+    "conference_year": null,
+    "container_title": "",
+    "type": "dissertation"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W7151741689",
+    "title": "Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale",
+    "year": 2024,
+    "date": "2024-09-24",
+    "type": "dissertation",
+    "author_count": 1,
+    "authors": [
+     {
+      "name": "Sarah Berns",
+      "family": "Berns",
+      "position": 1,
+      "author_id": "A5093460336",
+      "affiliations": [
+       {
+        "name": "Université de Lorraine",
+        "ror": "https://ror.org/04vfs2w97"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "theses.fr (ABES)",
+      "landing_page_url": "https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+      "doi": "10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+      "version": "publishedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "HAL",
+      "landing_page_url": "https://hal.univ-lorraine.fr/tel-04929480",
+      "doi": "",
+      "version": "submittedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "theses.fr (ABES)",
+      "landing_page_url": "http://www.theses.fr/2024LORR0142/document",
+      "doi": "",
+      "version": "submittedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W7151741689",
+     "title": "Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale",
+     "year": 2024,
+     "doi": "10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08",
+     "source": "default",
+     "similarity": 1.0,
+     "author_count": 1,
+     "authors": [
+      "Sarah Berns"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Social Perception and Scene Awareness in Human-Robot Interaction.",
+     "first_author": "Paplu",
+     "year": "2023",
+     "venue": "Proceedings of the 15th International Conference on Social Robotics (ICSR2023)",
+     "similarity": 0.423
+    },
+    {
+     "source": "golden",
+     "title": "Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.",
+     "first_author": "Keen",
+     "year": "2023",
+     "venue": "Advances in Service and Industrial Robotics",
+     "similarity": 0.391
+    },
+    {
+     "source": "neighbour",
+     "title": "When Imagination Meets Reality. Embodiment Order Effects in Human-Robot Interaction.",
+     "first_author": "Majumder",
+     "year": "2026",
+     "venue": "",
+     "similarity": 0.391
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Sarah Berns (Université de Lorraine)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: unknown; type: dissertation"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2024; publication date: 2024-09-24"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Sarah Berns (Université de Lorraine (https://ror.org/04vfs2w97)); author ID: A5093460336",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: theses.fr (ABES); version: publishedVersion; DOI: 10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08; landing page: https://doi.org/10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08; primary: False"
+  },
+  {
+   "id": "O5",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: HAL; version: submittedVersion; DOI: none; landing page: https://hal.univ-lorraine.fr/tel-04929480; primary: False"
+  },
+  {
+   "id": "O6",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: theses.fr (ABES); version: submittedVersion; DOI: none; landing page: http://www.theses.fr/2024LORR0142/document; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (default): Réhabilitation d'une friche industrielle par Miscanthus x giganteus en association culturale; year: 2024; DOI: 10.70675/ca0d9bdcz4c5bz4d43zb8b7zad7fcdc9aa08; authors: Sarah Berns (1 authors); similarity: 1.0"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Social Perception and Scene Awareness in Human-Robot Interaction.; first author: Paplu; year: 2023; venue: Proceedings of the 15th International Conference on Social Robotics (ICSR2023); similarity: 0.423"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.; first author: Keen; year: 2023; venue: Advances in Service and Industrial Robotics; similarity: 0.391"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (neighbour): When Imagination Meets Reality. Embodiment Order Effects in Human-Robot Interaction.; first author: Majumder; year: 2026; venue: ; similarity: 0.391"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"wrong_author\", \"reason\": \"The sole author is Sarah Berns of Université de Lorraine, a dissertation on Miscanthus; Karsten Berns of RRLab is not an author on this work.\", \"evidence\": [\"C2\", \"O3\"]}"
+ ],
+ "answer": {
+  "verdict": "wrong_author",
+  "reason": "The sole author is Sarah Berns of Université de Lorraine, a dissertation on Miscanthus; Karsten Berns of RRLab is not an author on this work.",
+  "evidence": [
+   "C2",
+   "O3"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1604,
+ "completion_tokens": 109,
+ "cost_usd": 0.000612,
+ "elapsed_seconds": 0.822,
+ "completed": true,
+ "source": "trap",
+ "source_case_id": "trap_03"
+}

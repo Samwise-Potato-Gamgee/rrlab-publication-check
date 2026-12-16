@@ -1,0 +1,826 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     21
+    ]
+   ],
+   "date-time": "2025-05-21T08:48:33Z",
+   "timestamp": 1747817313596,
+   "version": "3.37.3"
+  },
+  "reference-count": 74,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "4",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       10,
+       24
+      ]
+     ],
+     "date-time": "2020-10-24T00:00:00Z",
+     "timestamp": 1603497600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.springer.com/tdm"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       10,
+       24
+      ]
+     ],
+     "date-time": "2020-10-24T00:00:00Z",
+     "timestamp": 1603497600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.springer.com/tdm"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Int J Intell Robot Appl"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1007/s41315-020-00148-x",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     24
+    ]
+   ],
+   "date-time": "2020-10-24T17:02:21Z",
+   "timestamp": 1603558941000
+  },
+  "page": "490-506",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "Vehicle specific robust traversability indices using roadmaps on 3D pointclouds"
+  ],
+  "prefix": "10.1007",
+  "volume": "4",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-0243-9821",
+    "authenticated-orcid": false,
+    "given": "Muhammad Mudassir",
+    "family": "Khan",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Abubakr",
+    "family": "Muhammad",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     24
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "148_CR1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Abbas, S.M., Muhammad, A., Mehdi, S.A., Berns, K.: Improvements in accuracy of single camera terrain classification. In: 16th International Conference on Advanced Robotics (ICAR), 2013, pp. 1–6. IEEE (2013)",
+    "DOI": "10.1109/ICAR.2013.6766493"
+   },
+   {
+    "issue": "4",
+    "key": "148_CR2",
+    "first-page": "46",
+    "volume": "14",
+    "author": "PK Agarwal",
+    "year": "2018",
+    "unstructured": "Agarwal, P.K., Fox, K., Salzman, O.: An efficient algorithm for computing high-quality paths amid polygonal obstacles. ACM Trans. Algorithms (TALG) 14(4), 46 (2018)",
+    "journal-title": "ACM Trans. Algorithms (TALG)"
+   },
+   {
+    "issue": "3",
+    "key": "148_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "205",
+    "DOI": "10.1002/rob.20179",
+    "volume": "24",
+    "author": "A Angelova",
+    "year": "2007",
+    "unstructured": "Angelova, A., Matthies, L., Helmick, D., Perona, P.: Learning and prediction of slip from visual information. J. Field Robot. 24(3), 205–231 (2007)",
+    "journal-title": "J. Field Robot."
+   },
+   {
+    "key": "148_CR4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Berczi, L.P., Posner, I., Barfoot, T.D.: Learning to assess terrain from human demonstration using an introspective gaussian-process classifier. In: 2015 IEEE International Conference on Robotics and Automation (ICRA), pp. 3178–3185. IEEE (2015)",
+    "DOI": "10.1109/ICRA.2015.7139637"
+   },
+   {
+    "key": "148_CR5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bhattacharya, P., Gavrilova, M.L.: Roadmap-based path planning-using the voronoi diagram for a clearance-based shortest path. IEEE Robotics & Automation Magazine 15(2), (2008)",
+    "DOI": "10.1109/MRA.2008.921540"
+   },
+   {
+    "key": "148_CR6",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bonnafous, D., Lacroix, S., Siméon, T.: Motion generation for a rover on rough terrains. In: Intelligent robots and systems, 2001. Proceedings. 2001 IEEE/RSJ International Conference on, vol. 2, pp 784–789. IEEE (2001)",
+    "DOI": "10.1109/IROS.2001.976264"
+   },
+   {
+    "key": "148_CR7",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bounini, F., Gingras, D., Pollart, H., Gruyer, D.: Modified artificial potential field method for online path planning applications. In: Intelligent Vehicles Symposium (IV), 2017 IEEE, pp 180–185. IEEE (2017)",
+    "DOI": "10.1109/IVS.2017.7995717"
+   },
+   {
+    "key": "148_CR8",
+    "unstructured": "Brooks, C., Iagnemma, K., Dubowsky, S.: Vibration-based terrain analysis for mobile robots. In: Proceedings of the 2005 IEEE International Conference on Robotics and Automation, 2005. ICRA 2005., pp 3415–3420. IEEE (2005)"
+   },
+   {
+    "key": "148_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Buehler, M., Iagnemma, K., Singh, S.: The 2005 DARPA grand challenge: the great robot race, vol. 36. Springer Science & Business Media (2007)",
+    "DOI": "10.1007/978-3-540-73429-1"
+   },
+   {
+    "key": "148_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Caltagirone, L., Bellone, M., Svensson, L., Wahde, M.: Lidar-based driving path generation using fully convolutional neural networks. In: Intelligent Transportation Systems (ITSC), 2017 IEEE 20th International Conference on, pp 1–6. IEEE (2017)",
+    "DOI": "10.1109/ITSC.2017.8317618"
+   },
+   {
+    "key": "148_CR11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/CBO9780511811395",
+    "volume-title": "Models and Methods in Social Network Analysis",
+    "author": "PJ Carrington",
+    "year": "2005",
+    "unstructured": "Carrington, P.J., Scott, J., Wasserman, S.: Models and Methods in Social Network Analysis, vol. 28. Cambridge University Press, Cambridge (2005)"
+   },
+   {
+    "key": "148_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen, C., Seff, A., Kornhauser, A., Xiao, J.: Deepdriving: Learning affordance for direct perception in autonomous driving. In: Proceedings of the IEEE International Conference on Computer Vision, pp 2722–2730 (2015)",
+    "DOI": "10.1109/ICCV.2015.312"
+   },
+   {
+    "key": "148_CR13",
+    "unstructured": "Chen, L.C., Papandreou, G., Kokkinos, I., Murphy, K., Yuille, A.L.: Deeplab: Semantic image segmentation with deep convolutional nets, atrous convolution, and fully connected crfs. arXiv preprint arXiv:1606.00915 (2016)"
+   },
+   {
+    "key": "148_CR14",
+    "unstructured": "Choset, H.M., Hutchinson, S., Lynch, K.M., Kantor, G., Burgard, W., Kavraki, L.E., Thrun, S.: Principles of robot motion: theory, algorithms, and implementation. MIT press (2005)"
+   },
+   {
+    "key": "148_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "604",
+    "DOI": "10.1016/j.aap.2013.07.012",
+    "volume": "59C",
+    "author": "B Coll",
+    "year": "2013",
+    "unstructured": "Coll, B., Moutari, S., Marshall, A.: Hotspots identification and ranking for road safety improvement: an alternative approach. Accident Anal. Prevention 59C, 604–617 (2013)",
+    "journal-title": "Accident Anal. Prevention"
+   },
+   {
+    "key": "148_CR16",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Cordts, M., Omran, M., Ramos, S., Rehfeld, T., Enzweiler, M., Benenson, R., Franke, U., Roth, S., Schiele, B.: The cityscapes dataset for semantic urban scene understanding. In: The IEEE Conference on Ccomputer vision and Pattern Recognition (CVPR) (2016)",
+    "DOI": "10.1109/CVPR.2016.350"
+   },
+   {
+    "key": "148_CR17",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Cremers, D.: Direct methods for 3d reconstruction and visual slam. In: Machine vision applications (MVA), 2017 fifteenth IAPR international conference on, pp. 34–38. IEEE (2017)",
+    "DOI": "10.23919/MVA.2017.7986766"
+   },
+   {
+    "key": "148_CR18",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Devaurs, D., Siméon, T., Cortés, J.: Efficient sampling-based approaches to optimal path planning in complex cost spaces. In: Algorithmic Foundations of Robotics XI, pp. 143–159. Springer (2015)",
+    "DOI": "10.1007/978-3-319-16595-0_9"
+   },
+   {
+    "key": "148_CR19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Edelkamp, S., Schrödl, S.: Route planning and map inference with global positioning traces. Computer Science in Perspective pp 128–151 (2003)",
+    "DOI": "10.1007/3-540-36477-3_10"
+   },
+   {
+    "key": "148_CR20",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Elvik, R., Vaa, T., Erke, A., Sorensen, M.: The handbook of road safety measures. Emerald Group Publishing (2009)",
+    "DOI": "10.1108/9781848552517"
+   },
+   {
+    "key": "148_CR21",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ettlin, A., Bleuler, H.: Rough-terrain robot motion planning based on obstacleness. In: Control, Automation, Robotics and Vision, 2006. ICARCV’06. 9th International Conference on, pp. 1–6. IEEE (2006)",
+    "DOI": "10.1109/ICARCV.2006.345116"
+   },
+   {
+    "key": "148_CR22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Evtimov, I., Eykholt, K., Fernandes, E., Kohno, T., Li, B., Prakash, A., Rahmati, A., Song, D.: Robust physical-world attacks on machine learning models. ArXiv e-prints (2017)",
+    "DOI": "10.1109/CVPR.2018.00175"
+   },
+   {
+    "key": "148_CR23",
+    "first-page": "201",
+    "volume": "5",
+    "author": "G Fancello",
+    "year": "2015",
+    "unstructured": "Fancello, G., Carta, M., Fadda, P.: A decision support system for road safety analysis. Trans. Res. Proc. 5, 201–210 (2015)",
+    "journal-title": "Trans. Res. Proc."
+   },
+   {
+    "issue": "3",
+    "key": "148_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "1462",
+    "DOI": "10.1109/TITS.2012.2187640",
+    "volume": "13",
+    "author": "M Fazeen",
+    "year": "2012",
+    "unstructured": "Fazeen, M., Gozick, B., Dantu, R., Bhukhiya, M., González, M.C.: Safe driving using mobile phones. IEEE Trans. Intell. Trans. Syst. 13(3), 1462–1468 (2012)",
+    "journal-title": "IEEE Trans. Intell. Trans. Syst."
+   },
+   {
+    "key": "148_CR25",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Geiger, A., Lenz, P., Stiller, C., Urtasun, R.: Vision meets robotics: the kitti dataset. Int. J. Robotics Res. (IJRR) (2013)",
+    "DOI": "10.1177/0278364913491297"
+   },
+   {
+    "issue": "2",
+    "key": "148_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "131",
+    "DOI": "10.1023/A:1008831426966",
+    "volume": "6",
+    "author": "DB Gennery",
+    "year": "1999",
+    "unstructured": "Gennery, D.B.: Traversability analysis and path planning for a planetary rover. Autonomous Robots 6(2), 131–146 (1999)",
+    "journal-title": "Autonomous Robots"
+   },
+   {
+    "key": "148_CR27",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Geraerts, R., Overmars, M.H.: Clearance based path optimization for motion planning. In: Robotics and Automation, 2004. Proceedings. ICRA’04. 2004 IEEE International Conference on, vol. 3, pp. 2386–2392. IEEE (2004)",
+    "DOI": "10.1109/ROBOT.2004.1307418"
+   },
+   {
+    "key": "148_CR28",
+    "unstructured": "Gregoriades, A., Chrystodoulides, A.: Extracting traffic safety knowledge from historical accident data. In: Adjunct Proceedings of the 14th International Conference on Location Based Services, pp. 109–114. ETH Zurich (2018)"
+   },
+   {
+    "key": "148_CR29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hackel, T., Wegner, J.D., Schindler, K.: Fast semantic segmentation of 3d point clouds with strongly varying density. ISPRS Ann Photogrammetry Remote Sens Spatial Inform Sci 3(3) (2016)",
+    "DOI": "10.5194/isprs-annals-III-3-177-2016"
+   },
+   {
+    "key": "148_CR30",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Haenggi, M., Andrews, J.G., Baccelli, F., Dousse, O., Franceschetti, M.: Stochastic geometry and random graphs for the analysis and design of wireless networks. IEEE J. Selected Areas Commun. 27(7), (2009)",
+    "DOI": "10.1109/JSAC.2009.090902"
+   },
+   {
+    "key": "148_CR31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hayat, M., Muhammad, A.: Spectral properties of expansive configuration spaces: An empirical study. In: Robotics and Automation (ICRA), 2011 IEEE International Conference on, pp. 4474–4479. IEEE (2011)",
+    "DOI": "10.1109/ICRA.2011.5980507"
+   },
+   {
+    "key": "148_CR32",
+    "unstructured": "Hirose, N., Sadeghian, A., Goebel, P., Savarese, S.: To go or not to go? a near unsupervised learning approach for robot navigation. arXiv preprint arXiv:1709.05439 (2017)"
+   },
+   {
+    "issue": "10",
+    "key": "148_CR33",
+    "doi-asserted-by": "publisher",
+    "first-page": "577",
+    "DOI": "10.1002/rob.1046",
+    "volume": "18",
+    "author": "A Howard",
+    "year": "2001",
+    "unstructured": "Howard, A., Seraji, H.: Vision-based terrain characterization and traversability assessment. J. Robotic Syst. 18(10), 577–587 (2001)",
+    "journal-title": "J. Robotic Syst."
+   },
+   {
+    "key": "148_CR34",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hubschneider, C., Bauer, A., Doll, J., Weber, M., Klemm, S., Kuhnt, F., Zöllner, J.M.: Integrating end-to-end learned steering into probabilistic autonomous driving. In: Intelligent Transportation Systems (ITSC), 2017 IEEE 20th International Conference on, pp. 1–7. IEEE (2017)",
+    "DOI": "10.1109/ITSC.2017.8317873"
+   },
+   {
+    "key": "148_CR35",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Iagnemma, K., Shibly, H., Dubowsky, S.: On-line terrain parameter estimation for planetary rovers. In: Robotics and Automation, 2002. Proceedings. ICRA’02. IEEE International Conference on, vol. 3, pp. 3142–3147. IEEE (2002)",
+    "DOI": "10.1109/ROBOT.2002.1013710"
+   },
+   {
+    "key": "148_CR36",
+    "unstructured": "IEEE-Spectrum: Will google self-driving cars be limited by “map anxiety”? http://spectrum.ieee.org/cars-that-think/transportation/self-driving/will-consumers-interested-in-googles-selfdriving-cars-suffer-from-map-anxiety (2014)"
+   },
+   {
+    "key": "148_CR37",
+    "unstructured": "IEEE-Spectrum: Fatal tesla self-driving car crash reminds us that robots aren’t perfect. http://spectrum.ieee.org/cars-that-think/transportation/self-driving/fatal-tesla-autopilot-crash-reminds-us-that-robots-arent-perfect (2016)"
+   },
+   {
+    "key": "148_CR38",
+    "unstructured": "IEEE-Spectrum: Tesla’s massive new autopilot update is released, promising safer driving. http://spectrum.ieee.org/cars-that-think/transportation/self-driving/teslas-massive-new-autopilot-update-is-released (2016)"
+   },
+   {
+    "key": "148_CR39",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ishigami, G., Nagatani, K., Yoshida, K.: Path planning and evaluation for planetary rovers based on dynamic mobility index. In: Intelligent Robots and Systems (IROS), 2011 IEEE/RSJ International Conference on, pp. 601–606. IEEE (2011)",
+    "DOI": "10.1109/IROS.2011.6048429"
+   },
+   {
+    "issue": "4",
+    "key": "148_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "635",
+    "DOI": "10.1109/TRO.2010.2049527",
+    "volume": "26",
+    "author": "L Jaillet",
+    "year": "2010",
+    "unstructured": "Jaillet, L., Cortés, J., Siméon, T.: Sampling-based path planning on configuration-space costmaps. IEEE Trans. Robot. 26(4), 635–646 (2010)",
+    "journal-title": "IEEE Trans. Robot."
+   },
+   {
+    "key": "148_CR41",
+    "doi-asserted-by": "publisher",
+    "first-page": "15",
+    "DOI": "10.1016/j.jterra.2017.01.005",
+    "volume": "71",
+    "author": "S Khaleghian",
+    "year": "2017",
+    "unstructured": "Khaleghian, S., Taheri, S.: Terrain classification using intelligent tire. J. Terramech. 71, 15–24 (2017)",
+    "journal-title": "J. Terramech."
+   },
+   {
+    "key": "148_CR42",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Khan, M.M., Ali, H., Berns, K., Muhammad, A.: Road traversability analysis using network properties of roadmaps. In: Intelligent Robots and Systems (IROS), 2016 IEEE/RSJ International Conference on, pp. 2960–2965. IEEE (2016)",
+    "DOI": "10.1109/IROS.2016.7759458"
+   },
+   {
+    "key": "148_CR43",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Khan, Y.N., Komma, P., Zell, A.: High resolution visual terrain classification for outdoor robots. In: Computer Vision Workshops (ICCV Workshops), 2011 IEEE International Conference on, pp. 1014–1021. IEEE (2011)",
+    "DOI": "10.1109/ICCVW.2011.6130362"
+   },
+   {
+    "key": "148_CR44",
+    "doi-asserted-by": "publisher",
+    "first-page": "24",
+    "DOI": "10.1016/j.robot.2016.04.007",
+    "volume": "82",
+    "author": "B Kovács",
+    "year": "2016",
+    "unstructured": "Kovács, B., Szayer, G., Tajti, F., Burdelis, M., Korondi, P.: A novel potential field method for path planning of mobile robots by adapting animal motion attributes. Robot. Auto. Syst. 82, 24–34 (2016)",
+    "journal-title": "Robot. Auto. Syst."
+   },
+   {
+    "issue": "5",
+    "key": "148_CR45",
+    "doi-asserted-by": "publisher",
+    "first-page": "940",
+    "DOI": "10.1002/rob.21700",
+    "volume": "34",
+    "author": "P Krüsi",
+    "year": "2017",
+    "unstructured": "Krüsi, P., Furgale, P., Bosse, M., Siegwart, R.: Driving on point clouds: motion planning, trajectory optimization, and terrain assessment in generic nonplanar environments. J. Field Robot. 34(5), 940–984 (2017)",
+    "journal-title": "J. Field Robot."
+   },
+   {
+    "key": "148_CR46",
+    "unstructured": "Larson, J., Trivedi, M., Bruch, M.: Off-road terrain traversability analysis and hazard avoidance for ugvs. CALIFORNIA UNIV SAN DIEGO DEPT OF ELECTRICAL ENGINEERING, Tech. rep. (2011)"
+   },
+   {
+    "key": "148_CR47",
+    "unstructured": "Lee, J., Mottaghi, R., Pippin, C., Balch, T.: Graph-based planning using local information for unknown outdoor environments. In: Robotics and Automation, 2009. ICRA’09. IEEE International Conference on, pp. 1455–1460. IEEE (2009)"
+   },
+   {
+    "key": "148_CR48",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Levi, D., Garnett, N., Fetaya, E., Herzlyia, I.: Stixelnet: A deep convolutional network for obstacle detection and road segmentation. In: BMVC, pp. 109–1 (2015)",
+    "DOI": "10.5244/C.29.109"
+   },
+   {
+    "issue": "1",
+    "key": "148_CR49",
+    "doi-asserted-by": "publisher",
+    "first-page": "81",
+    "DOI": "10.1023/B:AURO.0000047286.62481.1d",
+    "volume": "18",
+    "author": "R Manduchi",
+    "year": "2005",
+    "unstructured": "Manduchi, R., Castano, A., Talukder, A., Matthies, L.: Obstacle detection and terrain classification for autonomous off-road navigation. Auto. Robot. 18(1), 81–102 (2005)",
+    "journal-title": "Auto. Robot."
+   },
+   {
+    "key": "148_CR50",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Martin, S., Corke, P.: Long-term exploration & tours for energy constrained robots with online proprioceptive traversability estimation. In: Robotics and Automation (ICRA), 2014 IEEE International Conference on, pp. 5778–5785. IEEE (2014)",
+    "DOI": "10.1109/ICRA.2014.6907708"
+   },
+   {
+    "issue": "1",
+    "key": "148_CR51",
+    "doi-asserted-by": "publisher",
+    "first-page": "20",
+    "DOI": "10.1002/rob.21512",
+    "volume": "32",
+    "author": "A Milella",
+    "year": "2015",
+    "unstructured": "Milella, A., Reina, G., Underwood, J.: A self-learning framework for statistical ground classification using radar and monocular vision. J. Field Robot. 32(1), 20–41 (2015)",
+    "journal-title": "J. Field Robot."
+   },
+   {
+    "key": "148_CR52",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Naidoo, T., Joubert, D., Chiwewe, T., Tyatyantsi, A., Rancati, B., Mbizeni, A.: Visual surveying platform for the automated detection of road surface distresses. In: Sensors, MEMS and Electro-Optical Systems, vol. 9257, p. 92570D. International Society for Optics and Photonics (2014)",
+    "DOI": "10.1117/12.2066116"
+   },
+   {
+    "key": "148_CR53",
+    "unstructured": "Newcombe, R.: Dense visual slam. Ph.D. thesis, Imperial College London (2012)"
+   },
+   {
+    "issue": "2",
+    "key": "148_CR54",
+    "doi-asserted-by": "publisher",
+    "first-page": "103",
+    "DOI": "10.1002/rob.20113",
+    "volume": "23",
+    "author": "L Ojeda",
+    "year": "2006",
+    "unstructured": "Ojeda, L., Borenstein, J., Witus, G., Karlsen, R.: Terrain characterization and classification with a mobile robot. J. Field Robot. 23(2), 103–122 (2006)",
+    "journal-title": "J. Field Robot."
+   },
+   {
+    "issue": "4",
+    "key": "148_CR55",
+    "doi-asserted-by": "publisher",
+    "first-page": "1373",
+    "DOI": "10.1016/j.engappai.2013.01.006",
+    "volume": "26",
+    "author": "P Papadakis",
+    "year": "2013",
+    "unstructured": "Papadakis, P.: Terrain traversability analysis methods for unmanned ground vehicles: A survey. Eng. Appl. Artificial Intell. 26(4), 1373–1385 (2013)",
+    "journal-title": "Eng. Appl. Artificial Intell."
+   },
+   {
+    "key": "148_CR56",
+    "unstructured": "Papadakis, P., Pirri, F.: 3d mobility learning and regression of articulated, tracked robotic vehicles by physics-based optimization. In: Virtual Reality Interaction and Physical Simulation, Eurographics (2012)"
+   },
+   {
+    "issue": "5",
+    "key": "148_CR57",
+    "doi-asserted-by": "publisher",
+    "first-page": "982",
+    "DOI": "10.1007/s12555-012-0515-1",
+    "volume": "10",
+    "author": "B Park",
+    "year": "2012",
+    "unstructured": "Park, B., Choi, J., Chung, W.K.: Sampling-based retraction method for improving the quality of mobile robot path planning. Int. J. Control Auto. Syst. 10(5), 982–991 (2012)",
+    "journal-title": "Int. J. Control Auto. Syst."
+   },
+   {
+    "key": "148_CR58",
+    "doi-asserted-by": "publisher",
+    "first-page": "38",
+    "DOI": "10.1016/j.aap.2014.05.005",
+    "volume": "71",
+    "author": "F Prieto",
+    "year": "2014",
+    "unstructured": "Prieto, F., Gómez-Déniz, E., Sarabia, J.M.: Modelling road accident blackspots data with the discrete generalized pareto distribution. Accident Anal. Prevention 71, 38–49 (2014)",
+    "journal-title": "Accident Anal. Prevention"
+   },
+   {
+    "key": "148_CR59",
+    "volume-title": "Vehicle dynamics and control",
+    "author": "R Rajamani",
+    "year": "2011",
+    "unstructured": "Rajamani, R.: Vehicle dynamics and control. Springer Science & Business Media, Berlin (2011)"
+   },
+   {
+    "issue": "7",
+    "key": "148_CR60",
+    "doi-asserted-by": "publisher",
+    "first-page": "e1000108",
+    "DOI": "10.1371/journal.pcbi.1000108",
+    "volume": "4",
+    "author": "L Royer",
+    "year": "2008",
+    "unstructured": "Royer, L., Reimann, M., Andreopoulos, B., Schroeder, M.: Unraveling protein networks with power graph analysis. PLoS Comput Biol. 4(7), e1000108 (2008)",
+    "journal-title": "PLoS Comput Biol."
+   },
+   {
+    "issue": "4",
+    "key": "148_CR61",
+    "doi-asserted-by": "publisher",
+    "first-page": "640",
+    "DOI": "10.1109/TPAMI.2016.2572683",
+    "volume": "39",
+    "author": "E Shelhamer",
+    "year": "2017",
+    "unstructured": "Shelhamer, E., Long, J., Darrell, T.: Fully convolutional networks for semantic segmentation. IEEE Trans. Pattern Anal Mach. Intell. 39(4), 640–651 (2017)",
+    "journal-title": "IEEE Trans. Pattern Anal Mach. Intell."
+   },
+   {
+    "key": "148_CR62",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Siméon, T.: Motion planning for a non-holonomic mobile robot on 3-dimensional terrains. In: Geometric reasoning for perception and action, pp. 38–50. Springer (1993)",
+    "DOI": "10.1007/3-540-57132-9_3"
+   },
+   {
+    "key": "148_CR63",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Singh, S., Simmons, R., Smith, T., Stentz, A., Verma, V., Yahja, A., Schwehr, K.: Recent progress in local and global traversability for planetary rovers. In: Robotics and Automation, 2000. Proceedings. ICRA’00. IEEE International Conference on, vol. 2, pp 1194–1200. IEEE (2000)",
+    "DOI": "10.1109/ROBOT.2000.844761"
+   },
+   {
+    "key": "148_CR64",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sock, J., Kim, J., Min, J., Kwak, K.: Probabilistic traversability map generation using 3d-lidar and camera. In: Robotics and Automation (ICRA), 2016 IEEE International Conference on, pp. 5631–5637. IEEE (2016)",
+    "DOI": "10.1109/ICRA.2016.7487782"
+   },
+   {
+    "key": "148_CR65",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Suger, B., Steder, B., Burgard, W.: Traversability analysis for mobile robots in outdoor environments: A semi-supervised learning approach based on 3d-lidar data. In: 2015 IEEE International Conference on Robotics and Automation (ICRA), pp. 3941–3946. IEEE (2015)",
+    "DOI": "10.1109/ICRA.2015.7139749"
+   },
+   {
+    "issue": "1",
+    "key": "148_CR66",
+    "doi-asserted-by": "publisher",
+    "first-page": "5944",
+    "DOI": "10.3182/20110828-6-IT-1002.03351",
+    "volume": "44",
+    "author": "A Tahirovic",
+    "year": "2011",
+    "unstructured": "Tahirovic, A., Magnani, G.: A roughness-based rrt for mobile robot navigation planning. IFAC Proc. Vol. 44(1), 5944–5949 (2011)",
+    "journal-title": "IFAC Proc. Vol."
+   },
+   {
+    "key": "148_CR67",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Takemura, R., Ishigami, G.: Traversability-based RRT* for planetary rover path planning in rough terrain with lidar point cloud data. Journal of Robotics and Mechatronics 29(5), 838–846 (2017)",
+    "DOI": "10.20965/jrm.2017.p0838"
+   },
+   {
+    "key": "148_CR68",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Tchapmi, L.P., Choy, C.B., Armeni, I., Gwak, J., Savarese, S.: SEGCloud: Semantic Segmentation of 3D Point Clouds. ArXiv e-prints (2017)",
+    "DOI": "10.1109/3DV.2017.00067"
+   },
+   {
+    "key": "148_CR69",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Tompkins, P., Stentz, A., Wettergreen, D.: Global path planning for mars rover exploration. In: Aerospace Conference, 2004. Proceedings. 2004 IEEE, vol. 2, pp. 801–815. IEEE (2004)",
+    "DOI": "10.1109/AERO.2004.1367681"
+   },
+   {
+    "issue": "1",
+    "key": "148_CR70",
+    "doi-asserted-by": "publisher",
+    "first-page": "31",
+    "DOI": "10.1177/0278364906061161",
+    "volume": "25",
+    "author": "N Vandapel",
+    "year": "2006",
+    "unstructured": "Vandapel, N., Donamukkala, R.R., Hebert, M.: Unmanned ground vehicle navigation using aerial ladar data. Int. J. Robot. Res. 25(1), 31–51 (2006)",
+    "journal-title": "Int. J. Robot. Res."
+   },
+   {
+    "issue": "1",
+    "key": "148_CR71",
+    "doi-asserted-by": "publisher",
+    "first-page": "26",
+    "DOI": "10.1109/6979.911083",
+    "volume": "2",
+    "author": "M Yamada",
+    "year": "2001",
+    "unstructured": "Yamada, M., Ueda, K., Horiba, I., Sugie, N.: Discrimination of the road condition toward understanding of vehicle driving environments. IEEE Trans. Intell. Trans. Syst. 2(1), 26–31 (2001)",
+    "journal-title": "IEEE Trans. Intell. Trans. Syst."
+   },
+   {
+    "key": "148_CR72",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zakeri, H., Nejad, F.M., Fahimifar, A.: Image based techniques for crack detection, classification and quantification in asphalt pavement: a review. Archives of Computational Methods in Engineering pp. 1–43 (2016)",
+    "DOI": "10.1007/s11831-016-9194-z"
+   },
+   {
+    "issue": "4",
+    "key": "148_CR73",
+    "doi-asserted-by": "publisher",
+    "first-page": "2087",
+    "DOI": "10.1109/TII.2017.2674661",
+    "volume": "13",
+    "author": "M Zhang",
+    "year": "2017",
+    "unstructured": "Zhang, M., Chen, C., Wo, T., Xie, T., Bhuiyan, M.Z.A., Lin, X.: Safedrive: online driving anomaly detection from large-scale vehicle data. IEEE Trans. Indu. Inform. 13(4), 2087–2096 (2017)",
+    "journal-title": "IEEE Trans. Indu. Inform."
+   },
+   {
+    "key": "148_CR74",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ziegel, E.R.: Statistical inference (2002)",
+    "DOI": "10.1198/tech.2002.s94"
+   }
+  ],
+  "container-title": [
+   "International Journal of Intelligent Robotics and Applications"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s41315-020-00148-x.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1007/s41315-020-00148-x/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s41315-020-00148-x.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     16
+    ]
+   ],
+   "date-time": "2024-08-16T11:17:51Z",
+   "timestamp": 1723807071000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://link.springer.com/10.1007/s41315-020-00148-x"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     24
+    ]
+   ]
+  },
+  "references-count": 74,
+  "journal-issue": {
+   "issue": "4",
+   "published-print": {
+    "date-parts": [
+     [
+      2020,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "148"
+  ],
+  "URL": "https://doi.org/10.1007/s41315-020-00148-x",
+  "relation": {},
+  "ISSN": [
+   "2366-5971",
+   "2366-598X"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "2366-5971"
+   },
+   {
+    "type": "electronic",
+    "value": "2366-598X"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     24
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2 May 2020",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "12 October 2020",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "24 October 2020",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   }
+  ]
+ }
+}

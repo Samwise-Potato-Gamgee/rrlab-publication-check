@@ -1,0 +1,424 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     14
+    ]
+   ],
+   "date-time": "2026-09-14T19:54:16Z",
+   "timestamp": 1789415656984,
+   "version": "build-2803163510"
+  },
+  "reference-count": 33,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       3
+      ]
+     ],
+     "date-time": "2023-03-03T00:00:00Z",
+     "timestamp": 1677801600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       3
+      ]
+     ],
+     "date-time": "2023-03-03T00:00:00Z",
+     "timestamp": 1677801600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1109/icrai57502.2023.10089586",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     6
+    ]
+   ],
+   "date-time": "2023-04-06T13:27:03Z",
+   "timestamp": 1680787623000
+  },
+  "page": "1-6",
+  "source": "Crossref",
+  "is-referenced-by-count": 10,
+  "title": [
+   "Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Asim Hameed",
+    "family": "Khan",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zuhair",
+    "family": "Zafar",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Muhammad",
+    "family": "Shahzad",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Technical University of Kaiserslautern,Robotics Research Lab,Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Muhammad Moazam",
+    "family": "Fraz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "article-title": "Image segmentation using deep learning: A survey",
+    "volume": "abs/2001.05566",
+    "author": "Minaee",
+    "year": "2020",
+    "journal-title": "CoRR"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/Agro-Geoinformatics.2019.8820595"
+   },
+   {
+    "key": "ref3",
+    "volume-title": "Sentinel-2 msi: Overview"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-319-24574-4_28"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICASSP40776.2020.9053405"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-030-01234-2_49"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-031-25066-8_9"
+   },
+   {
+    "key": "ref8",
+    "article-title": "Transunet: Transformers make strong encoders for medical image segmentation",
+    "author": "Chen",
+    "year": "2021",
+    "journal-title": "arXiv preprint"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/rs12193136"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.crope.2022.03.006"
+   },
+   {
+    "key": "ref11",
+    "volume-title": "USDA National Agricultural Statistics Service Cropland Data Layer",
+    "year": "2021"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/rs11222673"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jag.2022.102692"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.srs.2021.100018"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/s22155853"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/Agro-Geoinformatics50104.2021.9530356"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2022.04.002"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JSTARS.2022.3164771"
+   },
+   {
+    "key": "ref19",
+    "first-page": "75",
+    "article-title": "Semantic segmentation of crop type in africa: A novel dataset and analysis of deep learning methods",
+    "volume-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops",
+    "author": "Rustowicz"
+   },
+   {
+    "key": "ref20",
+    "article-title": "Breizhcrops: A satellite time series dataset for crop type identification",
+    "volume-title": "Proceedings of the International Conference on Machine Learning Time Series Workshop",
+    "volume": "3",
+    "author": "RuBwurm"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1155/2018/7068349"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JSTARS.2020.2990104"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jag.2021.102451"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/rs11070888"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/rs12233937"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/rs12020207"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.rse.2018.11.032"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/rs11050523"
+   },
+   {
+    "key": "ref29",
+    "author": "Vaswani",
+    "year": "2017",
+    "journal-title": "Attention is all you need"
+   },
+   {
+    "key": "ref30",
+    "article-title": "An image is worth 16\u00d716 words: Transformers for image recognition at scale",
+    "author": "Dosovitskiy",
+    "year": "2020",
+    "journal-title": "arXiv preprint"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR46437.2021.00681"
+   },
+   {
+    "key": "ref32",
+    "volume-title": "Earth engine data catalog, sentinel-2 msi: Multispectral instrument, level-lc"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s13735-017-0141-z"
+   }
+  ],
+  "event": {
+   "name": "2023 International Conference on Robotics and Automation in Industry (ICRAI)",
+   "location": "Peshawar, Pakistan",
+   "start": {
+    "date-parts": [
+     [
+      2023,
+      3,
+      3
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2023,
+      3,
+      5
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2023 International Conference on Robotics and Automation in Industry (ICRAI)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/10089530/10089531/10089586.pdf?arnumber=10089586",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     3
+    ]
+   ],
+   "date-time": "2024-03-03T06:06:58Z",
+   "timestamp": 1709446018000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10089586/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     3
+    ]
+   ]
+  },
+  "references-count": 33,
+  "URL": "https://doi.org/10.1109/icrai57502.2023.10089586",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     3
+    ]
+   ]
+  }
+ }
+}

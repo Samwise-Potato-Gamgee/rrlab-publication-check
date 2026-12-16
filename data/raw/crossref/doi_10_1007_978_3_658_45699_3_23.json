@@ -1,0 +1,367 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     16
+    ]
+   ],
+   "date-time": "2026-11-16T00:35:58Z",
+   "timestamp": 1794789358929,
+   "version": "4.9.1"
+  },
+  "publisher-location": "Wiesbaden",
+  "reference-count": 11,
+  "publisher": "Springer Fachmedien Wiesbaden",
+  "isbn-type": [
+   {
+    "value": "9783658456986",
+    "type": "print"
+   },
+   {
+    "value": "9783658456993",
+    "type": "electronic"
+   }
+  ],
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2024-01-01T00:00:00Z",
+     "timestamp": 1704067200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2024-01-01T00:00:00Z",
+     "timestamp": 1704067200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-658-45699-3_23",
+  "type": "book-chapter",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     1
+    ]
+   ],
+   "date-time": "2024-10-01T23:32:37Z",
+   "timestamp": 1727825557000
+  },
+  "page": "391-406",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Extended Language Server Support for Robotics Frameworks"
+  ],
+  "prefix": "10.1007",
+  "author": [
+   {
+    "given": "David",
+    "family": "Klaa\u00dfen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dennis",
+    "family": "Meckel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     2
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "23_CR1",
+    "unstructured": "AUTOSAR: Guidelines for the use of the c++14 language in critical and safetyrelated systems. https://www.autosar.org/ retrieved on 10.07.2023 (2023)"
+   },
+   {
+    "key": "23_CR2",
+    "unstructured": "What is clangd? https://clangd.llvm.org retrieved on 10.07.2023 (2023)"
+   },
+   {
+    "key": "23_CR3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jan, Q.H., Berns, K.: Safety-configuration of autonomous bus in pedestrian zone. In: VEHITS. pp. 698\u2013705 (2021)",
+    "DOI": "10.5220/0010526106980705"
+   },
+   {
+    "key": "23_CR4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jani\u02c7ci\u00b4c, M.V., Plav\u02c7si\u00b4c, O., Brku\u02c7sanin, M., Jovanovi\u00b4c, P.: Autocheck: A tool for checking compliance with automotive coding standards. In: 2021 Zooming Innovation in Consumer Technologies Conference (ZINC). pp. 150\u2013155 (2021)",
+    "DOI": "10.1109/ZINC52049.2021.9499304"
+   },
+   {
+    "key": "23_CR5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Le, D.M., Dang, D.H., Nguyen, V.H.: On domain driven design using annotationbased domain specific language. Computer Languages, Systems & Structures 54, 199\u2013235 (2018), https://www.sciencedirect.com/science/article/pii/S147784241730204X",
+    "DOI": "10.1016/j.cl.2018.05.001"
+   },
+   {
+    "key": "23_CR6",
+    "unstructured": "McCall, S.: Clang-tidy integration. https://github.com/clangd/clangd/issues/6 retrieved on 10.07.2023 (2019)"
+   },
+   {
+    "key": "23_CR7",
+    "unstructured": "Meckel, D., Wolf, P., Berns, K.: Reverse-engineering of behavior-based robot components. In: 18th International Conference on Intelligent Autonomous Systems (IAS 2023). Suwon, Korea (July 4 \u2013 7 2023)"
+   },
+   {
+    "key": "23_CR8",
+    "unstructured": "Reichardt, M., F\u00a8ohst, T., Berns, K.: Introducing finroc: A convenient real-time framework for robotics based on a systematic design approach. Technical report, Robotics Research Lab, Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany (July 2012)"
+   },
+   {
+    "key": "23_CR9",
+    "unstructured": "Team, T.C.: Clang-tidy 16.0.0 documentation. https://releases.llvm.org/16.0.0/tools/clang/tools/extra/docs/clang-tidy/index.html retrieved on 10.07.2023 (2023)"
+   },
+   {
+    "key": "23_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Vassallo, C., Panichella, S., Palomba, F., Proksch, S., Gall, H.C., Zaidman, A.: How developers engage with static analysis tools in different contexts. Empirical Software Engineering 25, 1419\u20131457 (2020)",
+    "DOI": "10.1007/s10664-019-09750-5"
+   },
+   {
+    "key": "23_CR11",
+    "unstructured": "Wolf, P.: Cognitive Processing in Behavior-Based Perception of Autonomous Off- Road Vehicles. Verlag Dr. Hut GmbH, Munich, Germany (October 10 2022), iSBN: 978-3-8439-5165-4, https://www.dr.hut-verlag.de/978-3-8439-5165-4.html"
+   }
+  ],
+  "container-title": [
+   "Commercial Vehicle Technology 2024"
+  ],
+  "original-title": [],
+  "language": "de",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/978-3-658-45699-3_23",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     1
+    ]
+   ],
+   "date-time": "2024-10-01T23:54:49Z",
+   "timestamp": 1727826889000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://link.springer.com/10.1007/978-3-658-45699-3_23"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "ISBN": [
+   "9783658456986",
+   "9783658456993"
+  ],
+  "references-count": 11,
+  "URL": "https://doi.org/10.1007/978-3-658-45699-3_23",
+  "relation": {
+   "is-part-of": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1007/978-3-658-45699-3",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2 October 2024",
+    "order": 1,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ChapterHistory",
+     "label": "Chapter History"
+    }
+   },
+   {
+    "value": "ICVTS",
+    "order": 1,
+    "name": "conference_acronym",
+    "label": "Conference Acronym",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "International Commercial Vehicle Technology Symposium",
+    "order": 2,
+    "name": "conference_name",
+    "label": "Conference Name",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Kaiserslautern",
+    "order": 3,
+    "name": "conference_city",
+    "label": "Conference City",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Deutschland",
+    "order": 4,
+    "name": "conference_country",
+    "label": "Conference Country",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "2024",
+    "order": 5,
+    "name": "conference_year",
+    "label": "Conference Year",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "13 March 2024",
+    "order": 7,
+    "name": "conference_start_date",
+    "label": "Conference Start Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "14 March 2024",
+    "order": 8,
+    "name": "conference_end_date",
+    "label": "Conference End Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "icvts2024",
+    "order": 10,
+    "name": "conference_id",
+    "label": "Conference ID",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "https://www.cvt-symposium.de/",
+    "order": 11,
+    "name": "conference_url",
+    "label": "Conference URL",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   }
+  ]
+ }
+}

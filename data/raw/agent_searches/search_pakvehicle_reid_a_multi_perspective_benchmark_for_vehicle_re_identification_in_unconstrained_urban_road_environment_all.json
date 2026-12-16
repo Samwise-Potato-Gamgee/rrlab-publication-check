@@ -1,0 +1,1973 @@
+{
+ "query": "PakVehicle-ReID: a multi-perspective benchmark for vehicle re-identification in unconstrained urban road environment",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 2,
+   "db_response_time_ms": 74,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (PakVehicle-ReID: a multi-perspective benchmark for vehicle re-identification in unconstrained urban road environment) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (PakVehicle-ReID: a multi-perspective benchmark for vehicle re-identification in unconstrained urban road environment) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "PakVehicle-ReID: a multi-perspective benchmark for vehicle re-identification in unconstrained urban road environment",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:PakVehicle-ReID: a multi-perspective benchmark for vehicle re-identification in unconstrained urban road environment&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4388534295",
+    "doi": "https://doi.org/10.1007/s11042-023-17070-6",
+    "title": "PakVehicle-ReID: a multi-perspective benchmark for vehicle re-identification in unconstrained urban road environment",
+    "display_name": "PakVehicle-ReID: a multi-perspective benchmark for vehicle re-identification in unconstrained urban road environment",
+    "alternate_titles": [],
+    "relevance_score": 550.8176,
+    "publication_year": 2023,
+    "publication_date": "2023-11-09",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4388534295",
+     "doi": "https://doi.org/10.1007/s11042-023-17070-6"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1007/s11042-023-17070-6",
+     "doi": "https://doi.org/10.1007/s11042-023-17070-6",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/s11042-023-17070-6",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S110206669",
+      "display_name": "Multimedia Tools and Applications",
+      "issn_l": "1380-7501",
+      "issn": [
+       "1380-7501",
+       "1573-7721"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "ccf-c",
+       "cwts-core",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319900",
+      "host_organization_name": "Springer Science+Business Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319900",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Science+Business Media",
+       "Springer Nature"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Multimedia Tools and Applications",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4388534295"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5093231175",
+       "display_name": "Hasan Ali Asghar",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Hasan Ali Asghar",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5014757798",
+       "display_name": "Bostan Khan",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0004-3541-4542",
+       "observed_orcids": [
+        "https://orcid.org/0009-0004-3541-4542"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Bostan Khan",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5057145250",
+       "display_name": "Zuhair Zafar",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2330-4384",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2330-4384"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Zuhair Zafar",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5061102335",
+       "display_name": "Aznul Qalid Md Sabri",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4758-5400",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4758-5400"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I33849332",
+        "display_name": "University of Malaya",
+        "ror": "https://ror.org/00rzspn62",
+        "country_code": "MY",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I33849332"
+        ]
+       }
+      ],
+      "countries": [
+       "MY"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Aznul Qalid Md Sabri",
+      "raw_affiliation_strings": [
+       "Faculty of Computer Science, Universiti Malaya, Kuala Lumpur, Malaysia"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Faculty of Computer Science, Universiti Malaya, Kuala Lumpur, Malaysia",
+        "institution_ids": [
+         "https://openalex.org/I33849332"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5017459474",
+       "display_name": "Muhammad Moazam Fraz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0495-463X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0495-463X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I929597975",
+        "display_name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Muhammad Moazam Fraz",
+      "raw_affiliation_strings": [
+       "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-0495-463X",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I929597975"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5017459474"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I929597975"
+    ],
+    "apc_list": {
+     "value": 2890,
+     "currency": "USD",
+     "value_usd": 2890
+    },
+    "apc_paid": null,
+    "fwci": 0.4263,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 7,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.51713034,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 80,
+     "max": 81
+    },
+    "biblio": {
+     "volume": "83",
+     "issue": "17",
+     "first_page": "53009",
+     "last_page": "53024"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10331",
+     "display_name": "Video Surveillance and Tracking Methods",
+     "score": 0.9824000000953674,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10331",
+      "display_name": "Video Surveillance and Tracking Methods",
+      "score": 0.9824000000953674,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12707",
+      "display_name": "Vehicle License Plate Recognition",
+      "score": 0.013199999928474426,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10627",
+      "display_name": "Advanced Image and Video Retrieval Techniques",
+      "score": 0.0015999999595806003,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/vehicle-re-identification",
+      "display_name": "vehicle re-identification",
+      "score": 1.0
+     },
+     {
+      "id": "https://openalex.org/keywords/urban-surveillance",
+      "display_name": "urban surveillance",
+      "score": 0.550000011920929
+     },
+     {
+      "id": "https://openalex.org/keywords/unconstrained-environments",
+      "display_name": "unconstrained environments",
+      "score": 0.6779999732971191
+     },
+     {
+      "id": "https://openalex.org/keywords/convolutional-neural-networks",
+      "display_name": "convolutional neural networks",
+      "score": 0.7400000095367432
+     },
+     {
+      "id": "https://openalex.org/keywords/feature-extraction",
+      "display_name": "feature extraction",
+      "score": 0.652999997138977
+     },
+     {
+      "id": "https://openalex.org/keywords/veri-776",
+      "display_name": "VeRi-776",
+      "score": 0.843999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/traffic-monitoring",
+      "display_name": "traffic monitoring",
+      "score": 0.36000001430511475
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.8866662979125977
+     },
+     {
+      "id": "https://openalex.org/C116834253",
+      "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+      "display_name": "Identification (biology)",
+      "level": 2,
+      "score": 0.7592499852180481
+     },
+     {
+      "id": "https://openalex.org/C185798385",
+      "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+      "display_name": "Benchmark (surveying)",
+      "level": 2,
+      "score": 0.7304016351699829
+     },
+     {
+      "id": "https://openalex.org/C81363708",
+      "wikidata": "https://www.wikidata.org/wiki/Q17084460",
+      "display_name": "Convolutional neural network",
+      "level": 2,
+      "score": 0.712030827999115
+     },
+     {
+      "id": "https://openalex.org/C12713177",
+      "wikidata": "https://www.wikidata.org/wiki/Q1900281",
+      "display_name": "Perspective (graphical)",
+      "level": 2,
+      "score": 0.6673606634140015
+     },
+     {
+      "id": "https://openalex.org/C9652623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190109",
+      "display_name": "Field (mathematics)",
+      "level": 2,
+      "score": 0.5011839866638184
+     },
+     {
+      "id": "https://openalex.org/C2776760102",
+      "wikidata": "https://www.wikidata.org/wiki/Q5139990",
+      "display_name": "Code (set theory)",
+      "level": 3,
+      "score": 0.48743942379951477
+     },
+     {
+      "id": "https://openalex.org/C108583219",
+      "wikidata": "https://www.wikidata.org/wiki/Q197536",
+      "display_name": "Deep learning",
+      "level": 2,
+      "score": 0.46252188086509705
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.46020764112472534
+     },
+     {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.4149557948112488
+     },
+     {
+      "id": "https://openalex.org/C124101348",
+      "wikidata": "https://www.wikidata.org/wiki/Q172491",
+      "display_name": "Data mining",
+      "level": 1,
+      "score": 0.37154650688171387
+     },
+     {
+      "id": "https://openalex.org/C58640448",
+      "wikidata": "https://www.wikidata.org/wiki/Q42515",
+      "display_name": "Cartography",
+      "level": 1,
+      "score": 0.06054684519767761
+     },
+     {
+      "id": "https://openalex.org/C205649164",
+      "wikidata": "https://www.wikidata.org/wiki/Q1071",
+      "display_name": "Geography",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C59822182",
+      "wikidata": "https://www.wikidata.org/wiki/Q441",
+      "display_name": "Botany",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C177264268",
+      "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+      "display_name": "Set (abstract data type)",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C202444582",
+      "wikidata": "https://www.wikidata.org/wiki/Q837863",
+      "display_name": "Pure mathematics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1007/s11042-023-17070-6",
+      "doi": "https://doi.org/10.1007/s11042-023-17070-6",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1007/s11042-023-17070-6",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S110206669",
+       "display_name": "Multimedia Tools and Applications",
+       "issn_l": "1380-7501",
+       "issn": [
+        "1380-7501",
+        "1573-7721"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "ccf-c",
+        "cwts-core",
+        "jufo-1",
+        "ki-jl-1",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319900",
+       "host_organization_name": "Springer Science+Business Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319900",
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "Springer Science+Business Media",
+        "Springer Nature"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Multimedia Tools and Applications",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [
+     {
+      "score": 0.8787999749183655,
+      "display_name": "Sustainable cities and communities",
+      "id": "https://metadata.un.org/sdg/11"
+     },
+     {
+      "score": 0.651199996471405,
+      "display_name": "Industry, innovation and infrastructure",
+      "id": "https://metadata.un.org/sdg/9"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 32,
+    "referenced_works": [
+     "https://openalex.org/W1927348918",
+     "https://openalex.org/W1951304353",
+     "https://openalex.org/W1971955426",
+     "https://openalex.org/W2470322391",
+     "https://openalex.org/W2519904008",
+     "https://openalex.org/W2591488409",
+     "https://openalex.org/W2607037079",
+     "https://openalex.org/W2779003141",
+     "https://openalex.org/W2779954854",
+     "https://openalex.org/W2788212895",
+     "https://openalex.org/W2889513363",
+     "https://openalex.org/W2899989050",
+     "https://openalex.org/W2908772245",
+     "https://openalex.org/W2953759675",
+     "https://openalex.org/W2956119992",
+     "https://openalex.org/W2962793481",
+     "https://openalex.org/W2963000559",
+     "https://openalex.org/W2963977416",
+     "https://openalex.org/W2982099137",
+     "https://openalex.org/W3011394296",
+     "https://openalex.org/W3107652869",
+     "https://openalex.org/W3121038016",
+     "https://openalex.org/W3155612224",
+     "https://openalex.org/W3173316665",
+     "https://openalex.org/W3174313300",
+     "https://openalex.org/W3188089627",
+     "https://openalex.org/W4205098306",
+     "https://openalex.org/W4212925866",
+     "https://openalex.org/W4224234062",
+     "https://openalex.org/W4360980381",
+     "https://openalex.org/W4361281788",
+     "https://openalex.org/W4376272248"
+    ],
+    "related_works": [
+     "https://openalex.org/W2512434173",
+     "https://openalex.org/W2953759675",
+     "https://openalex.org/W3184543692",
+     "https://openalex.org/W2793568338",
+     "https://openalex.org/W2519904008",
+     "https://openalex.org/W4323794864",
+     "https://openalex.org/W4392943348",
+     "https://openalex.org/W4417454354",
+     "https://openalex.org/W2893828708",
+     "https://openalex.org/W7126049648"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4388534295",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 4
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-03T09:09:56.398399",
+    "created_date": "2023-11-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4405907382",
+    "doi": "https://doi.org/10.1109/access.2024.3524392",
+    "title": "MVR: Synergizing Large and Vision Transformer for Multimodal Natural Language-Driven Vehicle Retrieval",
+    "display_name": "MVR: Synergizing Large and Vision Transformer for Multimodal Natural Language-Driven Vehicle Retrieval",
+    "alternate_titles": [],
+    "relevance_score": 28.34873,
+    "publication_year": 2024,
+    "publication_date": "2024-12-30",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4405907382",
+     "doi": "https://doi.org/10.1109/access.2024.3524392"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/access.2024.3524392",
+     "doi": "https://doi.org/10.1109/access.2024.3524392",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1109/access.2024.3524392",
+     "pdf_url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/10818666.pdf?arnumber=10818666",
+     "source": {
+      "id": "https://openalex.org/S2485537415",
+      "display_name": "IEEE Access",
+      "issn_l": "2169-3536",
+      "issn": [
+       "2169-3536"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "oarl",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "IEEE Access",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4405907382"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/10818666.pdf?arnumber=10818666",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5014140001",
+       "display_name": "Tareq Mahmod Alzubi",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-9352-2921",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9352-2921"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I33926330",
+        "display_name": "Al-Balqa Applied University",
+        "ror": "https://ror.org/00qedmt22",
+        "country_code": "JO",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I33926330"
+        ]
+       }
+      ],
+      "countries": [
+       "JO"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Tareq Mahmod AlZubi",
+      "raw_affiliation_strings": [
+       "Department of Computer Science, Prince Abdullah bin Ghazi Faculty of Information and Communication Technology, Al-Balqa Applied University, As-Salt, Jordan",
+       "Department of Computer Science, Prince Abdullah bin Ghazi Faculty of Information and Communication Technology, Al-Balqa Applied University, Jordan"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-9352-2921",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computer Science, Prince Abdullah bin Ghazi Faculty of Information and Communication Technology, Al-Balqa Applied University, As-Salt, Jordan",
+        "institution_ids": [
+         "https://openalex.org/I33926330"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Department of Computer Science, Prince Abdullah bin Ghazi Faculty of Information and Communication Technology, Al-Balqa Applied University, Jordan",
+        "institution_ids": [
+         "https://openalex.org/I33926330"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5107495016",
+       "display_name": "Umar Raza Mukhtar",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0009-7488-5351",
+       "observed_orcids": [
+        "https://orcid.org/0009-0009-7488-5351"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I87482320",
+        "display_name": "University of Management and Technology",
+        "ror": "https://ror.org/0095xcq10",
+        "country_code": "PK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I87482320"
+        ]
+       }
+      ],
+      "countries": [
+       "PK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Umar Raza Mukhtar",
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Management and Technology, Lahore, Pakistan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computer Science, University of Management and Technology, Lahore, Pakistan",
+        "institution_ids": [
+         "https://openalex.org/I87482320"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5014140001"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I33926330"
+    ],
+    "apc_list": {
+     "value": 1995,
+     "currency": "USD",
+     "value_usd": 1995
+    },
+    "apc_paid": {
+     "value": 1995,
+     "currency": "USD",
+     "value_usd": 1995
+    },
+    "fwci": 0.3355,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 4,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.45760442,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 75,
+     "max": 78
+    },
+    "biblio": {
+     "volume": "13",
+     "issue": null,
+     "first_page": "7014",
+     "last_page": "7026"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10331",
+     "display_name": "Video Surveillance and Tracking Methods",
+     "score": 0.34860000014305115,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10331",
+      "display_name": "Video Surveillance and Tracking Methods",
+      "score": 0.34860000014305115,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10627",
+      "display_name": "Advanced Image and Video Retrieval Techniques",
+      "score": 0.336899995803833,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11714",
+      "display_name": "Multimodal Machine Learning Applications",
+      "score": 0.1420000046491623,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/vehicle-re-identification",
+      "display_name": "vehicle re-identification",
+      "score": 0.7900000214576721
+     },
+     {
+      "id": "https://openalex.org/keywords/cross-modal-retrieval",
+      "display_name": "cross-modal retrieval",
+      "score": 0.777999997138977
+     },
+     {
+      "id": "https://openalex.org/keywords/vision-transformer",
+      "display_name": "vision transformer",
+      "score": 0.652999997138977
+     },
+     {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.7559999823570251
+     },
+     {
+      "id": "https://openalex.org/keywords/two-stream-architecture",
+      "display_name": "dual-stream architecture",
+      "score": 0.8090000152587891
+     },
+     {
+      "id": "https://openalex.org/keywords/spatial-relationship-modeling",
+      "display_name": "spatial relationship modeling",
+      "score": 0.6980000138282776
+     },
+     {
+      "id": "https://openalex.org/keywords/traffic-monitoring",
+      "display_name": "traffic monitoring",
+      "score": 0.5950000286102295
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7309807538986206
+     },
+     {
+      "id": "https://openalex.org/C66322947",
+      "wikidata": "https://www.wikidata.org/wiki/Q11658",
+      "display_name": "Transformer",
+      "level": 3,
+      "score": 0.5792009830474854
+     },
+     {
+      "id": "https://openalex.org/C195324797",
+      "wikidata": "https://www.wikidata.org/wiki/Q33742",
+      "display_name": "Natural language",
+      "level": 2,
+      "score": 0.4255371689796448
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.4022969603538513
+     },
+     {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.3764769434928894
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.34642794728279114
+     },
+     {
+      "id": "https://openalex.org/C119599485",
+      "wikidata": "https://www.wikidata.org/wiki/Q43035",
+      "display_name": "Electrical engineering",
+      "level": 1,
+      "score": 0.11300161480903625
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.10284334421157837
+     },
+     {
+      "id": "https://openalex.org/C165801399",
+      "wikidata": "https://www.wikidata.org/wiki/Q25428",
+      "display_name": "Voltage",
+      "level": 2,
+      "score": 0.07013297080993652
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1109/access.2024.3524392",
+      "doi": "https://doi.org/10.1109/access.2024.3524392",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1109/access.2024.3524392",
+      "pdf_url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/10818666.pdf?arnumber=10818666",
+      "source": {
+       "id": "https://openalex.org/S2485537415",
+       "display_name": "IEEE Access",
+       "issn_l": "2169-3536",
+       "issn": [
+        "2169-3536"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "jufo-1",
+        "ki-jl-1",
+        "norway-1",
+        "oarl",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319808",
+       "host_organization_name": "Institute of Electrical and Electronics Engineers",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+       ],
+       "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "IEEE Access",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:8b1a6d1995194910b5abccf3af4b3804",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/8b1a6d1995194910b5abccf3af4b3804",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "IEEE Access, Vol 13, Pp 7014-7026 (2025)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1109/access.2024.3524392",
+     "doi": "https://doi.org/10.1109/access.2024.3524392",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1109/access.2024.3524392",
+     "pdf_url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/10818666.pdf?arnumber=10818666",
+     "source": {
+      "id": "https://openalex.org/S2485537415",
+      "display_name": "IEEE Access",
+      "issn_l": "2169-3536",
+      "issn": [
+       "2169-3536"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "oarl",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "IEEE Access",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "score": 0.7646999955177307,
+      "display_name": "Sustainable cities and communities",
+      "id": "https://metadata.un.org/sdg/11"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4405907382.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4405907382.grobid-xml"
+    },
+    "referenced_works_count": 59,
+    "referenced_works": [
+     "https://openalex.org/W1522734439",
+     "https://openalex.org/W2108598243",
+     "https://openalex.org/W2157331557",
+     "https://openalex.org/W2512434173",
+     "https://openalex.org/W2619082050",
+     "https://openalex.org/W2626778328",
+     "https://openalex.org/W2752782242",
+     "https://openalex.org/W2788212895",
+     "https://openalex.org/W2808399042",
+     "https://openalex.org/W2883311563",
+     "https://openalex.org/W2883429621",
+     "https://openalex.org/W2908510526",
+     "https://openalex.org/W2946948417",
+     "https://openalex.org/W2953759675",
+     "https://openalex.org/W2963341956",
+     "https://openalex.org/W2964199361",
+     "https://openalex.org/W2965373594",
+     "https://openalex.org/W2965843888",
+     "https://openalex.org/W2970608575",
+     "https://openalex.org/W2975429091",
+     "https://openalex.org/W3012958963",
+     "https://openalex.org/W3016626700",
+     "https://openalex.org/W3034227982",
+     "https://openalex.org/W3034303554",
+     "https://openalex.org/W3035640774",
+     "https://openalex.org/W3094502228",
+     "https://openalex.org/W3094751268",
+     "https://openalex.org/W3107087058",
+     "https://openalex.org/W3118333521",
+     "https://openalex.org/W3135367836",
+     "https://openalex.org/W3138516171",
+     "https://openalex.org/W3145807616",
+     "https://openalex.org/W3150558292",
+     "https://openalex.org/W3157341726",
+     "https://openalex.org/W3173386860",
+     "https://openalex.org/W3174110202",
+     "https://openalex.org/W3174212835",
+     "https://openalex.org/W3174607348",
+     "https://openalex.org/W3174657572",
+     "https://openalex.org/W3175012680",
+     "https://openalex.org/W3176421937",
+     "https://openalex.org/W3176636394",
+     "https://openalex.org/W3176799298",
+     "https://openalex.org/W3196529233",
+     "https://openalex.org/W4205141934",
+     "https://openalex.org/W4210768491",
+     "https://openalex.org/W4224223485",
+     "https://openalex.org/W4283393803",
+     "https://openalex.org/W4288684641",
+     "https://openalex.org/W4292828949",
+     "https://openalex.org/W4297808394",
+     "https://openalex.org/W4352976992",
+     "https://openalex.org/W4353007487",
+     "https://openalex.org/W4385804892",
+     "https://openalex.org/W4387182937",
+     "https://openalex.org/W4387831882",
+     "https://openalex.org/W4387969510",
+     "https://openalex.org/W4388208917",
+     "https://openalex.org/W4388534295"
+    ],
+    "related_works": [
+     "https://openalex.org/W4385804892",
+     "https://openalex.org/W4292829026",
+     "https://openalex.org/W4375817849",
+     "https://openalex.org/W4410737989",
+     "https://openalex.org/W3174607348",
+     "https://openalex.org/W7155155308",
+     "https://openalex.org/W4292828571",
+     "https://openalex.org/W4413107182",
+     "https://openalex.org/W4385804768",
+     "https://openalex.org/W4224223485"
+    ],
+    "abstract_inverted_index": {
+     "In": [
+      0
+     ],
+     "recent": [
+      1
+     ],
+     "years,": [
+      2
+     ],
+     "intelligent": [
+      3
+     ],
+     "transportation": [
+      4
+     ],
+     "systems": [
+      5,
+      32,
+      70
+     ],
+     "have": [
+      6
+     ],
+     "played": [
+      7
+     ],
+     "a": [
+      8,
+      21,
+      72,
+      115,
+      130,
+      161,
+      200,
+      208,
+      217
+     ],
+     "pivotal": [
+      9
+     ],
+     "role": [
+      10
+     ],
+     "in": [
+      11,
+      62,
+      89,
+      96,
+      203,
+      211,
+      220,
+      237
+     ],
+     "the": [
+      12,
+      155,
+      192,
+      227,
+      231
+     ],
+     "development": [
+      13
+     ],
+     "of": [
+      14,
+      24,
+      234
+     ],
+     "smart": [
+      15
+     ],
+     "cities,": [
+      16
+     ],
+     "with": [
+      17
+     ],
+     "vehicle": [
+      18,
+      30,
+      41,
+      68,
+      183
+     ],
+     "retrieval": [
+      19,
+      31,
+      69,
+      179,
+      236
+     ],
+     "becoming": [
+      20
+     ],
+     "critical": [
+      22
+     ],
+     "component": [
+      23
+     ],
+     "traffic": [
+      25
+     ],
+     "management": [
+      26
+     ],
+     "and": [
+      27,
+      75,
+      101,
+      105,
+      126,
+      144,
+      150,
+      157,
+      173,
+      185,
+      216,
+      229
+     ],
+     "surveillance.": [
+      28
+     ],
+     "Traditional": [
+      29
+     ],
+     "rely": [
+      33
+     ],
+     "heavily": [
+      34
+     ],
+     "on": [
+      35,
+      53,
+      191
+     ],
+     "image-based": [
+      36
+     ],
+     "matching": [
+      37
+     ],
+     "techniques": [
+      38
+     ],
+     "derived": [
+      39
+     ],
+     "from": [
+      40
+     ],
+     "re-identification": [
+      42
+     ],
+     "(VReID)": [
+      43
+     ],
+     "tasks.": [
+      44
+     ],
+     "However,": [
+      45
+     ],
+     "these": [
+      46,
+      111
+     ],
+     "approaches": [
+      47
+     ],
+     "are": [
+      48
+     ],
+     "limited": [
+      49
+     ],
+     "by": [
+      50,
+      78,
+      113,
+      181
+     ],
+     "their": [
+      51
+     ],
+     "dependency": [
+      52
+     ],
+     "image": [
+      54
+     ],
+     "queries,": [
+      55
+     ],
+     "which": [
+      56
+     ],
+     "may": [
+      57
+     ],
+     "not": [
+      58
+     ],
+     "always": [
+      59
+     ],
+     "be": [
+      60
+     ],
+     "available": [
+      61
+     ],
+     "real-world": [
+      63,
+      239
+     ],
+     "scenarios.": [
+      64
+     ],
+     "Natural": [
+      65
+     ],
+     "language": [
+      66
+     ],
+     "(NL)-based": [
+      67
+     ],
+     "offer": [
+      71
+     ],
+     "more": [
+      73
+     ],
+     "flexible": [
+      74
+     ],
+     "accessible": [
+      76
+     ],
+     "alternative": [
+      77
+     ],
+     "enabling": [
+      79
+     ],
+     "users": [
+      80
+     ],
+     "to": [
+      81,
+      153,
+      226
+     ],
+     "query": [
+      82
+     ],
+     "vehicles": [
+      83
+     ],
+     "using": [
+      84
+     ],
+     "textual": [
+      85,
+      127,
+      158
+     ],
+     "descriptions.": [
+      86
+     ],
+     "Despite": [
+      87
+     ],
+     "progress": [
+      88
+     ],
+     "NL-based": [
+      90
+     ],
+     "retrieval,": [
+      91
+     ],
+     "existing": [
+      92
+     ],
+     "methods": [
+      93
+     ],
+     "face": [
+      94
+     ],
+     "challenges": [
+      95,
+      233
+     ],
+     "fully": [
+      97
+     ],
+     "capturing": [
+      98
+     ],
+     "multi-granularity": [
+      99
+     ],
+     "information": [
+      100,
+      141
+     ],
+     "aligning": [
+      102
+     ],
+     "heterogeneous": [
+      103
+     ],
+     "visual": [
+      104,
+      125,
+      156
+     ],
+     "linguistic": [
+      106
+     ],
+     "inputs.": [
+      107
+     ],
+     "This": [
+      108
+     ],
+     "paper": [
+      109
+     ],
+     "addresses": [
+      110
+     ],
+     "limitations": [
+      112
+     ],
+     "proposing": [
+      114
+     ],
+     "robust": [
+      116
+     ],
+     "Multimodal": [
+      117
+     ],
+     "Vehicle": [
+      118,
+      170
+     ],
+     "Retrieval": [
+      119
+     ],
+     "(MVR)": [
+      120
+     ],
+     "model": [
+      121,
+      134,
+      198
+     ],
+     "that": [
+      122,
+      196
+     ],
+     "integrates": [
+      123
+     ],
+     "both": [
+      124
+     ],
+     "data": [
+      128
+     ],
+     "through": [
+      129
+     ],
+     "dual-stream": [
+      131
+     ],
+     "architecture.": [
+      132
+     ],
+     "Our": [
+      133,
+      188
+     ],
+     "captures": [
+      135
+     ],
+     "complementary": [
+      136
+     ],
+     "local": [
+      137
+     ],
+     "features,": [
+      138
+     ],
+     "alongside": [
+      139
+     ],
+     "global": [
+      140
+     ],
+     "including": [
+      142,
+      168
+     ],
+     "motion": [
+      143
+     ],
+     "environmental": [
+      145
+     ],
+     "context.": [
+      146
+     ],
+     "We": [
+      147
+     ],
+     "utilize": [
+      148
+     ],
+     "InfoNCE": [
+      149
+     ],
+     "instance": [
+      151
+     ],
+     "losses": [
+      152
+     ],
+     "align": [
+      154
+     ],
+     "modalities": [
+      159
+     ],
+     "within": [
+      160
+     ],
+     "shared": [
+      162
+     ],
+     "feature": [
+      163
+     ],
+     "space,": [
+      164
+     ],
+     "while": [
+      165
+     ],
+     "post-processing": [
+      166
+     ],
+     "modules,": [
+      167
+     ],
+     "Granular": [
+      169
+     ],
+     "Feature": [
+      171
+     ],
+     "Refinement": [
+      172
+     ],
+     "Spatial": [
+      174
+     ],
+     "Relationship": [
+      175
+     ],
+     "Modeling,": [
+      176
+     ],
+     "further": [
+      177
+     ],
+     "enhance": [
+      178
+     ],
+     "performance": [
+      180
+     ],
+     "refining": [
+      182
+     ],
+     "attributes": [
+      184
+     ],
+     "contextual": [
+      186
+     ],
+     "relationships.": [
+      187
+     ],
+     "experiments,": [
+      189
+     ],
+     "conducted": [
+      190
+     ],
+     "CityFlow-NL": [
+      193
+     ],
+     "dataset,": [
+      194
+     ],
+     "demonstrate": [
+      195
+     ],
+     "our": [
+      197
+     ],
+     "achieves": [
+      199
+     ],
+     "35.6%": [
+      201
+     ],
+     "improvement": [
+      202,
+      219
+     ],
+     "Mean": [
+      204
+     ],
+     "Reciprocal": [
+      205
+     ],
+     "Rank": [
+      206
+     ],
+     "(MRR),": [
+      207
+     ],
+     "41.3%": [
+      209
+     ],
+     "increase": [
+      210
+     ],
+     "recall": [
+      212,
+      221
+     ],
+     "at": [
+      213,
+      222
+     ],
+     "5": [
+      214
+     ],
+     "(R@5),": [
+      215
+     ],
+     "22.9%": [
+      218
+     ],
+     "10": [
+      223
+     ],
+     "(R@10)": [
+      224
+     ],
+     "compared": [
+      225
+     ],
+     "baseline,": [
+      228
+     ],
+     "overcomes": [
+      230
+     ],
+     "inherent": [
+      232
+     ],
+     "cross-modal": [
+      235
+     ],
+     "improving": [
+      238
+     ],
+     "VReID.": [
+      240
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4405907382",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-16T07:09:27.436939",
+    "created_date": "2024-12-31T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

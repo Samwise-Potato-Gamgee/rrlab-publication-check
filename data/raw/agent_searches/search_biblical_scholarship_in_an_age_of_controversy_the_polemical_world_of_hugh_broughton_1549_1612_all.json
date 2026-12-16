@@ -1,0 +1,4029 @@
+{
+ "query": "Biblical scholarship in an age of controversy: the polemical world of Hugh Broughton (1549–1612)",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 20,
+   "db_response_time_ms": 74,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Biblical scholarship in an age of controversy: the polemical world of Hugh Broughton 1549–1612) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Biblical scholarship in an age of controversy: the polemical world of Hugh Broughton 1549–1612) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Biblical scholarship in an age of controversy: the polemical world of Hugh Broughton (1549–1612)",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Biblical scholarship in an age of controversy: the polemical world of Hugh Broughton %281549%E2%80%931612%29&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W3213305453",
+    "doi": "https://doi.org/10.1093/oso/9780192898821.001.0001",
+    "title": "Biblical Scholarship in an Age of Controversy: The Polemical World of Hugh Broughton (1549-1612)",
+    "display_name": "Biblical Scholarship in an Age of Controversy: The Polemical World of Hugh Broughton (1549-1612)",
+    "alternate_titles": [],
+    "relevance_score": 582.02905,
+    "publication_year": 2021,
+    "publication_date": "2021-10-30",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W3213305453",
+     "doi": "https://doi.org/10.1093/oso/9780192898821.001.0001",
+     "mag": "3213305453",
+     "isbn": [
+      "9780191925368",
+      "9780192898821"
+     ]
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1093/oso/9780192898821.001.0001",
+     "doi": "https://doi.org/10.1093/oso/9780192898821.001.0001",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1093/oso/9780192898821.001.0001",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306463708",
+      "display_name": "Oxford University Press eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310311648",
+      "host_organization_name": "Oxford University Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311648",
+       "https://openalex.org/P4310311647"
+      ],
+      "host_organization_lineage_names": [
+       "Oxford University Press",
+       "University of Oxford"
+      ],
+      "type": "ebook platform"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": null,
+     "raw_type": "edited-book"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W3213305453"
+    ],
+    "child_works_count": 8,
+    "pull_notice_works": [],
+    "type": "book",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5075728391",
+       "display_name": "Kirsten Macfarlane",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5327-3753",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5327-3753"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Kirsten Macfarlane",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5075728391"
+    ],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 2.8382,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 6,
+    "reviewed_by_count": 2,
+    "citation_normalized_percentile": {
+     "value": 0.90230549,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 73,
+     "max": 75
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12409",
+     "display_name": "Reformation and Early Modern Christianity",
+     "score": 0.9829000234603882,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1202",
+      "display_name": "History"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12409",
+      "display_name": "Reformation and Early Modern Christianity",
+      "score": 0.9829000234603882,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1202",
+       "display_name": "History"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10362",
+      "display_name": "Biblical Studies and Interpretation",
+      "score": 0.010599999688565731,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1212",
+       "display_name": "Religious studies"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12517",
+      "display_name": "Seventeenth-Century Political and Philosophical Thought",
+      "score": 0.002400000113993883,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1211",
+       "display_name": "Philosophy"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/hebraism",
+      "display_name": "Hebraism",
+      "score": 0.6340000033378601
+     },
+     {
+      "id": "https://openalex.org/keywords/puritanism",
+      "display_name": "Puritanism",
+      "score": 0.7609999775886536
+     },
+     {
+      "id": "https://openalex.org/keywords/king-james-version",
+      "display_name": "King James Version",
+      "score": 0.7260000109672546
+     },
+     {
+      "id": "https://openalex.org/keywords/biblical-criticism",
+      "display_name": "biblical criticism",
+      "score": 0.8899999856948853
+     },
+     {
+      "id": "https://openalex.org/keywords/rabbinic-literature",
+      "display_name": "rabbinic literature",
+      "score": 0.8349999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/confessional-identity",
+      "display_name": "confessional identity",
+      "score": 0.7450000047683716
+     },
+     {
+      "id": "https://openalex.org/keywords/secularization",
+      "display_name": "secularization",
+      "score": 0.8299999833106995
+     },
+     {
+      "id": "https://openalex.org/keywords/lay-religion",
+      "display_name": "lay religion",
+      "score": 0.5479999780654907
+     },
+     {
+      "id": "https://openalex.org/keywords/intellectual-culture",
+      "display_name": "intellectual culture",
+      "score": 0.47600001096725464
+     },
+     {
+      "id": "https://openalex.org/keywords/controversy",
+      "display_name": "controversy",
+      "score": 0.367000013589859
+     },
+     {
+      "id": "https://openalex.org/keywords/english-reformation",
+      "display_name": "English Reformation",
+      "score": 0.6190000176429749
+     },
+     {
+      "id": "https://openalex.org/keywords/early-modern-england",
+      "display_name": "early modern England",
+      "score": 0.3880000114440918
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2778738376",
+      "wikidata": "https://www.wikidata.org/wiki/Q814658",
+      "display_name": "Confessional",
+      "level": 3,
+      "score": 0.5828312635421753
+     },
+     {
+      "id": "https://openalex.org/C2778061430",
+      "wikidata": "https://www.wikidata.org/wiki/Q188823",
+      "display_name": "Scholarship",
+      "level": 2,
+      "score": 0.5690197944641113
+     },
+     {
+      "id": "https://openalex.org/C124952713",
+      "wikidata": "https://www.wikidata.org/wiki/Q8242",
+      "display_name": "Literature",
+      "level": 1,
+      "score": 0.5439529418945312
+     },
+     {
+      "id": "https://openalex.org/C2781291010",
+      "wikidata": "https://www.wikidata.org/wiki/Q178580",
+      "display_name": "Period (music)",
+      "level": 2,
+      "score": 0.5052819848060608
+     },
+     {
+      "id": "https://openalex.org/C95457728",
+      "wikidata": "https://www.wikidata.org/wiki/Q309",
+      "display_name": "History",
+      "level": 0,
+      "score": 0.4517107605934143
+     },
+     {
+      "id": "https://openalex.org/C2780326160",
+      "wikidata": "https://www.wikidata.org/wiki/Q592592",
+      "display_name": "Enlightenment",
+      "level": 2,
+      "score": 0.42589086294174194
+     },
+     {
+      "id": "https://openalex.org/C9299846",
+      "wikidata": "https://www.wikidata.org/wiki/Q85502",
+      "display_name": "Secularization",
+      "level": 2,
+      "score": 0.41251814365386963
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.33750009536743164
+     },
+     {
+      "id": "https://openalex.org/C74916050",
+      "wikidata": "https://www.wikidata.org/wiki/Q841090",
+      "display_name": "Classics",
+      "level": 1,
+      "score": 0.32995104789733887
+     },
+     {
+      "id": "https://openalex.org/C142362112",
+      "wikidata": "https://www.wikidata.org/wiki/Q735",
+      "display_name": "Art",
+      "level": 0,
+      "score": 0.3076738119125366
+     },
+     {
+      "id": "https://openalex.org/C24667770",
+      "wikidata": "https://www.wikidata.org/wiki/Q34187",
+      "display_name": "Religious studies",
+      "level": 1,
+      "score": 0.2947382628917694
+     },
+     {
+      "id": "https://openalex.org/C107038049",
+      "wikidata": "https://www.wikidata.org/wiki/Q35986",
+      "display_name": "Aesthetics",
+      "level": 1,
+      "score": 0.26895061135292053
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.18967294692993164
+     },
+     {
+      "id": "https://openalex.org/C27206212",
+      "wikidata": "https://www.wikidata.org/wiki/Q34178",
+      "display_name": "Theology",
+      "level": 1,
+      "score": 0.15154746174812317
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.11266133189201355
+     },
+     {
+      "id": "https://openalex.org/C94625758",
+      "wikidata": "https://www.wikidata.org/wiki/Q7163",
+      "display_name": "Politics",
+      "level": 2,
+      "score": 0.10330119729042053
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1093/oso/9780192898821.001.0001",
+      "doi": "https://doi.org/10.1093/oso/9780192898821.001.0001",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1093/oso/9780192898821.001.0001",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306463708",
+       "display_name": "Oxford University Press eBooks",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310311648",
+       "host_organization_name": "Oxford University Press",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310311648",
+        "https://openalex.org/P4310311647"
+       ],
+       "host_organization_lineage_names": [
+        "Oxford University Press",
+        "University of Oxford"
+       ],
+       "type": "ebook platform"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": null,
+      "raw_type": "edited-book"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W2811418979",
+     "https://openalex.org/W4200076200",
+     "https://openalex.org/W4381739794",
+     "https://openalex.org/W4404620411",
+     "https://openalex.org/W4307811936",
+     "https://openalex.org/W3211749538",
+     "https://openalex.org/W3214127994",
+     "https://openalex.org/W3036165509",
+     "https://openalex.org/W1836814386",
+     "https://openalex.org/W2202435008"
+    ],
+    "abstract_inverted_index": {
+     "This": [
+      0
+     ],
+     "book": [
+      1,
+      108
+     ],
+     "offers": [
+      2
+     ],
+     "a": [
+      3,
+      12,
+      25,
+      142
+     ],
+     "new": [
+      4,
+      143
+     ],
+     "vision": [
+      5
+     ],
+     "of": [
+      6,
+      15,
+      31,
+      65,
+      82,
+      92,
+      105,
+      118,
+      125,
+      131,
+      145,
+      161
+     ],
+     "early": [
+      7,
+      172
+     ],
+     "modern": [
+      8
+     ],
+     "biblical": [
+      9,
+      154
+     ],
+     "scholarship": [
+      10
+     ],
+     "through": [
+      11
+     ],
+     "close": [
+      13
+     ],
+     "study": [
+      14
+     ],
+     "Hugh": [
+      16
+     ],
+     "Broughton": [
+      17,
+      47
+     ],
+     "(1549–1612),": [
+      18
+     ],
+     "the": [
+      19,
+      29,
+      32,
+      38,
+      42,
+      80,
+      90,
+      101,
+      111,
+      119,
+      132,
+      146,
+      164,
+      167,
+      171
+     ],
+     "colourful": [
+      20
+     ],
+     "English": [
+      21
+     ],
+     "Hebraist": [
+      22
+     ],
+     "who": [
+      23,
+      40
+     ],
+     "cuts": [
+      24
+     ],
+     "strange": [
+      26
+     ],
+     "figure": [
+      27
+     ],
+     "in": [
+      28,
+      163
+     ],
+     "history": [
+      30
+     ],
+     "period.": [
+      33
+     ],
+     "Best": [
+      34
+     ],
+     "known": [
+      35
+     ],
+     "today": [
+      36
+     ],
+     "as": [
+      37,
+      94
+     ],
+     "puritan": [
+      39
+     ],
+     "criticized": [
+      41
+     ],
+     "King": [
+      43
+     ],
+     "James": [
+      44
+     ],
+     "Bible": [
+      45
+     ],
+     "(1611),": [
+      46
+     ],
+     "was": [
+      48
+     ],
+     "both": [
+      49,
+      116
+     ],
+     "despised": [
+      50
+     ],
+     "and": [
+      51,
+      62,
+      68,
+      85,
+      122,
+      128,
+      135,
+      158
+     ],
+     "admired": [
+      52
+     ],
+     "by": [
+      53
+     ],
+     "his": [
+      54,
+      57,
+      126
+     ],
+     "contemporaries": [
+      55
+     ],
+     "for": [
+      56
+     ],
+     "abrasive": [
+      58
+     ],
+     "personality,": [
+      59
+     ],
+     "controversial": [
+      60
+     ],
+     "pamphlets,": [
+      61
+     ],
+     "profound": [
+      63
+     ],
+     "knowledge": [
+      64
+     ],
+     "Hebrew,": [
+      66
+     ],
+     "Greek,": [
+      67
+     ],
+     "rabbinic": [
+      69
+     ],
+     "literature.": [
+      70
+     ],
+     "Modern": [
+      71
+     ],
+     "historians": [
+      72
+     ],
+     "have": [
+      73
+     ],
+     "found": [
+      74
+     ],
+     "it": [
+      75,
+      140
+     ],
+     "equally": [
+      76
+     ],
+     "difficult": [
+      77
+     ],
+     "to": [
+      78,
+      170
+     ],
+     "reconcile": [
+      79
+     ],
+     "contradictions": [
+      81
+     ],
+     "Broughton’s": [
+      83
+     ],
+     "life": [
+      84
+     ],
+     "legacy,": [
+      86
+     ],
+     "scarcely": [
+      87
+     ],
+     "moving": [
+      88
+     ],
+     "past": [
+      89
+     ],
+     "stereotype": [
+      91
+     ],
+     "him": [
+      93
+     ],
+     "an": [
+      95
+     ],
+     "angry,": [
+      96
+     ],
+     "eccentric": [
+      97
+     ],
+     "puritan.": [
+      98
+     ],
+     "By": [
+      99
+     ],
+     "providing": [
+      100
+     ],
+     "first": [
+      102
+     ],
+     "monograph-length": [
+      103
+     ],
+     "account": [
+      104
+     ],
+     "Broughton,": [
+      106
+     ],
+     "this": [
+      107
+     ],
+     "explains": [
+      109
+     ],
+     "how": [
+      110
+     ],
+     "same": [
+      112
+     ],
+     "person": [
+      113
+     ],
+     "could": [
+      114
+     ],
+     "be": [
+      115
+     ],
+     "one": [
+      117,
+      130
+     ],
+     "most": [
+      120,
+      133
+     ],
+     "conservative": [
+      121
+     ],
+     "backward-looking": [
+      123
+     ],
+     "scholars": [
+      124
+     ],
+     "generation,": [
+      127
+     ],
+     "also": [
+      129
+     ],
+     "innovative": [
+      134
+     ],
+     "influential.": [
+      136
+     ],
+     "In": [
+      137
+     ],
+     "doing": [
+      138
+     ],
+     "so,": [
+      139
+     ],
+     "advances": [
+      141
+     ],
+     "understanding": [
+      144
+     ],
+     "relationship": [
+      147
+     ],
+     "between": [
+      148
+     ],
+     "elite": [
+      149
+     ],
+     "intellectual": [
+      150
+     ],
+     "culture,": [
+      151
+     ],
+     "lay": [
+      152
+     ],
+     "religion,": [
+      153
+     ],
+     "criticism,": [
+      155
+     ],
+     "confessional": [
+      156
+     ],
+     "identity,": [
+      157
+     ],
+     "broader": [
+      159
+     ],
+     "processes": [
+      160
+     ],
+     "secularization": [
+      162
+     ],
+     "period": [
+      165
+     ],
+     "from": [
+      166
+     ],
+     "late": [
+      168
+     ],
+     "Reformation": [
+      169
+     ],
+     "Enlightenment.": [
+      173
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3213305453",
+    "counts_by_year": [
+     {
+      "year": 2025,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-09T08:50:49.936800",
+    "created_date": "2021-11-22T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4391601072",
+    "doi": "https://doi.org/10.1080/17496977.2024.2309442",
+    "title": "Biblical scholarship in an age of controversy: the polemical world of Hugh Broughton (1549–1612)",
+    "display_name": "Biblical scholarship in an age of controversy: the polemical world of Hugh Broughton (1549–1612)",
+    "alternate_titles": [],
+    "relevance_score": 570.1831,
+    "publication_year": 2024,
+    "publication_date": "2024-02-07",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4391601072",
+     "doi": "https://doi.org/10.1080/17496977.2024.2309442"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1080/17496977.2024.2309442",
+     "doi": "https://doi.org/10.1080/17496977.2024.2309442",
+     "is_oa": false,
+     "landing_page_url": "http://dx.doi.org/10.1080/17496977.2024.2309442",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S21836356",
+      "display_name": "Intellectual History Review",
+      "issn_l": "1749-6977",
+      "issn": [
+       "1749-6977",
+       "1749-6985"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "erih-plus",
+       "jufo-2",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319847",
+      "host_organization_name": "Routledge",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319847",
+       "https://openalex.org/P4310320547",
+       "https://openalex.org/P4310320449"
+      ],
+      "host_organization_lineage_names": [
+       "Routledge",
+       "Taylor & Francis",
+       "Informa"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Intellectual History Review",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4391601072"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "book-review",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5108767983",
+       "display_name": "Andrew D. Berns",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I155781252",
+        "display_name": "University of South Carolina",
+        "ror": "https://ror.org/02b6qw903",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I155781252"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Andrew Berns",
+      "raw_affiliation_strings": [
+       "University of South Carolina"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of South Carolina",
+        "institution_ids": [
+         "https://openalex.org/I155781252"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5108767983"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I155781252"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": "34",
+     "issue": "4",
+     "first_page": "877",
+     "last_page": "878"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12409",
+     "display_name": "Reformation and Early Modern Christianity",
+     "score": 0.9789999723434448,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1202",
+      "display_name": "History"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12409",
+      "display_name": "Reformation and Early Modern Christianity",
+      "score": 0.9789999723434448,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1202",
+       "display_name": "History"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10362",
+      "display_name": "Biblical Studies and Interpretation",
+      "score": 0.00989999994635582,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1212",
+       "display_name": "Religious studies"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T14469",
+      "display_name": "Renaissance Literature and Culture",
+      "score": 0.0031999999191612005,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/biblical-studies",
+      "display_name": "biblical studies",
+      "score": 0.9369999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/reformation-polemics",
+      "display_name": "Reformation polemics",
+      "score": 0.6919999718666077
+     },
+     {
+      "id": "https://openalex.org/keywords/elizabethan-theology",
+      "display_name": "Elizabethan theology",
+      "score": 0.41999998688697815
+     },
+     {
+      "id": "https://openalex.org/keywords/biblical-exegesis",
+      "display_name": "biblical exegesis",
+      "score": 0.48500001430511475
+     },
+     {
+      "id": "https://openalex.org/keywords/16th-century-england",
+      "display_name": "sixteenth-century England",
+      "score": 0.5019999742507935
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2778061430",
+      "wikidata": "https://www.wikidata.org/wiki/Q188823",
+      "display_name": "Scholarship",
+      "level": 2,
+      "score": 0.8722787499427795
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.43993908166885376
+     },
+     {
+      "id": "https://openalex.org/C74916050",
+      "wikidata": "https://www.wikidata.org/wiki/Q841090",
+      "display_name": "Classics",
+      "level": 1,
+      "score": 0.4370954930782318
+     },
+     {
+      "id": "https://openalex.org/C27206212",
+      "wikidata": "https://www.wikidata.org/wiki/Q34178",
+      "display_name": "Theology",
+      "level": 1,
+      "score": 0.3522581458091736
+     },
+     {
+      "id": "https://openalex.org/C95457728",
+      "wikidata": "https://www.wikidata.org/wiki/Q309",
+      "display_name": "History",
+      "level": 0,
+      "score": 0.3405265212059021
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.11466854810714722
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.08866780996322632
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1080/17496977.2024.2309442",
+      "doi": "https://doi.org/10.1080/17496977.2024.2309442",
+      "is_oa": false,
+      "landing_page_url": "http://dx.doi.org/10.1080/17496977.2024.2309442",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S21836356",
+       "display_name": "Intellectual History Review",
+       "issn_l": "1749-6977",
+       "issn": [
+        "1749-6977",
+        "1749-6985"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "erih-plus",
+        "jufo-2",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-2",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319847",
+       "host_organization_name": "Routledge",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319847",
+        "https://openalex.org/P4310320547",
+        "https://openalex.org/P4310320449"
+       ],
+       "host_organization_lineage_names": [
+        "Routledge",
+        "Taylor & Francis",
+        "Informa"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Intellectual History Review",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4307811936",
+     "https://openalex.org/W4381739794",
+     "https://openalex.org/W3213305453",
+     "https://openalex.org/W2811418979",
+     "https://openalex.org/W4200076200",
+     "https://openalex.org/W3211749538",
+     "https://openalex.org/W3214127994",
+     "https://openalex.org/W7204118859",
+     "https://openalex.org/W3036165509",
+     "https://openalex.org/W7037549892"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4391601072",
+    "counts_by_year": [],
+    "updated_date": "2026-11-30T10:53:49.223530",
+    "created_date": "2024-02-08T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4307811936",
+    "doi": "https://doi.org/10.1093/res/hgac073",
+    "title": "Kirsten Macfarlane . Biblical Scholarship in an Age of Controversy: The Polemical World of Hugh Broughton (1549–1612)",
+    "display_name": "Kirsten Macfarlane . Biblical Scholarship in an Age of Controversy: The Polemical World of Hugh Broughton (1549–1612)",
+    "alternate_titles": [],
+    "relevance_score": 524.40826,
+    "publication_year": 2022,
+    "publication_date": "2022-10-29",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4307811936",
+     "doi": "https://doi.org/10.1093/res/hgac073"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1093/res/hgac073",
+     "doi": "https://doi.org/10.1093/res/hgac073",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1093/res/hgac073",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S185276071",
+      "display_name": "The Review of English Studies",
+      "issn_l": "0034-6551",
+      "issn": [
+       "0034-6551",
+       "1471-6968"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "jufo-2",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310311648",
+      "host_organization_name": "Oxford University Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311648",
+       "https://openalex.org/P4310311647"
+      ],
+      "host_organization_lineage_names": [
+       "Oxford University Press",
+       "University of Oxford"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Review of English Studies",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4307811936"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5108108119",
+       "display_name": "Mordechai Feingold",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I122411786",
+        "display_name": "California Institute of Technology",
+        "ror": "https://ror.org/05dxps055",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I122411786"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Mordechai Feingold",
+      "raw_affiliation_strings": [
+       "California Institute of Technology , USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "California Institute of Technology , USA",
+        "institution_ids": [
+         "https://openalex.org/I122411786"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5108108119"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I122411786"
+    ],
+    "apc_list": {
+     "value": 2943,
+     "currency": "GBP",
+     "value_usd": 4408
+    },
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": "74",
+     "issue": "313",
+     "first_page": "173",
+     "last_page": "175"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12409",
+     "display_name": "Reformation and Early Modern Christianity",
+     "score": 0.9355000257492065,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1202",
+      "display_name": "History"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12409",
+      "display_name": "Reformation and Early Modern Christianity",
+      "score": 0.9355000257492065,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1202",
+       "display_name": "History"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T14469",
+      "display_name": "Renaissance Literature and Culture",
+      "score": 0.030400000512599945,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10362",
+      "display_name": "Biblical Studies and Interpretation",
+      "score": 0.015300000086426735,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1212",
+       "display_name": "Religious studies"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/biblical-studies",
+      "display_name": "biblical studies",
+      "score": 0.8920000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/elizabethan-and-jacobean-england",
+      "display_name": "Elizabethan and Jacobean England",
+      "score": 0.5699999928474426
+     },
+     {
+      "id": "https://openalex.org/keywords/john-lightfoot",
+      "display_name": "John Lightfoot",
+      "score": 0.7179999947547913
+     },
+     {
+      "id": "https://openalex.org/keywords/anti-jewish-polemic",
+      "display_name": "anti-Jewish polemic",
+      "score": 0.8100000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/christology",
+      "display_name": "Christology",
+      "score": 0.6029999852180481
+     },
+     {
+      "id": "https://openalex.org/keywords/christ-s-descent-into-hell",
+      "display_name": "Christ's descent into hell",
+      "score": 0.765999972820282
+     },
+     {
+      "id": "https://openalex.org/keywords/bible-translation",
+      "display_name": "Bible translation",
+      "score": 0.6990000009536743
+     },
+     {
+      "id": "https://openalex.org/keywords/new-testament-translation",
+      "display_name": "New Testament translation",
+      "score": 0.8240000009536743
+     },
+     {
+      "id": "https://openalex.org/keywords/biblical-genealogy",
+      "display_name": "biblical genealogy",
+      "score": 0.8119999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/polemics",
+      "display_name": "polemics",
+      "score": 0.4230000078678131
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2778061430",
+      "wikidata": "https://www.wikidata.org/wiki/Q188823",
+      "display_name": "Scholarship",
+      "level": 2,
+      "score": 0.6738452911376953
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.4621506333351135
+     },
+     {
+      "id": "https://openalex.org/C124952713",
+      "wikidata": "https://www.wikidata.org/wiki/Q8242",
+      "display_name": "Literature",
+      "level": 1,
+      "score": 0.3953359127044678
+     },
+     {
+      "id": "https://openalex.org/C142362112",
+      "wikidata": "https://www.wikidata.org/wiki/Q735",
+      "display_name": "Art",
+      "level": 0,
+      "score": 0.3093928396701813
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.14954206347465515
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.12286987900733948
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1093/res/hgac073",
+      "doi": "https://doi.org/10.1093/res/hgac073",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1093/res/hgac073",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S185276071",
+       "display_name": "The Review of English Studies",
+       "issn_l": "0034-6551",
+       "issn": [
+        "0034-6551",
+        "1471-6968"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "jufo-2",
+        "norway-2",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310311648",
+       "host_organization_name": "Oxford University Press",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310311648",
+        "https://openalex.org/P4310311647"
+       ],
+       "host_organization_lineage_names": [
+        "Oxford University Press",
+        "University of Oxford"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "The Review of English Studies",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:authors.library.caltech.edu:117817",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://authors.library.caltech.edu/117817/",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306402161",
+       "display_name": "CaltechAUTHORS (California Institute of Technology)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I122411786",
+       "host_organization_name": "California Institute of Technology",
+       "host_organization_lineage": [
+        "https://openalex.org/I122411786"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "Article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4381739794",
+     "https://openalex.org/W2811418979",
+     "https://openalex.org/W3213305453",
+     "https://openalex.org/W3214127994",
+     "https://openalex.org/W4200076200",
+     "https://openalex.org/W2501481590",
+     "https://openalex.org/W3213181815",
+     "https://openalex.org/W3211749538",
+     "https://openalex.org/W3036165509",
+     "https://openalex.org/W7204118859"
+    ],
+    "abstract_inverted_index": {
+     "Kirsten": [
+      0
+     ],
+     "Macfarlane": [
+      1,
+      56
+     ],
+     "is": [
+      2,
+      158
+     ],
+     "the": [
+      3,
+      16,
+      26,
+      37,
+      117,
+      142,
+      167,
+      185
+     ],
+     "first": [
+      4,
+      83
+     ],
+     "scholar": [
+      5
+     ],
+     "to": [
+      6,
+      30,
+      87,
+      120,
+      190
+     ],
+     "attempt": [
+      7
+     ],
+     "an": [
+      8
+     ],
+     "intellectual": [
+      9
+     ],
+     "biography": [
+      10
+     ],
+     "of": [
+      11,
+      15,
+      49,
+      64,
+      78,
+      94,
+      130,
+      160,
+      166,
+      170,
+      176
+     ],
+     "Hugh": [
+      12
+     ],
+     "Broughton,": [
+      13,
+      65
+     ],
+     "one": [
+      14
+     ],
+     "most": [
+      17,
+      38
+     ],
+     "proficient": [
+      18
+     ],
+     "linguists": [
+      19
+     ],
+     "and": [
+      20,
+      35,
+      45,
+      68,
+      81,
+      96,
+      103,
+      115,
+      149,
+      173,
+      184
+     ],
+     "biblical": [
+      21,
+      138
+     ],
+     "scholars": [
+      22,
+      53
+     ],
+     "in": [
+      23,
+      33,
+      61,
+      66,
+      125,
+      164
+     ],
+     "England": [
+      24
+     ],
+     "during": [
+      25
+     ],
+     "three": [
+      27
+     ],
+     "decades": [
+      28
+     ],
+     "prior": [
+      29
+     ],
+     "his": [
+      31,
+      82,
+      107
+     ],
+     "death": [
+      32
+     ],
+     "1612,": [
+      34
+     ],
+     "certainly": [
+      36
+     ],
+     "irascible.": [
+      39
+     ],
+     "The": [
+      40,
+      122
+     ],
+     "book": [
+      41,
+      123
+     ],
+     "exhibits": [
+      42
+     ],
+     "scholarly": [
+      43,
+      168
+     ],
+     "ambition": [
+      44
+     ],
+     "its": [
+      46,
+      92,
+      104
+     ],
+     "own": [
+      47,
+      178
+     ],
+     "form": [
+      48
+     ],
+     "polemic:": [
+      50
+     ],
+     "all": [
+      51
+     ],
+     "previous": [
+      52,
+      113
+     ],
+     "(myself": [
+      54
+     ],
+     "included),": [
+      55
+     ],
+     "contends,": [
+      57
+     ],
+     "have": [
+      58
+     ],
+     "gone": [
+      59
+     ],
+     "astray": [
+      60
+     ],
+     "their": [
+      62
+     ],
+     "interpretation": [
+      63
+     ],
+     "following,": [
+      67
+     ],
+     "further": [
+      69
+     ],
+     "sullying,": [
+      70
+     ],
+     "a": [
+      71,
+      88,
+      153
+     ],
+     "construal": [
+      72
+     ],
+     "fashioned": [
+      73
+     ],
+     "by": [
+      74
+     ],
+     "John": [
+      75
+     ],
+     "Lightfoot,": [
+      76
+     ],
+     "editor": [
+      77
+     ],
+     "Broughton’s": [
+      79,
+      100,
+      131,
+      150,
+      177
+     ],
+     "works": [
+      80
+     ],
+     "biographer,": [
+      84
+     ],
+     "which": [
+      85
+     ],
+     "amounted": [
+      86
+     ],
+     "‘historical": [
+      89
+     ],
+     "revision": [
+      90
+     ],
+     "with": [
+      91
+     ],
+     "corollaries": [
+      93
+     ],
+     "erasure": [
+      95
+     ],
+     "simplification’,": [
+      97
+     ],
+     "especially": [
+      98
+     ],
+     "regarding": [
+      99
+     ],
+     "confessional": [
+      101
+     ],
+     "ambiguity": [
+      102
+     ],
+     "bearings": [
+      105
+     ],
+     "on": [
+      106,
+      192
+     ],
+     "polemics": [
+      108
+     ],
+     "(2).": [
+      109
+     ],
+     "This": [
+      110
+     ],
+     "risks": [
+      111
+     ],
+     "misrepresenting": [
+      112
+     ],
+     "scholarship": [
+      114
+     ],
+     "underplaying": [
+      116
+     ],
+     "book’s": [
+      118
+     ],
+     "indebtedness": [
+      119
+     ],
+     "it.": [
+      121
+     ],
+     "elucidates,": [
+      124
+     ],
+     "six": [
+      126
+     ],
+     "chapters,": [
+      127
+     ],
+     "key": [
+      128
+     ],
+     "elements": [
+      129
+     ],
+     "learned": [
+      132
+     ],
+     "endeavours:": [
+      133
+     ],
+     "scripture": [
+      134
+     ],
+     "chronology,": [
+      135
+     ],
+     "Bible": [
+      136
+     ],
+     "translation,": [
+      137
+     ],
+     "genealogies,": [
+      139
+     ],
+     "anti-Jewish": [
+      140
+     ],
+     "polemics,": [
+      141
+     ],
+     "controversy": [
+      143
+     ],
+     "over": [
+      144
+     ],
+     "Christ’s": [
+      145
+     ],
+     "descent": [
+      146
+     ],
+     "into": [
+      147
+     ],
+     "hell,": [
+      148
+     ],
+     "views": [
+      151
+     ],
+     "about": [
+      152
+     ],
+     "New": [
+      154
+     ],
+     "Testament": [
+      155
+     ],
+     "translation.": [
+      156
+     ],
+     "There": [
+      157
+     ],
+     "much": [
+      159
+     ],
+     "value": [
+      161
+     ],
+     "here,": [
+      162
+     ],
+     "both": [
+      163
+     ],
+     "terms": [
+      165
+     ],
+     "contexts": [
+      169
+     ],
+     "each": [
+      171
+     ],
+     "topic": [
+      172
+     ],
+     "Macfarlane’s": [
+      174,
+      181
+     ],
+     "presentation": [
+      175
+     ],
+     "contribution.": [
+      179
+     ],
+     "Nevertheless,": [
+      180
+     ],
+     "over-riding": [
+      182
+     ],
+     "objectives": [
+      183
+     ],
+     "conceptual": [
+      186
+     ],
+     "framework": [
+      187
+     ],
+     "she": [
+      188
+     ],
+     "chooses": [
+      189
+     ],
+     "build": [
+      191
+     ],
+     "are": [
+      193
+     ],
+     "problematic.": [
+      194
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4307811936",
+    "counts_by_year": [],
+    "updated_date": "2026-12-12T07:42:16.572039",
+    "created_date": "2022-11-06T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4381739794",
+    "doi": "https://doi.org/10.1163/18712428-10301005",
+    "title": "Biblical Scholarship in an Age of Controversy. The Polemical World of Hugh Broughton (1549–1612) , by Kirsten Macfarlane",
+    "display_name": "Biblical Scholarship in an Age of Controversy. The Polemical World of Hugh Broughton (1549–1612) , by Kirsten Macfarlane",
+    "alternate_titles": [],
+    "relevance_score": 521.87463,
+    "publication_year": 2023,
+    "publication_date": "2023-06-21",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4381739794",
+     "doi": "https://doi.org/10.1163/18712428-10301005"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1163/18712428-10301005",
+     "doi": "https://doi.org/10.1163/18712428-10301005",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1163/18712428-10301005",
+     "pdf_url": "https://brill.com/downloadpdf/journals/chrc/103/1/article-p118_10.pdf",
+     "source": {
+      "id": "https://openalex.org/S30892302",
+      "display_name": "Church History and Religious Culture",
+      "issn_l": "1871-241X",
+      "issn": [
+       "1871-241X",
+       "1871-2428"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "erih-plus",
+       "jufo-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320561",
+      "host_organization_name": "Brill",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320561",
+       "https://openalex.org/P4310313990"
+      ],
+      "host_organization_lineage_names": [
+       "Brill",
+       "De Gruyter"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Church History and Religious Culture",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4381739794"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "bronze",
+     "oa_url": "https://brill.com/downloadpdf/journals/chrc/103/1/article-p118_10.pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5070739578",
+       "display_name": "Alastair Hamilton",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6521-6716",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6521-6716"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4405261348",
+        "display_name": "Warburg Institute",
+        "ror": "https://ror.org/055ttrf22",
+        "country_code": "GB",
+        "type": "facility",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I2802488147",
+         "https://openalex.org/I4405261348"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Alastair Hamilton",
+      "raw_affiliation_strings": [
+       "The Warburg Institute UK London"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "The Warburg Institute UK London",
+        "institution_ids": [
+         "https://openalex.org/I4405261348"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5070739578"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4405261348"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": "103",
+     "issue": "1",
+     "first_page": "118",
+     "last_page": "121"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12409",
+     "display_name": "Reformation and Early Modern Christianity",
+     "score": 0.9765999913215637,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1202",
+      "display_name": "History"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12409",
+      "display_name": "Reformation and Early Modern Christianity",
+      "score": 0.9765999913215637,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1202",
+       "display_name": "History"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10362",
+      "display_name": "Biblical Studies and Interpretation",
+      "score": 0.01209999993443489,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1212",
+       "display_name": "Religious studies"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T14469",
+      "display_name": "Renaissance Literature and Culture",
+      "score": 0.004000000189989805,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/biblical-studies",
+      "display_name": "biblical studies",
+      "score": 0.8700000047683716
+     },
+     {
+      "id": "https://openalex.org/keywords/polemics",
+      "display_name": "polemics",
+      "score": 0.6119999885559082
+     },
+     {
+      "id": "https://openalex.org/keywords/puritans",
+      "display_name": "Puritans",
+      "score": 0.6959999799728394
+     },
+     {
+      "id": "https://openalex.org/keywords/biblical-chronology",
+      "display_name": "biblical chronology",
+      "score": 0.8500000238418579
+     },
+     {
+      "id": "https://openalex.org/keywords/biblical-criticism",
+      "display_name": "biblical criticism",
+      "score": 0.4309999942779541
+     },
+     {
+      "id": "https://openalex.org/keywords/masoretic-text",
+      "display_name": "Masoretic text",
+      "score": 0.5709999799728394
+     },
+     {
+      "id": "https://openalex.org/keywords/elizabethan-and-jacobean-england",
+      "display_name": "Elizabethan and Jacobean England",
+      "score": 0.4950000047683716
+     },
+     {
+      "id": "https://openalex.org/keywords/earl-of-essex",
+      "display_name": "Earl of Essex",
+      "score": 0.5529999732971191
+     },
+     {
+      "id": "https://openalex.org/keywords/scaliger",
+      "display_name": "Scaliger",
+      "score": 0.3400000035762787
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C74916050",
+      "wikidata": "https://www.wikidata.org/wiki/Q841090",
+      "display_name": "Classics",
+      "level": 1,
+      "score": 0.570576012134552
+     },
+     {
+      "id": "https://openalex.org/C2778061430",
+      "wikidata": "https://www.wikidata.org/wiki/Q188823",
+      "display_name": "Scholarship",
+      "level": 2,
+      "score": 0.5685122013092041
+     },
+     {
+      "id": "https://openalex.org/C2779529714",
+      "wikidata": "https://www.wikidata.org/wiki/Q2632744",
+      "display_name": "Graduation (instrument)",
+      "level": 2,
+      "score": 0.43764230608940125
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.4176260828971863
+     },
+     {
+      "id": "https://openalex.org/C95457728",
+      "wikidata": "https://www.wikidata.org/wiki/Q309",
+      "display_name": "History",
+      "level": 0,
+      "score": 0.40199774503707886
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.22850802540779114
+     },
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C2524010",
+      "wikidata": "https://www.wikidata.org/wiki/Q8087",
+      "display_name": "Geometry",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1163/18712428-10301005",
+      "doi": "https://doi.org/10.1163/18712428-10301005",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1163/18712428-10301005",
+      "pdf_url": "https://brill.com/downloadpdf/journals/chrc/103/1/article-p118_10.pdf",
+      "source": {
+       "id": "https://openalex.org/S30892302",
+       "display_name": "Church History and Religious Culture",
+       "issn_l": "1871-241X",
+       "issn": [
+        "1871-241X",
+        "1871-2428"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "erih-plus",
+        "jufo-1",
+        "poland-70",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320561",
+       "host_organization_name": "Brill",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320561",
+        "https://openalex.org/P4310313990"
+       ],
+       "host_organization_lineage_names": [
+        "Brill",
+        "De Gruyter"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Church History and Religious Culture",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1163/18712428-10301005",
+     "doi": "https://doi.org/10.1163/18712428-10301005",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1163/18712428-10301005",
+     "pdf_url": "https://brill.com/downloadpdf/journals/chrc/103/1/article-p118_10.pdf",
+     "source": {
+      "id": "https://openalex.org/S30892302",
+      "display_name": "Church History and Religious Culture",
+      "issn_l": "1871-241X",
+      "issn": [
+       "1871-241X",
+       "1871-2428"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "erih-plus",
+       "jufo-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320561",
+      "host_organization_name": "Brill",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320561",
+       "https://openalex.org/P4310313990"
+      ],
+      "host_organization_lineage_names": [
+       "Brill",
+       "De Gruyter"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Church History and Religious Culture",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4381739794.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4381739794.grobid-xml"
+    },
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4307811936",
+     "https://openalex.org/W3213305453",
+     "https://openalex.org/W3214127994",
+     "https://openalex.org/W2811418979",
+     "https://openalex.org/W4200076200",
+     "https://openalex.org/W4404620411",
+     "https://openalex.org/W7204118859",
+     "https://openalex.org/W3211749538",
+     "https://openalex.org/W3036165509",
+     "https://openalex.org/W2259066314"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0,
+      412
+     ],
+     "widespread": [
+      1
+     ],
+     "tendency": [
+      2
+     ],
+     "of": [
+      3,
+      11,
+      64,
+      75,
+      110,
+      119,
+      199,
+      205,
+      210,
+      219,
+      229,
+      242,
+      264,
+      279,
+      288,
+      301,
+      320,
+      325,
+      339,
+      353,
+      361,
+      365,
+      375,
+      383,
+      389,
+      408,
+      418,
+      423
+     ],
+     "the": [
+      4,
+      12,
+      31,
+      38,
+      83,
+      94,
+      100,
+      155,
+      197,
+      202,
+      217,
+      239,
+      262,
+      265,
+      277,
+      285,
+      310,
+      321,
+      326,
+      343,
+      351,
+      354,
+      358,
+      362,
+      384,
+      416,
+      421,
+      424
+     ],
+     "past": [
+      5
+     ],
+     "to": [
+      6,
+      78,
+      125,
+      248,
+      258,
+      392,
+      430
+     ],
+     "fit": [
+      7
+     ],
+     "English": [
+      8
+     ],
+     "biblical": [
+      9,
+      307,
+      355
+     ],
+     "scholars": [
+      10
+     ],
+     "sixteenth": [
+      13
+     ],
+     "and": [
+      14,
+      35,
+      68,
+      113,
+      138,
+      170,
+      190,
+      207,
+      216,
+      233,
+      254,
+      284,
+      290,
+      357,
+      420
+     ],
+     "seventeenth": [
+      15
+     ],
+     "centuries": [
+      16
+     ],
+     "into": [
+      17,
+      105
+     ],
+     "broad": [
+      18
+     ],
+     "categories": [
+      19
+     ],
+     "has,": [
+      20
+     ],
+     "in": [
+      21,
+      56,
+      71,
+      135,
+      224,
+      231,
+      236,
+      269,
+      281,
+      309,
+      314,
+      332,
+      334,
+      350
+     ],
+     "recent": [
+      22
+     ],
+     "years,": [
+      23,
+      89
+     ],
+     "been": [
+      24,
+      330
+     ],
+     "followed": [
+      25
+     ],
+     "by": [
+      26,
+      62,
+      295,
+      342
+     ],
+     "a": [
+      27,
+      52,
+      151,
+      162,
+      181,
+      227,
+      234,
+      303,
+      318,
+      379,
+      406
+     ],
+     "subtler": [
+      28
+     ],
+     "approach,": [
+      29
+     ],
+     "examining": [
+      30
+     ],
+     "individuals": [
+      32
+     ],
+     "more": [
+      33
+     ],
+     "closely": [
+      34
+     ],
+     "bringing": [
+      36
+     ],
+     "out": [
+      37,
+      142
+     ],
+     "numerous": [
+      39
+     ],
+     "features": [
+      40
+     ],
+     "that": [
+      41,
+      97,
+      114
+     ],
+     "separated": [
+      42
+     ],
+     "them": [
+      43
+     ],
+     "from": [
+      44,
+      82,
+      154
+     ],
+     "each": [
+      45
+     ],
+     "other.": [
+      46
+     ],
+     "Kirsten": [
+      47,
+      147
+     ],
+     "Macfarlane": [
+      48,
+      148
+     ],
+     "deals,": [
+      49
+     ],
+     "admittedly,": [
+      50
+     ],
+     "with": [
+      51,
+      107,
+      127,
+      276,
+      400
+     ],
+     "scholar": [
+      53,
+      153
+     ],
+     "who,": [
+      54,
+      69
+     ],
+     "even": [
+      55
+     ],
+     "his": [
+      57,
+      65,
+      72,
+      87,
+      111,
+      120,
+      188,
+      243,
+      250,
+      256,
+      296,
+      376
+     ],
+     "own": [
+      58
+     ],
+     "day,": [
+      59
+     ],
+     "was": [
+      60,
+      80,
+      92,
+      150,
+      160,
+      166,
+      222,
+      246,
+      293,
+      317,
+      369,
+      404
+     ],
+     "repudiated": [
+      61
+     ],
+     "most": [
+      63
+     ],
+     "fellow": [
+      66
+     ],
+     "'Puritans,'": [
+      67
+     ],
+     "suspected": [
+      70
+     ],
+     "later": [
+      73
+     ],
+     "years": [
+      74
+     ],
+     "having": [
+      76
+     ],
+     "converted": [
+      77
+     ],
+     "Catholicism,": [
+      79
+     ],
+     "excluded": [
+      81
+     ],
+     "godly": [
+      84,
+      95
+     ],
+     "community.": [
+      85
+     ],
+     "In": [
+      86
+     ],
+     "early": [
+      88
+     ],
+     "however,": [
+      90
+     ],
+     "it": [
+      91,
+      292
+     ],
+     "within": [
+      93
+     ],
+     "community": [
+      96
+     ],
+     "he": [
+      98,
+      115,
+      159,
+      165,
+      179,
+      221,
+      368
+     ],
+     "developed": [
+      99
+     ],
+     "ideas": [
+      101
+     ],
+     "which": [
+      102,
+      312,
+      328,
+      427
+     ],
+     "led": [
+      103,
+      391
+     ],
+     "him": [
+      104
+     ],
+     "conflict": [
+      106
+     ],
+     "so": [
+      108
+     ],
+     "many": [
+      109
+     ],
+     "colleagues,": [
+      112
+     ],
+     "first": [
+      116,
+      297,
+      394
+     ],
+     "displayed": [
+      117
+     ],
+     "one": [
+      118
+     ],
+     "main": [
+      121
+     ],
+     "characteristics:": [
+      122
+     ],
+     "an": [
+      123,
+      167
+     ],
+     "aptitude": [
+      124
+     ],
+     "quarrel": [
+      126
+     ],
+     "men": [
+      128,
+      209
+     ],
+     "who": [
+      129,
+      139,
+      403
+     ],
+     "either": [
+      130
+     ],
+     "were,": [
+      131
+     ],
+     "or": [
+      132
+     ],
+     "would": [
+      133,
+      436
+     ],
+     "be,": [
+      134
+     ],
+     "powerful": [
+      136
+     ],
+     "positions": [
+      137
+     ],
+     "were": [
+      140
+     ],
+     "soon": [
+      141,
+      186
+     ],
+     "for": [
+      143,
+      373
+     ],
+     "revenge.": [
+      144
+     ],
+     "Hugh": [
+      145
+     ],
+     "Broughton,": [
+      146
+     ],
+     "shows,": [
+      149
+     ],
+     "fine": [
+      152
+     ],
+     "outset.": [
+      156
+     ],
+     "Even": [
+      157
+     ],
+     "if": [
+      158
+     ],
+     "never": [
+      161
+     ],
+     "great": [
+      163,
+      395
+     ],
+     "Latinist,": [
+      164
+     ],
+     "outstanding": [
+      168
+     ],
+     "Hebraist": [
+      169
+     ],
+     "had": [
+      171,
+      329
+     ],
+     "excellent": [
+      172
+     ],
+     "Greek.": [
+      173
+     ],
+     "Educated": [
+      174
+     ],
+     "at": [
+      175,
+      183,
+      195,
+      238,
+      252,
+      410
+     ],
+     "Magdalene": [
+      176
+     ],
+     "College,": [
+      177
+     ],
+     "Cambridge,": [
+      178
+     ],
+     "obtained": [
+      180
+     ],
+     "fellowship": [
+      182,
+      251
+     ],
+     "St": [
+      184,
+      193
+     ],
+     "John's": [
+      185
+     ],
+     "after": [
+      187
+     ],
+     "graduation": [
+      189
+     ],
+     "then,": [
+      191
+     ],
+     "abandoning": [
+      192
+     ],
+     "John's,": [
+      194
+     ],
+     "Christ's.Enjoying": [
+      196
+     ],
+     "patronage": [
+      198,
+      287
+     ],
+     "Henry": [
+      200
+     ],
+     "Hastings,": [
+      201
+     ],
+     "third": [
+      203
+     ],
+     "Earl": [
+      204,
+      218
+     ],
+     "Huntingdon,": [
+      206
+     ],
+     "other": [
+      208
+     ],
+     "eminence": [
+      211
+     ],
+     "such": [
+      212
+     ],
+     "as": [
+      213
+     ],
+     "David": [
+      214
+     ],
+     "Cecil": [
+      215
+     ],
+     "Essex,": [
+      220
+     ],
+     "ordained": [
+      223
+     ],
+     "1572,": [
+      225
+     ],
+     "became": [
+      226
+     ],
+     "prebend": [
+      228
+     ],
+     "Durham": [
+      230,
+      283
+     ],
+     "1578": [
+      232
+     ],
+     "reader": [
+      235
+     ],
+     "theology": [
+      237
+     ],
+     "cathedral.": [
+      240
+     ],
+     "Because": [
+      241
+     ],
+     "prebendary": [
+      244
+     ],
+     "Broughton": [
+      245,
+      371,
+      435
+     ],
+     "obliged": [
+      247
+     ],
+     "forfeit": [
+      249
+     ],
+     "Christ's": [
+      253
+     ],
+     "turned": [
+      255
+     ],
+     "hand": [
+      257
+     ],
+     "private": [
+      259
+     ],
+     "tutoring,": [
+      260
+     ],
+     "teaching": [
+      261
+     ],
+     "sons": [
+      263
+     ],
+     "draper": [
+      266
+     ],
+     "William": [
+      267
+     ],
+     "Cotton": [
+      268
+     ],
+     "London.": [
+      270
+     ],
+     "Although": [
+      271
+     ],
+     "Broughton's": [
+      272,
+      393
+     ],
+     "ecclesiastical": [
+      273
+     ],
+     "career": [
+      274
+     ],
+     "continued": [
+      275
+     ],
+     "living": [
+      278
+     ],
+     "Washington": [
+      280
+     ],
+     "County": [
+      282
+     ],
+     "enduring": [
+      286
+     ],
+     "Hastings": [
+      289
+     ],
+     "others,": [
+      291
+     ],
+     "jeopardised": [
+      294
+     ],
+     "publication,": [
+      298
+     ],
+     "A": [
+      299
+     ],
+     "Concent": [
+      300,
+      388
+     ],
+     "Scripture,": [
+      302
+     ],
+     "brief": [
+      304
+     ],
+     "pamphlet": [
+      305
+     ],
+     "on": [
+      306,
+      378,
+      397,
+      415
+     ],
+     "chronology": [
+      308
+     ],
+     "vernacular,": [
+      311
+     ],
+     "appeared": [
+      313
+     ],
+     "1588-1589.": [
+      315
+     ],
+     "It": [
+      316
+     ],
+     "defence": [
+      319
+     ],
+     "complete": [
+      322
+     ],
+     "chronological": [
+      323
+     ],
+     "reliability": [
+      324,
+      360
+     ],
+     "Bible": [
+      327
+     ],
+     "called": [
+      331
+     ],
+     "doubt": [
+      333
+     ],
+     "Scaliger's": [
+      335
+     ],
+     "De": [
+      336
+     ],
+     "emendatione": [
+      337
+     ],
+     "temporum": [
+      338
+     ],
+     "1583.": [
+      340
+     ],
+     "Influenced": [
+      341
+     ],
+     "French": [
+      344
+     ],
+     "Calvinist": [
+      345
+     ],
+     "chronologer": [
+      346
+     ],
+     "Matthieu": [
+      347
+     ],
+     "Béroalde,": [
+      348
+     ],
+     "believing": [
+      349
+     ],
+     "perfection": [
+      352
+     ],
+     "text": [
+      356
+     ],
+     "unquestioned": [
+      359
+     ],
+     "Masoretic": [
+      363
+     ],
+     "version,": [
+      364
+     ],
+     "whose": [
+      366
+     ],
+     "antiquity": [
+      367
+     ],
+     "persuaded,": [
+      370
+     ],
+     "rested": [
+      372
+     ],
+     "much": [
+      374
+     ],
+     "argument": [
+      377
+     ],
+     "strictly": [
+      380
+     ],
+     "philological": [
+      381
+     ],
+     "investigation": [
+      382
+     ],
+     "Hebrew": [
+      385
+     ],
+     "Old": [
+      386
+     ],
+     "Testament.A": [
+      387
+     ],
+     "Scripture": [
+      390
+     ],
+     "polemic,": [
+      396
+     ],
+     "this": [
+      398
+     ],
+     "occasion": [
+      399
+     ],
+     "John": [
+      401
+     ],
+     "Rainolds": [
+      402,
+      428
+     ],
+     "delivering": [
+      405
+     ],
+     "series": [
+      407
+     ],
+     "lectures": [
+      409
+     ],
+     "Oxford.": [
+      411
+     ],
+     "disagreement": [
+      413
+     ],
+     "touched": [
+      414
+     ],
+     "book": [
+      417
+     ],
+     "Daniel": [
+      419
+     ],
+     "duration": [
+      422
+     ],
+     "Persian": [
+      425
+     ],
+     "monarchy,": [
+      426
+     ],
+     "held": [
+      429
+     ],
+     "be": [
+      431
+     ],
+     "far": [
+      432
+     ],
+     "longer": [
+      433
+     ],
+     "than": [
+      434
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4381739794",
+    "counts_by_year": [],
+    "updated_date": "2026-11-28T09:27:14.034486",
+    "created_date": "2023-06-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4389996914",
+    "doi": "https://doi.org/10.1017/s0022046923001525",
+    "title": "Biblical scholarship in an age of controversy. The polemical world of Hugh Broughton (1549–1612). By Kirsten Macfarlane. Pp. xii + 266 incl. 5 figs. Oxford–New York: Oxford University Press, 2021. £70. 978 0 19 289882 1",
+    "display_name": "Biblical scholarship in an age of controversy. The polemical world of Hugh Broughton (1549–1612). By Kirsten Macfarlane. Pp. xii + 266 incl. 5 figs. Oxford–New York: Oxford University Press, 2021. £70. 978 0 19 289882 1",
+    "alternate_titles": [],
+    "relevance_score": 301.49176,
+    "publication_year": 2023,
+    "publication_date": "2023-12-20",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4389996914",
+     "doi": "https://doi.org/10.1017/s0022046923001525"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1017/s0022046923001525",
+     "doi": "https://doi.org/10.1017/s0022046923001525",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1017/s0022046923001525",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S31769938",
+      "display_name": "The Journal of Ecclesiastical History",
+      "issn_l": "0022-0469",
+      "issn": [
+       "0022-0469",
+       "1469-7637"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "erih-plus",
+       "jufo-3",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310311721",
+      "host_organization_name": "Cambridge University Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311721",
+       "https://openalex.org/P4310311702"
+      ],
+      "host_organization_lineage_names": [
+       "Cambridge University Press",
+       "University of Cambridge"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Journal of Ecclesiastical History",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4389996914"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "book-review",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5015960357",
+       "display_name": "Paul C. H. Lim",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I200719446",
+        "display_name": "Vanderbilt University",
+        "ror": "https://ror.org/02vm5rt34",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Paul C. H. Lim",
+      "raw_affiliation_strings": [
+       "Vanderbilt University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Vanderbilt University",
+        "institution_ids": [
+         "https://openalex.org/I200719446"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5015960357"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I200719446"
+    ],
+    "apc_list": {
+     "value": 3255,
+     "currency": "USD",
+     "value_usd": 3255
+    },
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": "75",
+     "issue": "1",
+     "first_page": "180",
+     "last_page": "183"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12409",
+     "display_name": "Reformation and Early Modern Christianity",
+     "score": 0.9897000193595886,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1202",
+      "display_name": "History"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12409",
+      "display_name": "Reformation and Early Modern Christianity",
+      "score": 0.9897000193595886,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1202",
+       "display_name": "History"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10362",
+      "display_name": "Biblical Studies and Interpretation",
+      "score": 0.006399999838322401,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1212",
+       "display_name": "Religious studies"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12517",
+      "display_name": "Seventeenth-Century Political and Philosophical Thought",
+      "score": 0.0012000000569969416,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1211",
+       "display_name": "Philosophy"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/biblical-studies",
+      "display_name": "biblical studies",
+      "score": 0.9190000295639038
+     },
+     {
+      "id": "https://openalex.org/keywords/reformation-polemics",
+      "display_name": "Reformation polemics",
+      "score": 0.6380000114440918
+     },
+     {
+      "id": "https://openalex.org/keywords/elizabethan-theology",
+      "display_name": "Elizabethan theology",
+      "score": 0.36899998784065247
+     },
+     {
+      "id": "https://openalex.org/keywords/16th-century-england",
+      "display_name": "sixteenth-century England",
+      "score": 0.4449999928474426
+     },
+     {
+      "id": "https://openalex.org/keywords/biblical-exegesis",
+      "display_name": "biblical exegesis",
+      "score": 0.5320000052452087
+     },
+     {
+      "id": "https://openalex.org/keywords/reformed-theology",
+      "display_name": "Reformed theology",
+      "score": 0.4020000100135803
+     },
+     {
+      "id": "https://openalex.org/keywords/elizabethan-church-of-england",
+      "display_name": "Elizabethan Church of England",
+      "score": 0.31299999356269836
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2778061430",
+      "wikidata": "https://www.wikidata.org/wiki/Q188823",
+      "display_name": "Scholarship",
+      "level": 2,
+      "score": 0.7906831502914429
+     },
+     {
+      "id": "https://openalex.org/C74916050",
+      "wikidata": "https://www.wikidata.org/wiki/Q841090",
+      "display_name": "Classics",
+      "level": 1,
+      "score": 0.551761269569397
+     },
+     {
+      "id": "https://openalex.org/C95457728",
+      "wikidata": "https://www.wikidata.org/wiki/Q309",
+      "display_name": "History",
+      "level": 0,
+      "score": 0.5112133026123047
+     },
+     {
+      "id": "https://openalex.org/C27206212",
+      "wikidata": "https://www.wikidata.org/wiki/Q34178",
+      "display_name": "Theology",
+      "level": 1,
+      "score": 0.40425270795822144
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.31858372688293457
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.08568105101585388
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.08109354972839355
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1017/s0022046923001525",
+      "doi": "https://doi.org/10.1017/s0022046923001525",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1017/s0022046923001525",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S31769938",
+       "display_name": "The Journal of Ecclesiastical History",
+       "issn_l": "0022-0469",
+       "issn": [
+        "0022-0469",
+        "1469-7637"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "erih-plus",
+        "jufo-3",
+        "norway-2",
+        "poland-100",
+        "russia-white-list-2",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310311721",
+       "host_organization_name": "Cambridge University Press",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310311721",
+        "https://openalex.org/P4310311702"
+       ],
+       "host_organization_lineage_names": [
+        "Cambridge University Press",
+        "University of Cambridge"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "The Journal of Ecclesiastical History",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4307811936",
+     "https://openalex.org/W4381739794",
+     "https://openalex.org/W2811418979",
+     "https://openalex.org/W3213305453",
+     "https://openalex.org/W3211749538",
+     "https://openalex.org/W3214127994",
+     "https://openalex.org/W4200076200",
+     "https://openalex.org/W3211368547",
+     "https://openalex.org/W2259066314",
+     "https://openalex.org/W2068326034"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4389996914",
+    "counts_by_year": [],
+    "updated_date": "2026-11-29T10:15:13.290424",
+    "created_date": "2023-12-21T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

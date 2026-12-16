@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JyKTgd2dbR9hGkSC55CfRV9iqg4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2202.09813,2210.07049,2504.15886,2512.08518,2602.05895,2603.11952,2604.13722,2609.18100,2609.36891&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-16T16:47:05Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=100&amp;id_list=2202.09813,2210.07049,2504.15886,2512.08518,2602.05895,2603.11952,2604.13722,2609.18100,2609.36891" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>9</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2604.13722v1</id>
+    <title>Granularity-Aware Transfer for Tree Instance Segmentation in Synthetic and Real Forests</title>
+    <updated>2026-04-15T10:53:51Z</updated>
+    <link href="https://arxiv.org/abs/2604.13722v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.13722v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We address the challenge of synthetic-to-real transfer in forestry perception where real data have only coarse Tree labels while synthetic data provide fine-grained trunk/crown annotations. We introduce MGTD, a mixed-granularity dataset with 53k synthetic and 3.6k real images, and a four-stage protocol isolating domain shift and granularity mismatch. Our core contribution is granularity-aware distillation, which transfers structural priors from fine-grained synthetic teachers to a coarse-label student via logit-space merging and mask unification. Experiments show consistent mask AP gains, especially for small/distant trees, establishing a testbed for Sim-Real transfer under label granularity constraints.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-15T10:53:51Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Pankaj Deoli</name>
+    </author>
+    <author>
+      <name>Atef Tej</name>
+    </author>
+    <author>
+      <name>Anmol Ashri</name>
+    </author>
+    <author>
+      <name>Anandatirtha JS</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.05895v1</id>
+    <title>Residual Reinforcement Learning for Waste-Container Lifting Using Large-Scale Cranes with Underactuated Tools</title>
+    <updated>2026-02-05T17:14:06Z</updated>
+    <link href="https://arxiv.org/abs/2602.05895v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.05895v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies the container lifting phase of a waste-container recycling task in urban environments, performed by a hydraulic loader crane equipped with an underactuated discharge unit, and proposes a residual reinforcement learning (RRL) approach that combines a nominal Cartesian controller with a learned residual policy. All experiments are conducted in simulation, where the task is characterized by tight geometric tolerances between the discharge-unit hooks and the container rings relative to the overall crane scale, making precise trajectory tracking and swing suppression essential. The nominal controller uses admittance control for trajectory tracking and pendulum-aware swing damping, followed by damped least-squares inverse kinematics with a nullspace posture term to generate joint velocity commands. A PPO-trained residual policy in Isaac Lab compensates for unmodeled dynamics and parameter variations, improving precision and robustness without requiring end-to-end learning from scratch. We further employ randomized episode initialization and domain randomization over payload properties, actuator gains, and passive joint parameters to enhance generalization. Simulation results demonstrate improved tracking accuracy, reduced oscillations, and higher lifting success rates compared to the nominal controller alone.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-05T17:14:06Z</published>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Qi Li</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.11952v1</id>
+    <title>Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments</title>
+    <updated>2026-03-12T14:00:20Z</updated>
+    <link href="https://arxiv.org/abs/2603.11952v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.11952v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>RGB-NIR image registration plays an important role in sensor-fusion, image enhancement and off-road autonomy. In this work, we evaluate both classical and Deep Learning (DL) based image registration techniques to access their suitability for off-road forestry applications. NeMAR, trained under 6 different configurations, demonstrates partial success however, its GAN loss instability suggests challenges in preserving geometric consistency. MURF, when tested on off-road forestry data shows promising large scale feature alignment during shared information extraction but struggles with fine details in dense vegetation. Even though this is just a preliminary evaluation, our study necessitates further refinements for robust, multi-scale registration for off-road forest applications.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-12T14:00:20Z</published>
+    <arxiv:comment>Preliminary results</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Pankaj Deoli</name>
+    </author>
+    <author>
+      <name>Karthik Ranganath</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.36891v1</id>
+    <title>ProGuT: Label-Efficient Panoptic Segmentation for Forest Scenes</title>
+    <updated>2026-09-29T07:21:26Z</updated>
+    <link href="https://arxiv.org/abs/2609.36891v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.36891v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Panoptic segmentation in forest environments is bottlenecked not by semantic quality but by instance separation; existing unsupervised panoptic approaches produce usable stuff maps but near-zero thing quality. Depth or flow-based instance discovery methods needs sensors that are not always available. We present ProGuT (Prototype Guided Training), which produces panoptic pseudo-labels without per-image training masks, needing only unlabeled images and one-time cluster-to-class mapping. ProGuT clusters CLIP patch features, then recovers trunk instances through multiscale geometric prior that falsifies non-trunk structures via structure-tensor. This is cheap compared to depth, flow or class-supervision methods to create pseudo labels. These are then used for downstream tasks which we evaluate against other unsupervised baselines. ProGuT achieves a Panoptic Quality (PQ) of 65.2 on Our-forest dataset (2.6x improvement over the initial pseudo-label quality) and reaches 65.9 mIoU on Freiburg Forest, outperforming unsupervised baselines like PiCIE (45.3 IoU) and STEGO(57.6IoU). Additionally, ProGuT outperforms existing unsupervised methods for class-agnostic trunk instance benchmark.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-29T07:21:26Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Pankaj Deoli</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.07049v1</id>
+    <title>Dimensionality of datasets in object detection networks</title>
+    <updated>2022-10-13T14:19:16Z</updated>
+    <link href="https://arxiv.org/abs/2210.07049v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.07049v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, convolutional neural networks (CNNs) are used in a large number of tasks in computer vision. One of them is object detection for autonomous driving. Although CNNs are used widely in many areas, what happens inside the network is still unexplained on many levels. Our goal is to determine the effect of Intrinsic dimension (i.e. minimum number of parameters required to represent data) in different layers on the accuracy of object detection network for augmented data sets. Our investigation determines that there is difference between the representation of normal and augmented data during feature extraction.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-13T14:19:16Z</published>
+    <arxiv:comment>7 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ajay Chawda</name>
+    </author>
+    <author>
+      <name>Axel Vierling</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.09813v1</id>
+    <title>Real-time Emotion Appraisal with Circumplex Model for Human-Robot Interaction</title>
+    <updated>2022-02-20T13:22:28Z</updated>
+    <link href="https://arxiv.org/abs/2202.09813v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.09813v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Emotions are the intrinsic or extrinsic representations of our experiences. The importance of emotions during a human-human interaction is immense as it formulates the basis of our interaction framework. There are several approaches in psychology to evaluate emotional states in humans based on the perceived stimuli. However, the topic has been less explored as far as human-robot interaction is concerned. This paper uses an appropriate emotion appraisal mechanism from psychology, generating an emotional state in a humanoid robot on-the-fly during human-robot interaction. Since the exhibition of only six basic emotions is not sufficient to cater to diverse situations, the use of the Circumplex Model in this work has allowed the life-sized robot called ROBIN to experience 28 emotional states in different interaction scenarios. Realistic robot behaviour has been generated based on the proposed appraisal system in various interaction scenarios.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-20T13:22:28Z</published>
+    <arxiv:comment>preprint, 6 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Sarwar Hussain Paplu</name>
+    </author>
+    <author>
+      <name>Chinmaya Mishra</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.08518v2</id>
+    <title>SensHRPS: Sensing Comfortable Human-Robot Proxemics and Personal Space With Eye-Tracking</title>
+    <updated>2025-12-10T11:46:50Z</updated>
+    <link href="https://arxiv.org/abs/2512.08518v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.08518v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Social robots must adjust to human proxemic norms to ensure user comfort and engagement. While prior research demonstrates that eye-tracking features reliably estimate comfort in human-human interactions, their applicability to interactions with humanoid robots remains unexplored. In this study, we investigate user comfort with the robot "Ameca" across four experimentally controlled distances (0.5 m to 2.0 m) using mobile eye-tracking and subjective reporting (N=19). We evaluate multiple machine learning and deep learning models to estimate comfort based on gaze features. Contrary to previous human-human studies where Transformer models excelled, a Decision Tree classifier achieved the highest performance (F1-score = 0.73), with minimum pupil diameter identified as the most critical predictor. These findings suggest that physiological comfort thresholds in human-robot interaction differ from human-human dynamics and can be effectively modeled using interpretable logic.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-09T12:08:21Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Nadezhda Kushina</name>
+    </author>
+    <author>
+      <name>Ko Watanabe</name>
+    </author>
+    <author>
+      <name>Aarthi Kannan</name>
+    </author>
+    <author>
+      <name>Ashita Ashok</name>
+    </author>
+    <author>
+      <name>Andreas Dengel</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.15886v1</id>
+    <title>Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective</title>
+    <updated>2025-04-22T13:31:14Z</updated>
+    <link href="https://arxiv.org/abs/2504.15886v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.15886v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As robots become increasingly involved in decision-making processes (e.g., personnel selection), concerns about fairness and social inclusion arise. This study examines social exclusion in robot-led group interviews by robot Ameca, exploring the relationship between objective exclusion (robot's attention allocation), subjective exclusion (perceived exclusion), mood change, and need fulfillment. In a controlled lab study (N = 35), higher objective exclusion significantly predicted subjective exclusion. In turn, subjective exclusion negatively impacted mood and need fulfillment but only mediated the relationship between objective exclusion and need fulfillment. A piecewise regression analysis identified a critical threshold at which objective exclusion begins to be perceived as subjective exclusion. Additionally, the standing position was the primary predictor of exclusion, whereas demographic factors (e.g., gender, height) had no significant effect. These findings underscore the need to consider both objective and subjective exclusion in human-robot interactions and have implications for fairness in robot-assisted hiring processes.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-22T13:31:14Z</published>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Clarissa Sabrina Arlinghaus</name>
+    </author>
+    <author>
+      <name>Ashita Ashok</name>
+    </author>
+    <author>
+      <name>Ashim Mandal</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+    <author>
+      <name>Günter W. Maier</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.18100v1</id>
+    <title>Beyond Pixel Similarity: Task-Aware Evaluation of GAN-Based Synthetic Sonar Data for Robotic Perception</title>
+    <updated>2026-09-16T04:08:51Z</updated>
+    <link href="https://arxiv.org/abs/2609.18100v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.18100v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Synthetic data can reduce the cost of collecting and annotating training data for robotic perception, but generating sensor observations that preserve the characteristics relevant to downstream perception remains challenging, particularly for sonar imagery. In this work, we investigate whether conventional image-fidelity metrics adequately reflect the downstream perception performance of GAN-generated synthetic sonar data. We employ a Pix2Pix conditional generative adversarial network with four discriminator configurations characterized by different receptive fields: PixelGAN, PatchGAN-16, PatchGAN-70, and ImageGAN. The models are trained using sonar imagery from two datasets and evaluated using conventional image-fidelity metrics, including Structural Similarity Index (SSIM), Peak Signal-to-Noise Ratio (PSNR), and Mean Squared Error (MSE). To complement these pixel-level measures with task-oriented evaluation, YOLOX-S, YOLOX-L, and Faster R-CNN detectors are trained exclusively on real sonar imagery and subsequently evaluated on the GAN-generated images using identical test samples and annotations across all discriminator configurations. The results reveal a discrepancy between image-fidelity and downstream object-detection performance: the configuration achieving the best SSIM, PSNR, and MSE does not consistently yield the best detection performance. In particular, PatchGAN configurations achieve strong downstream detection results despite not achieving the highest pixel-level similarity scores. These findings suggest, for the datasets and models considered, pixel-level image-fidelity metrics alone may not consistently capture the task-relevant realism of synthetic sonar observations and motivate the use of task-aware evaluation for synthetic sensor data intended for robotic perception.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-16T04:08:51Z</published>
+    <arxiv:comment>Accepted at Sim2Real and Classical Control: From Rigorous Theory to Data-Driven Robotics - IROS Workshop 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Hannan Ejaz Keen</name>
+    </author>
+    <author>
+      <name>Muhammad Moazam Fraz</name>
+    </author>
+    <author>
+      <name>Karsten Berns</name>
+    </author>
+  </entry>
+</feed>

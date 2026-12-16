@@ -1,0 +1,459 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2026-11-14T05:32:00Z",
+   "timestamp": 1794634320941,
+   "version": "4.9.1"
+  },
+  "publisher-location": "Cham",
+  "reference-count": 17,
+  "publisher": "Springer International Publishing",
+  "isbn-type": [
+   {
+    "value": "9783030489885",
+    "type": "print"
+   },
+   {
+    "value": "9783030489892",
+    "type": "electronic"
+   }
+  ],
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2020-01-01T00:00:00Z",
+     "timestamp": 1577836800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "http://www.springer.com/tdm"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2020-01-01T00:00:00Z",
+     "timestamp": 1577836800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://www.springer.com/tdm"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-030-48989-2_3",
+  "type": "book-chapter",
+  "created": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     18
+    ]
+   ],
+   "date-time": "2020-06-18T06:04:20Z",
+   "timestamp": 1592460260000
+  },
+  "page": "22-29",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+   "Simulation Platform for Crane Visibility Safety Assistance"
+  ],
+  "prefix": "10.1007",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5973-5672",
+    "authenticated-orcid": false,
+    "given": "Tanittha",
+    "family": "Sutjaritvorakul",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8984-3797",
+    "authenticated-orcid": false,
+    "given": "Axel",
+    "family": "Vierling",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jakub",
+    "family": "Pawlak",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9080-1404",
+    "authenticated-orcid": false,
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     19
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "5",
+    "key": "3_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "709",
+    "DOI": "10.1016/j.ssci.2011.01.007",
+    "volume": "49",
+    "author": "JW Hinze",
+    "year": "2011",
+    "unstructured": "Hinze, J.W., Teizer, J.: Visibility-related fatalities related to construction equipment. Saf. Sci. 49(5), 709–718 (2011)",
+    "journal-title": "Saf. Sci."
+   },
+   {
+    "issue": "4",
+    "key": "3_CR2",
+    "first-page": "233",
+    "volume": "3",
+    "author": "Y Fang",
+    "year": "2018",
+    "unstructured": "Fang, Y., Chen, J., Cho, Y.K., Kim, K., Zhang, S., Perez, E.: Vision-based load sway monitoring to improve crane safety in blind lifts. J. Struct. Integr. Maint. 3(4), 233–242 (2018)",
+    "journal-title": "J. Struct. Integr. Maint."
+   },
+   {
+    "issue": "12",
+    "key": "3_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "2789",
+    "DOI": "10.3390/s19122789",
+    "volume": "19",
+    "author": "Z Yang",
+    "year": "2019",
+    "unstructured": "Yang, Z., Yuan, Y., Zhang, M., Zhao, X., Zhang, Y., Tian, B.: Safety distance identification for crane drivers based on mask R-CNN. Sensors 19(12), 2789 (2019)",
+    "journal-title": "Sensors"
+   },
+   {
+    "key": "3_CR4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Neuhausen, M., Teizer, J., König, M.: Construction worker detection and tracking in bird’s-eye view camera images. In: Proceedings of the 35th ISARC, Berlin, Germany (2018)",
+    "DOI": "10.22260/ISARC2018/0161"
+   },
+   {
+    "key": "3_CR5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Vierling, A., Sutjaritvorakul, T., Berns, K.: Crane safety system with monocular and controlled zoom cameras. In: Proceedings of the International Symposium on Automation and Robotics in Construction (ISARC), vol. 35, pp. 1–7. IAARC Publications (2018)",
+    "DOI": "10.22260/ISARC2018/0123"
+   },
+   {
+    "key": "3_CR6",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhu, H., Qi, Y., Shi, H., Li, N., Zhou, H.: Human detection under UAV: an improved faster R-CNN approach. In: 2018 5th International Conference on Systems and Informatics (ICSAI), pp. 367–372. IEEE (2018)",
+    "DOI": "10.1109/ICSAI.2018.8599511"
+   },
+   {
+    "key": "3_CR7",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Barekatain, M., Martí, M., Shih, H.-F., Murray, S., Nakayama, K., Matsuo, Y., Prendinger, H.: Okutama-action: an aerial view video dataset for concurrent human action detection. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition Workshops, pp. 28–35 (2017)",
+    "DOI": "10.1109/CVPRW.2017.267"
+   },
+   {
+    "key": "3_CR8",
+    "unstructured": "Laflamme, C.-É.N., Pomerleau, F., Giguère, P.: Driving datasets literature review. arXiv preprint \narXiv:1910.11968\n\n (2019)"
+   },
+   {
+    "key": "3_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Yang, D., Li, L., Redmill, K., Özgüner, Ü.: Top-view trajectories: a pedestrian dataset of vehicle-crowd interaction from controlled experiments and crowded campus. arXiv preprint \narXiv:1902.00487\n\n (2019)",
+    "DOI": "10.1109/IVS.2019.8814092"
+   },
+   {
+    "key": "3_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Robicquet, A., Sadeghian, A., Alahi, A., Savarese, S.: Learning social etiquette: human trajectory understanding in crowded scenes. In: Leibe, B., Matas, J., Sebe, N., Welling, M. (eds.) European conference on computer vision (ECCV 2016). LNCS, vol. 9912, pp. 549–565. Springer (2016)",
+    "DOI": "10.1007/978-3-319-46484-8_33"
+   },
+   {
+    "key": "3_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "14",
+    "DOI": "10.1016/j.autcon.2015.10.002",
+    "volume": "62",
+    "author": "MM Soltani",
+    "year": "2016",
+    "unstructured": "Soltani, M.M., Zhu, Z., Hammad, A.: Automated annotation for visual recognition of construction resources using synthetic images. Autom. Constr. 62, 14–23 (2016)",
+    "journal-title": "Autom. Constr."
+   },
+   {
+    "key": "3_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Vierling, A., Sutjaritvorakul, T., Berns, K.: Dataset generation using a simulated world. In: Berns K., Görges D. (eds.) Advances in Service and Industrial Robotics, RAAD 2019. Advances in Intelligent Systems and Computing, vol. 980, pp. 505–513. Springer, Cham (2019)",
+    "DOI": "10.1007/978-3-030-19648-6_58"
+   },
+   {
+    "key": "3_CR13",
+    "unstructured": "Bremer Institut für Produktion und Logistik (BIBA): safeguARd, Augmented Reality-based assistance system for commercial vehicles to raise the safety level, no. D040011, November 2015"
+   },
+   {
+    "key": "3_CR14",
+    "unstructured": "Simonyan, K., Zisserman, A.: Very deep convolutional networks for large-scale image recognition. arXiv preprint \narXiv: 1409.1556\n\n (2014)"
+   },
+   {
+    "key": "3_CR15",
+    "unstructured": "Ren, S., He, K., Girshick, R., Sun, J.: Faster R-CNN: towards real-time object detection with region proposal networks. In: Cortes, C., Lawrence, N.D., Lee, D.D., Sugiyama, M., Garnett, R. (eds.) Advances in Neural Information Processing Systems 28, Curran Associates, Inc., pp. 91–99 (2015). \nhttp://papers.nips.cc/paper/5638-faster-r-cnn-towards-real-time-object-detection-with-region-proposal-networks.pdf"
+   },
+   {
+    "key": "3_CR16",
+    "unstructured": "Huang, J., Rathod, V., Sun, C., Zhu, M., Korattikara, A., Fathi, A., Fischer, I., Wojna, Z., Song, Y., Guadarrama, S., Murphy, K.: Speed/accuracy trade-offs for modern convolutional object detectors. CoRR, vol. abs/1611.10012 (2016). \nhttp://arxiv.org/abs/1611.10012"
+   },
+   {
+    "key": "3_CR17",
+    "unstructured": "Everingham, M., Van Gool, L., Williams, C.K., Winn, J., Zisserman, A.: The PASCAL Visual Object Classes Challenge 2007 (VOC2007) Results (2007). \nhttp://www.pascal-network.org/challenges/VOC/voc2007/workshop/index.html"
+   }
+  ],
+  "container-title": [
+   "Mechanisms and Machine Science",
+   "Advances in Service and Industrial Robotics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/978-3-030-48989-2_3",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     18
+    ]
+   ],
+   "date-time": "2020-06-18T06:30:30Z",
+   "timestamp": 1592461830000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://link.springer.com/10.1007/978-3-030-48989-2_3"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "ISBN": [
+   "9783030489885",
+   "9783030489892"
+  ],
+  "references-count": 17,
+  "URL": "https://doi.org/10.1007/978-3-030-48989-2_3",
+  "relation": {
+   "is-part-of": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1007/978-3-030-48989-2",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "2211-0984",
+   "2211-0992"
+  ],
+  "issn-type": [
+   {
+    "value": "2211-0984",
+    "type": "print"
+   },
+   {
+    "value": "2211-0992",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "19 June 2020",
+    "order": 1,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ChapterHistory",
+     "label": "Chapter History"
+    }
+   },
+   {
+    "value": "RAAD",
+    "order": 1,
+    "name": "conference_acronym",
+    "label": "Conference Acronym",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "International Conference on Robotics in Alpe-Adria Danube Region",
+    "order": 2,
+    "name": "conference_name",
+    "label": "Conference Name",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Kaiserslautern",
+    "order": 3,
+    "name": "conference_city",
+    "label": "Conference City",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Germany",
+    "order": 4,
+    "name": "conference_country",
+    "label": "Conference Country",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "2020",
+    "order": 5,
+    "name": "conference_year",
+    "label": "Conference Year",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "19 June 2020",
+    "order": 7,
+    "name": "conference_start_date",
+    "label": "Conference Start Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "19 June 2020",
+    "order": 8,
+    "name": "conference_end_date",
+    "label": "Conference End Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "raad2020",
+    "order": 10,
+    "name": "conference_id",
+    "label": "Conference ID",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "https://agrosy.informatik.uni-kl.de/raad/",
+    "order": 11,
+    "name": "conference_url",
+    "label": "Conference URL",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   }
+  ]
+ }
+}

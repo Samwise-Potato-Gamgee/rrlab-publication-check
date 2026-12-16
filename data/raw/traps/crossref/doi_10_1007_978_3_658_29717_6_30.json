@@ -1,0 +1,364 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2026-11-14T16:16:25Z",
+   "timestamp": 1794672985040,
+   "version": "4.9.1"
+  },
+  "publisher-location": "Wiesbaden",
+  "reference-count": 24,
+  "publisher": "Springer Fachmedien Wiesbaden",
+  "isbn-type": [
+   {
+    "value": "9783658297169",
+    "type": "print"
+   },
+   {
+    "value": "9783658297176",
+    "type": "electronic"
+   }
+  ],
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2021-01-01T00:00:00Z",
+     "timestamp": 1609459200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.springer.com/tdm"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2021-01-01T00:00:00Z",
+     "timestamp": 1609459200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.springer.com/tdm"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-658-29717-6_30",
+  "type": "book-chapter",
+  "created": {
+   "date-parts": [
+    [
+     2021,
+     4,
+     17
+    ]
+   ],
+   "date-time": "2021-04-17T15:02:44Z",
+   "timestamp": 1618671764000
+  },
+  "page": "459-470",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Simulated Environment for Developing Crane Safety Assistance Technology"
+  ],
+  "prefix": "10.1007",
+  "author": [
+   {
+    "given": "Tanittha",
+    "family": "Sutjaritvoraku",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Axel",
+    "family": "Vierling",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     4,
+     18
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "30_CR1",
+    "unstructured": "Abadi, M., Agarwal, A., Barham, P., Brevdo, E., Chen, Z., Citro, C., Corrado, G.S., Davis, A., Dean, J., Devin, M., Ghemawat, S., Goodfellow, I.J., Harp, A., Irving, G., Isard, M., Jia, Y., J´ozefowicz, R., Kaiser, L., Kudlur, M., Levenberg, J., Man´e, D., Monga, R., Moore, S., Murray, D.G., Olah, C., Schuster, M., Shlens, J., Steiner, B., Sutskever, I., Talwar, K., Tucker, P.A., Vanhoucke, V., Vasudevan, V., Vi´egas, F.B., Vinyals, O., Warden, P., Wattenberg, M., Wicke, M., Yu, Y., Zheng, X.: Tensorflow: Large-scale machine learning on heterogeneous distributed systems. CoRR abs/1603.04467 (2016), https://arxiv.org/abs/1603.04467"
+   },
+   {
+    "key": "30_CR2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "AlBahnassi, H., Hammad, A.: Near real-time motion planning and simulation of cranes in construction: Framework and system architecture. Journal of Computing in Civil Engineering 26(1), 54–63 (2011)",
+    "DOI": "10.1061/(ASCE)CP.1943-5487.0000123"
+   },
+   {
+    "key": "30_CR3",
+    "unstructured": "Baidu: Apollo simulation (2017), https://apollo.auto/platform/simulation.html"
+   },
+   {
+    "key": "30_CR4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Beavers, J.E., Moore, J., Rinehart, R., Schriver, W.: Crane-related fatalities in the construction industry. Journal of Construction Engineering and Management 132(9), 901–910 (2006)",
+    "DOI": "10.1061/(ASCE)0733-9364(2006)132:9(901)"
+   },
+   {
+    "key": "30_CR5",
+    "unstructured": "Bremer Institut f¨ur Produktion und Logistik (BIBA): safeguARd, Augmented Reality-based assistance system for commercial vehicles to raise the safety level (D040011) (Nov 2015), https://www.biba.uni-bremen.de/dbm/pdf/projects/safeguard_eng.pdf"
+   },
+   {
+    "key": "30_CR6",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Cai, P., Chandrasekaran, I., Cai, Y., Chen, Y., Wu, X.: Simulation-enabled vocational training for heavy crane operations. In: Simulation and Serious Games for Education, pp. 47–59. Springer (2017)",
+    "DOI": "10.1007/978-981-10-0861-0_4"
+   },
+   {
+    "key": "30_CR7",
+    "unstructured": "Dosovitskiy, A., Ros, G., Codevilla, F., Lopez, A., Koltun, V.: Carla: An open urban driving simulator. arXiv preprint arXiv:1711.03938 (2017)"
+   },
+   {
+    "key": "30_CR8",
+    "unstructured": "Everingham, M., Van Gool, L., Williams, C.K.I., Winn, J., Zisserman, A.: The PASCAL Visual Object Classes Challenge 2007 (VOC2007) Results. https://www.pascal-network.org/challenges/VOC/voc2007/workshop/index.html"
+   },
+   {
+    "key": "30_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Fang, Y., Chen, J., Cho, Y.K., Kim, K., Zhang, S., Perez, E.: Vision-based load sway monitoring to improve crane safety in blind lifts. Journal of Structural Integrity and Maintenance 3(4), 233–242 (2018)",
+    "DOI": "10.1080/24705314.2018.1531348"
+   },
+   {
+    "key": "30_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Fang, Y., Cho, Y.K., Chen, J.: A framework for real-time pro-active safety assistance for mobile crane lifting operations. Automation in Construction 72, 367–379 (2016)",
+    "DOI": "10.1016/j.autcon.2016.08.025"
+   },
+   {
+    "key": "30_CR11",
+    "unstructured": "He, K., Gkioxari, G., Doll´ar, P., Girshick, R.B.: Mask R-CNN. CoRR abs/1703.06870 (2017), https://arxiv.org/abs/1703.06870"
+   },
+   {
+    "key": "30_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kolar, Z., Chen, H., Luo, X.: Transfer learning and deep convolutional neural networks for safety guardrail detection in 2d images. Automation in Construction 89, 58–70 (2018)",
+    "DOI": "10.1016/j.autcon.2018.01.003"
+   },
+   {
+    "key": "30_CR13",
+    "unstructured": "Laflamme, C.´E.N., Pomerleau, F., Gigu`ere, P.: Driving datasets literature review. arXiv preprint arXiv:1910.11968 (2019)"
+   },
+   {
+    "key": "30_CR14",
+    "unstructured": "Liebherr: Liebherr simulations (LiSIM) (2013), https://www.liebherr.com/en/int/products/maritime-cranes/maritime-technology/crane-simulators-lisim/lisim-special-page.html"
+   },
+   {
+    "key": "30_CR15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Neitzel, R.L., Seixas, N.S., Ren, K.K.: A review of crane safety in the construction industry. Applied occupational and environmental hygiene 16(12), 1106–1117 (2001)",
+    "DOI": "10.1080/10473220127411"
+   },
+   {
+    "key": "30_CR16",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Neuhausen, M., Teizer, J., K¨onig, M.: Construction worker detection and tracking in birds-eye view camera images. In: Proceedings of the 35th ISARC, Berlin, Germany (2018)",
+    "DOI": "10.22260/ISARC2018/0161"
+   },
+   {
+    "key": "30_CR17",
+    "unstructured": "Reichardt, M., F¨ohst, T., Berns, K.: Introducing FINROC: A Convenient Real-Time Framework for Robotics Based on a Systematic Design Approach (III), 1–8 (2012), https://agrosy.informatik.uni-kl.de/fileadmin/Literatur/Reichardt12.pdf"
+   },
+   {
+    "key": "30_CR18",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ros, G., Sellart, L., Materzynska, J., Vazquez, D., Lopez, A.M.: The synthia dataset: A large collection of synthetic images for semantic segmentation of urban scenes. In: Proceedings of the IEEE conference on computer vision and pattern recognition. pp. 3234–3243 (2016)",
+    "DOI": "10.1109/CVPR.2016.352"
+   },
+   {
+    "key": "30_CR19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Russakovsky, O., Deng, J., Su, H., Krause, J., Satheesh, S., Ma, S., Huang, Z., Karpathy, A., Khosla, A., Bernstein, M., et al.: Imagenet large scale visual recognition challenge. International journal of computer vision 115(3), 211–252 (2015)",
+    "DOI": "10.1007/s11263-015-0816-y"
+   },
+   {
+    "key": "30_CR20",
+    "unstructured": "Su, H., Deng, J., Fei-Fei, L.: Crowdsourcing annotations for visual object detection. In: Workshops at the Twenty-Sixth AAAI Conference on Artificial Intelligence (2012)"
+   },
+   {
+    "key": "30_CR21",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Vierling, A., Sutjaritvorakul, T., Berns, K.: Crane safety system with monocular and controlled zoom cameras. In: ISARC. Proceedings of the International Symposium on Automation and Robotics in Construction. vol. 35, pp. 1–7. IAARC Publications (2018)",
+    "DOI": "10.22260/ISARC2018/0123"
+   },
+   {
+    "key": "30_CR22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Vierling, A., Sutjaritvorakul, T., Berns, K.: Dataset generation using a simulated world. In: International Conference on Robotics in Alpe-Adria Danube Region. pp. 505–513. Springer (2019)",
+    "DOI": "10.1007/978-3-030-19648-6_58"
+   },
+   {
+    "key": "30_CR23",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Yang, Z., Yuan, Y., Zhang, M., Zhao, X., Zhang, Y., Tian, B.: Safety distance identification for crane drivers based on mask r-cnn. Sensors 19(12), 2789 (2019)",
+    "DOI": "10.3390/s19122789"
+   },
+   {
+    "key": "30_CR24",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhang, S., Benenson, R., Omran, M., Hosang, J., Schiele, B.: How far are we from solving pedestrian detection? In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. pp. 1259–1267 (2016)",
+    "DOI": "10.1109/CVPR.2016.141"
+   }
+  ],
+  "container-title": [
+   "Proceedings",
+   "Commercial Vehicle Technology 2020/2021"
+  ],
+  "original-title": [],
+  "language": "de",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/978-3-658-29717-6_30",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2021,
+     4,
+     17
+    ]
+   ],
+   "date-time": "2021-04-17T15:13:09Z",
+   "timestamp": 1618672389000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://link.springer.com/10.1007/978-3-658-29717-6_30"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "ISBN": [
+   "9783658297169",
+   "9783658297176"
+  ],
+  "references-count": 24,
+  "URL": "https://doi.org/10.1007/978-3-658-29717-6_30",
+  "relation": {
+   "is-part-of": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1007/978-3-658-29717-6",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "2198-7432",
+   "2198-7440"
+  ],
+  "issn-type": [
+   {
+    "value": "2198-7432",
+    "type": "print"
+   },
+   {
+    "value": "2198-7440",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "18 April 2021",
+    "order": 1,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ChapterHistory",
+     "label": "Chapter History"
+    }
+   }
+  ]
+ }
+}

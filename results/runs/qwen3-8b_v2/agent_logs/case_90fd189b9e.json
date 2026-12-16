@@ -1,0 +1,309 @@
+{
+ "case_id": "case_90fd189b9e",
+ "input": {
+  "problem": "wrong_year",
+  "title": "Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs.",
+  "first_author": "Vonwirth",
+  "lab_year": "2023",
+  "openalex_year": "2022",
+  "venue": "Lecture notes in networks and systems",
+  "doi": "10.1007/978-3-031-15226-9_7",
+  "openalex_url": "https://openalex.org/W4292852813",
+  "other_authors": "Patrick Vonwirth",
+  "case_id": "case_90fd189b9e"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs.\", \"first_author\": \"Vonwirth\", \"lab_year\": \"2023\", \"openalex_year\": \"2022\", \"venue\": \"Lecture notes in networks and systems\", \"doi\": \"10.1007/978-3-031-15226-9_7\", \"openalex_url\": \"https://openalex.org/W4292852813\", \"other_authors\": \"Patrick Vonwirth\", \"case_id\": \"case_90fd189b9e\"}}\nFACTS:\n[C1] Crossref title: Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs\n[C2] Crossref author 1: Patrick Vonwirth (no affiliation)\n[C3] Crossref author 2: Karsten Berns (no affiliation)\n[C4] Crossref issued year: 2022\n[C5] Crossref print year: 2023\n[C6] Crossref online year: 2022\n[C7] Crossref conference year: 2022 (Climbing and Walking Robots Conference)\n[C8] Crossref container: Lecture Notes in Networks and Systems; type: book-chapter\n[O1] OpenAlex title: Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs\n[O2] OpenAlex year: 2022; publication date: 2022-08-25\n[O3] OpenAlex author 1: Patrick Vonwirth (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5048775297\n[O4] OpenAlex author 2: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778\n[O5] OpenAlex location: Lecture notes in networks and systems; version: publishedVersion; DOI: 10.1007/978-3-031-15226-9_7; landing page: https://doi.org/10.1007/978-3-031-15226-9_7; primary: False\n[S1] OpenAlex search result 1 (local): Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs; year: 2022; DOI: 10.1007/978-3-031-15226-9_7; authors: Patrick Vonwirth, Karsten Berns (2 authors); similarity: 1.0\n[L1] Lab list match 1 (golden): Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs.; first author: Vonwirth; year: 2023; venue: Robotics in Natural Settings; similarity: 1.0\n[L2] Lab list match 2 (golden): Behavior-Based Vehicle and Implement Control with Minimal Communication.; first author: Gassen; year: 2024; venue: 2024 4th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.408\n[L3] Lab list match 3 (golden): Foundations of Probabilistic Behavior Networks Aiming for Structured, Distributed Control of Complex Systems like Legged Robots.; first author: Vonwirth; year: 2024; venue: 2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob); similarity: 0.406"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1007/978-3-031-15226-9_7",
+    "title": "Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs",
+    "author_count": 2,
+    "authors": [
+     {
+      "name": "Patrick Vonwirth",
+      "given": "Patrick",
+      "family": "Vonwirth",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 2,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2022,
+     "print": 2023,
+     "online": 2022
+    },
+    "conference_name": "Climbing and Walking Robots Conference",
+    "conference_year": 2022,
+    "container_title": "Lecture Notes in Networks and Systems",
+    "type": "book-chapter"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4292852813",
+    "title": "Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs",
+    "year": 2022,
+    "date": "2022-08-25",
+    "type": "conference-paper",
+    "author_count": 2,
+    "authors": [
+     {
+      "name": "Patrick Vonwirth",
+      "family": "Vonwirth",
+      "position": 1,
+      "author_id": "A5048775297",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 2,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Lecture notes in networks and systems",
+      "landing_page_url": "https://doi.org/10.1007/978-3-031-15226-9_7",
+      "doi": "10.1007/978-3-031-15226-9_7",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4292852813",
+     "title": "Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs",
+     "year": 2022,
+     "doi": "10.1007/978-3-031-15226-9_7",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 2,
+     "authors": [
+      "Patrick Vonwirth",
+      "Karsten Berns"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs.",
+     "first_author": "Vonwirth",
+     "year": "2023",
+     "venue": "Robotics in Natural Settings",
+     "similarity": 1.0
+    },
+    {
+     "source": "golden",
+     "title": "Behavior-Based Vehicle and Implement Control with Minimal Communication.",
+     "first_author": "Gassen",
+     "year": "2024",
+     "venue": "2024 4th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)",
+     "similarity": 0.408
+    },
+    {
+     "source": "golden",
+     "title": "Foundations of Probabilistic Behavior Networks Aiming for Structured, Distributed Control of Complex Systems like Legged Robots.",
+     "first_author": "Vonwirth",
+     "year": "2024",
+     "venue": "2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob)",
+     "similarity": 0.406
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Patrick Vonwirth (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Karsten Berns (no affiliation)",
+   "names_karsten": true
+  },
+  {
+   "id": "C4",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2022"
+  },
+  {
+   "id": "C5",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2023"
+  },
+  {
+   "id": "C6",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2022"
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref conference year: 2022 (Climbing and Walking Robots Conference)"
+  },
+  {
+   "id": "C8",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Lecture Notes in Networks and Systems; type: book-chapter"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2022; publication date: 2022-08-25"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Patrick Vonwirth (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5048775297",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O5",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Lecture notes in networks and systems; version: publishedVersion; DOI: 10.1007/978-3-031-15226-9_7; landing page: https://doi.org/10.1007/978-3-031-15226-9_7; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs; year: 2022; DOI: 10.1007/978-3-031-15226-9_7; authors: Patrick Vonwirth, Karsten Berns (2 authors); similarity: 1.0"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Bio-Inspired Imprecise Impedance Control of Muscle-Driven Robotic Limbs.; first author: Vonwirth; year: 2023; venue: Robotics in Natural Settings; similarity: 1.0"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Behavior-Based Vehicle and Implement Control with Minimal Communication.; first author: Gassen; year: 2024; venue: 2024 4th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.408"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Foundations of Probabilistic Behavior Networks Aiming for Structured, Distributed Control of Complex Systems like Legged Robots.; first author: Vonwirth; year: 2024; venue: 2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob); similarity: 0.406"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"openalex_right\", \"reason\": \"Crossref online year (2022) and OpenAlex year (2022-08-25) directly support 2022, while lab_year (2023) lacks corroborating date facts.\", \"evidence\": [\"C4\", \"C6\", \"O2\"]}"
+ ],
+ "answer": {
+  "verdict": "openalex_right",
+  "reason": "Crossref online year (2022) and OpenAlex year (2022-08-25) directly support 2022, while lab_year (2023) lacks corroborating date facts.",
+  "evidence": [
+   "C4",
+   "C6",
+   "O2"
+  ],
+  "note": ""
+ },
+ "model": "qwen3:8b",
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "cost_usd": 0.0,
+ "elapsed_seconds": 12.287,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "12"
+}

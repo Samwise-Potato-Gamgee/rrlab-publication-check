@@ -1,0 +1,8108 @@
+{
+ "query": "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry",
+ "corpus": "default",
+ "response": {
+  "meta": {
+   "count": 58,
+   "db_response_time_ms": 118,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry) in the title, abstract, or full text",
+    "x_new_oql": "get works with (Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W7133300033",
+    "doi": "https://doi.org/10.3390/act15030145",
+    "title": "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry",
+    "display_name": "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry",
+    "alternate_titles": [],
+    "relevance_score": 443.20795,
+    "publication_year": 2026,
+    "publication_date": "2026-03-03",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7133300033",
+     "doi": "https://doi.org/10.3390/act15030145"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.3390/act15030145",
+     "doi": "https://doi.org/10.3390/act15030145",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3390/act15030145",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2736557103",
+      "display_name": "Actuators",
+      "issn_l": "2076-0825",
+      "issn": [
+       "2076-0825"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Actuators",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7133300033"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://doi.org/10.3390/act15030145",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5081340691",
+       "display_name": "Oleksandr Sivak",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-2451-1863",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2451-1863"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Oleksandr Sivak",
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5007775928",
+       "display_name": "Krzysztof Mianowski",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0721-1172",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0721-1172"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I108403487",
+        "display_name": "Warsaw University of Technology",
+        "ror": "https://ror.org/00y0xnp53",
+        "country_code": "PL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I108403487"
+        ]
+       }
+      ],
+      "countries": [
+       "PL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Krzysztof Mianowski",
+      "raw_affiliation_strings": [
+       "Faculty of Power and Aeronautical Engineering, Warsaw University of Technology, 00-665 Warsaw, Poland"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-0721-1172",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Faculty of Power and Aeronautical Engineering, Warsaw University of Technology, 00-665 Warsaw, Poland",
+        "institution_ids": [
+         "https://openalex.org/I108403487"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5038079453",
+       "display_name": "Steffen Schütz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7568-6439",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7568-6439"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I73114660",
+        "display_name": "University of Applied Sciences Kaiserslautern",
+        "ror": "https://ror.org/05dkqa017",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I73114660"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Steffen Schütz",
+      "raw_affiliation_strings": [
+       "Faculty of Applied Engineering Sciences, University of Applied Sciences Kaiserslautern, 67663 Kaiserslautern, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Faculty of Applied Engineering Sciences, University of Applied Sciences Kaiserslautern, 67663 Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I73114660"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5027711778",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karsten Berns",
+      "raw_affiliation_strings": [
+       "Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-9080-1404",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 3,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5081340691"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4387152675"
+    ],
+    "apc_list": {
+     "value": 2400,
+     "currency": "CHF",
+     "value_usd": 2895
+    },
+    "apc_paid": {
+     "value": 2400,
+     "currency": "CHF",
+     "value_usd": 2895
+    },
+    "fwci": 1.1278,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 1,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.7227856,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 90,
+     "max": 95
+    },
+    "biblio": {
+     "volume": "15",
+     "issue": "3",
+     "first_page": "145",
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10879",
+     "display_name": "Robotic Locomotion and Control",
+     "score": 0.9984999895095825,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10879",
+      "display_name": "Robotic Locomotion and Control",
+      "score": 0.9984999895095825,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10571",
+      "display_name": "Robotic Mechanisms and Dynamics",
+      "score": 0.0010999999940395355,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11023",
+      "display_name": "Prosthetics and Rehabilitation Robotics",
+      "score": 0.00039999998989515007,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2204",
+       "display_name": "Biomedical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/bipedal-robot",
+      "display_name": "biped robot",
+      "score": 0.9169999957084656
+     },
+     {
+      "id": "https://openalex.org/keywords/cost-of-transport",
+      "display_name": "cost of transport",
+      "score": 0.847000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/legged-locomotion",
+      "display_name": "legged locomotion",
+      "score": 0.8610000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/human-motion-capture",
+      "display_name": "human motion capture",
+      "score": 0.527999997138977
+     },
+     {
+      "id": "https://openalex.org/keywords/walking-and-running",
+      "display_name": "walking and running",
+      "score": 0.6079999804496765
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C144171764",
+      "wikidata": "https://www.wikidata.org/wiki/Q48103",
+      "display_name": "Torque",
+      "level": 2,
+      "score": 0.7800999879837036
+     },
+     {
+      "id": "https://openalex.org/C172707124",
+      "wikidata": "https://www.wikidata.org/wiki/Q423488",
+      "display_name": "Actuator",
+      "level": 2,
+      "score": 0.7268999814987183
+     },
+     {
+      "id": "https://openalex.org/C47446073",
+      "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+      "display_name": "Control theory (sociology)",
+      "level": 3,
+      "score": 0.6500999927520752
+     },
+     {
+      "id": "https://openalex.org/C179254644",
+      "wikidata": "https://www.wikidata.org/wiki/Q13222844",
+      "display_name": "Moment (physics)",
+      "level": 2,
+      "score": 0.6309999823570251
+     },
+     {
+      "id": "https://openalex.org/C18555067",
+      "wikidata": "https://www.wikidata.org/wiki/Q8375051",
+      "display_name": "Joint (building)",
+      "level": 2,
+      "score": 0.5698000192642212
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5170999765396118
+     },
+     {
+      "id": "https://openalex.org/C171912257",
+      "wikidata": "https://www.wikidata.org/wiki/Q11019",
+      "display_name": "Mechanical system",
+      "level": 2,
+      "score": 0.5152999758720398
+     },
+     {
+      "id": "https://openalex.org/C107240024",
+      "wikidata": "https://www.wikidata.org/wiki/Q184550",
+      "display_name": "Mechanical energy",
+      "level": 3,
+      "score": 0.4627000093460083
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.4375999867916107
+     },
+     {
+      "id": "https://openalex.org/C31266012",
+      "wikidata": "https://www.wikidata.org/wiki/Q6554340",
+      "display_name": "Linkage (software)",
+      "level": 3,
+      "score": 0.43470001220703125
+     },
+     {
+      "id": "https://openalex.org/C150415221",
+      "wikidata": "https://www.wikidata.org/wiki/Q40687",
+      "display_name": "Robotic arm",
+      "level": 2,
+      "score": 0.4316999912261963
+     },
+     {
+      "id": "https://openalex.org/C3019356360",
+      "wikidata": "https://www.wikidata.org/wiki/Q372949",
+      "display_name": "Biped robot",
+      "level": 3,
+      "score": 0.37880000472068787
+     },
+     {
+      "id": "https://openalex.org/C107524782",
+      "wikidata": "https://www.wikidata.org/wiki/Q40164",
+      "display_name": "Lever",
+      "level": 2,
+      "score": 0.3734999895095825
+     },
+     {
+      "id": "https://openalex.org/C34413123",
+      "wikidata": "https://www.wikidata.org/wiki/Q170978",
+      "display_name": "Robotics",
+      "level": 3,
+      "score": 0.3732999861240387
+     },
+     {
+      "id": "https://openalex.org/C44154836",
+      "wikidata": "https://www.wikidata.org/wiki/Q45045",
+      "display_name": "Simulation",
+      "level": 1,
+      "score": 0.36410000920295715
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.36399999260902405
+     },
+     {
+      "id": "https://openalex.org/C67865112",
+      "wikidata": "https://www.wikidata.org/wiki/Q1917564",
+      "display_name": "Multibody system",
+      "level": 2,
+      "score": 0.3547999858856201
+     },
+     {
+      "id": "https://openalex.org/C186394612",
+      "wikidata": "https://www.wikidata.org/wiki/Q7098942",
+      "display_name": "Optimal design",
+      "level": 2,
+      "score": 0.3447999954223633
+     },
+     {
+      "id": "https://openalex.org/C112972136",
+      "wikidata": "https://www.wikidata.org/wiki/Q7595718",
+      "display_name": "Stability (learning theory)",
+      "level": 2,
+      "score": 0.3416000008583069
+     },
+     {
+      "id": "https://openalex.org/C186370098",
+      "wikidata": "https://www.wikidata.org/wiki/Q442787",
+      "display_name": "Energy (signal processing)",
+      "level": 2,
+      "score": 0.32420000433921814
+     },
+     {
+      "id": "https://openalex.org/C133731056",
+      "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+      "display_name": "Control engineering",
+      "level": 1,
+      "score": 0.3192000091075897
+     },
+     {
+      "id": "https://openalex.org/C5643039",
+      "wikidata": "https://www.wikidata.org/wiki/Q3819341",
+      "display_name": "Revolute joint",
+      "level": 3,
+      "score": 0.3125999867916107
+     },
+     {
+      "id": "https://openalex.org/C122920182",
+      "wikidata": "https://www.wikidata.org/wiki/Q2102938",
+      "display_name": "Four-bar linkage",
+      "level": 3,
+      "score": 0.31189998984336853
+     },
+     {
+      "id": "https://openalex.org/C134786449",
+      "wikidata": "https://www.wikidata.org/wiki/Q3391255",
+      "display_name": "Planar",
+      "level": 2,
+      "score": 0.2922999858856201
+     },
+     {
+      "id": "https://openalex.org/C14961307",
+      "wikidata": "https://www.wikidata.org/wiki/Q5377176",
+      "display_name": "Energy minimization",
+      "level": 2,
+      "score": 0.2912999987602234
+     },
+     {
+      "id": "https://openalex.org/C81302111",
+      "wikidata": "https://www.wikidata.org/wiki/Q2916417",
+      "display_name": "Contact force",
+      "level": 2,
+      "score": 0.2802000045776367
+     },
+     {
+      "id": "https://openalex.org/C96332660",
+      "wikidata": "https://www.wikidata.org/wiki/Q5610971",
+      "display_name": "Ground reaction force",
+      "level": 3,
+      "score": 0.26170000433921814
+     },
+     {
+      "id": "https://openalex.org/C1486788",
+      "wikidata": "https://www.wikidata.org/wiki/Q1425051",
+      "display_name": "Linear actuator",
+      "level": 3,
+      "score": 0.25440001487731934
+     },
+     {
+      "id": "https://openalex.org/C63316402",
+      "wikidata": "https://www.wikidata.org/wiki/Q862003",
+      "display_name": "Universal joint",
+      "level": 2,
+      "score": 0.25440001487731934
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.3390/act15030145",
+      "doi": "https://doi.org/10.3390/act15030145",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3390/act15030145",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2736557103",
+       "display_name": "Actuators",
+       "issn_l": "2076-0825",
+       "issn": [
+        "2076-0825"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "norway-1",
+        "poland-20",
+        "russia-white-list-2"
+       ],
+       "host_organization": "https://openalex.org/P4310310987",
+       "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310310987"
+       ],
+       "host_organization_lineage_names": [
+        "Multidisciplinary Digital Publishing Institute"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Actuators",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:8ed78c7e8600408ea6444a2f14f4eedd",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/8ed78c7e8600408ea6444a2f14f4eedd",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Actuators, Vol 15, Iss 3, p 145 (2026)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.3390/act15030145",
+     "doi": "https://doi.org/10.3390/act15030145",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3390/act15030145",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2736557103",
+      "display_name": "Actuators",
+      "issn_l": "2076-0825",
+      "issn": [
+       "2076-0825"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Actuators",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 25,
+    "referenced_works": [
+     "https://openalex.org/W1595159159",
+     "https://openalex.org/W2029903726",
+     "https://openalex.org/W2073737169",
+     "https://openalex.org/W2102653827",
+     "https://openalex.org/W2203630559",
+     "https://openalex.org/W2316783490",
+     "https://openalex.org/W2461218157",
+     "https://openalex.org/W2523825243",
+     "https://openalex.org/W2736800859",
+     "https://openalex.org/W2783881805",
+     "https://openalex.org/W2851627756",
+     "https://openalex.org/W2904019300",
+     "https://openalex.org/W3007488297",
+     "https://openalex.org/W3025371544",
+     "https://openalex.org/W3033251493",
+     "https://openalex.org/W3094397902",
+     "https://openalex.org/W3193949032",
+     "https://openalex.org/W4283162814",
+     "https://openalex.org/W4283689050",
+     "https://openalex.org/W4309335096",
+     "https://openalex.org/W4388459128",
+     "https://openalex.org/W4392649416",
+     "https://openalex.org/W4410235434",
+     "https://openalex.org/W4410448853",
+     "https://openalex.org/W7133612344"
+    ],
+    "related_works": [
+     "https://openalex.org/W7127160138",
+     "https://openalex.org/W2851627756",
+     "https://openalex.org/W2767523571",
+     "https://openalex.org/W2153551999",
+     "https://openalex.org/W3094397902",
+     "https://openalex.org/W4230140505",
+     "https://openalex.org/W3025371544",
+     "https://openalex.org/W2461218157",
+     "https://openalex.org/W2094664081",
+     "https://openalex.org/W2891530411"
+    ],
+    "abstract_inverted_index": {
+     "Biarticular": [
+      0
+     ],
+     "actuators": [
+      1,
+      56
+     ],
+     "can": [
+      2,
+      114
+     ],
+     "enhance": [
+      3
+     ],
+     "efficiency": [
+      4
+     ],
+     "and": [
+      5,
+      63,
+      94,
+      101,
+      133,
+      151
+     ],
+     "stability": [
+      6
+     ],
+     "in": [
+      7,
+      67,
+      75
+     ],
+     "legged": [
+      8
+     ],
+     "locomotion": [
+      9
+     ],
+     "by": [
+      10,
+      49
+     ],
+     "transferring": [
+      11
+     ],
+     "energy": [
+      12,
+      59
+     ],
+     "between": [
+      13
+     ],
+     "joints.": [
+      14
+     ],
+     "Their": [
+      15
+     ],
+     "effectiveness": [
+      16
+     ],
+     "depends": [
+      17
+     ],
+     "strongly": [
+      18
+     ],
+     "on": [
+      19
+     ],
+     "the": [
+      20,
+      26,
+      107,
+      112,
+      116
+     ],
+     "lever": [
+      21
+     ],
+     "arm": [
+      22,
+      29,
+      36,
+      125
+     ],
+     "ratio—the": [
+      23
+     ],
+     "ratio": [
+      24
+     ],
+     "of": [
+      25,
+      143,
+      145
+     ],
+     "actuator’s": [
+      27
+     ],
+     "moment": [
+      28,
+      35,
+      124
+     ],
+     "at": [
+      30,
+      37
+     ],
+     "one": [
+      31
+     ],
+     "joint": [
+      32,
+      61,
+      102,
+      118
+     ],
+     "to": [
+      33,
+      57
+     ],
+     "its": [
+      34
+     ],
+     "another—which": [
+      38
+     ],
+     "governs": [
+      39
+     ],
+     "how": [
+      40
+     ],
+     "torque": [
+      41,
+      103
+     ],
+     "is": [
+      42
+     ],
+     "distributed": [
+      43
+     ],
+     "across": [
+      44
+     ],
+     "joints": [
+      45
+     ],
+     "during": [
+      46,
+      131
+     ],
+     "movement.": [
+      47
+     ],
+     "Inspired": [
+      48
+     ],
+     "biomechanics,": [
+      50
+     ],
+     "early": [
+      51
+     ],
+     "robotic": [
+      52,
+      78,
+      89
+     ],
+     "studies": [
+      53
+     ],
+     "implemented": [
+      54
+     ],
+     "biarticular": [
+      55,
+      93,
+      122
+     ],
+     "improve": [
+      58
+     ],
+     "efficiency,": [
+      60
+     ],
+     "coordination,": [
+      62
+     ],
+     "positional": [
+      64
+     ],
+     "control,": [
+      65
+     ],
+     "primarily": [
+      66
+     ],
+     "planar": [
+      68
+     ],
+     "or": [
+      69
+     ],
+     "single-joint": [
+      70
+     ],
+     "systems,": [
+      71
+     ],
+     "leaving": [
+      72
+     ],
+     "a": [
+      73,
+      83,
+      88,
+      139
+     ],
+     "gap": [
+      74
+     ],
+     "fully": [
+      76
+     ],
+     "3D": [
+      77
+     ],
+     "legs.": [
+      79
+     ],
+     "Here,": [
+      80
+     ],
+     "we": [
+      81,
+      105
+     ],
+     "present": [
+      82
+     ],
+     "geometry": [
+      84
+     ],
+     "optimization": [
+      85
+     ],
+     "framework": [
+      86
+     ],
+     "for": [
+      87,
+      149,
+      154
+     ],
+     "leg": [
+      90,
+      137
+     ],
+     "incorporating": [
+      91
+     ],
+     "both": [
+      92
+     ],
+     "monoarticular": [
+      95
+     ],
+     "actuators.": [
+      96
+     ],
+     "Using": [
+      97
+     ],
+     "human": [
+      98
+     ],
+     "motion": [
+      99
+     ],
+     "capture": [
+      100
+     ],
+     "data,": [
+      104
+     ],
+     "optimized": [
+      106,
+      136
+     ],
+     "linkage": [
+      108
+     ],
+     "mechanisms": [
+      109
+     ],
+     "so": [
+      110
+     ],
+     "that": [
+      111
+     ],
+     "system": [
+      113
+     ],
+     "maintain": [
+      115
+     ],
+     "required": [
+      117
+     ],
+     "torques": [
+      119
+     ],
+     "while": [
+      120
+     ],
+     "keeping": [
+      121
+     ],
+     "actuator": [
+      123
+     ],
+     "ratios": [
+      126
+     ],
+     "near": [
+      127
+     ],
+     "their": [
+      128
+     ],
+     "optimal": [
+      129
+     ],
+     "values": [
+      130
+     ],
+     "walking": [
+      132,
+      150
+     ],
+     "running.": [
+      134,
+      155
+     ],
+     "The": [
+      135
+     ],
+     "achieved": [
+      138
+     ],
+     "minimum": [
+      140
+     ],
+     "achievable": [
+      141
+     ],
+     "cost": [
+      142
+     ],
+     "transport": [
+      144
+     ],
+     "approximately": [
+      146
+     ],
+     "0.41": [
+      147
+     ],
+     "J/(kg·m)": [
+      148,
+      153
+     ],
+     "0.62": [
+      152
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7133300033",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-12T07:42:16.572039",
+    "created_date": "2026-03-04T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W3007488297",
+    "doi": "https://doi.org/10.1098/rsif.2018.0413",
+    "title": "Biarticular muscles in light of template models, experiments and robotics: a review",
+    "display_name": "Biarticular muscles in light of template models, experiments and robotics: a review",
+    "alternate_titles": [],
+    "relevance_score": 60.786755,
+    "publication_year": 2020,
+    "publication_date": "2020-02-01",
+    "publication_date_precision": "month",
+    "ids": {
+     "openalex": "https://openalex.org/W3007488297",
+     "doi": "https://doi.org/10.1098/rsif.2018.0413",
+     "mag": "3007488297",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/32093540",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/7061696"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1098/rsif.2018.0413",
+     "doi": "https://doi.org/10.1098/rsif.2018.0413",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1098/rsif.2018.0413",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S129150467",
+      "display_name": "Journal of The Royal Society Interface",
+      "issn_l": "1742-5662",
+      "issn": [
+       "1742-5662",
+       "1742-5689"
+      ],
+      "is_oa": false,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-a",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319787",
+      "host_organization_name": "Royal Society",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319787"
+      ],
+      "host_organization_lineage_names": [
+       "Royal Society"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of The Royal Society Interface",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W3007488297"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "review",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://doi.org/10.1098/rsif.2018.0413",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "C. Schumacher",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-9363-3656",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9363-3656"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I31512782",
+        "display_name": "Technische Universität Darmstadt",
+        "ror": "https://ror.org/05n911h24",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "C. Schumacher",
+      "raw_affiliation_strings": [
+       "Lauflabor Locomotion Laboratory, Centre for Cognitive Science, Institute of Sport Science, Technische Universität Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-9363-3656",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lauflabor Locomotion Laboratory, Centre for Cognitive Science, Institute of Sport Science, Technische Universität Darmstadt, Darmstadt, Germany",
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5017524660",
+       "display_name": "Maziar Ahmad Sharbafi",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-5727-7527",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5727-7527"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I31512782",
+        "display_name": "Technische Universität Darmstadt",
+        "ror": "https://ror.org/05n911h24",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "M. Sharbafi",
+      "raw_affiliation_strings": [
+       "Lauflabor Locomotion Laboratory, Centre for Cognitive Science, Institute of Sport Science, Technische Universität Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-5727-7527",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lauflabor Locomotion Laboratory, Centre for Cognitive Science, Institute of Sport Science, Technische Universität Darmstadt, Darmstadt, Germany",
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5015080938",
+       "display_name": "Andre Seyfarth",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8285-2415",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8285-2415"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I31512782",
+        "display_name": "Technische Universität Darmstadt",
+        "ror": "https://ror.org/05n911h24",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "A. Seyfarth",
+      "raw_affiliation_strings": [
+       "Lauflabor Locomotion Laboratory, Centre for Cognitive Science, Institute of Sport Science, Technische Universität Darmstadt, Darmstadt, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-8285-2415",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lauflabor Locomotion Laboratory, Centre for Cognitive Science, Institute of Sport Science, Technische Universität Darmstadt, Darmstadt, Germany",
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5031856694",
+       "display_name": "Christian Rode",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1938-2478",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1938-2478"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I100066346",
+        "display_name": "University of Stuttgart",
+        "ror": "https://ror.org/04vnq7t77",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I100066346"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "C. Rode",
+      "raw_affiliation_strings": [
+       "Motion and Exercise Science, University of Stuttgart, Stuttgart, Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-1938-2478",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Motion and Exercise Science, University of Stuttgart, Stuttgart, Germany",
+        "institution_ids": [
+         "https://openalex.org/I100066346"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I31512782"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.6103,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 68,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.53403141,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 96,
+     "max": 97
+    },
+    "biblio": {
+     "volume": "17",
+     "issue": "163",
+     "first_page": "20180413",
+     "last_page": "20180413"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10879",
+     "display_name": "Robotic Locomotion and Control",
+     "score": 0.9404000043869019,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10879",
+      "display_name": "Robotic Locomotion and Control",
+      "score": 0.9404000043869019,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10784",
+      "display_name": "Muscle activation and electromyography studies",
+      "score": 0.019899999722838402,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2204",
+       "display_name": "Biomedical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11018",
+      "display_name": "Lower Extremity Biomechanics and Pathologies",
+      "score": 0.012299999594688416,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2204",
+       "display_name": "Biomedical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/biarticular-muscles",
+      "display_name": "biarticular muscles",
+      "score": 1.0
+     },
+     {
+      "id": "https://openalex.org/keywords/leg-morphology",
+      "display_name": "leg morphology",
+      "score": 0.7710000276565552
+     },
+     {
+      "id": "https://openalex.org/keywords/locomotion",
+      "display_name": "locomotion",
+      "score": 0.4869999885559082
+     },
+     {
+      "id": "https://openalex.org/keywords/stance-phase",
+      "display_name": "stance phase",
+      "score": 0.6620000004768372
+     },
+     {
+      "id": "https://openalex.org/keywords/balance",
+      "display_name": "balance",
+      "score": 0.5789999961853027
+     },
+     {
+      "id": "https://openalex.org/keywords/swing-phase",
+      "display_name": "swing phase",
+      "score": 0.9769999980926514
+     },
+     {
+      "id": "https://openalex.org/keywords/angular-momentum",
+      "display_name": "angular momentum",
+      "score": 0.5059999823570251
+     },
+     {
+      "id": "https://openalex.org/keywords/energy-transfer",
+      "display_name": "energy transfer",
+      "score": 0.7059999704360962
+     },
+     {
+      "id": "https://openalex.org/keywords/legged-robots",
+      "display_name": "legged robots",
+      "score": 0.7979999780654907
+     },
+     {
+      "id": "https://openalex.org/keywords/assistive-devices",
+      "display_name": "assistive devices",
+      "score": 0.7990000247955322
+     },
+     {
+      "id": "https://openalex.org/keywords/human-experimentation",
+      "display_name": "human experimentation",
+      "score": 0.4429999887943268
+     },
+     {
+      "id": "https://openalex.org/keywords/moment-arm",
+      "display_name": "moment arm",
+      "score": 0.5130000114440918
+     },
+     {
+      "id": "https://openalex.org/keywords/legged-locomotion",
+      "display_name": "legged locomotion",
+      "score": 0.4390000104904175
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C178910020",
+      "wikidata": "https://www.wikidata.org/wiki/Q2211994",
+      "display_name": "Sagittal plane",
+      "level": 2,
+      "score": 0.7307310700416565
+     },
+     {
+      "id": "https://openalex.org/C65655974",
+      "wikidata": "https://www.wikidata.org/wiki/Q14867674",
+      "display_name": "Swing",
+      "level": 2,
+      "score": 0.5147985816001892
+     },
+     {
+      "id": "https://openalex.org/C48209547",
+      "wikidata": "https://www.wikidata.org/wiki/Q1331104",
+      "display_name": "Controllability",
+      "level": 2,
+      "score": 0.5047911405563354
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.470428466796875
+     },
+     {
+      "id": "https://openalex.org/C170700871",
+      "wikidata": "https://www.wikidata.org/wiki/Q193378",
+      "display_name": "Biomechanics",
+      "level": 2,
+      "score": 0.4345693290233612
+     },
+     {
+      "id": "https://openalex.org/C99508421",
+      "wikidata": "https://www.wikidata.org/wiki/Q2678675",
+      "display_name": "Physical medicine and rehabilitation",
+      "level": 1,
+      "score": 0.391155868768692
+     },
+     {
+      "id": "https://openalex.org/C105702510",
+      "wikidata": "https://www.wikidata.org/wiki/Q514",
+      "display_name": "Anatomy",
+      "level": 1,
+      "score": 0.31346142292022705
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.2181263267993927
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.15036562085151672
+     },
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.128942608833313
+     },
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.12138974666595459
+     },
+     {
+      "id": "https://openalex.org/C78519656",
+      "wikidata": "https://www.wikidata.org/wiki/Q101333",
+      "display_name": "Mechanical engineering",
+      "level": 1,
+      "score": 0.07397079467773438
+     },
+     {
+      "id": "https://openalex.org/C28826006",
+      "wikidata": "https://www.wikidata.org/wiki/Q33521",
+      "display_name": "Applied mathematics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D001132",
+      "descriptor_name": "Arm",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D001696",
+      "descriptor_name": "Biomechanical Phenomena",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D007866",
+      "descriptor_name": "Leg",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D012371",
+      "descriptor_name": "Robotics",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D018482",
+      "descriptor_name": "Muscle, Skeletal",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     }
+    ],
+    "locations_count": 4,
+    "locations": [
+     {
+      "id": "doi:10.1098/rsif.2018.0413",
+      "doi": "https://doi.org/10.1098/rsif.2018.0413",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1098/rsif.2018.0413",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S129150467",
+       "display_name": "Journal of The Royal Society Interface",
+       "issn_l": "1742-5662",
+       "issn": [
+        "1742-5662",
+        "1742-5689"
+       ],
+       "is_oa": false,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "dongbi-a",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319787",
+       "host_organization_name": "Royal Society",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319787"
+       ],
+       "host_organization_lineage_names": [
+        "Royal Society"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of The Royal Society Interface",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:7061696",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7061696/",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7061696/pdf/",
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "J R Soc Interface",
+      "raw_type": "Text"
+     },
+     {
+      "id": "pmid:32093540",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/32093540",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of the Royal Society, Interface",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:tubiblio.ulb.tu-darmstadt.de:122335",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://tubiblio.ulb.tu-darmstadt.de/122335/",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4377196390",
+       "display_name": "TUbilio (Technical University of Darmstadt)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I31512782",
+       "host_organization_name": "Technische Universität Darmstadt",
+       "host_organization_lineage": [
+        "https://openalex.org/I31512782"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "Artikel"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1098/rsif.2018.0413",
+     "doi": "https://doi.org/10.1098/rsif.2018.0413",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1098/rsif.2018.0413",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S129150467",
+      "display_name": "Journal of The Royal Society Interface",
+      "issn_l": "1742-5662",
+      "issn": [
+       "1742-5662",
+       "1742-5689"
+      ],
+      "is_oa": false,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-a",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319787",
+      "host_organization_name": "Royal Society",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319787"
+      ],
+      "host_organization_lineage_names": [
+       "Royal Society"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of The Royal Society Interface",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G617942264",
+      "display_name": null,
+      "funder_award_id": "AH307/2-1",
+      "funder_id": "https://openalex.org/F4320320879",
+      "funder_display_name": "Deutsche Forschungsgemeinschaft"
+     },
+     {
+      "id": "https://openalex.org/G7846475008",
+      "display_name": null,
+      "funder_award_id": "SE1042/29-1",
+      "funder_id": "https://openalex.org/F4320320879",
+      "funder_display_name": "Deutsche Forschungsgemeinschaft"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320320879",
+      "display_name": "Deutsche Forschungsgemeinschaft",
+      "ror": "https://ror.org/018mejw64"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W3007488297.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W3007488297.grobid-xml"
+    },
+    "referenced_works_count": 175,
+    "referenced_works": [
+     "https://openalex.org/W73376822",
+     "https://openalex.org/W105798702",
+     "https://openalex.org/W115126155",
+     "https://openalex.org/W115309884",
+     "https://openalex.org/W126255782",
+     "https://openalex.org/W184374695",
+     "https://openalex.org/W188044885",
+     "https://openalex.org/W199714776",
+     "https://openalex.org/W203160026",
+     "https://openalex.org/W645229304",
+     "https://openalex.org/W1591978952",
+     "https://openalex.org/W1601589943",
+     "https://openalex.org/W1931915573",
+     "https://openalex.org/W1932999802",
+     "https://openalex.org/W1967246448",
+     "https://openalex.org/W1969329479",
+     "https://openalex.org/W1970283154",
+     "https://openalex.org/W1974668501",
+     "https://openalex.org/W1975973313",
+     "https://openalex.org/W1976230995",
+     "https://openalex.org/W1976879866",
+     "https://openalex.org/W1976931748",
+     "https://openalex.org/W1980973109",
+     "https://openalex.org/W1982871593",
+     "https://openalex.org/W1986255829",
+     "https://openalex.org/W1989385609",
+     "https://openalex.org/W1993633214",
+     "https://openalex.org/W1995427440",
+     "https://openalex.org/W1997772553",
+     "https://openalex.org/W1998204937",
+     "https://openalex.org/W2000059643",
+     "https://openalex.org/W2002807134",
+     "https://openalex.org/W2005861641",
+     "https://openalex.org/W2006380747",
+     "https://openalex.org/W2008002026",
+     "https://openalex.org/W2008230146",
+     "https://openalex.org/W2008342119",
+     "https://openalex.org/W2009317155",
+     "https://openalex.org/W2010026582",
+     "https://openalex.org/W2011454202",
+     "https://openalex.org/W2013684511",
+     "https://openalex.org/W2013724361",
+     "https://openalex.org/W2016102421",
+     "https://openalex.org/W2017434627",
+     "https://openalex.org/W2022128315",
+     "https://openalex.org/W2025842514",
+     "https://openalex.org/W2026381231",
+     "https://openalex.org/W2029903726",
+     "https://openalex.org/W2031573614",
+     "https://openalex.org/W2032458135",
+     "https://openalex.org/W2034316871",
+     "https://openalex.org/W2036428065",
+     "https://openalex.org/W2036607116",
+     "https://openalex.org/W2040037232",
+     "https://openalex.org/W2040238080",
+     "https://openalex.org/W2044951073",
+     "https://openalex.org/W2049855535",
+     "https://openalex.org/W2054220130",
+     "https://openalex.org/W2054555274",
+     "https://openalex.org/W2062434790",
+     "https://openalex.org/W2065204025",
+     "https://openalex.org/W2066378126",
+     "https://openalex.org/W2069474185",
+     "https://openalex.org/W2069801194",
+     "https://openalex.org/W2070839171",
+     "https://openalex.org/W2071307076",
+     "https://openalex.org/W2075135730",
+     "https://openalex.org/W2077998943",
+     "https://openalex.org/W2078301695",
+     "https://openalex.org/W2078823637",
+     "https://openalex.org/W2081245869",
+     "https://openalex.org/W2084890329",
+     "https://openalex.org/W2086043746",
+     "https://openalex.org/W2086061329",
+     "https://openalex.org/W2087161455",
+     "https://openalex.org/W2088968292",
+     "https://openalex.org/W2090252028",
+     "https://openalex.org/W2091976582",
+     "https://openalex.org/W2093421279",
+     "https://openalex.org/W2094496385",
+     "https://openalex.org/W2094664081",
+     "https://openalex.org/W2095661097",
+     "https://openalex.org/W2097038184",
+     "https://openalex.org/W2097311579",
+     "https://openalex.org/W2097511884",
+     "https://openalex.org/W2109481153",
+     "https://openalex.org/W2110107142",
+     "https://openalex.org/W2113662917",
+     "https://openalex.org/W2114420483",
+     "https://openalex.org/W2117268954",
+     "https://openalex.org/W2118290131",
+     "https://openalex.org/W2120085742",
+     "https://openalex.org/W2122458271",
+     "https://openalex.org/W2122473046",
+     "https://openalex.org/W2124213974",
+     "https://openalex.org/W2129224530",
+     "https://openalex.org/W2130441863",
+     "https://openalex.org/W2135539342",
+     "https://openalex.org/W2136787312",
+     "https://openalex.org/W2136975616",
+     "https://openalex.org/W2138136244",
+     "https://openalex.org/W2138347979",
+     "https://openalex.org/W2138629895",
+     "https://openalex.org/W2145008871",
+     "https://openalex.org/W2146997180",
+     "https://openalex.org/W2150529193",
+     "https://openalex.org/W2152509469",
+     "https://openalex.org/W2152755508",
+     "https://openalex.org/W2153705583",
+     "https://openalex.org/W2154200048",
+     "https://openalex.org/W2155482208",
+     "https://openalex.org/W2157108014",
+     "https://openalex.org/W2157796157",
+     "https://openalex.org/W2160432358",
+     "https://openalex.org/W2161538281",
+     "https://openalex.org/W2162208535",
+     "https://openalex.org/W2165357216",
+     "https://openalex.org/W2167104660",
+     "https://openalex.org/W2168741747",
+     "https://openalex.org/W2169357327",
+     "https://openalex.org/W2169470463",
+     "https://openalex.org/W2170773361",
+     "https://openalex.org/W2172219853",
+     "https://openalex.org/W2207728075",
+     "https://openalex.org/W2211898569",
+     "https://openalex.org/W2266025861",
+     "https://openalex.org/W2290386444",
+     "https://openalex.org/W2300575058",
+     "https://openalex.org/W2302122942",
+     "https://openalex.org/W2328760213",
+     "https://openalex.org/W2340271029",
+     "https://openalex.org/W2341968678",
+     "https://openalex.org/W2396332812",
+     "https://openalex.org/W2402535528",
+     "https://openalex.org/W2410544218",
+     "https://openalex.org/W2461218157",
+     "https://openalex.org/W2470342634",
+     "https://openalex.org/W2499621671",
+     "https://openalex.org/W2531008168",
+     "https://openalex.org/W2539534359",
+     "https://openalex.org/W2550430594",
+     "https://openalex.org/W2570755605",
+     "https://openalex.org/W2571049687",
+     "https://openalex.org/W2573851192",
+     "https://openalex.org/W2576893463",
+     "https://openalex.org/W2586682115",
+     "https://openalex.org/W2611164191",
+     "https://openalex.org/W2616556422",
+     "https://openalex.org/W2623479457",
+     "https://openalex.org/W2736800859",
+     "https://openalex.org/W2744332385",
+     "https://openalex.org/W2763214034",
+     "https://openalex.org/W2765826136",
+     "https://openalex.org/W2768081917",
+     "https://openalex.org/W2771514906",
+     "https://openalex.org/W2772162865",
+     "https://openalex.org/W2783881805",
+     "https://openalex.org/W2785300549",
+     "https://openalex.org/W2790679291",
+     "https://openalex.org/W2809543826",
+     "https://openalex.org/W2851627756",
+     "https://openalex.org/W2876406920",
+     "https://openalex.org/W2884628201",
+     "https://openalex.org/W2888369823",
+     "https://openalex.org/W2891114436",
+     "https://openalex.org/W2892891469",
+     "https://openalex.org/W2901443750",
+     "https://openalex.org/W2912915165",
+     "https://openalex.org/W2914580701",
+     "https://openalex.org/W2945684207",
+     "https://openalex.org/W2946711583",
+     "https://openalex.org/W2979569179",
+     "https://openalex.org/W3025371544",
+     "https://openalex.org/W4211003818",
+     "https://openalex.org/W4239003453"
+    ],
+    "related_works": [
+     "https://openalex.org/W2744787739",
+     "https://openalex.org/W2851627756",
+     "https://openalex.org/W2586682115",
+     "https://openalex.org/W92302486",
+     "https://openalex.org/W2157466291",
+     "https://openalex.org/W2461218157",
+     "https://openalex.org/W2677195449",
+     "https://openalex.org/W2123175188",
+     "https://openalex.org/W2736800859",
+     "https://openalex.org/W2172400152"
+    ],
+    "abstract_inverted_index": {
+     "Leg": [
+      0
+     ],
+     "morphology": [
+      1
+     ],
+     "is": [
+      2,
+      13
+     ],
+     "an": [
+      3,
+      138
+     ],
+     "important": [
+      4
+     ],
+     "outcome": [
+      5
+     ],
+     "of": [
+      6,
+      16,
+      28,
+      35,
+      48,
+      70,
+      102,
+      125,
+      141,
+      160,
+      169
+     ],
+     "evolution.": [
+      7
+     ],
+     "A": [
+      8
+     ],
+     "remarkable": [
+      9
+     ],
+     "morphological": [
+      10
+     ],
+     "leg": [
+      11,
+      127,
+      154
+     ],
+     "feature": [
+      12
+     ],
+     "the": [
+      14,
+      36,
+      68,
+      74,
+      91,
+      122,
+      126,
+      146,
+      164
+     ],
+     "existence": [
+      15
+     ],
+     "biarticular": [
+      17,
+      49,
+      71,
+      84,
+      105,
+      109,
+      142,
+      161,
+      179
+     ],
+     "muscles": [
+      18,
+      72,
+      85,
+      110,
+      143,
+      180
+     ],
+     "that": [
+      19
+     ],
+     "span": [
+      20
+     ],
+     "adjacent": [
+      21
+     ],
+     "joints.": [
+      22
+     ],
+     "Diverse": [
+      23
+     ],
+     "studies": [
+      24,
+      93
+     ],
+     "from": [
+      25
+     ],
+     "different": [
+      26
+     ],
+     "fields": [
+      27
+     ],
+     "research": [
+      29,
+      177
+     ],
+     "suggest": [
+      30
+     ],
+     "a": [
+      31
+     ],
+     "less": [
+      32
+     ],
+     "coherent": [
+      33
+     ],
+     "understanding": [
+      34
+     ],
+     "muscles'": [
+      37
+     ],
+     "functionality": [
+      38
+     ],
+     "in": [
+      39,
+      144
+     ],
+     "cyclic,": [
+      40
+     ],
+     "sagittal": [
+      41
+     ],
+     "plane": [
+      42
+     ],
+     "locomotion.": [
+      43
+     ],
+     "We": [
+      44
+     ],
+     "structured": [
+      45
+     ],
+     "this": [
+      46
+     ],
+     "review": [
+      47
+     ],
+     "muscle": [
+      50
+     ],
+     "function": [
+      51
+     ],
+     "by": [
+      52,
+      117,
+      137
+     ],
+     "reflecting": [
+      53
+     ],
+     "biomechanical": [
+      54
+     ],
+     "template": [
+      55
+     ],
+     "models,": [
+      56
+     ],
+     "human": [
+      57
+     ],
+     "experiments": [
+      58
+     ],
+     "and": [
+      59,
+      79,
+      83,
+      98,
+      104,
+      120,
+      151,
+      156,
+      166,
+      172,
+      187,
+      196
+     ],
+     "robotic": [
+      60
+     ],
+     "system": [
+      61
+     ],
+     "designs.": [
+      62
+     ],
+     "Within": [
+      63
+     ],
+     "these": [
+      64
+     ],
+     "approaches,": [
+      65
+     ],
+     "we": [
+      66
+     ],
+     "surveyed": [
+      67
+     ],
+     "contribution": [
+      69
+     ],
+     "to": [
+      73
+     ],
+     "locomotor": [
+      75,
+      99
+     ],
+     "subfunctions": [
+      76
+     ],
+     "(stance,": [
+      77
+     ],
+     "balance": [
+      78,
+      150
+     ],
+     "swing).": [
+      80
+     ],
+     "While": [
+      81
+     ],
+     "mono-": [
+      82,
+      103
+     ],
+     "do": [
+      86
+     ],
+     "not": [
+      87
+     ],
+     "show": [
+      88
+     ],
+     "physiological": [
+      89
+     ],
+     "differences,": [
+      90
+     ],
+     "reviewed": [
+      92
+     ],
+     "provide": [
+      94
+     ],
+     "evidence": [
+      95
+     ],
+     "for": [
+      96,
+      149,
+      185
+     ],
+     "complementary": [
+      97
+     ],
+     "subfunction-specific": [
+      100
+     ],
+     "contributions": [
+      101
+     ],
+     "muscles.": [
+      106
+     ],
+     "In": [
+      107
+     ],
+     "stance,": [
+      108
+     ],
+     "coordinate": [
+      111
+     ],
+     "joint": [
+      112,
+      129
+     ],
+     "movements,": [
+      113
+     ],
+     "improve": [
+      114,
+      163
+     ],
+     "economy": [
+      115
+     ],
+     "(e.g.": [
+      116
+     ],
+     "transferring": [
+      118
+     ],
+     "energy)": [
+      119
+     ],
+     "secure": [
+      121
+     ],
+     "zig-zag": [
+      123
+     ],
+     "configuration": [
+      124
+     ],
+     "against": [
+      128
+     ],
+     "overextension.": [
+      130
+     ],
+     "These": [
+      131
+     ],
+     "commonly": [
+      132
+     ],
+     "known": [
+      133
+     ],
+     "functions": [
+      134
+     ],
+     "are": [
+      135
+     ],
+     "extended": [
+      136
+     ],
+     "explicit": [
+      139
+     ],
+     "role": [
+      140,
+      184
+     ],
+     "controlling": [
+      145
+     ],
+     "angular": [
+      147
+     ],
+     "momentum": [
+      148
+     ],
+     "swing.": [
+      152
+     ],
+     "Human-like": [
+      153
+     ],
+     "arrangement": [
+      155
+     ],
+     "intrinsic": [
+      157
+     ],
+     "(compliant)": [
+      158
+     ],
+     "properties": [
+      159
+     ],
+     "structures": [
+      162
+     ],
+     "controllability": [
+      165
+     ],
+     "energy": [
+      167
+     ],
+     "efficiency": [
+      168
+     ],
+     "legged": [
+      170
+     ],
+     "robots": [
+      171
+     ],
+     "assistive": [
+      173
+     ],
+     "devices.": [
+      174
+     ],
+     "Future": [
+      175
+     ],
+     "interdisciplinary": [
+      176
+     ],
+     "on": [
+      178
+     ],
+     "should": [
+      181
+     ],
+     "address": [
+      182
+     ],
+     "their": [
+      183
+     ],
+     "sensing": [
+      186
+     ],
+     "control": [
+      188
+     ],
+     "as": [
+      189,
+      191
+     ],
+     "well": [
+      190
+     ],
+     "non-cyclic": [
+      192
+     ],
+     "and/or": [
+      193
+     ],
+     "non-sagittal": [
+      194
+     ],
+     "motions,": [
+      195
+     ],
+     "non-static": [
+      197
+     ],
+     "moment": [
+      198
+     ],
+     "arms.": [
+      199
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3007488297",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 16
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 11
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 7
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 13
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 7
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 12
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-15T07:48:57.085620",
+    "created_date": "2020-03-06T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W3033251493",
+    "doi": null,
+    "title": "CARL – A Compliant Robotic Leg Designed for Human-Like Bipedal Locomotion",
+    "display_name": "CARL – A Compliant Robotic Leg Designed for Human-Like Bipedal Locomotion",
+    "alternate_titles": [],
+    "relevance_score": 52.971085,
+    "publication_year": 2020,
+    "publication_date": "2020-01-01",
+    "publication_date_precision": null,
+    "ids": {
+     "openalex": "https://openalex.org/W3033251493",
+     "mag": "3033251493"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:kluedo.ub.uni-kl.de:5975",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-59751",
+     "pdf_url": "https://kluedo.ub.uni-kl.de/files/5975/thesis.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306402046",
+      "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I153267046",
+      "host_organization_name": "University of Kaiserslautern",
+      "host_organization_lineage": [
+       "https://openalex.org/I153267046"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "doctoralthesis"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W3033251493"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://kluedo.ub.uni-kl.de/files/5975/thesis.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5038079453",
+       "display_name": "Steffen Schütz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7568-6439",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7568-6439"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I153267046",
+        "display_name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I153267046",
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Steffen Schütz",
+      "raw_affiliation_strings": [
+       "Kaiserslautern, Technische Universität Kaiserslautern"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Kaiserslautern, Technische Universität Kaiserslautern",
+        "institution_ids": [
+         "https://openalex.org/I153267046"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5038079453"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I153267046"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 7,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": {
+     "min": 75,
+     "max": 77
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10879",
+     "display_name": "Robotic Locomotion and Control",
+     "score": 0.9984999895095825,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10879",
+      "display_name": "Robotic Locomotion and Control",
+      "score": 0.9984999895095825,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11023",
+      "display_name": "Prosthetics and Rehabilitation Robotics",
+      "score": 0.0010000000474974513,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2204",
+       "display_name": "Biomedical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10868",
+      "display_name": "Soft Robotics and Applications",
+      "score": 9.999999747378752e-05,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2204",
+       "display_name": "Biomedical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/bipedal-locomotion",
+      "display_name": "bipedalism",
+      "score": 0.9509999752044678
+     },
+     {
+      "id": "https://openalex.org/keywords/behavior-based-control",
+      "display_name": "behavior-based control",
+      "score": 0.6460000276565552
+     },
+     {
+      "id": "https://openalex.org/keywords/bio-inspired-control",
+      "display_name": "bio-inspired control",
+      "score": 0.765999972820282
+     },
+     {
+      "id": "https://openalex.org/keywords/prosthetic-foot",
+      "display_name": "prosthetic foot",
+      "score": 0.7319999933242798
+     },
+     {
+      "id": "https://openalex.org/keywords/proprioception",
+      "display_name": "proprioception",
+      "score": 0.7480000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/impedance-control",
+      "display_name": "impedance control",
+      "score": 0.6290000081062317
+     },
+     {
+      "id": "https://openalex.org/keywords/mechatronic-design",
+      "display_name": "mechatronic design",
+      "score": 0.6190000176429749
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C133731056",
+      "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+      "display_name": "Control engineering",
+      "level": 1,
+      "score": 0.5195379853248596
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5154772400856018
+     },
+     {
+      "id": "https://openalex.org/C143733281",
+      "wikidata": "https://www.wikidata.org/wiki/Q372949",
+      "display_name": "Bipedalism",
+      "level": 2,
+      "score": 0.5153209567070007
+     },
+     {
+      "id": "https://openalex.org/C165062768",
+      "wikidata": "https://www.wikidata.org/wiki/Q1145644",
+      "display_name": "Biomimetics",
+      "level": 2,
+      "score": 0.5090241432189941
+     },
+     {
+      "id": "https://openalex.org/C98045186",
+      "wikidata": "https://www.wikidata.org/wiki/Q205663",
+      "display_name": "Process (computing)",
+      "level": 2,
+      "score": 0.5083512663841248
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.4831206500530243
+     },
+     {
+      "id": "https://openalex.org/C63479239",
+      "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+      "display_name": "Robustness (evolution)",
+      "level": 3,
+      "score": 0.4766852855682373
+     },
+     {
+      "id": "https://openalex.org/C34413123",
+      "wikidata": "https://www.wikidata.org/wiki/Q170978",
+      "display_name": "Robotics",
+      "level": 3,
+      "score": 0.45206838846206665
+     },
+     {
+      "id": "https://openalex.org/C177264268",
+      "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+      "display_name": "Set (abstract data type)",
+      "level": 2,
+      "score": 0.44941410422325134
+     },
+     {
+      "id": "https://openalex.org/C151800584",
+      "wikidata": "https://www.wikidata.org/wiki/Q2370000",
+      "display_name": "Gait",
+      "level": 2,
+      "score": 0.44720470905303955
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.43383437395095825
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.3700110912322998
+     },
+     {
+      "id": "https://openalex.org/C111919701",
+      "wikidata": "https://www.wikidata.org/wiki/Q9135",
+      "display_name": "Operating system",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C55493867",
+      "wikidata": "https://www.wikidata.org/wiki/Q7094",
+      "display_name": "Biochemistry",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C185592680",
+      "wikidata": "https://www.wikidata.org/wiki/Q2329",
+      "display_name": "Chemistry",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C42407357",
+      "wikidata": "https://www.wikidata.org/wiki/Q521",
+      "display_name": "Physiology",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C151730666",
+      "wikidata": "https://www.wikidata.org/wiki/Q7205",
+      "display_name": "Paleontology",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C104317684",
+      "wikidata": "https://www.wikidata.org/wiki/Q7187",
+      "display_name": "Gene",
+      "level": 2,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "pmh:oai:kluedo.ub.uni-kl.de:5975",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-59751",
+      "pdf_url": "https://kluedo.ub.uni-kl.de/files/5975/thesis.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306402046",
+       "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I153267046",
+       "host_organization_name": "University of Kaiserslautern",
+       "host_organization_lineage": [
+        "https://openalex.org/I153267046"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "doctoralthesis"
+     },
+     {
+      "id": "mag:3033251493",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://kluedo.ub.uni-kl.de/files/5975/thesis.pdf",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": null
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:kluedo.ub.uni-kl.de:5975",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-59751",
+     "pdf_url": "https://kluedo.ub.uni-kl.de/files/5975/thesis.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306402046",
+      "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I153267046",
+      "host_organization_name": "University of Kaiserslautern",
+      "host_organization_lineage": [
+       "https://openalex.org/I153267046"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "doctoralthesis"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W3033251493.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W3033251493.grobid-xml"
+    },
+    "referenced_works_count": 204,
+    "referenced_works": [
+     "https://openalex.org/W85768427",
+     "https://openalex.org/W105798702",
+     "https://openalex.org/W106551690",
+     "https://openalex.org/W131767668",
+     "https://openalex.org/W134781291",
+     "https://openalex.org/W211888945",
+     "https://openalex.org/W568450144",
+     "https://openalex.org/W1503795831",
+     "https://openalex.org/W1507204978",
+     "https://openalex.org/W1521257674",
+     "https://openalex.org/W1521738998",
+     "https://openalex.org/W1535570778",
+     "https://openalex.org/W1549313501",
+     "https://openalex.org/W1550205633",
+     "https://openalex.org/W1554436968",
+     "https://openalex.org/W1563917366",
+     "https://openalex.org/W1565940040",
+     "https://openalex.org/W1581670545",
+     "https://openalex.org/W1601704323",
+     "https://openalex.org/W1744300241",
+     "https://openalex.org/W1780594828",
+     "https://openalex.org/W1853143499",
+     "https://openalex.org/W1888242447",
+     "https://openalex.org/W1956526995",
+     "https://openalex.org/W1962965017",
+     "https://openalex.org/W1964064577",
+     "https://openalex.org/W1964173271",
+     "https://openalex.org/W1967601103",
+     "https://openalex.org/W1969437976",
+     "https://openalex.org/W1970107898",
+     "https://openalex.org/W1971704225",
+     "https://openalex.org/W1972127093",
+     "https://openalex.org/W1972931062",
+     "https://openalex.org/W1975230295",
+     "https://openalex.org/W1976253484",
+     "https://openalex.org/W1980387813",
+     "https://openalex.org/W1980780059",
+     "https://openalex.org/W1983837564",
+     "https://openalex.org/W1986621758",
+     "https://openalex.org/W1986797587",
+     "https://openalex.org/W1988746402",
+     "https://openalex.org/W1989947877",
+     "https://openalex.org/W1990866293",
+     "https://openalex.org/W1993633214",
+     "https://openalex.org/W1995595901",
+     "https://openalex.org/W1996652980",
+     "https://openalex.org/W2001556607",
+     "https://openalex.org/W2008796702",
+     "https://openalex.org/W2009516289",
+     "https://openalex.org/W2015139079",
+     "https://openalex.org/W2018547972",
+     "https://openalex.org/W2018636891",
+     "https://openalex.org/W2025216728",
+     "https://openalex.org/W2026040367",
+     "https://openalex.org/W2026046095",
+     "https://openalex.org/W2026582138",
+     "https://openalex.org/W2029058516",
+     "https://openalex.org/W2030588472",
+     "https://openalex.org/W2033433965",
+     "https://openalex.org/W2034052310",
+     "https://openalex.org/W2035114803",
+     "https://openalex.org/W2035722033",
+     "https://openalex.org/W2036412313",
+     "https://openalex.org/W2037686067",
+     "https://openalex.org/W2037729465",
+     "https://openalex.org/W2040037232",
+     "https://openalex.org/W2044953135",
+     "https://openalex.org/W2047174209",
+     "https://openalex.org/W2049268291",
+     "https://openalex.org/W2053036469",
+     "https://openalex.org/W2053589959",
+     "https://openalex.org/W2057952125",
+     "https://openalex.org/W2070122598",
+     "https://openalex.org/W2073136132",
+     "https://openalex.org/W2074206144",
+     "https://openalex.org/W2080188165",
+     "https://openalex.org/W2081115468",
+     "https://openalex.org/W2090465025",
+     "https://openalex.org/W2092051982",
+     "https://openalex.org/W2095437523",
+     "https://openalex.org/W2095661097",
+     "https://openalex.org/W2096518025",
+     "https://openalex.org/W2096826446",
+     "https://openalex.org/W2100119371",
+     "https://openalex.org/W2100481084",
+     "https://openalex.org/W2101959596",
+     "https://openalex.org/W2102137012",
+     "https://openalex.org/W2102762991",
+     "https://openalex.org/W2106241592",
+     "https://openalex.org/W2108315391",
+     "https://openalex.org/W2108890480",
+     "https://openalex.org/W2111898076",
+     "https://openalex.org/W2111904757",
+     "https://openalex.org/W2117872137",
+     "https://openalex.org/W2120227089",
+     "https://openalex.org/W2120675177",
+     "https://openalex.org/W2120693140",
+     "https://openalex.org/W2121680738",
+     "https://openalex.org/W2126814366",
+     "https://openalex.org/W2127149351",
+     "https://openalex.org/W2127374107",
+     "https://openalex.org/W2127733921",
+     "https://openalex.org/W2130329603",
+     "https://openalex.org/W2131710095",
+     "https://openalex.org/W2132311651",
+     "https://openalex.org/W2133220762",
+     "https://openalex.org/W2133564875",
+     "https://openalex.org/W2135383324",
+     "https://openalex.org/W2136103510",
+     "https://openalex.org/W2136715573",
+     "https://openalex.org/W2137105909",
+     "https://openalex.org/W2138491562",
+     "https://openalex.org/W2138671676",
+     "https://openalex.org/W2139044388",
+     "https://openalex.org/W2140190473",
+     "https://openalex.org/W2141022958",
+     "https://openalex.org/W2144452746",
+     "https://openalex.org/W2145477224",
+     "https://openalex.org/W2145944877",
+     "https://openalex.org/W2146776346",
+     "https://openalex.org/W2147288676",
+     "https://openalex.org/W2147809815",
+     "https://openalex.org/W2148033465",
+     "https://openalex.org/W2154045375",
+     "https://openalex.org/W2156174987",
+     "https://openalex.org/W2157088971",
+     "https://openalex.org/W2157466291",
+     "https://openalex.org/W2157796157",
+     "https://openalex.org/W2158435142",
+     "https://openalex.org/W2161556708",
+     "https://openalex.org/W2162189406",
+     "https://openalex.org/W2162308125",
+     "https://openalex.org/W2163665518",
+     "https://openalex.org/W2163668399",
+     "https://openalex.org/W2163778434",
+     "https://openalex.org/W2164472100",
+     "https://openalex.org/W2166230296",
+     "https://openalex.org/W2169100281",
+     "https://openalex.org/W2169281296",
+     "https://openalex.org/W2169357327",
+     "https://openalex.org/W2170217103",
+     "https://openalex.org/W2171004532",
+     "https://openalex.org/W2171178105",
+     "https://openalex.org/W2199635002",
+     "https://openalex.org/W2204074139",
+     "https://openalex.org/W2212383095",
+     "https://openalex.org/W2220306460",
+     "https://openalex.org/W2221633012",
+     "https://openalex.org/W2244376584",
+     "https://openalex.org/W2247043290",
+     "https://openalex.org/W2287905185",
+     "https://openalex.org/W2295584263",
+     "https://openalex.org/W2298175437",
+     "https://openalex.org/W2326849350",
+     "https://openalex.org/W2333868129",
+     "https://openalex.org/W2338484618",
+     "https://openalex.org/W2401464433",
+     "https://openalex.org/W2408222512",
+     "https://openalex.org/W2409421274",
+     "https://openalex.org/W2410929490",
+     "https://openalex.org/W2413990562",
+     "https://openalex.org/W2414626330",
+     "https://openalex.org/W2415959992",
+     "https://openalex.org/W2461218157",
+     "https://openalex.org/W2500935832",
+     "https://openalex.org/W2506634534",
+     "https://openalex.org/W2517429145",
+     "https://openalex.org/W2518406665",
+     "https://openalex.org/W2519125098",
+     "https://openalex.org/W2520862336",
+     "https://openalex.org/W2523825243",
+     "https://openalex.org/W2523980053",
+     "https://openalex.org/W2529695652",
+     "https://openalex.org/W2539534359",
+     "https://openalex.org/W2541894311",
+     "https://openalex.org/W2542458831",
+     "https://openalex.org/W2552147079",
+     "https://openalex.org/W2561103423",
+     "https://openalex.org/W2562834555",
+     "https://openalex.org/W2565463332",
+     "https://openalex.org/W2567175418",
+     "https://openalex.org/W2570755605",
+     "https://openalex.org/W2571049687",
+     "https://openalex.org/W2573227850",
+     "https://openalex.org/W2575633813",
+     "https://openalex.org/W2586682115",
+     "https://openalex.org/W2614473310",
+     "https://openalex.org/W2730083658",
+     "https://openalex.org/W2741519841",
+     "https://openalex.org/W2747670665",
+     "https://openalex.org/W2764255492",
+     "https://openalex.org/W2782669991",
+     "https://openalex.org/W2783881805",
+     "https://openalex.org/W2796003758",
+     "https://openalex.org/W2851627756",
+     "https://openalex.org/W2891114436",
+     "https://openalex.org/W2963560370",
+     "https://openalex.org/W3126639737",
+     "https://openalex.org/W4211003818",
+     "https://openalex.org/W4239893356",
+     "https://openalex.org/W4252655862",
+     "https://openalex.org/W4291302063",
+     "https://openalex.org/W6907429173",
+     "https://openalex.org/W6987901613"
+    ],
+    "related_works": [
+     "https://openalex.org/W2783881805",
+     "https://openalex.org/W2970823333",
+     "https://openalex.org/W2009725434",
+     "https://openalex.org/W3019033015",
+     "https://openalex.org/W2461218157",
+     "https://openalex.org/W4282041131",
+     "https://openalex.org/W7008598201",
+     "https://openalex.org/W3124008990",
+     "https://openalex.org/W1993633214"
+    ],
+    "abstract_inverted_index": {
+     "Although": [
+      0,
+      87
+     ],
+     "today’s": [
+      1
+     ],
+     "bipeds": [
+      2
+     ],
+     "are": [
+      3,
+      35,
+      245,
+      266,
+      273,
+      313,
+      431
+     ],
+     "capable": [
+      4
+     ],
+     "of": [
+      5,
+      44,
+      73,
+      99,
+      114,
+      160,
+      200,
+      222,
+      228,
+      285,
+      307,
+      323,
+      329,
+      334,
+      377,
+      422
+     ],
+     "demonstrating": [
+      6
+     ],
+     "impressive": [
+      7
+     ],
+     "locomotion": [
+      8,
+      171
+     ],
+     "skills,": [
+      9
+     ],
+     "in": [
+      10,
+      23,
+      218,
+      437
+     ],
+     "many": [
+      11
+     ],
+     "aspects,": [
+      12
+     ],
+     "there’s": [
+      13
+     ],
+     "still": [
+      14
+     ],
+     "a": [
+      15,
+      82,
+      134,
+      158,
+      191,
+      238,
+      286,
+      295,
+      316,
+      324,
+      327,
+      352,
+      367
+     ],
+     "big": [
+      16
+     ],
+     "gap": [
+      17
+     ],
+     "compared": [
+      18
+     ],
+     "to": [
+      19,
+      29,
+      66,
+      111,
+      126,
+      275,
+      433
+     ],
+     "the": [
+      20,
+      30,
+      53,
+      59,
+      88,
+      97,
+      100,
+      103,
+      112,
+      120,
+      130,
+      140,
+      167,
+      184,
+      198,
+      201,
+      203,
+      206,
+      215,
+      220,
+      226,
+      229,
+      277,
+      283,
+      299,
+      305,
+      321,
+      335,
+      340,
+      348,
+      363,
+      375,
+      378,
+      383,
+      391,
+      397,
+      402,
+      406,
+      412,
+      423,
+      426,
+      434
+     ],
+     "capabilities": [
+      21
+     ],
+     "observed": [
+      22
+     ],
+     "humans.": [
+      24,
+      438
+     ],
+     "Partially,": [
+      25
+     ],
+     "this": [
+      26,
+      137
+     ],
+     "is": [
+      27,
+      108,
+      155,
+      163,
+      188,
+      232,
+      237,
+      292,
+      302,
+      343,
+      372,
+      387,
+      419
+     ],
+     "due": [
+      28
+     ],
+     "deployed": [
+      31
+     ],
+     "control": [
+      32,
+      75,
+      89,
+      172,
+      212,
+      381
+     ],
+     "paradigms": [
+      33
+     ],
+     "that": [
+      34,
+      145,
+      162,
+      195,
+      272,
+      319,
+      359,
+      417
+     ],
+     "mostly": [
+      36,
+      124
+     ],
+     "based": [
+      37
+     ],
+     "on": [
+      38,
+      93,
+      225
+     ],
+     "analytical": [
+      39,
+      42
+     ],
+     "approaches.": [
+      40
+     ],
+     "The": [
+      41,
+      153,
+      235,
+      264,
+      332
+     ],
+     "nature": [
+      43
+     ],
+     "those": [
+      45
+     ],
+     "approaches": [
+      46,
+      76
+     ],
+     "entails": [
+      47
+     ],
+     "strong": [
+      48
+     ],
+     "model": [
+      49
+     ],
+     "dependencies": [
+      50
+     ],
+     "–": [
+      51,
+      61,
+      259,
+      366
+     ],
+     "regarding": [
+      52,
+      389
+     ],
+     "robotic": [
+      54,
+      116,
+      240,
+      288
+     ],
+     "platform": [
+      55
+     ],
+     "as": [
+      56,
+      58,
+      129,
+      148,
+      150,
+      190,
+      337,
+      339
+     ],
+     "well": [
+      57,
+      149,
+      338
+     ],
+     "environment": [
+      60
+     ],
+     "which": [
+      62,
+      81
+     ],
+     "makes": [
+      63
+     ],
+     "them": [
+      64
+     ],
+     "prone": [
+      65
+     ],
+     "unknown": [
+      67
+     ],
+     "disturbances.": [
+      68
+     ],
+     "Recently,": [
+      69
+     ],
+     "an": [
+      70,
+      210
+     ],
+     "increasing": [
+      71
+     ],
+     "number": [
+      72
+     ],
+     "biologically-inspired": [
+      74,
+      168
+     ],
+     "have": [
+      77,
+      122
+     ],
+     "been": [
+      78,
+      123
+     ],
+     "presented": [
+      79
+     ],
+     "from": [
+      80,
+      166,
+      180,
+      197,
+      304,
+      374
+     ],
+     "human-like": [
+      83,
+      370
+     ],
+     "bipedal": [
+      84,
+      170
+     ],
+     "gait": [
+      85,
+      217,
+      371
+     ],
+     "emerges.": [
+      86
+     ],
+     "structures": [
+      90
+     ],
+     "only": [
+      91
+     ],
+     "rely": [
+      92
+     ],
+     "proprioceptive": [
+      94
+     ],
+     "sensory": [
+      95,
+      414
+     ],
+     "information,": [
+      96
+     ],
+     "smoothness": [
+      98
+     ],
+     "motions": [
+      101
+     ],
+     "and": [
+      102,
+      174,
+      205,
+      214,
+      255,
+      356,
+      382,
+      401,
+      428
+     ],
+     "robustness": [
+      104
+     ],
+     "against": [
+      105
+     ],
+     "external": [
+      106
+     ],
+     "disturbances": [
+      107
+     ],
+     "impressive.": [
+      109
+     ],
+     "Due": [
+      110
+     ],
+     "lack": [
+      113
+     ],
+     "suitable": [
+      115,
+      135
+     ],
+     "platforms,": [
+      117
+     ],
+     "until": [
+      118
+     ],
+     "today": [
+      119
+     ],
+     "controllers": [
+      121
+     ],
+     "applied": [
+      125
+     ],
+     "simulations.": [
+      127
+     ],
+     "Therefore,": [
+      128
+     ],
+     "first": [
+      131
+     ],
+     "step": [
+      132
+     ],
+     "towards": [
+      133
+     ],
+     "platform,": [
+      136
+     ],
+     "thesis": [
+      138
+     ],
+     "presents": [
+      139
+     ],
+     "Compliant": [
+      141
+     ],
+     "Robotic": [
+      142
+     ],
+     "Leg": [
+      143
+     ],
+     "(CARL)": [
+      144
+     ],
+     "features": [
+      146
+     ],
+     "mono-": [
+      147,
+      254
+     ],
+     "biarticular": [
+      151,
+      257
+     ],
+     "actuation.": [
+      152
+     ],
+     "design": [
+      154,
+      185
+     ],
+     "driven": [
+      156,
+      246
+     ],
+     "by": [
+      157,
+      176,
+      247,
+      268
+     ],
+     "set": [
+      159
+     ],
+     "core-requirements": [
+      161
+     ],
+     "primarily": [
+      164
+     ],
+     "derived": [
+      165
+     ],
+     "behavior-based": [
+      169,
+      379
+     ],
+     "(B4LC)": [
+      173
+     ],
+     "complemented": [
+      175
+     ],
+     "further": [
+      177
+     ],
+     "functional": [
+      178
+     ],
+     "aspects": [
+      179
+     ],
+     "biomechanical": [
+      181
+     ],
+     "research.": [
+      182
+     ],
+     "Throughout": [
+      183
+     ],
+     "process,": [
+      186
+     ],
+     "CARL": [
+      187,
+      360,
+      386
+     ],
+     "understood": [
+      189
+     ],
+     "unified": [
+      192
+     ],
+     "dynamic": [
+      193
+     ],
+     "system": [
+      194,
+      231,
+      394,
+      404
+     ],
+     "emerges": [
+      196
+     ],
+     "interplay": [
+      199,
+      376
+     ],
+     "mechanics,": [
+      202
+     ],
+     "electronics,": [
+      204
+     ],
+     "control.": [
+      207
+     ],
+     "Thus,": [
+      208
+     ],
+     "having": [
+      209
+     ],
+     "explicit": [
+      211
+     ],
+     "approach": [
+      213
+     ],
+     "respective": [
+      216
+     ],
+     "mind,": [
+      219
+     ],
+     "influence": [
+      221
+     ],
+     "each": [
+      223
+     ],
+     "subsystem": [
+      224
+     ],
+     "characteristics": [
+      227
+     ],
+     "overall": [
+      230,
+      341
+     ],
+     "considered": [
+      233
+     ],
+     "carefully.": [
+      234
+     ],
+     "result": [
+      236
+     ],
+     "planar": [
+      239
+     ],
+     "leg": [
+      241,
+      317
+     ],
+     "whose": [
+      242
+     ],
+     "three": [
+      243,
+      253
+     ],
+     "joints": [
+      244
+     ],
+     "five": [
+      248
+     ],
+     "highly": [
+      249
+     ],
+     "integrated": [
+      250,
+      314
+     ],
+     "linear": [
+      251
+     ],
+     "SEAs–": [
+      252
+     ],
+     "two": [
+      256
+     ],
+     "actuators": [
+      258
+     ],
+     "with": [
+      260,
+      326
+     ],
+     "minimized": [
+      261
+     ],
+     "reflected": [
+      262
+     ],
+     "inertia.": [
+      263
+     ],
+     "SEAs": [
+      265
+     ],
+     "encapsulated": [
+      267
+     ],
+     "FPGA-based": [
+      269
+     ],
+     "embedded": [
+      270
+     ],
+     "nodes": [
+      271
+     ],
+     "designed": [
+      274
+     ],
+     "meet": [
+      276
+     ],
+     "hard": [
+      278
+     ],
+     "application": [
+      279
+     ],
+     "requirements": [
+      280
+     ],
+     "while": [
+      281,
+      409
+     ],
+     "enabling": [
+      282
+     ],
+     "deployment": [
+      284
+     ],
+     "full-featured": [
+      287
+     ],
+     "framework.": [
+      289
+     ],
+     "CARL’s": [
+      290
+     ],
+     "foot": [
+      291,
+      403
+     ],
+     "implemented": [
+      293
+     ],
+     "using": [
+      294
+     ],
+     "COTS": [
+      296
+     ],
+     "prosthetic": [
+      297
+     ],
+     "foot;": [
+      298
+     ],
+     "sensor": [
+      300
+     ],
+     "information": [
+      301
+     ],
+     "obtained": [
+      303
+     ],
+     "deformation": [
+      306
+     ],
+     "its": [
+      308
+     ],
+     "main": [
+      309
+     ],
+     "structure.": [
+      310
+     ],
+     "Both": [
+      311
+     ],
+     "subsystems": [
+      312
+     ],
+     "into": [
+      315
+     ],
+     "structure": [
+      318
+     ],
+     "matches": [
+      320
+     ],
+     "proportions": [
+      322
+     ],
+     "human": [
+      325
+     ],
+     "size": [
+      328
+     ],
+     "1.7": [
+      330
+     ],
+     "m.": [
+      331
+     ],
+     "functionality": [
+      333
+     ],
+     "subsystems,": [
+      336
+     ],
+     "system,": [
+      342
+     ],
+     "validated": [
+      344
+     ],
+     "experimentally.": [
+      345
+     ],
+     "In": [
+      346
+     ],
+     "particular,": [
+      347
+     ],
+     "final": [
+      349
+     ],
+     "experiment": [
+      350
+     ],
+     "demonstrates": [
+      351
+     ],
+     "coordinated": [
+      353
+     ],
+     "walking": [
+      354,
+      380,
+      407
+     ],
+     "motion": [
+      355
+     ],
+     "thereby": [
+      357
+     ],
+     "confirms": [
+      358
+     ],
+     "can": [
+      361,
+      395
+     ],
+     "produce": [
+      362
+     ],
+     "desired": [
+      364,
+      398
+     ],
+     "behavior": [
+      365
+     ],
+     "natural": [
+      368
+     ],
+     "looking,": [
+      369
+     ],
+     "emerging": [
+      373
+     ],
+     "mechatronic": [
+      384
+     ],
+     "system.": [
+      385
+     ],
+     "robust": [
+      388
+     ],
+     "impacts,": [
+      390
+     ],
+     "redundant": [
+      392
+     ],
+     "actuation": [
+      393
+     ],
+     "render": [
+      396
+     ],
+     "joint": [
+      399
+     ],
+     "torques/impedances,": [
+      400
+     ],
+     "supports": [
+      405
+     ],
+     "structurally": [
+      408
+     ],
+     "it": [
+      410
+     ],
+     "provides": [
+      411
+     ],
+     "necessary": [
+      413
+     ],
+     "information.": [
+      415
+     ],
+     "Considering": [
+      416
+     ],
+     "there": [
+      418
+     ],
+     "no": [
+      420
+     ],
+     "movement": [
+      421
+     ],
+     "upper": [
+      424
+     ],
+     "trunk,": [
+      425
+     ],
+     "angle": [
+      427
+     ],
+     "torque": [
+      429
+     ],
+     "profiles": [
+      430
+     ],
+     "comparable": [
+      432
+     ],
+     "ones": [
+      435
+     ],
+     "found": [
+      436
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3033251493",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-14T07:07:11.269271",
+    "created_date": "2020-06-12T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W1674558814",
+    "doi": "https://doi.org/10.26083/tuprints-00003934",
+    "title": "Advancing Musculoskeletal Robot Design for Dynamic and Energy-Efficient Bipedal Locomotion",
+    "display_name": "Advancing Musculoskeletal Robot Design for Dynamic and Energy-Efficient Bipedal Locomotion",
+    "alternate_titles": [],
+    "relevance_score": 52.128967,
+    "publication_year": 2014,
+    "publication_date": "2014-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W1674558814",
+     "doi": "https://doi.org/10.26083/tuprints-00003934",
+     "mag": "1674558814"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:tuprints.ulb.tu-darmstadt.de:3934",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://tuprints.ulb.tu-darmstadt.de/3934/",
+     "pdf_url": "https://tuprints.ulb.tu-darmstadt.de/3934/1/Dissertation_Online.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306401590",
+      "display_name": "Technischen Universität Darmstadt",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I31512782",
+      "host_organization_name": "Technische Universität Darmstadt",
+      "host_organization_lineage": [
+       "https://openalex.org/I31512782"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "info:eu-repo/semantics/doctoralThesis"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W1674558814"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://tuprints.ulb.tu-darmstadt.de/3934/1/Dissertation_Online.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5109923963",
+       "display_name": "Katayon Radkhah",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I31512782",
+        "display_name": "Technische Universität Darmstadt",
+        "ror": "https://ror.org/05n911h24",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I31512782"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Radkhah, Katayon",
+      "raw_affiliation_strings": [
+       "Darmstadt, Techn. Univ",
+       "Darmstadt, Technische Universität Darmstadt"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Darmstadt, Techn. Univ",
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Darmstadt, Technische Universität Darmstadt",
+        "institution_ids": [
+         "https://openalex.org/I31512782"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5109923963"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I31512782"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 8,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": {
+     "min": 79,
+     "max": 80
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10879",
+     "display_name": "Robotic Locomotion and Control",
+     "score": 0.9990000128746033,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10879",
+      "display_name": "Robotic Locomotion and Control",
+      "score": 0.9990000128746033,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11023",
+      "display_name": "Prosthetics and Rehabilitation Robotics",
+      "score": 0.0006000000284984708,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2204",
+       "display_name": "Biomedical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10571",
+      "display_name": "Robotic Mechanisms and Dynamics",
+      "score": 9.999999747378752e-05,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/humanoid-robots",
+      "display_name": "humanoid robots",
+      "score": 0.7089999914169312
+     },
+     {
+      "id": "https://openalex.org/keywords/energy-efficient-locomotion",
+      "display_name": "energy-efficient locomotion",
+      "score": 0.8500000238418579
+     },
+     {
+      "id": "https://openalex.org/keywords/tendon-driven-actuation",
+      "display_name": "tendon-driven actuation",
+      "score": 0.9570000171661377
+     },
+     {
+      "id": "https://openalex.org/keywords/compliant-actuation",
+      "display_name": "compliant actuation",
+      "score": 0.7210000157356262
+     },
+     {
+      "id": "https://openalex.org/keywords/neuromechanics",
+      "display_name": "neuromechanics",
+      "score": 0.7319999933242798
+     },
+     {
+      "id": "https://openalex.org/keywords/running",
+      "display_name": "running",
+      "score": 0.4429999887943268
+     },
+     {
+      "id": "https://openalex.org/keywords/walking",
+      "display_name": "walking",
+      "score": 0.8830000162124634
+     },
+     {
+      "id": "https://openalex.org/keywords/motion-control",
+      "display_name": "motion control",
+      "score": 0.40799999237060547
+     },
+     {
+      "id": "https://openalex.org/keywords/gait-simulation",
+      "display_name": "gait simulation",
+      "score": 0.5139999985694885
+     },
+     {
+      "id": "https://openalex.org/keywords/legged-robot-design",
+      "display_name": "legged robot design",
+      "score": 0.3619999885559082
+     },
+     {
+      "id": "https://openalex.org/keywords/postural-stability",
+      "display_name": "postural stability",
+      "score": 0.6179999709129333
+     },
+     {
+      "id": "https://openalex.org/keywords/motion-planning",
+      "display_name": "motion planning",
+      "score": 0.4180000126361847
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.6778252124786377
+     },
+     {
+      "id": "https://openalex.org/C60692881",
+      "wikidata": "https://www.wikidata.org/wiki/Q584529",
+      "display_name": "Humanoid robot",
+      "level": 3,
+      "score": 0.6327452063560486
+     },
+     {
+      "id": "https://openalex.org/C34413123",
+      "wikidata": "https://www.wikidata.org/wiki/Q170978",
+      "display_name": "Robotics",
+      "level": 3,
+      "score": 0.6273472309112549
+     },
+     {
+      "id": "https://openalex.org/C6101204",
+      "wikidata": "https://www.wikidata.org/wiki/Q7353391",
+      "display_name": "Robot locomotion",
+      "level": 5,
+      "score": 0.5794413089752197
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.49825310707092285
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.48674631118774414
+     },
+     {
+      "id": "https://openalex.org/C143733281",
+      "wikidata": "https://www.wikidata.org/wiki/Q372949",
+      "display_name": "Bipedalism",
+      "level": 2,
+      "score": 0.4637065529823303
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.39336293935775757
+     },
+     {
+      "id": "https://openalex.org/C133731056",
+      "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+      "display_name": "Control engineering",
+      "level": 1,
+      "score": 0.3870971202850342
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.3660743832588196
+     },
+     {
+      "id": "https://openalex.org/C44154836",
+      "wikidata": "https://www.wikidata.org/wiki/Q45045",
+      "display_name": "Simulation",
+      "level": 1,
+      "score": 0.3546334207057953
+     },
+     {
+      "id": "https://openalex.org/C65401140",
+      "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+      "display_name": "Robot control",
+      "level": 4,
+      "score": 0.29968351125717163
+     },
+     {
+      "id": "https://openalex.org/C19966478",
+      "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+      "display_name": "Mobile robot",
+      "level": 3,
+      "score": 0.22947806119918823
+     },
+     {
+      "id": "https://openalex.org/C71924100",
+      "wikidata": "https://www.wikidata.org/wiki/Q11190",
+      "display_name": "Medicine",
+      "level": 0,
+      "score": 0.08087241649627686
+     },
+     {
+      "id": "https://openalex.org/C105702510",
+      "wikidata": "https://www.wikidata.org/wiki/Q514",
+      "display_name": "Anatomy",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "pmh:oai:tuprints.ulb.tu-darmstadt.de:3934",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://tuprints.ulb.tu-darmstadt.de/3934/",
+      "pdf_url": "https://tuprints.ulb.tu-darmstadt.de/3934/1/Dissertation_Online.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306401590",
+       "display_name": "Technischen Universität Darmstadt",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I31512782",
+       "host_organization_name": "Technische Universität Darmstadt",
+       "host_organization_lineage": [
+        "https://openalex.org/I31512782"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "info:eu-repo/semantics/doctoralThesis"
+     },
+     {
+      "id": "doi:10.26083/tuprints-00003934",
+      "doi": "https://doi.org/10.26083/tuprints-00003934",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.26083/tuprints-00003934",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401590",
+       "display_name": "Technischen Universität Darmstadt",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I31512782",
+       "host_organization_name": "Technische Universität Darmstadt",
+       "host_organization_lineage": [
+        "https://openalex.org/I31512782"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Dissertation"
+     },
+     {
+      "id": "mag:1674558814",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://tuprints.ulb.tu-darmstadt.de/3934/",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": null
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:tuprints.ulb.tu-darmstadt.de:3934",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://tuprints.ulb.tu-darmstadt.de/3934/",
+     "pdf_url": "https://tuprints.ulb.tu-darmstadt.de/3934/1/Dissertation_Online.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306401590",
+      "display_name": "Technischen Universität Darmstadt",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I31512782",
+      "host_organization_name": "Technische Universität Darmstadt",
+      "host_organization_lineage": [
+       "https://openalex.org/I31512782"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "info:eu-repo/semantics/doctoralThesis"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W1674558814.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W1674558814.grobid-xml"
+    },
+    "referenced_works_count": 159,
+    "referenced_works": [
+     "https://openalex.org/W49960018",
+     "https://openalex.org/W52121182",
+     "https://openalex.org/W69586344",
+     "https://openalex.org/W126255782",
+     "https://openalex.org/W618254468",
+     "https://openalex.org/W639693478",
+     "https://openalex.org/W1482078423",
+     "https://openalex.org/W1501489882",
+     "https://openalex.org/W1512643643",
+     "https://openalex.org/W1551977735",
+     "https://openalex.org/W1555601014",
+     "https://openalex.org/W1557098279",
+     "https://openalex.org/W1601589943",
+     "https://openalex.org/W1603365166",
+     "https://openalex.org/W1841206395",
+     "https://openalex.org/W1874450194",
+     "https://openalex.org/W1917860510",
+     "https://openalex.org/W1963738487",
+     "https://openalex.org/W1964207498",
+     "https://openalex.org/W1965724465",
+     "https://openalex.org/W1966716675",
+     "https://openalex.org/W1967658982",
+     "https://openalex.org/W1973805002",
+     "https://openalex.org/W1980780059",
+     "https://openalex.org/W1981918565",
+     "https://openalex.org/W1988336009",
+     "https://openalex.org/W1988882685",
+     "https://openalex.org/W1993633214",
+     "https://openalex.org/W1996555579",
+     "https://openalex.org/W1999050977",
+     "https://openalex.org/W2000059643",
+     "https://openalex.org/W2002560324",
+     "https://openalex.org/W2004609114",
+     "https://openalex.org/W2004893601",
+     "https://openalex.org/W2007211950",
+     "https://openalex.org/W2007287009",
+     "https://openalex.org/W2008342119",
+     "https://openalex.org/W2009317155",
+     "https://openalex.org/W2011454202",
+     "https://openalex.org/W2015201597",
+     "https://openalex.org/W2016151044",
+     "https://openalex.org/W2016788083",
+     "https://openalex.org/W2018131017",
+     "https://openalex.org/W2021584144",
+     "https://openalex.org/W2025021079",
+     "https://openalex.org/W2029058516",
+     "https://openalex.org/W2030565537",
+     "https://openalex.org/W2035866398",
+     "https://openalex.org/W2036484113",
+     "https://openalex.org/W2037729465",
+     "https://openalex.org/W2040238080",
+     "https://openalex.org/W2051287096",
+     "https://openalex.org/W2051567001",
+     "https://openalex.org/W2059722453",
+     "https://openalex.org/W2061578829",
+     "https://openalex.org/W2068027769",
+     "https://openalex.org/W2072844052",
+     "https://openalex.org/W2078751797",
+     "https://openalex.org/W2081115468",
+     "https://openalex.org/W2084399420",
+     "https://openalex.org/W2084694071",
+     "https://openalex.org/W2086587468",
+     "https://openalex.org/W2090252028",
+     "https://openalex.org/W2094216338",
+     "https://openalex.org/W2096498654",
+     "https://openalex.org/W2099014033",
+     "https://openalex.org/W2100829017",
+     "https://openalex.org/W2101071909",
+     "https://openalex.org/W2102162941",
+     "https://openalex.org/W2102240748",
+     "https://openalex.org/W2102762991",
+     "https://openalex.org/W2103447784",
+     "https://openalex.org/W2107149337",
+     "https://openalex.org/W2108802682",
+     "https://openalex.org/W2109606373",
+     "https://openalex.org/W2110194613",
+     "https://openalex.org/W2113111527",
+     "https://openalex.org/W2114372896",
+     "https://openalex.org/W2116143174",
+     "https://openalex.org/W2116655729",
+     "https://openalex.org/W2117579709",
+     "https://openalex.org/W2118682820",
+     "https://openalex.org/W2120094623",
+     "https://openalex.org/W2120227089",
+     "https://openalex.org/W2120894685",
+     "https://openalex.org/W2121238134",
+     "https://openalex.org/W2121287102",
+     "https://openalex.org/W2124838131",
+     "https://openalex.org/W2125414868",
+     "https://openalex.org/W2126729486",
+     "https://openalex.org/W2128128307",
+     "https://openalex.org/W2129224530",
+     "https://openalex.org/W2130117525",
+     "https://openalex.org/W2130281033",
+     "https://openalex.org/W2130329603",
+     "https://openalex.org/W2130735781",
+     "https://openalex.org/W2132631312",
+     "https://openalex.org/W2133859362",
+     "https://openalex.org/W2133932631",
+     "https://openalex.org/W2133978851",
+     "https://openalex.org/W2135406175",
+     "https://openalex.org/W2136885272",
+     "https://openalex.org/W2139252876",
+     "https://openalex.org/W2141042553",
+     "https://openalex.org/W2142992961",
+     "https://openalex.org/W2144619676",
+     "https://openalex.org/W2147288676",
+     "https://openalex.org/W2150213474",
+     "https://openalex.org/W2150317946",
+     "https://openalex.org/W2150714400",
+     "https://openalex.org/W2151073730",
+     "https://openalex.org/W2153717729",
+     "https://openalex.org/W2153971851",
+     "https://openalex.org/W2154200048",
+     "https://openalex.org/W2154398789",
+     "https://openalex.org/W2155307968",
+     "https://openalex.org/W2156378823",
+     "https://openalex.org/W2157466291",
+     "https://openalex.org/W2159579472",
+     "https://openalex.org/W2159873858",
+     "https://openalex.org/W2160294605",
+     "https://openalex.org/W2161538281",
+     "https://openalex.org/W2163529379",
+     "https://openalex.org/W2163668399",
+     "https://openalex.org/W2163921174",
+     "https://openalex.org/W2164032318",
+     "https://openalex.org/W2166274628",
+     "https://openalex.org/W2166699596",
+     "https://openalex.org/W2167354091",
+     "https://openalex.org/W2168291627",
+     "https://openalex.org/W2169100281",
+     "https://openalex.org/W2169357327",
+     "https://openalex.org/W2170320699",
+     "https://openalex.org/W2170918662",
+     "https://openalex.org/W2174295199",
+     "https://openalex.org/W2184132226",
+     "https://openalex.org/W2246023205",
+     "https://openalex.org/W2315201678",
+     "https://openalex.org/W2328100157",
+     "https://openalex.org/W2328760213",
+     "https://openalex.org/W2329792395",
+     "https://openalex.org/W2395360036",
+     "https://openalex.org/W2479798338",
+     "https://openalex.org/W2500765555",
+     "https://openalex.org/W2546340494",
+     "https://openalex.org/W2746347769",
+     "https://openalex.org/W2804460409",
+     "https://openalex.org/W3198330646",
+     "https://openalex.org/W4205687208",
+     "https://openalex.org/W4211003818",
+     "https://openalex.org/W4233061490",
+     "https://openalex.org/W4238990946",
+     "https://openalex.org/W4249010688",
+     "https://openalex.org/W4255298361",
+     "https://openalex.org/W7023598244",
+     "https://openalex.org/W7037807940",
+     "https://openalex.org/W7039026899",
+     "https://openalex.org/W7058688247",
+     "https://openalex.org/W7095504330"
+    ],
+    "related_works": [
+     "https://openalex.org/W7131822316",
+     "https://openalex.org/W7056632015",
+     "https://openalex.org/W7037807940",
+     "https://openalex.org/W2164844067",
+     "https://openalex.org/W7058688247",
+     "https://openalex.org/W7095639015",
+     "https://openalex.org/W7110630499",
+     "https://openalex.org/W2247436592",
+     "https://openalex.org/W4282598937"
+    ],
+    "abstract_inverted_index": {
+     "Achieving": [
+      0
+     ],
+     "bipedal": [
+      1,
+      91,
+      169,
+      209,
+      275,
+      775
+     ],
+     "robot": [
+      2,
+      92,
+      297,
+      332,
+      532,
+      776
+     ],
+     "locomotion": [
+      3,
+      93,
+      102,
+      179,
+      555,
+      693
+     ],
+     "performance": [
+      4,
+      8,
+      103,
+      556,
+      657
+     ],
+     "that": [
+      5,
+      95,
+      246,
+      305,
+      330,
+      523,
+      590
+     ],
+     "approaches": [
+      6,
+      229
+     ],
+     "human": [
+      7,
+      150,
+      222,
+      311,
+      547,
+      611,
+      797
+     ],
+     "is": [
+      9,
+      285,
+      324,
+      328,
+      333,
+      415,
+      423,
+      494,
+      521,
+      576,
+      603,
+      627
+     ],
+     "a": [
+      10,
+      46,
+      49,
+      115,
+      196,
+      269,
+      273,
+      299,
+      373,
+      397,
+      426,
+      464,
+      498,
+      560,
+      570,
+      580,
+      636,
+      688
+     ],
+     "challenging": [
+      11
+     ],
+     "research": [
+      12,
+      89
+     ],
+     "topic": [
+      13
+     ],
+     "in": [
+      14,
+      70,
+      73,
+      76,
+      90,
+      126,
+      149,
+      249,
+      254,
+      280,
+      641,
+      667,
+      771,
+      779,
+      786
+     ],
+     "the": [
+      15,
+      31,
+      71,
+      105,
+      120,
+      134,
+      141,
+      200,
+      217,
+      221,
+      234,
+      260,
+      281,
+      310,
+      321,
+      331,
+      347,
+      360,
+      378,
+      383,
+      387,
+      402,
+      434,
+      441,
+      451,
+      454,
+      474,
+      487,
+      503,
+      506,
+      524,
+      530,
+      567,
+      577,
+      592,
+      598,
+      615,
+      624,
+      673,
+      681,
+      685,
+      713,
+      726,
+      732,
+      744,
+      755,
+      759,
+      772,
+      780,
+      794,
+      800,
+      806
+     ],
+     "field": [
+      16,
+      773
+     ],
+     "of": [
+      17,
+      56,
+      88,
+      104,
+      110,
+      168,
+      199,
+      220,
+      259,
+      287,
+      309,
+      351,
+      353,
+      375,
+      404,
+      436,
+      443,
+      453,
+      502,
+      537,
+      566,
+      573,
+      579,
+      597,
+      617,
+      638,
+      680,
+      731,
+      754,
+      774,
+      793,
+      802,
+      808
+     ],
+     "humanoid": [
+      18,
+      37
+     ],
+     "robotics,": [
+      19,
+      240
+     ],
+     "requiring": [
+      20
+     ],
+     "interdisciplinary": [
+      21
+     ],
+     "expertise": [
+      22
+     ],
+     "from": [
+      23,
+      211,
+      230,
+      239,
+      346
+     ],
+     "various": [
+      24,
+      212,
+      510
+     ],
+     "disciplines,": [
+      25
+     ],
+     "including": [
+      26,
+      409,
+      734
+     ],
+     "neuroscience": [
+      27
+     ],
+     "and": [
+      28,
+      53,
+      118,
+      137,
+      146,
+      151,
+      158,
+      177,
+      188,
+      207,
+      215,
+      228,
+      238,
+      292,
+      339,
+      342,
+      386,
+      391,
+      422,
+      440,
+      456,
+      459,
+      463,
+      477,
+      505,
+      512,
+      539,
+      542,
+      588,
+      610,
+      691,
+      704,
+      729,
+      737,
+      748,
+      758,
+      799
+     ],
+     "biomechanics.": [
+      29
+     ],
+     "Despite": [
+      30
+     ],
+     "remarkable": [
+      32
+     ],
+     "results": [
+      33
+     ],
+     "demonstrated": [
+      34,
+      100
+     ],
+     "by": [
+      35,
+      677,
+      752
+     ],
+     "current": [
+      36,
+      86
+     ],
+     "robots---they": [
+      38
+     ],
+     "can": [
+      39,
+      247
+     ],
+     "walk,": [
+      40
+     ],
+     "stand,": [
+      41
+     ],
+     "turn,": [
+      42
+     ],
+     "climb": [
+      43
+     ],
+     "stairs,": [
+      44
+     ],
+     "carry": [
+      45
+     ],
+     "load,": [
+      47
+     ],
+     "push": [
+      48,
+      344
+     ],
+     "cart---the": [
+      50
+     ],
+     "versatility,": [
+      51
+     ],
+     "stability,": [
+      52
+     ],
+     "energy": [
+      54
+     ],
+     "efficiency": [
+      55
+     ],
+     "humans": [
+      57,
+      789
+     ],
+     "have": [
+      58,
+      98
+     ],
+     "not": [
+      59,
+      161
+     ],
+     "yet": [
+      60
+     ],
+     "been": [
+      61,
+      699
+     ],
+     "achieved.": [
+      62
+     ],
+     "However,": [
+      63
+     ],
+     "with": [
+      64,
+      469,
+      635,
+      652
+     ],
+     "robots": [
+      65,
+      170,
+      245
+     ],
+     "entering": [
+      66
+     ],
+     "our": [
+      67,
+      250,
+      364
+     ],
+     "lives,": [
+      68
+     ],
+     "whether": [
+      69
+     ],
+     "workplace,": [
+      72
+     ],
+     "clinics,": [
+      74
+     ],
+     "or": [
+      75,
+      140
+     ],
+     "normal": [
+      77
+     ],
+     "household": [
+      78
+     ],
+     "environments,": [
+      79
+     ],
+     "such": [
+      80,
+      278
+     ],
+     "improvements": [
+      81,
+      785
+     ],
+     "are": [
+      82,
+      155,
+      252,
+      265,
+      517,
+      647,
+      669,
+      716,
+      741,
+      749,
+      765
+     ],
+     "increasingly": [
+      83
+     ],
+     "important.": [
+      84
+     ],
+     "The": [
+      85,
+      144,
+      295,
+      349,
+      446,
+      534,
+      601,
+      632,
+      702
+     ],
+     "state": [
+      87
+     ],
+     "reveals": [
+      94
+     ],
+     "several": [
+      96,
+      643
+     ],
+     "groups": [
+      97,
+      112
+     ],
+     "continuously": [
+      99
+     ],
+     "enhanced": [
+      101,
+      130,
+      175,
+      205
+     ],
+     "developed": [
+      106,
+      447,
+      706
+     ],
+     "robots.": [
+      107
+     ],
+     "But": [
+      108
+     ],
+     "each": [
+      109
+     ],
+     "these": [
+      111,
+      485
+     ],
+     "has": [
+      113,
+      698
+     ],
+     "taken": [
+      114
+     ],
+     "unilateral": [
+      116
+     ],
+     "approach": [
+      117
+     ],
+     "placed": [
+      119
+     ],
+     "focus": [
+      121
+     ],
+     "on": [
+      122,
+      419,
+      425,
+      743
+     ],
+     "only": [
+      123,
+      359
+     ],
+     "one": [
+      124
+     ],
+     "aspect,": [
+      125
+     ],
+     "order": [
+      127
+     ],
+     "to": [
+      128,
+      203,
+      232,
+      241,
+      267,
+      335,
+      432,
+      472,
+      529,
+      605,
+      623,
+      654,
+      720,
+      767,
+      783,
+      805
+     ],
+     "achieve": [
+      129
+     ],
+     "movement": [
+      131
+     ],
+     "abilities;---for": [
+      132
+     ],
+     "instance,": [
+      133
+     ],
+     "motion": [
+      135,
+      186,
+      236,
+      389,
+      564,
+      586,
+      682,
+      760
+     ],
+     "control": [
+      136,
+      392,
+      565,
+      589,
+      761
+     ],
+     "postural": [
+      138
+     ],
+     "stability": [
+      139
+     ],
+     "mechanical": [
+      142,
+      147
+     ],
+     "design.": [
+      143
+     ],
+     "neural": [
+      145
+     ],
+     "systems": [
+      148
+     ],
+     "animal": [
+      152
+     ],
+     "locomotion,": [
+      153,
+      210
+     ],
+     "however,": [
+      154,
+      357
+     ],
+     "strongly": [
+      156
+     ],
+     "coupled": [
+      157
+     ],
+     "should": [
+      159
+     ],
+     "therefore": [
+      160
+     ],
+     "be": [
+      162
+     ],
+     "treated": [
+      163
+     ],
+     "separately.": [
+      164
+     ],
+     "Human-inspired": [
+      165
+     ],
+     "musculoskeletal": [
+      166,
+      274,
+      508
+     ],
+     "design": [
+      167,
+      263,
+      271,
+      369,
+      380,
+      421,
+      746,
+      777,
+      807
+     ],
+     "offers": [
+      171,
+      550
+     ],
+     "great": [
+      172
+     ],
+     "potential": [
+      173,
+      552
+     ],
+     "for": [
+      174,
+      185,
+      272,
+      320,
+      363,
+      382,
+      401,
+      515,
+      553,
+      563,
+      585,
+      649,
+      672,
+      788
+     ],
+     "dynamic": [
+      176,
+      206,
+      289
+     ],
+     "energy-efficient": [
+      178,
+      208,
+      692
+     ],
+     "but": [
+      180,
+      557
+     ],
+     "also": [
+      181,
+      449,
+      558
+     ],
+     "imposes": [
+      182
+     ],
+     "major": [
+      183
+     ],
+     "challenges": [
+      184
+     ],
+     "planning": [
+      187
+     ],
+     "control.": [
+      189
+     ],
+     "In": [
+      190,
+      315,
+      724
+     ],
+     "this": [
+      191,
+      367,
+      395,
+      574,
+      630,
+      708,
+      803
+     ],
+     "thesis,": [
+      192,
+      709
+     ],
+     "we": [
+      193
+     ],
+     "first": [
+      194,
+      674
+     ],
+     "present": [
+      195
+     ],
+     "detailed": [
+      197,
+      594,
+      678
+     ],
+     "review": [
+      198
+     ],
+     "problems": [
+      201
+     ],
+     "related": [
+      202
+     ],
+     "achieving": [
+      204
+     ],
+     "important": [
+      213,
+      546
+     ],
+     "perspectives,": [
+      214
+     ],
+     "examine": [
+      216
+     ],
+     "essential": [
+      218,
+      262
+     ],
+     "properties": [
+      219
+     ],
+     "locomotory": [
+      223
+     ],
+     "apparatus.": [
+      224
+     ],
+     "Subsequently,": [
+      225
+     ],
+     "existing": [
+      226
+     ],
+     "insights": [
+      227,
+      714
+     ],
+     "biomechanics,": [
+      231
+     ],
+     "understand": [
+      233
+     ],
+     "neuromechanical": [
+      235
+     ],
+     "apparatus,": [
+      237
+     ],
+     "develop": [
+      242,
+      268,
+      721
+     ],
+     "more": [
+      243
+     ],
+     "human-like": [
+      244
+     ],
+     "move": [
+      248
+     ],
+     "environment,": [
+      251
+     ],
+     "discussed": [
+      253
+     ],
+     "detail.": [
+      255
+     ],
+     "These": [
+      256,
+      763
+     ],
+     "thorough": [
+      257
+     ],
+     "investigations": [
+      258
+     ],
+     "interrelated": [
+      261
+     ],
+     "decisions": [
+      264
+     ],
+     "used": [
+      266,
+      604
+     ],
+     "novel": [
+      270,
+      368,
+      689
+     ],
+     "robot,": [
+      276,
+      509
+     ],
+     "BioBiped1,": [
+      277
+     ],
+     "that,": [
+      279
+     ],
+     "long": [
+      282,
+      781
+     ],
+     "term,": [
+      283,
+      782
+     ],
+     "it": [
+      284,
+      520
+     ],
+     "capable": [
+      286
+     ],
+     "realizing": [
+      288
+     ],
+     "hopping,": [
+      290
+     ],
+     "running,": [
+      291
+     ],
+     "walking": [
+      293,
+      798
+     ],
+     "motions.": [
+      294,
+      613
+     ],
+     "BioBiped1": [
+      296
+     ],
+     "features": [
+      298
+     ],
+     "highly": [
+      300
+     ],
+     "compliant": [
+      301,
+      466
+     ],
+     "tendon-driven": [
+      302
+     ],
+     "actuation": [
+      303,
+      645
+     ],
+     "system": [
+      304,
+      490
+     ],
+     "mimics": [
+      306
+     ],
+     "key": [
+      307
+     ],
+     "functionalities": [
+      308
+     ],
+     "lower": [
+      312
+     ],
+     "limb": [
+      313
+     ],
+     "system.": [
+      314
+     ],
+     "experiments,": [
+      316
+     ],
+     "BioBiped1's": [
+      317,
+      354
+     ],
+     "locomotor": [
+      318,
+      355
+     ],
+     "function": [
+      319
+     ],
+     "envisioned": [
+      322,
+      384
+     ],
+     "gaits": [
+      323
+     ],
+     "validated": [
+      325,
+      751
+     ],
+     "globally.": [
+      326
+     ],
+     "It": [
+      327,
+      417
+     ],
+     "shown": [
+      329,
+      522
+     ],
+     "able": [
+      334
+     ],
+     "rebound": [
+      336
+     ],
+     "passively,": [
+      337
+     ],
+     "store": [
+      338
+     ],
+     "release": [
+      340
+     ],
+     "energy,": [
+      341
+     ],
+     "actively": [
+      343
+     ],
+     "off": [
+      345
+     ],
+     "ground.": [
+      348
+     ],
+     "proof": [
+      350
+     ],
+     "concept": [
+      352,
+      370,
+      562,
+      602
+     ],
+     "function,": [
+      356
+     ],
+     "marks": [
+      358
+     ],
+     "starting": [
+      361
+     ],
+     "point": [
+      362
+     ],
+     "investigations,": [
+      365
+     ],
+     "since": [
+      366
+     ],
+     "opens": [
+      371
+     ],
+     "up": [
+      372
+     ],
+     "number": [
+      374,
+      637
+     ],
+     "questions": [
+      376
+     ],
+     "regarding": [
+      377
+     ],
+     "required": [
+      379
+     ],
+     "complexity": [
+      381
+     ],
+     "motions": [
+      385
+     ],
+     "appropriate": [
+      388,
+      618
+     ],
+     "generation": [
+      390,
+      587
+     ],
+     "concept.": [
+      393
+     ],
+     "For": [
+      394
+     ],
+     "purpose,": [
+      396
+     ],
+     "simulator": [
+      398
+     ],
+     "specifically": [
+      399
+     ],
+     "designed": [
+      400
+     ],
+     "requirements": [
+      403
+     ],
+     "musculoskeletally": [
+      405
+     ],
+     "actuated": [
+      406,
+      455,
+      538
+     ],
+     "robotic": [
+      407
+     ],
+     "systems,": [
+      408
+     ],
+     "sufficiently": [
+      410,
+      499
+     ],
+     "realistic": [
+      411
+     ],
+     "ground": [
+      412,
+      482
+     ],
+     "reaction": [
+      413
+     ],
+     "forces,": [
+      414
+     ],
+     "developed.": [
+      416,
+      495
+     ],
+     "relies": [
+      418
+     ],
+     "object-oriented": [
+      420
+     ],
+     "based": [
+      424,
+      742
+     ],
+     "numerical": [
+      427
+     ],
+     "solver,": [
+      428
+     ],
+     "without": [
+      429,
+      695
+     ],
+     "model": [
+      430,
+      468,
+      493,
+      526,
+      694
+     ],
+     "switching,": [
+      431
+     ],
+     "enable": [
+      433
+     ],
+     "analysis": [
+      435
+     ],
+     "impact": [
+      437
+     ],
+     "peak": [
+      438
+     ],
+     "forces": [
+      439,
+      479
+     ],
+     "simulation": [
+      442,
+      525,
+      639,
+      679,
+      756
+     ],
+     "flight": [
+      444
+     ],
+     "phases.": [
+      445
+     ],
+     "library": [
+      448
+     ],
+     "contains": [
+      450
+     ],
+     "models": [
+      452,
+      596,
+      703,
+      757
+     ],
+     "passive": [
+      457,
+      540
+     ],
+     "mono-": [
+      458,
+      541,
+      736
+     ],
+     "biarticular": [
+      460,
+      543,
+      665,
+      738
+     ],
+     "elastic": [
+      461
+     ],
+     "tendons": [
+      462
+     ],
+     "penalty-based": [
+      465
+     ],
+     "contact": [
+      467
+     ],
+     "nonlinear": [
+      470,
+      582
+     ],
+     "damping,": [
+      471
+     ],
+     "incorporate": [
+      473
+     ],
+     "collision,": [
+      475
+     ],
+     "friction,": [
+      476
+     ],
+     "stiction": [
+      478
+     ],
+     "occurring": [
+      480
+     ],
+     "during": [
+      481
+     ],
+     "contact.": [
+      483
+     ],
+     "Using": [
+      484
+     ],
+     "components,": [
+      486
+     ],
+     "full": [
+      488
+     ],
+     "multibody": [
+      489
+     ],
+     "(MBS)": [
+      491
+     ],
+     "dynamics": [
+      492,
+      595
+     ],
+     "To": [
+      496
+     ],
+     "ensure": [
+      497
+     ],
+     "similar": [
+      500
+     ],
+     "behavior": [
+      501
+     ],
+     "simulated": [
+      504,
+      700
+     ],
+     "real": [
+      507,
+      531
+     ],
+     "measurements": [
+      511
+     ],
+     "parameter": [
+      513
+     ],
+     "identifications": [
+      514
+     ],
+     "sub-models": [
+      516
+     ],
+     "performed.": [
+      518
+     ],
+     "Finally,": [
+      519
+     ],
+     "behaves": [
+      527
+     ],
+     "similarly": [
+      528
+     ],
+     "platform.": [
+      533
+     ],
+     "intelligent": [
+      535
+     ],
+     "combination": [
+      536
+     ],
+     "tendons,": [
+      544
+     ],
+     "imitating": [
+      545
+     ],
+     "muscle": [
+      548
+     ],
+     "groups,": [
+      549
+     ],
+     "tremendous": [
+      551
+     ],
+     "improved": [
+      554
+     ],
+     "requires": [
+      559
+     ],
+     "sophisticated": [
+      561
+     ],
+     "robot.": [
+      568
+     ],
+     "Therefore,": [
+      569
+     ],
+     "further": [
+      571
+     ],
+     "contribution": [
+      572
+     ],
+     "thesis": [
+      575,
+      633
+     ],
+     "development": [
+      578
+     ],
+     "centralized,": [
+      581
+     ],
+     "model-based": [
+      583
+     ],
+     "method": [
+      584
+     ],
+     "utilizes": [
+      591
+     ],
+     "derived": [
+      593,
+      745
+     ],
+     "implemented": [
+      599
+     ],
+     "actuators.": [
+      600
+     ],
+     "realize": [
+      606
+     ],
+     "both": [
+      607
+     ],
+     "computer-generated": [
+      608
+     ],
+     "hopping": [
+      609
+     ],
+     "jogging": [
+      612
+     ],
+     "Additionally,": [
+      614
+     ],
+     "problem": [
+      616
+     ],
+     "motor-gear": [
+      619
+     ],
+     "unit": [
+      620
+     ],
+     "selection": [
+      621
+     ],
+     "prior": [
+      622
+     ],
+     "robot's": [
+      625
+     ],
+     "construction": [
+      626
+     ],
+     "tackled,": [
+      628
+     ],
+     "using": [
+      629
+     ],
+     "method.": [
+      631,
+      762
+     ],
+     "concludes": [
+      634
+     ],
+     "studies": [
+      640
+     ],
+     "which": [
+      642
+     ],
+     "leg": [
+      644
+     ],
+     "designs": [
+      646
+     ],
+     "examined": [
+      648
+     ],
+     "their": [
+      650
+     ],
+     "optimality": [
+      651
+     ],
+     "regard": [
+      653
+     ],
+     "systematically": [
+      655
+     ],
+     "selected": [
+      656
+     ],
+     "criteria.": [
+      658
+     ],
+     "Furthermore,": [
+      659
+     ],
+     "earlier": [
+      660
+     ],
+     "paradoxical": [
+      661
+     ],
+     "biomechanical": [
+      662
+     ],
+     "findings": [
+      663
+     ],
+     "about": [
+      664
+     ],
+     "muscles": [
+      666
+     ],
+     "running": [
+      668
+     ],
+     "presented": [
+      670
+     ],
+     "and,": [
+      671,
+      778
+     ],
+     "time,": [
+      675
+     ],
+     "investigated": [
+      676
+     ],
+     "dynamics.": [
+      683
+     ],
+     "Exploring": [
+      684
+     ],
+     "Lombard": [
+      686
+     ],
+     "paradox,": [
+      687
+     ],
+     "reduced": [
+      690
+     ],
+     "knee": [
+      696
+     ],
+     "extensor": [
+      697
+     ],
+     "successfully.": [
+      701
+     ],
+     "methods": [
+      705
+     ],
+     "within": [
+      707
+     ],
+     "as": [
+      710,
+      712
+     ],
+     "well": [
+      711
+     ],
+     "gained,": [
+      715
+     ],
+     "already": [
+      717
+     ],
+     "being": [
+      718
+     ],
+     "employed": [
+      719
+     ],
+     "future": [
+      722
+     ],
+     "prototypes.": [
+      723
+     ],
+     "particular,": [
+      725
+     ],
+     "optimal": [
+      727
+     ],
+     "dimensioning": [
+      728
+     ],
+     "setting": [
+      730
+     ],
+     "actuators,": [
+      733
+     ],
+     "all": [
+      735
+     ],
+     "muscle-tendon": [
+      739
+     ],
+     "units,": [
+      740
+     ],
+     "guidelines": [
+      747
+     ],
+     "extensively": [
+      750
+     ],
+     "means": [
+      753
+     ],
+     "developments": [
+      764
+     ],
+     "expected": [
+      766
+     ],
+     "significantly": [
+      768
+     ],
+     "enhance": [
+      769
+     ],
+     "progress": [
+      770
+     ],
+     "drive": [
+      784
+     ],
+     "rehabilitation": [
+      787
+     ],
+     "through": [
+      790
+     ],
+     "an": [
+      791
+     ],
+     "understanding": [
+      792
+     ],
+     "neuromechanics": [
+      795
+     ],
+     "underlying": [
+      796
+     ],
+     "application": [
+      801
+     ],
+     "knowledge": [
+      804
+     ],
+     "prosthetics.": [
+      809
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1674558814",
+    "counts_by_year": [
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2017,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2016,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2015,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2014,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2016-06-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7131822316",
+    "doi": "https://doi.org/10.1098/rsif.2025.0662",
+    "title": "Human-inspired bipedal locomotion: from neuromechanics to mathematical modelling and robotic applications",
+    "display_name": "Human-inspired bipedal locomotion: from neuromechanics to mathematical modelling and robotic applications",
+    "alternate_titles": [],
+    "relevance_score": 45.211056,
+    "publication_year": 2026,
+    "publication_date": "2026-02-25",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7131822316",
+     "doi": "https://doi.org/10.1098/rsif.2025.0662",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/41759187"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1098/rsif.2025.0662",
+     "doi": "https://doi.org/10.1098/rsif.2025.0662",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1098/rsif.2025.0662",
+     "pdf_url": "https://royalsocietypublishing.org/rsif/article-pdf/doi/10.1098/rsif.2025.0662/6114660/rsif.2025.0662.pdf",
+     "source": {
+      "id": "https://openalex.org/S129150467",
+      "display_name": "Journal of The Royal Society Interface",
+      "issn_l": "1742-5662",
+      "issn": [
+       "1742-5662",
+       "1742-5689"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-a",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319787",
+      "host_organization_name": "Royal Society",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319787"
+      ],
+      "host_organization_lineage_names": [
+       "Royal Society"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of the Royal Society Interface",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7131822316"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "review",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "diamond",
+     "oa_url": "https://royalsocietypublishing.org/rsif/article-pdf/doi/10.1098/rsif.2025.0662/6114660/rsif.2025.0662.pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5136425345",
+       "display_name": "Shunsuke Koseki",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3806-4803",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3806-4803"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I201537933",
+        "display_name": "Tohoku University",
+        "ror": "https://ror.org/01dq60k83",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I201537933"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/funding-acquisition",
+        "display_name": "Funding acquisition"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Shunsuke Koseki",
+      "raw_affiliation_strings": [
+       "Tohoku University 1, Sendai, Miyagi Prefecture, Japan"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-3806-4803",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Tohoku University 1, Sendai, Miyagi Prefecture, Japan",
+        "institution_ids": [
+         "https://openalex.org/I201537933"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5060102825",
+       "display_name": "Mitsuhiro Hayashibe",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6179-5706",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6179-5706"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I201537933",
+        "display_name": "Tohoku University",
+        "ror": "https://ror.org/01dq60k83",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I201537933"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Mitsuhiro Hayashibe",
+      "raw_affiliation_strings": [
+       "Tohoku University 1, Sendai, Miyagi Prefecture, Japan"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-6179-5706",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Tohoku University 1, Sendai, Miyagi Prefecture, Japan",
+        "institution_ids": [
+         "https://openalex.org/I201537933"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5072945772",
+       "display_name": "Dai Owaki",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1217-3892",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1217-3892"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I201537933",
+        "display_name": "Tohoku University",
+        "ror": "https://ror.org/01dq60k83",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I201537933"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/funding-acquisition",
+        "display_name": "Funding acquisition"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Dai Owaki",
+      "raw_affiliation_strings": [
+       "Tohoku University 1, Sendai, Miyagi Prefecture, Japan"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-1217-3892",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Tohoku University 1, Sendai, Miyagi Prefecture, Japan",
+        "institution_ids": [
+         "https://openalex.org/I201537933"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5136425345"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I201537933"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 1.0287,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 4,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.7091195,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 98,
+     "max": 99
+    },
+    "biblio": {
+     "volume": "23",
+     "issue": "235",
+     "first_page": "20250662",
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": true,
+    "ai_disclosure": "We declare that ChatGPT was the only AI tool used, and it was used solely to improve the readability and language of the manuscript. The authors created all content, including figures, analyses, interpretations, structure and case studies.",
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10879",
+     "display_name": "Robotic Locomotion and Control",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10879",
+      "display_name": "Robotic Locomotion and Control",
+      "score": 0.9994999766349792,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11023",
+      "display_name": "Prosthetics and Rehabilitation Robotics",
+      "score": 0.00019999999494757503,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2204",
+       "display_name": "Biomedical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10114",
+      "display_name": "Balance, Gait, and Falls Prevention",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3612",
+       "display_name": "Physical Therapy, Sports Therapy and Rehabilitation"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/36",
+       "display_name": "Health Professions"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/4",
+       "display_name": "Health Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/bipedal-locomotion",
+      "display_name": "bipedalism",
+      "score": 0.9670000076293945
+     },
+     {
+      "id": "https://openalex.org/keywords/neuromechanics",
+      "display_name": "neuromechanics",
+      "score": 0.9470000267028809
+     },
+     {
+      "id": "https://openalex.org/keywords/bipedal-robot",
+      "display_name": "biped robot",
+      "score": 0.7990000247955322
+     },
+     {
+      "id": "https://openalex.org/keywords/neural-oscillators",
+      "display_name": "neural oscillators",
+      "score": 0.8709999918937683
+     },
+     {
+      "id": "https://openalex.org/keywords/musculoskeletal-modeling",
+      "display_name": "musculoskeletal modeling",
+      "score": 0.8640000224113464
+     },
+     {
+      "id": "https://openalex.org/keywords/spinal-cord-circuits",
+      "display_name": "spinal cord circuits",
+      "score": 0.9419999718666077
+     },
+     {
+      "id": "https://openalex.org/keywords/locomotor-control",
+      "display_name": "locomotion control",
+      "score": 0.5130000114440918
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C143733281",
+      "wikidata": "https://www.wikidata.org/wiki/Q372949",
+      "display_name": "Bipedalism",
+      "level": 2,
+      "score": 0.6779000163078308
+     },
+     {
+      "id": "https://openalex.org/C34413123",
+      "wikidata": "https://www.wikidata.org/wiki/Q170978",
+      "display_name": "Robotics",
+      "level": 3,
+      "score": 0.6348999738693237
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.5565999746322632
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5508999824523926
+     },
+     {
+      "id": "https://openalex.org/C12713177",
+      "wikidata": "https://www.wikidata.org/wiki/Q1900281",
+      "display_name": "Perspective (graphical)",
+      "level": 2,
+      "score": 0.5091000199317932
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.5090000033378601
+     },
+     {
+      "id": "https://openalex.org/C192209626",
+      "wikidata": "https://www.wikidata.org/wiki/Q190909",
+      "display_name": "Focus (optics)",
+      "level": 2,
+      "score": 0.4715999960899353
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.4359000027179718
+     },
+     {
+      "id": "https://openalex.org/C165062768",
+      "wikidata": "https://www.wikidata.org/wiki/Q1145644",
+      "display_name": "Biomimetics",
+      "level": 2,
+      "score": 0.3779999911785126
+     },
+     {
+      "id": "https://openalex.org/C2775924081",
+      "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+      "display_name": "Control (management)",
+      "level": 2,
+      "score": 0.3698999881744385
+     },
+     {
+      "id": "https://openalex.org/C2777742833",
+      "wikidata": "https://www.wikidata.org/wiki/Q1964083",
+      "display_name": "Reciprocal",
+      "level": 2,
+      "score": 0.33649998903274536
+     },
+     {
+      "id": "https://openalex.org/C66024118",
+      "wikidata": "https://www.wikidata.org/wiki/Q1122506",
+      "display_name": "Computational model",
+      "level": 2,
+      "score": 0.3158999979496002
+     },
+     {
+      "id": "https://openalex.org/C188147891",
+      "wikidata": "https://www.wikidata.org/wiki/Q147638",
+      "display_name": "Cognitive science",
+      "level": 1,
+      "score": 0.30790001153945923
+     },
+     {
+      "id": "https://openalex.org/C199505168",
+      "wikidata": "https://www.wikidata.org/wiki/Q3267529",
+      "display_name": "Evolutionary robotics",
+      "level": 3,
+      "score": 0.3010999858379364
+     },
+     {
+      "id": "https://openalex.org/C139807058",
+      "wikidata": "https://www.wikidata.org/wiki/Q352374",
+      "display_name": "Adaptation (eye)",
+      "level": 2,
+      "score": 0.2922999858856201
+     },
+     {
+      "id": "https://openalex.org/C133731056",
+      "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+      "display_name": "Control engineering",
+      "level": 1,
+      "score": 0.28439998626708984
+     },
+     {
+      "id": "https://openalex.org/C6101204",
+      "wikidata": "https://www.wikidata.org/wiki/Q7353391",
+      "display_name": "Robot locomotion",
+      "level": 5,
+      "score": 0.2621999979019165
+     },
+     {
+      "id": "https://openalex.org/C60940618",
+      "wikidata": "https://www.wikidata.org/wiki/Q7353423",
+      "display_name": "Robotic paradigms",
+      "level": 4,
+      "score": 0.25760000944137573
+     }
+    ],
+    "mesh": [
+     {
+      "descriptor_ui": "D001696",
+      "descriptor_name": "Biomechanical Phenomena",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D006801",
+      "descriptor_name": "Humans",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": false
+     },
+     {
+      "descriptor_ui": "D008124",
+      "descriptor_name": "Locomotion",
+      "qualifier_ui": "Q000502",
+      "qualifier_name": "physiology",
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D008954",
+      "descriptor_name": "Models, Biological",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": true
+     },
+     {
+      "descriptor_ui": "D012371",
+      "descriptor_name": "Robotics",
+      "qualifier_ui": null,
+      "qualifier_name": null,
+      "is_major_topic": true
+     }
+    ],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1098/rsif.2025.0662",
+      "doi": "https://doi.org/10.1098/rsif.2025.0662",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1098/rsif.2025.0662",
+      "pdf_url": "https://royalsocietypublishing.org/rsif/article-pdf/doi/10.1098/rsif.2025.0662/6114660/rsif.2025.0662.pdf",
+      "source": {
+       "id": "https://openalex.org/S129150467",
+       "display_name": "Journal of The Royal Society Interface",
+       "issn_l": "1742-5662",
+       "issn": [
+        "1742-5662",
+        "1742-5689"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "dongbi-a",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319787",
+       "host_organization_name": "Royal Society",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319787"
+       ],
+       "host_organization_lineage_names": [
+        "Royal Society"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of the Royal Society Interface",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmid:41759187",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41759187",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of the Royal Society, Interface",
+      "raw_type": "Journal Article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1098/rsif.2025.0662",
+     "doi": "https://doi.org/10.1098/rsif.2025.0662",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1098/rsif.2025.0662",
+     "pdf_url": "https://royalsocietypublishing.org/rsif/article-pdf/doi/10.1098/rsif.2025.0662/6114660/rsif.2025.0662.pdf",
+     "source": {
+      "id": "https://openalex.org/S129150467",
+      "display_name": "Journal of The Royal Society Interface",
+      "issn_l": "1742-5662",
+      "issn": [
+       "1742-5662",
+       "1742-5689"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "dongbi-a",
+       "jufo-1",
+       "ki-jl-1",
+       "medline",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319787",
+      "host_organization_name": "Royal Society",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319787"
+      ],
+      "host_organization_lineage_names": [
+       "Royal Society"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of the Royal Society Interface",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G7223729498",
+      "display_name": "遷移を伴う広範な速度域の二足歩行・走行運動を再現する反射制御法の確立",
+      "funder_award_id": "24KJ0405",
+      "funder_id": "https://openalex.org/F4320334764",
+      "funder_display_name": "Japan Society for the Promotion of Science"
+     },
+     {
+      "id": "https://openalex.org/G8471435614",
+      "display_name": "Environment Adaptation Mechanisms Decoded from Control of Insect-Peripersonal Space (i-PPS) Through Sensory, Motor, and Brain Interventions",
+      "funder_award_id": "23H00481",
+      "funder_id": "https://openalex.org/F4320334764",
+      "funder_display_name": "Japan Society for the Promotion of Science"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320334764",
+      "display_name": "Japan Society for the Promotion of Science",
+      "ror": "https://ror.org/00hhkn466"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7131822316.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7131822316.grobid-xml"
+    },
+    "referenced_works_count": 185,
+    "referenced_works": [
+     "https://openalex.org/W44204917",
+     "https://openalex.org/W115309884",
+     "https://openalex.org/W582204513",
+     "https://openalex.org/W1050948393",
+     "https://openalex.org/W1484218370",
+     "https://openalex.org/W1491430245",
+     "https://openalex.org/W1519936305",
+     "https://openalex.org/W1868145307",
+     "https://openalex.org/W1964169670",
+     "https://openalex.org/W1967798839",
+     "https://openalex.org/W1969329479",
+     "https://openalex.org/W1972148528",
+     "https://openalex.org/W1973258174",
+     "https://openalex.org/W1974952177",
+     "https://openalex.org/W1976817467",
+     "https://openalex.org/W1979766464",
+     "https://openalex.org/W1979775407",
+     "https://openalex.org/W1982508615",
+     "https://openalex.org/W1982871593",
+     "https://openalex.org/W1983650339",
+     "https://openalex.org/W1985559627",
+     "https://openalex.org/W1991210821",
+     "https://openalex.org/W1995837849",
+     "https://openalex.org/W1996555579",
+     "https://openalex.org/W1996763811",
+     "https://openalex.org/W2008342119",
+     "https://openalex.org/W2009317155",
+     "https://openalex.org/W2011092139",
+     "https://openalex.org/W2013876510",
+     "https://openalex.org/W2014087890",
+     "https://openalex.org/W2017970073",
+     "https://openalex.org/W2018314770",
+     "https://openalex.org/W2026251415",
+     "https://openalex.org/W2027070906",
+     "https://openalex.org/W2029533376",
+     "https://openalex.org/W2033226680",
+     "https://openalex.org/W2036826589",
+     "https://openalex.org/W2038927757",
+     "https://openalex.org/W2042204524",
+     "https://openalex.org/W2046127725",
+     "https://openalex.org/W2048904417",
+     "https://openalex.org/W2049926632",
+     "https://openalex.org/W2050310812",
+     "https://openalex.org/W2050426505",
+     "https://openalex.org/W2054535616",
+     "https://openalex.org/W2060577328",
+     "https://openalex.org/W2061227856",
+     "https://openalex.org/W2063698547",
+     "https://openalex.org/W2064257383",
+     "https://openalex.org/W2068033831",
+     "https://openalex.org/W2069308336",
+     "https://openalex.org/W2071307076",
+     "https://openalex.org/W2072002431",
+     "https://openalex.org/W2078370135",
+     "https://openalex.org/W2081074209",
+     "https://openalex.org/W2083113971",
+     "https://openalex.org/W2083141675",
+     "https://openalex.org/W2087156207",
+     "https://openalex.org/W2087592433",
+     "https://openalex.org/W2090252028",
+     "https://openalex.org/W2092511662",
+     "https://openalex.org/W2095661097",
+     "https://openalex.org/W2098424142",
+     "https://openalex.org/W2098885981",
+     "https://openalex.org/W2101071909",
+     "https://openalex.org/W2103458434",
+     "https://openalex.org/W2107149337",
+     "https://openalex.org/W2113687557",
+     "https://openalex.org/W2116801943",
+     "https://openalex.org/W2116951991",
+     "https://openalex.org/W2117553976",
+     "https://openalex.org/W2122107405",
+     "https://openalex.org/W2125177287",
+     "https://openalex.org/W2126097529",
+     "https://openalex.org/W2126918678",
+     "https://openalex.org/W2128679772",
+     "https://openalex.org/W2132946026",
+     "https://openalex.org/W2133220762",
+     "https://openalex.org/W2135750073",
+     "https://openalex.org/W2136143868",
+     "https://openalex.org/W2141791321",
+     "https://openalex.org/W2143314240",
+     "https://openalex.org/W2143366682",
+     "https://openalex.org/W2147809815",
+     "https://openalex.org/W2149736302",
+     "https://openalex.org/W2149784701",
+     "https://openalex.org/W2155307968",
+     "https://openalex.org/W2155507025",
+     "https://openalex.org/W2156174987",
+     "https://openalex.org/W2156378823",
+     "https://openalex.org/W2158782408",
+     "https://openalex.org/W2159240874",
+     "https://openalex.org/W2161678956",
+     "https://openalex.org/W2163668399",
+     "https://openalex.org/W2164723986",
+     "https://openalex.org/W2166402585",
+     "https://openalex.org/W2167540150",
+     "https://openalex.org/W2168307960",
+     "https://openalex.org/W2169047134",
+     "https://openalex.org/W2169109050",
+     "https://openalex.org/W2169161640",
+     "https://openalex.org/W2171130677",
+     "https://openalex.org/W2171465507",
+     "https://openalex.org/W2171884247",
+     "https://openalex.org/W2172023907",
+     "https://openalex.org/W2196814226",
+     "https://openalex.org/W2199129220",
+     "https://openalex.org/W2216198263",
+     "https://openalex.org/W2267725143",
+     "https://openalex.org/W2277832626",
+     "https://openalex.org/W2289996588",
+     "https://openalex.org/W2293270475",
+     "https://openalex.org/W2328853187",
+     "https://openalex.org/W2337738013",
+     "https://openalex.org/W2395182341",
+     "https://openalex.org/W2470342634",
+     "https://openalex.org/W2493201789",
+     "https://openalex.org/W2516499784",
+     "https://openalex.org/W2517429145",
+     "https://openalex.org/W2519125098",
+     "https://openalex.org/W2542059832",
+     "https://openalex.org/W2542833487",
+     "https://openalex.org/W2553197920",
+     "https://openalex.org/W2569517946",
+     "https://openalex.org/W2573224968",
+     "https://openalex.org/W2595076373",
+     "https://openalex.org/W2602737239",
+     "https://openalex.org/W2663798482",
+     "https://openalex.org/W2749701166",
+     "https://openalex.org/W2775854755",
+     "https://openalex.org/W2791418965",
+     "https://openalex.org/W2797401572",
+     "https://openalex.org/W2802939524",
+     "https://openalex.org/W2884696611",
+     "https://openalex.org/W2891320501",
+     "https://openalex.org/W2891411207",
+     "https://openalex.org/W2897405762",
+     "https://openalex.org/W2923924310",
+     "https://openalex.org/W2926261701",
+     "https://openalex.org/W2957551542",
+     "https://openalex.org/W2972514463",
+     "https://openalex.org/W2978276495",
+     "https://openalex.org/W2979118233",
+     "https://openalex.org/W2979569179",
+     "https://openalex.org/W2993384677",
+     "https://openalex.org/W3003170810",
+     "https://openalex.org/W3005329472",
+     "https://openalex.org/W3007488297",
+     "https://openalex.org/W3024585394",
+     "https://openalex.org/W3089363641",
+     "https://openalex.org/W3090147192",
+     "https://openalex.org/W3097096819",
+     "https://openalex.org/W3108412994",
+     "https://openalex.org/W3120258870",
+     "https://openalex.org/W3127158969",
+     "https://openalex.org/W3130807160",
+     "https://openalex.org/W3134600007",
+     "https://openalex.org/W3157610864",
+     "https://openalex.org/W3160271044",
+     "https://openalex.org/W3162022551",
+     "https://openalex.org/W3173610966",
+     "https://openalex.org/W3193778841",
+     "https://openalex.org/W3214346858",
+     "https://openalex.org/W4205125105",
+     "https://openalex.org/W4213125708",
+     "https://openalex.org/W4231327205",
+     "https://openalex.org/W4289687098",
+     "https://openalex.org/W4309323738",
+     "https://openalex.org/W4315490076",
+     "https://openalex.org/W4317721968",
+     "https://openalex.org/W4378802705",
+     "https://openalex.org/W4385751984",
+     "https://openalex.org/W4385810843",
+     "https://openalex.org/W4391035425",
+     "https://openalex.org/W4391305509",
+     "https://openalex.org/W4394828409",
+     "https://openalex.org/W4399102918",
+     "https://openalex.org/W4401711188",
+     "https://openalex.org/W4402372172",
+     "https://openalex.org/W4406779533",
+     "https://openalex.org/W4407637950",
+     "https://openalex.org/W4407794960",
+     "https://openalex.org/W4408863546",
+     "https://openalex.org/W4413759410",
+     "https://openalex.org/W7140452175"
+    ],
+    "related_works": [
+     "https://openalex.org/W1674558814",
+     "https://openalex.org/W2150765216",
+     "https://openalex.org/W2247436592",
+     "https://openalex.org/W579931743",
+     "https://openalex.org/W3027162719",
+     "https://openalex.org/W205041164",
+     "https://openalex.org/W7070996566",
+     "https://openalex.org/W7058688247",
+     "https://openalex.org/W3205317956",
+     "https://openalex.org/W2517429145"
+    ],
+    "abstract_inverted_index": {
+     "Human": [
+      0
+     ],
+     "bipedal": [
+      1,
+      68,
+      113
+     ],
+     "locomotion": [
+      2,
+      22,
+      25
+     ],
+     "arises": [
+      3
+     ],
+     "from": [
+      4,
+      54,
+      93
+     ],
+     "continuous,": [
+      5
+     ],
+     "closed-loop": [
+      6
+     ],
+     "interactions": [
+      7
+     ],
+     "between": [
+      8,
+      20
+     ],
+     "neural": [
+      9,
+      95
+     ],
+     "control": [
+      10
+     ],
+     "and": [
+      11,
+      23,
+      43,
+      59,
+      76,
+      85,
+      123,
+      140,
+      163
+     ],
+     "biomechanical": [
+      12
+     ],
+     "structure-collectively": [
+      13
+     ],
+     "referred": [
+      14
+     ],
+     "to": [
+      15,
+      61,
+      97,
+      155
+     ],
+     "as": [
+      16,
+      80
+     ],
+     "neuromechanics.": [
+      17
+     ],
+     "The": [
+      18
+     ],
+     "relationship": [
+      19
+     ],
+     "human": [
+      21,
+      41,
+      168
+     ],
+     "robotic": [
+      24,
+      45
+     ],
+     "is": [
+      26
+     ],
+     "deeply": [
+      27
+     ],
+     "interconnected": [
+      28
+     ],
+     "through": [
+      29
+     ],
+     "shared": [
+      30
+     ],
+     "principles": [
+      31
+     ],
+     "of": [
+      32,
+      109,
+      159,
+      167
+     ],
+     "neuromechanics,": [
+      33
+     ],
+     "thereby": [
+      34
+     ],
+     "providing": [
+      35
+     ],
+     "a": [
+      36,
+      63,
+      129
+     ],
+     "comprehensive": [
+      37,
+      130
+     ],
+     "framework": [
+      38
+     ],
+     "for": [
+      39
+     ],
+     "understanding": [
+      40,
+      122,
+      166
+     ],
+     "movement": [
+      42
+     ],
+     "informing": [
+      44
+     ],
+     "system": [
+      46
+     ],
+     "design.": [
+      47
+     ],
+     "In": [
+      48
+     ],
+     "this": [
+      49,
+      145,
+      152
+     ],
+     "review,": [
+      50
+     ],
+     "we": [
+      51,
+      89,
+      105,
+      133
+     ],
+     "synthesize": [
+      52
+     ],
+     "insights": [
+      53
+     ],
+     "neuroscience,": [
+      55
+     ],
+     "biomechanics,": [
+      56
+     ],
+     "computational": [
+      57
+     ],
+     "modelling": [
+      58
+     ],
+     "robotics": [
+      60
+     ],
+     "establish": [
+      62
+     ],
+     "cohesive": [
+      64
+     ],
+     "perspective": [
+      65
+     ],
+     "on": [
+      66,
+      135
+     ],
+     "human-inspired": [
+      67
+     ],
+     "locomotion.": [
+      69,
+      169
+     ],
+     "We": [
+      70
+     ],
+     "begin": [
+      71
+     ],
+     "by": [
+      72
+     ],
+     "outlining": [
+      73
+     ],
+     "essential": [
+      74
+     ],
+     "anatomical": [
+      75
+     ],
+     "physiological": [
+      77
+     ],
+     "principles,": [
+      78
+     ],
+     "such": [
+      79
+     ],
+     "spinal": [
+      81
+     ],
+     "circuits,": [
+      82
+     ],
+     "supraspinal": [
+      83
+     ],
+     "coordination": [
+      84
+     ],
+     "musculoskeletal": [
+      86,
+      99
+     ],
+     "structure.": [
+      87
+     ],
+     "Next,": [
+      88
+     ],
+     "analyse": [
+      90
+     ],
+     "mathematical": [
+      91
+     ],
+     "models-ranging": [
+      92
+     ],
+     "simplified": [
+      94
+     ],
+     "oscillators": [
+      96
+     ],
+     "complex": [
+      98
+     ],
+     "simulations-that": [
+      100
+     ],
+     "formalize": [
+      101
+     ],
+     "these": [
+      102,
+      110
+     ],
+     "mechanisms.": [
+      103
+     ],
+     "Finally,": [
+      104
+     ],
+     "discuss": [
+      106
+     ],
+     "the": [
+      107,
+      157
+     ],
+     "embodiment": [
+      108
+     ],
+     "models": [
+      111
+     ],
+     "in": [
+      112,
+      119
+     ],
+     "robots,": [
+      114
+     ],
+     "which": [
+      115
+     ],
+     "promotes": [
+      116
+     ],
+     "reciprocal": [
+      117
+     ],
+     "advancements": [
+      118
+     ],
+     "both": [
+      120
+     ],
+     "biological": [
+      121
+     ],
+     "engineering": [
+      124
+     ],
+     "innovation.": [
+      125
+     ],
+     "Rather": [
+      126
+     ],
+     "than": [
+      127
+     ],
+     "offering": [
+      128
+     ],
+     "literature": [
+      131
+     ],
+     "survey,": [
+      132
+     ],
+     "focus": [
+      134
+     ],
+     "pivotal": [
+      136
+     ],
+     "developments,": [
+      137
+     ],
+     "emerging": [
+      138
+     ],
+     "trends": [
+      139
+     ],
+     "unresolved": [
+      141
+     ],
+     "questions": [
+      142
+     ],
+     "that": [
+      143
+     ],
+     "shape": [
+      144
+     ],
+     "interdisciplinary": [
+      146
+     ],
+     "domain.": [
+      147
+     ],
+     "By": [
+      148
+     ],
+     "integrating": [
+      149
+     ],
+     "diverse": [
+      150
+     ],
+     "fields,": [
+      151
+     ],
+     "review": [
+      153
+     ],
+     "aims": [
+      154
+     ],
+     "enhance": [
+      156
+     ],
+     "design": [
+      158
+     ],
+     "agile,": [
+      160
+     ],
+     "energy-efficient": [
+      161
+     ],
+     "robots": [
+      162
+     ],
+     "deepen": [
+      164
+     ],
+     "our": [
+      165
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7131822316",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 4
+     }
+    ],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2026-02-28T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

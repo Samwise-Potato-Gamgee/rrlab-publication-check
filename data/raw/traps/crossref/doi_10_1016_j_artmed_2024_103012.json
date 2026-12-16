@@ -1,0 +1,935 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     23
+    ]
+   ],
+   "date-time": "2026-08-23T18:16:16Z",
+   "timestamp": 1787508976940,
+   "version": "build-2736575974"
+  },
+  "reference-count": 70,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "clinicalkey.fr",
+    "clinicalkey.jp",
+    "clinicalkey.es",
+    "clinicalkey.com.au",
+    "clinicalkey.com",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Artificial Intelligence in Medicine"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.artmed.2024.103012",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     12
+    ]
+   ],
+   "date-time": "2024-11-12T11:28:03Z",
+   "timestamp": 1731410883000
+  },
+  "page": "103012",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 11,
+  "special_numbering": "C",
+  "title": [
+   "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation"
+  ],
+  "prefix": "10.1016",
+  "volume": "158",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0004-8180-2167",
+    "authenticated-orcid": false,
+    "given": "Hamza",
+    "family": "Farooq",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2330-4384",
+    "authenticated-orcid": false,
+    "given": "Zuhair",
+    "family": "Zafar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4106-0002",
+    "authenticated-orcid": false,
+    "given": "Ahsan",
+    "family": "Saadat",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7477-1591",
+    "authenticated-orcid": false,
+    "given": "Tariq M.",
+    "family": "Khan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3105-4373",
+    "authenticated-orcid": false,
+    "given": "Shahzaib",
+    "family": "Iqbal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Imran",
+    "family": "Razzak",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.artmed.2024.103012_b1",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.engappai.2024.107995",
+    "article-title": "ESDMR-Net: A lightweight network with expand-squeeze and dual multiscale residual connections for medical image segmentation",
+    "volume": "133",
+    "author": "Khan",
+    "year": "2024",
+    "journal-title": "Eng Appl Artif Intell"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b2",
+    "first-page": "1",
+    "article-title": "RA-Net: Region-aware attention network for skin lesion segmentation",
+    "author": "Naveed",
+    "year": "2024",
+    "journal-title": "Cogn Comput"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b3",
+    "series-title": "2020 international joint conference on neural networks",
+    "first-page": "1",
+    "article-title": "Skin lesion analysis toward accurate detection of melanoma using multistage fully connected residual network",
+    "author": "Razzak",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b4",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compbiomed.2022.106277",
+    "article-title": "Recent trends and advances in fundus image analysis: A review",
+    "author": "Iqbal",
+    "year": "2022",
+    "journal-title": "Comput Biol Med"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b5",
+    "series-title": "Photonics",
+    "first-page": "923",
+    "article-title": "G-Net light: A lightweight modified google-Net for retinal vessel segmentation",
+    "volume": "vol. 9",
+    "author": "Iqbal",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b6",
+    "article-title": "LDMRes-Net: A lightweight neural network for efficient medical image segmentation on IoT and edge devices",
+    "author": "Iqbal",
+    "year": "2023",
+    "journal-title": "IEEE J Biomed Health Inf"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b7",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.inffus.2024.102256",
+    "article-title": "Self-supervised spatial–temporal transformer fusion based federated framework for 4D cardiovascular image segmentation",
+    "volume": "106",
+    "author": "Mazher",
+    "year": "2024",
+    "journal-title": "Inf Fusion"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b8",
+    "unstructured": "Ioffe S, Szegedy C. Batch normalization: Accelerating deep network training by reducing internal covariate shift. In: Proc. int. conf. mach. learn.. vol. 37, 2015, p. 448–56."
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b9",
+    "series-title": "Multi-level context gating of embedded collective knowledge for medical image segmentation",
+    "author": "Asadi-Aghbolaghi",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b10",
+    "series-title": "Medical image computing and computer-assisted intervention–mICCAI 2015: 18th international conference, munich, Germany, October 5-9, 2015, proceedings, part III 18",
+    "first-page": "234",
+    "article-title": "U-net: Convolutional networks for biomedical image segmentation",
+    "author": "Ronneberger",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b11",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/JBHI.2023.3340956",
+    "article-title": "Two-stage self-supervised contrastive learning aided transformer for real-time medical image segmentation",
+    "author": "Qayyum",
+    "year": "2023",
+    "journal-title": "IEEE J Biomed Health Inf"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b12",
+    "series-title": "2018 9th international conference on information technology in medicine and education",
+    "first-page": "327",
+    "article-title": "Weighted res-unet for high-quality retina vessel segmentation",
+    "author": "Xiao",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b13",
+    "series-title": "Recurrent residual convolutional neural network based on u-net (r2u-net) for medical image segmentation",
+    "author": "Alom",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b14",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhao H, Shi J, Qi X, Wang X, Jia J. Pyramid scene parsing network. In: Proceedings of the IEEE conference on computer vision and pattern recognition. 2017, p. 2881–90.",
+    "DOI": "10.1109/CVPR.2017.660"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liu J-J, Hou Q, Cheng M-M, Feng J, Jiang J. A simple pooling-based design for real-time salient object detection. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition. 2019, p. 3917–26.",
+    "DOI": "10.1109/CVPR.2019.00404"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b16",
+    "series-title": "Rethinking atrous convolution for semantic image segmentation",
+    "author": "Chen",
+    "year": "2017"
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.artmed.2024.103012_b17",
+    "doi-asserted-by": "crossref",
+    "first-page": "2281",
+    "DOI": "10.1109/TMI.2019.2903562",
+    "article-title": "Ce-net: Context encoder network for 2d medical image segmentation",
+    "volume": "38",
+    "author": "Gu",
+    "year": "2019",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b18",
+    "doi-asserted-by": "crossref",
+    "first-page": "197",
+    "DOI": "10.1016/j.media.2019.01.012",
+    "article-title": "Attention gated networks: Learning to leverage salient regions in medical images",
+    "volume": "53",
+    "author": "Schlemper",
+    "year": "2019",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b19",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compbiomed.2022.105797",
+    "article-title": "CM-SegNet: A deep learning-based automatic segmentation approach for medical images by combining convolution and multilayer perceptron",
+    "volume": "147",
+    "author": "Xing",
+    "year": "2022",
+    "journal-title": "Comput Biol Med"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b20",
+    "series-title": "An image is worth 16x16 words: Transformers for image recognition at scale",
+    "author": "Dosovitskiy",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b21",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zheng S, Lu J, Zhao H, Zhu X, Luo Z, Wang Y, Fu Y, Feng J, Xiang T, Torr PH, et al. Rethinking semantic segmentation from a sequence-to-sequence perspective with transformers. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition. 2021, p. 6881–90.",
+    "DOI": "10.1109/CVPR46437.2021.00681"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b22",
+    "series-title": "Transunet: Transformers make strong encoders for medical image segmentation",
+    "author": "Chen",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b23",
+    "series-title": "Medical image computing and computer assisted intervention–mICCAI 2021: 24th international conference, strasbourg, France, September 27–October 1, 2021, proceedings, part i 24",
+    "first-page": "14",
+    "article-title": "Transfuse: Fusing transformers and cnns for medical image segmentation",
+    "author": "Zhang",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b24",
+    "article-title": "Transattunet: Multi-level attention-guided u-net with transformer for medical image segmentation",
+    "author": "Chen",
+    "year": "2023",
+    "journal-title": "IEEE Trans Emerg Top Comput Intell"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b25",
+    "series-title": "Nnformer: Interleaved transformer for volumetric segmentation",
+    "author": "Zhou",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b26",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Khan TM, Robles-Kelly A, Naqvi SS. T-Net: A resource-constrained tiny convolutional neural network for medical image segmentation. In: Proceedings of the IEEE/CVF winter conference on applications of computer vision. 2022, p. 644–53.",
+    "DOI": "10.1109/WACV51458.2022.00186"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b27",
+    "series-title": "Medical image computing and computer assisted intervention–mICCAI 2018: 21st international conference, granada, Spain, September 16-20, 2018, proceedings, part II 11",
+    "first-page": "21",
+    "article-title": "Slsdeep: Skin lesion segmentation based on dilated residual and pyramid pooling networks",
+    "author": "Sarker",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b28",
+    "series-title": "Deep learning for skin lesion segmentation",
+    "author": "MiriKharaji",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b29",
+    "first-page": "3",
+    "article-title": "Unet++: A nested u-net architecture for medical image segmentation",
+    "author": "Zhou",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b30",
+    "series-title": "Attention U-Net: Learning where to look for the pancreas",
+    "author": "Oktay",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b31",
+    "series-title": "European conference on computer vision",
+    "first-page": "516",
+    "article-title": "Deit iii: Revenge of the vit",
+    "author": "Touvron",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b32",
+    "series-title": "Polyp-pvt: Polyp segmentation with pyramid vision transformers",
+    "author": "Dong",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b33",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liu Z, Lin Y, Cao Y, Hu H, Wei Y, Zhang Z, Lin S, Guo B. Swin transformer: Hierarchical vision transformer using shifted windows. In: Proceedings of the IEEE/CVF international conference on computer vision. 2021, p. 10012–22.",
+    "DOI": "10.1109/ICCV48922.2021.00986"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b34",
+    "first-page": "12077",
+    "article-title": "SegFormer: Simple and efficient design for semantic segmentation with transformers",
+    "volume": "34",
+    "author": "Xie",
+    "year": "2021",
+    "journal-title": "Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b35",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wang Z, Cun X, Bao J, Zhou W, Liu J, Li H. Uformer: A general u-shaped transformer for image restoration. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition. 2022, p. 17683–93.",
+    "DOI": "10.1109/CVPR52688.2022.01716"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b36",
+    "series-title": "Skin lesion analysis toward melanoma detection: A challenge at the international symposium on biomedical imaging (ISBI) 2016, hosted by the international skin imaging collaboration (ISIC)",
+    "author": "Gutman",
+    "year": "2016"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b37",
+    "series-title": "2018 IEEE 15th international symposium on biomedical imaging",
+    "first-page": "168",
+    "article-title": "Skin lesion analysis toward melanoma detection: A challenge at the 2017 international symposium on biomedical imaging (isbi), hosted by the international skin imaging collaboration (isic)",
+    "author": "Codella",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b38",
+    "series-title": "Skin lesion analysis toward melanoma detection 2018: A challenge hosted by the international skin imaging collaboration (isic)",
+    "author": "Codella",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b39",
+    "series-title": "2013 35th annual international conference of the IEEE engineering in medicine and biology society",
+    "first-page": "5437",
+    "article-title": "PH 2-a dermoscopic image database for research and benchmarking",
+    "author": "Mendonça",
+    "year": "2013"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b40",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.dib.2019.104863",
+    "article-title": "Dataset of breast ultrasound images",
+    "volume": "28",
+    "author": "Al-Dhabyani",
+    "year": "2020",
+    "journal-title": "Data Brief"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b41",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.dib.2019.104863",
+    "article-title": "Dataset of breast ultrasound images",
+    "volume": "28",
+    "author": "Al-Dhabyani",
+    "year": "2020",
+    "journal-title": "Data Brief"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.artmed.2024.103012_b42",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/sdata.2018.161",
+    "article-title": "The HAM10000 dataset, a large collection of multi-source dermatoscopic images of common pigmented skin lesions",
+    "volume": "5",
+    "author": "Tschandl",
+    "year": "2018",
+    "journal-title": "Sci Data"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b43",
+    "series-title": "A survey on deep learning for skin lesion segmentation",
+    "author": "Mirikharaji",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b44",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Azad R, Asadi-Aghbolaghi M, Fathy M, Escalera S. Bi-directional ConvLSTM U-Net with densley connected convolutions. In: Proceedings of the IEEE/CVF international conference on computer vision workshops. 2019.",
+    "DOI": "10.1109/ICCVW.2019.00052"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b45",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2020.101716",
+    "article-title": "Skin lesion segmentation via generative adversarial networks with dual discriminators",
+    "volume": "64",
+    "author": "Lei",
+    "year": "2020",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b46",
+    "series-title": "Deep learn med image anal multimodal learn clin decis support",
+    "article-title": "UNet++: A nested U-Net architecture for medical image segmentation",
+    "author": "Zhou",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b47",
+    "article-title": "FAT-Net: Feature adaptive transformers for automated skin lesion segmentation",
+    "volume": "76",
+    "author": "Wu",
+    "year": "2021",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b48",
+    "series-title": "Computer vision–ECCV 2022 workshops: tel aviv, Israel, October 23–27, 2022, proceedings, part III",
+    "first-page": "205",
+    "article-title": "Swin-unet: Unet-like pure transformer for medical image segmentation",
+    "author": "Cao",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b49",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2022.102357",
+    "article-title": "Fully transformer network for skin lesion analysis",
+    "volume": "77",
+    "author": "He",
+    "year": "2022",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b50",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.eswa.2022.117112",
+    "article-title": "AS-Net: Attention synergy network for skin lesion segmentation",
+    "volume": "201",
+    "author": "Hu",
+    "year": "2022",
+    "journal-title": "Expert Syst Appl"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b51",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compbiomed.2023.106626",
+    "article-title": "DCSAU-Net: A deeper and more compact split-attention U-Net for medical image segmentation",
+    "volume": "154",
+    "author": "Xu",
+    "year": "2023",
+    "journal-title": "Comput Biol Med"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b52",
+    "article-title": "ICL-Net: Global and local inter-pixel correlations learning network for skin lesion segmentation",
+    "author": "Cao",
+    "year": "2022",
+    "journal-title": "IEEE J Biomed Health Inf"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b53",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2021.102293",
+    "article-title": "Ms RED: A novel multi-scale residual encoding and decoding network for skin lesion segmentation",
+    "volume": "75",
+    "author": "Dai",
+    "year": "2022",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b54",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Yang Z, Farsiu S. Directional Connectivity-based Segmentation of Medical Images. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition. 2023, p. 11525–35.",
+    "DOI": "10.1109/CVPR52729.2023.01109"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b55",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.bspc.2021.103077",
+    "article-title": "Attention res-unet with guided decoder for semantic segmentation of brain tumors",
+    "volume": "71",
+    "author": "Maji",
+    "year": "2022",
+    "journal-title": "Biomed Signal Process Control"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b56",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.cmpb.2022.107076",
+    "article-title": "SEACU-Net: Attentive ConvLSTM U-Net with squeeze-and-excitation layer for skin lesion segmentation",
+    "volume": "225",
+    "author": "Jiang",
+    "year": "2022",
+    "journal-title": "Comput Methods Programs Biomed"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b57",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2022.102395",
+    "article-title": "Boundary-aware context neural network for medical image segmentation",
+    "volume": "78",
+    "author": "Wang",
+    "year": "2022",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b58",
+    "article-title": "Semi-automatic segmentation of skin lesions based on superpixels and hybrid texture information",
+    "volume": "77",
+    "author": "Dos Santos",
+    "year": "2022",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.artmed.2024.103012_b59",
+    "doi-asserted-by": "crossref",
+    "first-page": "3008",
+    "DOI": "10.1109/TMI.2020.2983721",
+    "article-title": "CPFNet: Context pyramid fusion network for medical image segmentation",
+    "volume": "39",
+    "author": "Feng",
+    "year": "2020",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b60",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2021.102334",
+    "article-title": "Hyper-fusion network for semi-automatic segmentation of skin lesions",
+    "volume": "76",
+    "author": "Bi",
+    "year": "2022",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b61",
+    "doi-asserted-by": "crossref",
+    "first-page": "78",
+    "DOI": "10.1016/j.patcog.2018.08.001",
+    "article-title": "Step-wise integration of deep class-specific learning for dermoscopic image segmentation",
+    "volume": "85",
+    "author": "Bi",
+    "year": "2019",
+    "journal-title": "Pattern Recognit"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b62",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lin T-Y, Dollár P, Girshick R, He K, Hariharan B, Belongie S. Feature pyramid networks for object detection. In: IEEE conference on computer vision and pattern recognition. CVPR, 2017, p. 2117–25.",
+    "DOI": "10.1109/CVPR.2017.106"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b63",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen L-C, Zhu Y, Papandreou G, Schroff F, Adam H. Encoder-decoder with atrous separable convolution for semantic image segmentation. In: European conference on computer vision. ECCV, 2018, p. 801–18.",
+    "DOI": "10.1007/978-3-030-01234-2_49"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b64",
+    "doi-asserted-by": "crossref",
+    "first-page": "178",
+    "DOI": "10.1016/j.neucom.2018.09.043",
+    "article-title": "Segmentation of breast anatomy for automated whole breast ultrasound images with boundary regularized convolutional encoder-decoder network",
+    "volume": "321",
+    "author": "Lei",
+    "year": "2018",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b65",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fmolb.2021.698334",
+    "article-title": "BGM-Net: Boundary-guided multiscale network for breast lesion segmentation in ultrasound",
+    "volume": "8",
+    "author": "Wu",
+    "year": "2021",
+    "journal-title": "Front Mol Biosci"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b66",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Mehta R, Sivaswamy J. M-Net: A convolutional neural network for deep brain structure segmentation. In: IEEE international symposium on biomedical imaging. ISBI, 2017, p. 437–40.",
+    "DOI": "10.1109/ISBI.2017.7950555"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.artmed.2024.103012_b67",
+    "doi-asserted-by": "crossref",
+    "first-page": "203",
+    "DOI": "10.1038/s41592-020-01008-z",
+    "article-title": "nnU-Net: A self-configuring method for deep learning-based biomedical image segmentation",
+    "volume": "18",
+    "author": "Isensee",
+    "year": "2021",
+    "journal-title": "Nature Methods"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b68",
+    "first-page": "1479",
+    "article-title": "N-Net: A novel dense fully convolutional neural network for thyroid nodule segmentation",
+    "author": "Nie",
+    "year": "2022",
+    "journal-title": "Front Neurosci"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b69",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.bspc.2022.104167",
+    "article-title": "MShNet: Multi-scale feature combined with h-network for medical image segmentation",
+    "volume": "79",
+    "author": "Peng",
+    "year": "2023",
+    "journal-title": "Biomed Signal Process Control"
+   },
+   {
+    "key": "10.1016/j.artmed.2024.103012_b70",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Yang M, Yu K, Zhang C, Li Z, Yang K. Denseaspp for semantic segmentation in street scenes. In: Proceedings of the IEEE conference on computer vision and pattern recognition. 2018, p. 3684–92.",
+    "DOI": "10.1109/CVPR.2018.00388"
+   }
+  ],
+  "container-title": [
+   "Artificial Intelligence in Medicine"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0933365724002549?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0933365724002549?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     2
+    ]
+   ],
+   "date-time": "2025-05-02T16:14:11Z",
+   "timestamp": 1746202451000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0933365724002549"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "references-count": 70,
+  "alternative-id": [
+   "S0933365724002549"
+  ],
+  "URL": "https://doi.org/10.1016/j.artmed.2024.103012",
+  "relation": {},
+  "ISSN": [
+   "0933-3657"
+  ],
+  "issn-type": [
+   {
+    "value": "0933-3657",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Artificial Intelligence in Medicine",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.artmed.2024.103012",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2024 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103012"
+ }
+}

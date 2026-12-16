@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "count": 0,
+  "db_response_time_ms": 112,
+  "page": 1,
+  "per_page": 25,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works with (sicheres arbeiten mit anbaugeraten im autonomen nutzfahrzeugbereich senna) in the title, abstract, or full text",
+   "x_new_oql": "get works with (sicheres arbeiten mit anbaugeraten im autonomen nutzfahrzeugbereich senna) in the title, abstract, or full text",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "fulltext.search",
+      "value": "sicheres arbeiten mit anbaugeraten im autonomen nutzfahrzeugbereich senna",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/works?filter=fulltext.search:sicheres arbeiten mit anbaugeraten im autonomen nutzfahrzeugbereich senna&per_page=25",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [],
+ "group_by": []
+}

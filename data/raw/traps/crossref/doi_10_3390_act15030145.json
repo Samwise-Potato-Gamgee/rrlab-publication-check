@@ -1,0 +1,453 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     1
+    ]
+   ],
+   "date-time": "2026-07-01T16:53:30Z",
+   "timestamp": 1782924810075,
+   "version": "3.54.5"
+  },
+  "reference-count": 28,
+  "publisher": "MDPI AG",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       3
+      ]
+     ],
+     "date-time": "2026-03-03T00:00:00Z",
+     "timestamp": 1772496000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Actuators"
+  ],
+  "DOI": "10.3390/act15030145",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     3
+    ]
+   ],
+   "date-time": "2026-03-03T09:45:12Z",
+   "timestamp": 1772531112000
+  },
+  "page": "145",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Mechanical Design Methodology for a Biarticularly Driven Biped Robot with Complex Joint Geometry"
+  ],
+  "prefix": "10.3390",
+  "volume": "15",
+  "author": [
+   {
+    "given": "Oleksandr",
+    "family": "Sivak",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0721-1172",
+    "authenticated-orcid": false,
+    "given": "Krzysztof",
+    "family": "Mianowski",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Power and Aeronautical Engineering, Warsaw University of Technology, 00-665 Warsaw, Poland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Steffen",
+    "family": "Sch\u00fctz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Applied Engineering Sciences, University of Applied Sciences Kaiserslautern, 67663 Kaiserslautern, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9080-1404",
+    "authenticated-orcid": false,
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science, University of Kaiserslautern-Landau, 67663 Kaiserslautern, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1968",
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     3
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref_1",
+    "doi-asserted-by": "crossref",
+    "first-page": "301",
+    "DOI": "10.1016/0167-9457(89)90037-7",
+    "article-title": "From rotation to translation: Constraints on multi-joint movements and the unique action of bi-articular muscles",
+    "volume": "8",
+    "year": "1989",
+    "journal-title": "Hum. Mov. Sci."
+   },
+   {
+    "key": "ref_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "20180413",
+    "DOI": "10.1098/rsif.2018.0413",
+    "article-title": "Biarticular muscles in light of template models, experiments and robotics: A review",
+    "volume": "17",
+    "author": "Schumacher",
+    "year": "2020",
+    "journal-title": "J. R. Soc. Interface"
+   },
+   {
+    "key": "ref_3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sharbafi, M.A., Rode, C., Kurowski, S., Scholz, D., M\u00f6ckel, R., Radkhah, K., Zhao, G., Rashty, A.M., von Stryk, O., and Seyfarth, A. (2016). A New Biarticular Actuator Design Facilitates Control of Leg Function in BioBiped3, IOP Publishing.",
+    "DOI": "10.1088/1748-3190/11/4/046003"
+   },
+   {
+    "key": "ref_4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Pelit, M.M., Chang, J., and Yamakita, M. (2021, January 12\u201316). Effects of Passive Biarticular Muscles on Walking Performance for Bipedal Robots. Proceedings of the 2021 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Delft, The Netherlands.",
+    "DOI": "10.1109/AIM46487.2021.9517354"
+   },
+   {
+    "key": "ref_5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lahr, D., Yi, H., and Hong, D. (2015, January 2\u20135). Minimizing the Energy Loss of the Bi-Articular Actuation in Bipedal Robots. Proceedings of the 39th Mechanisms and Robotics Conference, International Design Engineering Technical Conferences and Computers and Information in Engineering Conference, Boston, MA, USA.",
+    "DOI": "10.1115/DETC2015-47803"
+   },
+   {
+    "key": "ref_6",
+    "doi-asserted-by": "crossref",
+    "first-page": "104138",
+    "DOI": "10.1016/j.mechmachtheory.2020.104138",
+    "article-title": "Leg design for biped locomotion with mono-articular and bi-articular linear actuation",
+    "volume": "156",
+    "author": "Chevallereau",
+    "year": "2021",
+    "journal-title": "Mech. Mach. Theory"
+   },
+   {
+    "key": "ref_7",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1155/2022/6455182",
+    "article-title": "Design and Optimization of a Planar Biped Leg Based on Direct Drive Linear Actuators",
+    "volume": "2022",
+    "author": "Langard",
+    "year": "2022",
+    "journal-title": "Math. Probl. Eng."
+   },
+   {
+    "key": "ref_8",
+    "unstructured": "Hu, C., Lu, S., Hu, Y., Li, J., and Gao, L. (2025). Optimization, Design and Experiment of Knee Joint Mechanism for Hydraulic Bipedal Robot. Chin. J. Mech. Eng., 100104."
+   },
+   {
+    "key": "ref_9",
+    "unstructured": "Sch\u00fctz, S. (2019). CARL\u2014A Compliant Robotic Leg Designed for Human-like Bipedal Locomotion. [Ph.D. Thesis, Technical University of Kaiserslautern]."
+   },
+   {
+    "key": "ref_10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sch\u00fctz, S., Nejadfard, A., Mianowski, K., Vonwirth, P., and Berns, K. (2017, January 15\u201317). Carl\u2014A compliant robotic leg featuring mono- and biarticular actuation. Proceedings of the 2017 IEEE-RAS 17th International Conference on Humanoid Robotics (Humanoids), Birmingham, UK.",
+    "DOI": "10.1109/HUMANOIDS.2017.8246888"
+   },
+   {
+    "key": "ref_11",
+    "unstructured": "Nejadfard, A., Sch\u00fctz, S., Mianowski, K., Vonwirth, P., and Berns, K. (2018). Moment arm analysis of the biarticular actuators in compliant robotic leg C arl. Proceedings of the Biomimetic and Biohybrid Systems: 7th International Conference, Living Machines 2018, Paris, France, 17\u201320 July 2018, Proceedings 7, Springer."
+   },
+   {
+    "key": "ref_12",
+    "doi-asserted-by": "crossref",
+    "first-page": "066002",
+    "DOI": "10.1088/1748-3190/ab3896",
+    "article-title": "Design of the musculoskeletal leg based on the physiology of mono-articular and biarticular muscles in the human leg",
+    "volume": "14",
+    "author": "Nejadfard",
+    "year": "2019",
+    "journal-title": "Bioinspir. Biomimetics"
+   },
+   {
+    "key": "ref_13",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wojtusch, J., and von Stryk, O. (2015, January 3\u20135). HuMoD\u2014A versatile and open database for the investigation, modeling and simulation of human motion dynamics on actuation level. Proceedings of the 2015 IEEE-RAS 15th International Conference on Humanoid Robots (Humanoids), Seoul, Republic of Korea.",
+    "DOI": "10.1109/HUMANOIDS.2015.7363534"
+   },
+   {
+    "key": "ref_14",
+    "doi-asserted-by": "crossref",
+    "first-page": "e11517",
+    "DOI": "10.1016/j.heliyon.2022.e11517",
+    "article-title": "Dataset of lower extremity joint angles, moments and forces in distance running",
+    "volume": "8",
+    "author": "Mei",
+    "year": "2022",
+    "journal-title": "Heliyon"
+   },
+   {
+    "key": "ref_15",
+    "doi-asserted-by": "crossref",
+    "first-page": "110312",
+    "DOI": "10.1016/j.dib.2024.110312",
+    "article-title": "Dataset of running kinematics, kinetics and muscle activation at different speeds, surface gradients, cadences and with forward trunk lean",
+    "volume": "54",
+    "author": "Meijer",
+    "year": "2024",
+    "journal-title": "Data Brief"
+   },
+   {
+    "key": "ref_16",
+    "doi-asserted-by": "crossref",
+    "first-page": "802",
+    "DOI": "10.1038/s41597-025-05113-6",
+    "article-title": "Dataset of walking and running biomechanics with different step widths across different speeds",
+    "volume": "12",
+    "author": "Wang",
+    "year": "2025",
+    "journal-title": "Sci. Data"
+   },
+   {
+    "key": "ref_17",
+    "doi-asserted-by": "crossref",
+    "first-page": "061001",
+    "DOI": "10.1088/1748-3190/aa806e",
+    "article-title": "Biarticular elements as a contributor to energy efficiency: Biomechanical review and application in bio-inspired robotics",
+    "volume": "12",
+    "author": "Junius",
+    "year": "2017",
+    "journal-title": "Bioinspir. Biomimetics"
+   },
+   {
+    "key": "ref_18",
+    "doi-asserted-by": "crossref",
+    "first-page": "R661",
+    "DOI": "10.1016/j.cub.2022.02.016",
+    "article-title": "Elastic energy storage and the efficiency of movement",
+    "volume": "32",
+    "author": "Labonte",
+    "year": "2022",
+    "journal-title": "Curr. Biol."
+   },
+   {
+    "key": "ref_19",
+    "doi-asserted-by": "crossref",
+    "first-page": "135",
+    "DOI": "10.1117/12.548000",
+    "article-title": "Series Elastic Actuators for legged robots",
+    "volume": "Volume 5422",
+    "author": "Gerhart",
+    "year": "2004",
+    "journal-title": "Proceedings of the Unmanned Ground Vehicle Technology VI"
+   },
+   {
+    "key": "ref_20",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sch\u00fctz, S., Mianowski, K., Kotting, C., Nejadfard, A., Reichardt, M., and Berns, K. (2016, January 12\u201315). RRLAB SEA\u2014A highly integrated compliant actuator with minimised reflected inertia. Proceedings of the 2016 IEEE International Conference on Advanced Intelligent Mechatronics (AIM), Banff, AB, Canada.",
+    "DOI": "10.1109/AIM.2016.7576775"
+   },
+   {
+    "key": "ref_21",
+    "unstructured": "(2026, January 26). TQ Motors ILM-E50x14 BLDC Motor Datasheet. Available online: https://www.tq-group.com/en/products/tq-robodrive/servo-kits/ilm-e50x14/."
+   },
+   {
+    "key": "ref_22",
+    "unstructured": "Pratt, G.A., and Williamson, M.M. (1995, January 5\u20139). Series Elastic Actuators. Proceedings of the 1995 IEEE/RSJ International Conference on Intelligent Robots and Systems. Human Robot Interaction and Cooperative Robots, Pittsburgh, PA, USA."
+   },
+   {
+    "key": "ref_23",
+    "unstructured": "The MathWorks, Inc. (2026, January 26). Simscape Multibody. Available online: https://www.mathworks.com/products/simscape-multibody.html."
+   },
+   {
+    "key": "ref_24",
+    "doi-asserted-by": "crossref",
+    "first-page": "341",
+    "DOI": "10.1023/A:1008202821328",
+    "article-title": "Differential Evolution\u2014A Simple and Efficient Heuristic for Global Optimization over Continuous Spaces",
+    "volume": "11",
+    "author": "Storn",
+    "year": "1997",
+    "journal-title": "J. Glob. Optim."
+   },
+   {
+    "key": "ref_25",
+    "doi-asserted-by": "crossref",
+    "first-page": "1757",
+    "DOI": "10.1007/s10439-025-03735-w",
+    "article-title": "Muscle Moment Arm\u2013Joint Angle Relations in the Hip, Knee, and Ankle: A Visualization of Datasets",
+    "volume": "53",
+    "author": "Chen",
+    "year": "2025",
+    "journal-title": "Ann. Biomed. Eng."
+   },
+   {
+    "key": "ref_26",
+    "doi-asserted-by": "crossref",
+    "first-page": "110",
+    "DOI": "10.1098/rsif.2011.0182",
+    "article-title": "The mechanics and energetics of human walking and running: A joint level perspective",
+    "volume": "9",
+    "author": "Farris",
+    "year": "2012",
+    "journal-title": "J. R. Soc. Interface"
+   },
+   {
+    "key": "ref_27",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kashiri, N., Abate, A., Abram, S.J., Albu-Sch\u00e4ffer, A.O., Clary, P.J., Daley, M., Faraji, S., Furnemont, R., Garabini, M., and Geyer, H. (2018). An overview on principles for energy efficient robot locomotion. Front. Robot. AI, 5.",
+    "DOI": "10.3389/frobt.2018.00129"
+   },
+   {
+    "key": "ref_28",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Riener, R., Rabezzana, L., and Zimmermann, Y. (2023). Do robots outperform humans in human-centered domains?. Front. Robot. AI, 10.",
+    "DOI": "10.3389/frobt.2023.1223946"
+   }
+  ],
+  "container-title": [
+   "Actuators"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2076-0825/15/3/145/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     3
+    ]
+   ],
+   "date-time": "2026-03-03T10:42:18Z",
+   "timestamp": 1772534538000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.mdpi.com/2076-0825/15/3/145"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     3
+    ]
+   ]
+  },
+  "references-count": 28,
+  "journal-issue": {
+   "issue": "3",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      3
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "act15030145"
+  ],
+  "URL": "https://doi.org/10.3390/act15030145",
+  "relation": {},
+  "ISSN": [
+   "2076-0825"
+  ],
+  "issn-type": [
+   {
+    "value": "2076-0825",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     3
+    ]
+   ]
+  }
+ }
+}

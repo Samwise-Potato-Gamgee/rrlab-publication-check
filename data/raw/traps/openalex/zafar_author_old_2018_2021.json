@@ -1,0 +1,5713 @@
+{
+ "meta": {
+  "count": 6,
+  "db_response_time_ms": 28,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get (A5057145250)'s works from 2018–2021",
+   "x_new_oql": "get (A5057145250)'s works from 2018–2021",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "authorships.author.id",
+      "value": "A5057145250"
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2018,
+      "operator": ">="
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2021,
+      "operator": "<="
+     }
+    ]
+   },
+   "url": "/works?filter=authorships.author.id:A5057145250,publication_year:2018-2021&per_page=50",
+   "order": "most cited (age-adjusted) first",
+   "order_default": true
+  },
+  "cost_usd": 0.0001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W2911797222",
+   "doi": "https://doi.org/10.1109/humanoids.2018.8624975",
+   "title": "Automatic Assessment of Human Personality Traits: A Step Towards Intelligent Human-Robot Interaction",
+   "display_name": "Automatic Assessment of Human Personality Traits: A Step Towards Intelligent Human-Robot Interaction",
+   "alternate_titles": [],
+   "publication_year": 2018,
+   "publication_date": "2018-11-01",
+   "publication_date_precision": "month",
+   "ids": {
+    "openalex": "https://openalex.org/W2911797222",
+    "doi": "https://doi.org/10.1109/humanoids.2018.8624975",
+    "mag": "2911797222"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1109/humanoids.2018.8624975",
+    "doi": "https://doi.org/10.1109/humanoids.2018.8624975",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/humanoids.2018.8624975",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363608580",
+     "display_name": "IEEE-RAS International Conference on Humanoid Robots (Humanoids)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2018 IEEE-RAS 18th International Conference on Humanoid Robots (Humanoids)",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4241755413",
+     "display_name": "2018 IEEE-RAS 18th International Conference on Humanoid Robots (Humanoids)",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2911797222",
+    "https://openalex.org/W4241755413"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, Technische Universitaet Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, Technische Universitaet Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5084036802",
+      "display_name": "Sarwar Hussain Paplu",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Sarwar Hussain Paplu",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, Technische Universitaet Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, Technische Universitaet Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, Technische Universitaet Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, Technische Universitaet Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.5689,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 19,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.72065454,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 86,
+    "max": 87
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "9"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10667",
+    "display_name": "Emotion and Mood Recognition",
+    "score": 0.5781000256538391,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1702",
+     "display_name": "Artificial Intelligence"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.5781000256538391,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.39309999346733093,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11707",
+     "display_name": "Gaze Tracking and Assistive Technology",
+     "score": 0.003000000026077032,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1709",
+      "display_name": "Human-Computer Interaction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.8289999961853027
+    },
+    {
+     "id": "https://openalex.org/keywords/big-five-personality-traits",
+     "display_name": "Big Five personality traits",
+     "score": 0.7910000085830688
+    },
+    {
+     "id": "https://openalex.org/keywords/extraversion",
+     "display_name": "extraversion",
+     "score": 0.8999999761581421
+    },
+    {
+     "id": "https://openalex.org/keywords/agreeableness",
+     "display_name": "agreeableness",
+     "score": 0.9990000128746033
+    },
+    {
+     "id": "https://openalex.org/keywords/neuroticism",
+     "display_name": "neuroticism",
+     "score": 1.0
+    },
+    {
+     "id": "https://openalex.org/keywords/nonverbal-cues",
+     "display_name": "nonverbal cues",
+     "score": 0.9959999918937683
+    },
+    {
+     "id": "https://openalex.org/keywords/facial-expressions",
+     "display_name": "facial expressions",
+     "score": 0.8550000190734863
+    },
+    {
+     "id": "https://openalex.org/keywords/head-gestures",
+     "display_name": "head gestures",
+     "score": 0.906000018119812
+    },
+    {
+     "id": "https://openalex.org/keywords/posture",
+     "display_name": "posture",
+     "score": 0.6399999856948853
+    },
+    {
+     "id": "https://openalex.org/keywords/proxemics",
+     "display_name": "proxemics",
+     "score": 0.9919999837875366
+    },
+    {
+     "id": "https://openalex.org/keywords/humanoid-robots",
+     "display_name": "humanoid robots",
+     "score": 0.6779999732971191
+    },
+    {
+     "id": "https://openalex.org/keywords/feature-vector-construction",
+     "display_name": "feature vector construction",
+     "score": 0.5419999957084656
+    },
+    {
+     "id": "https://openalex.org/keywords/supervised-classification",
+     "display_name": "supervised classification",
+     "score": 0.6439999938011169
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C170334801",
+     "wikidata": "https://www.wikidata.org/wiki/Q171755",
+     "display_name": "Proxemics",
+     "level": 2,
+     "score": 0.7398900985717773
+    },
+    {
+     "id": "https://openalex.org/C2865642",
+     "wikidata": "https://www.wikidata.org/wiki/Q378132",
+     "display_name": "Big Five personality traits",
+     "level": 3,
+     "score": 0.731494665145874
+    },
+    {
+     "id": "https://openalex.org/C187288502",
+     "wikidata": "https://www.wikidata.org/wiki/Q641118",
+     "display_name": "Personality",
+     "level": 2,
+     "score": 0.6074007749557495
+    },
+    {
+     "id": "https://openalex.org/C127816348",
+     "wikidata": "https://www.wikidata.org/wiki/Q127588",
+     "display_name": "Extraversion and introversion",
+     "level": 4,
+     "score": 0.6039605736732483
+    },
+    {
+     "id": "https://openalex.org/C180747234",
+     "wikidata": "https://www.wikidata.org/wiki/Q23373",
+     "display_name": "Cognitive psychology",
+     "level": 1,
+     "score": 0.5697738528251648
+    },
+    {
+     "id": "https://openalex.org/C170760736",
+     "wikidata": "https://www.wikidata.org/wiki/Q380358",
+     "display_name": "Agreeableness",
+     "level": 5,
+     "score": 0.5374885201454163
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.5173275470733643
+    },
+    {
+     "id": "https://openalex.org/C207347870",
+     "wikidata": "https://www.wikidata.org/wiki/Q371174",
+     "display_name": "Gesture",
+     "level": 2,
+     "score": 0.4623187184333801
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.4392385184764862
+    },
+    {
+     "id": "https://openalex.org/C145633318",
+     "wikidata": "https://www.wikidata.org/wiki/Q207125",
+     "display_name": "Nonverbal communication",
+     "level": 2,
+     "score": 0.42876961827278137
+    },
+    {
+     "id": "https://openalex.org/C94612546",
+     "wikidata": "https://www.wikidata.org/wiki/Q1540168",
+     "display_name": "Neuroticism",
+     "level": 3,
+     "score": 0.41314899921417236
+    },
+    {
+     "id": "https://openalex.org/C133378560",
+     "wikidata": "https://www.wikidata.org/wiki/Q1753225",
+     "display_name": "Paralanguage",
+     "level": 2,
+     "score": 0.4100490212440491
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.3891288936138153
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.3447355031967163
+    },
+    {
+     "id": "https://openalex.org/C77805123",
+     "wikidata": "https://www.wikidata.org/wiki/Q161272",
+     "display_name": "Social psychology",
+     "level": 1,
+     "score": 0.3037527799606323
+    },
+    {
+     "id": "https://openalex.org/C138496976",
+     "wikidata": "https://www.wikidata.org/wiki/Q175002",
+     "display_name": "Developmental psychology",
+     "level": 1,
+     "score": 0.24148467183113098
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.19766005873680115
+    },
+    {
+     "id": "https://openalex.org/C46312422",
+     "wikidata": "https://www.wikidata.org/wiki/Q11024",
+     "display_name": "Communication",
+     "level": 1,
+     "score": 0.17221519351005554
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1109/humanoids.2018.8624975",
+     "doi": "https://doi.org/10.1109/humanoids.2018.8624975",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/humanoids.2018.8624975",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363608580",
+      "display_name": "IEEE-RAS International Conference on Humanoid Robots (Humanoids)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2018 IEEE-RAS 18th International Conference on Humanoid Robots (Humanoids)",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 24,
+   "referenced_works": [
+    "https://openalex.org/W13421538",
+    "https://openalex.org/W151717339",
+    "https://openalex.org/W1503198053",
+    "https://openalex.org/W1511318802",
+    "https://openalex.org/W1879655441",
+    "https://openalex.org/W1994745305",
+    "https://openalex.org/W2009658355",
+    "https://openalex.org/W2025982077",
+    "https://openalex.org/W2028422222",
+    "https://openalex.org/W2070654409",
+    "https://openalex.org/W2085662862",
+    "https://openalex.org/W2096284813",
+    "https://openalex.org/W2108825477",
+    "https://openalex.org/W2150889185",
+    "https://openalex.org/W2161151711",
+    "https://openalex.org/W2164772857",
+    "https://openalex.org/W2325967156",
+    "https://openalex.org/W2526393097",
+    "https://openalex.org/W2532126343",
+    "https://openalex.org/W2735866559",
+    "https://openalex.org/W2740597431",
+    "https://openalex.org/W2741266309",
+    "https://openalex.org/W3109704197",
+    "https://openalex.org/W4230193733"
+   ],
+   "related_works": [
+    "https://openalex.org/W4306250585",
+    "https://openalex.org/W3032988931",
+    "https://openalex.org/W2894085277",
+    "https://openalex.org/W2972609228",
+    "https://openalex.org/W3033989996",
+    "https://openalex.org/W2934537004",
+    "https://openalex.org/W4285147684",
+    "https://openalex.org/W2592533659",
+    "https://openalex.org/W2742749721",
+    "https://openalex.org/W2293648385"
+   ],
+   "abstract_inverted_index": {
+    "Personality": [
+     0
+    ],
+    "is": [
+     1,
+     17,
+     45,
+     128
+    ],
+    "nothing": [
+     2
+    ],
+    "but": [
+     3
+    ],
+    "individual": [
+     4
+    ],
+    "differences": [
+     5
+    ],
+    "in": [
+     6,
+     19,
+     33,
+     36,
+     48,
+     59,
+     136,
+     156
+    ],
+    "the": [
+     7,
+     27,
+     52,
+     60,
+     69,
+     92,
+     131,
+     143,
+     157
+    ],
+    "way": [
+     8
+    ],
+    "we": [
+     9
+    ],
+    "tend": [
+     10,
+     24
+    ],
+    "to": [
+     11,
+     25,
+     76,
+     86,
+     117
+    ],
+    "think,": [
+     12
+    ],
+    "feel": [
+     13
+    ],
+    "and": [
+     14,
+     99,
+     112
+    ],
+    "behave.": [
+     15
+    ],
+    "It": [
+     16
+    ],
+    "ingrained": [
+     18
+    ],
+    "our": [
+     20,
+     37
+    ],
+    "basic": [
+     21
+    ],
+    "instincts": [
+     22
+    ],
+    "which": [
+     23
+    ],
+    "answer": [
+     26
+    ],
+    "question": [
+     28
+    ],
+    "of": [
+     29,
+     42,
+     62,
+     71,
+     91,
+     133,
+     145,
+     160
+    ],
+    "why": [
+     30
+    ],
+    "people": [
+     31
+    ],
+    "differ": [
+     32
+    ],
+    "behavioral": [
+     34
+    ],
+    "aspects": [
+     35
+    ],
+    "day-to-day": [
+     38
+    ],
+    "life.": [
+     39
+    ],
+    "The": [
+     40,
+     149
+    ],
+    "assessment": [
+     41,
+     132,
+     159
+    ],
+    "personality": [
+     43,
+     77,
+     89,
+     134,
+     161
+    ],
+    "traits": [
+     44,
+     90,
+     135
+    ],
+    "highly": [
+     46
+    ],
+    "significant": [
+     47
+    ],
+    "human-human": [
+     49
+    ],
+    "interaction.": [
+     50,
+     64
+    ],
+    "However,": [
+     51
+    ],
+    "topic": [
+     53
+    ],
+    "has": [
+     54,
+     83
+    ],
+    "not": [
+     55
+    ],
+    "been": [
+     56,
+     84
+    ],
+    "studied": [
+     57
+    ],
+    "extensively": [
+     58
+    ],
+    "context": [
+     61
+    ],
+    "human-robot": [
+     63
+    ],
+    "This": [
+     65
+    ],
+    "study": [
+     66
+    ],
+    "focuses": [
+     67
+    ],
+    "on": [
+     68
+    ],
+    "significance": [
+     70
+    ],
+    "nonverbal": [
+     72
+    ],
+    "cues": [
+     73,
+     103,
+     114
+    ],
+    "with": [
+     74,
+     142
+    ],
+    "respect": [
+     75
+    ],
+    "traits.": [
+     78,
+     101,
+     162
+    ],
+    "A": [
+     79,
+     124
+    ],
+    "supervised": [
+     80
+    ],
+    "learning": [
+     81
+    ],
+    "approach": [
+     82
+    ],
+    "used": [
+     85,
+     116,
+     129
+    ],
+    "recognize": [
+     87
+    ],
+    "3": [
+     88
+    ],
+    "big": [
+     93
+    ],
+    "five": [
+     94
+    ],
+    "model": [
+     95
+    ],
+    "namely": [
+     96
+    ],
+    "extroversion,": [
+     97
+    ],
+    "agreeableness": [
+     98
+    ],
+    "neuroticism": [
+     100
+    ],
+    "Nonverbal": [
+     102
+    ],
+    "such": [
+     104
+    ],
+    "as": [
+     105
+    ],
+    "head": [
+     106
+    ],
+    "gestures,": [
+     107
+    ],
+    "postures,": [
+     108
+    ],
+    "proxemics,": [
+     109
+    ],
+    "facial": [
+     110
+    ],
+    "expressions": [
+     111
+    ],
+    "bodily": [
+     113
+    ],
+    "are": [
+     115,
+     140
+    ],
+    "construct": [
+     118
+    ],
+    "a": [
+     119,
+     146
+    ],
+    "feature": [
+     120
+    ],
+    "vector": [
+     121
+    ],
+    "for": [
+     122,
+     130
+    ],
+    "classification.": [
+     123
+    ],
+    "humanoid": [
+     125
+    ],
+    "robot,": [
+     126
+    ],
+    "ROBIN,": [
+     127
+    ],
+    "different": [
+     137
+    ],
+    "scenarios.": [
+     138
+    ],
+    "Sequences": [
+     139
+    ],
+    "labeled": [
+     141
+    ],
+    "help": [
+     144
+    ],
+    "psychology": [
+     147
+    ],
+    "expert.": [
+     148
+    ],
+    "system": [
+     150
+    ],
+    "shows": [
+     151
+    ],
+    "above": [
+     152
+    ],
+    "90": [
+     153
+    ],
+    "%": [
+     154
+    ],
+    "accuracy": [
+     155
+    ],
+    "automatic": [
+     158
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2911797222",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2021,
+     "cited_by_count": 5
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-14T07:07:11.269271",
+   "created_date": "2019-02-21T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2802511003",
+   "doi": "https://doi.org/10.1051/matecconf/201816101001",
+   "title": "Emotion based human-robot interaction",
+   "display_name": "Emotion based human-robot interaction",
+   "alternate_titles": [],
+   "publication_year": 2018,
+   "publication_date": "2018-04-18",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W2802511003",
+    "doi": "https://doi.org/10.1051/matecconf/201816101001",
+    "mag": "2802511003"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1051/matecconf/201816101001",
+    "doi": "https://doi.org/10.1051/matecconf/201816101001",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1051/matecconf/201816101001",
+    "pdf_url": "https://www.matec-conferences.org/articles/matecconf/pdf/2018/20/matecconf_erzr2018_01001.pdf",
+    "source": {
+     "id": "https://openalex.org/S4210175061",
+     "display_name": "MATEC Web of Conferences",
+     "issn_l": "2261-236X",
+     "issn": [
+      "2261-236X",
+      "2274-7214"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "ddh",
+      "doaj",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319748",
+     "host_organization_name": "EDP Sciences",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319748",
+      "https://openalex.org/P4310319982"
+     ],
+     "host_organization_lineage_names": [
+      "EDP Sciences",
+      "Science Press"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "MATEC Web of Conferences",
+    "raw_type": "journal-article"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W2802511003"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref",
+    "doaj"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://www.matec-conferences.org/articles/matecconf/pdf/2018/20/matecconf_erzr2018_01001.pdf",
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab (RRLAB), Department of Computer Science, TU Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab (RRLAB), Department of Computer Science, TU Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab (RRLAB), Department of Computer Science, TU Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab (RRLAB), Department of Computer Science, TU Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5027711778"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 1.5903,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 10,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.82074375,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 80,
+    "max": 81
+   },
+   "biblio": {
+    "volume": "161",
+    "issue": null,
+    "first_page": "01001",
+    "last_page": "01001"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10709",
+    "display_name": "Social Robot Interaction and HRI",
+    "score": 0.9976000189781189,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9976000189781189,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.0017000000225380063,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12031",
+     "display_name": "Speech and dialogue systems",
+     "score": 0.00019999999494757503,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.9629999995231628
+    },
+    {
+     "id": "https://openalex.org/keywords/emotion-recognition",
+     "display_name": "emotion recognition",
+     "score": 0.7070000171661377
+    },
+    {
+     "id": "https://openalex.org/keywords/social-robots",
+     "display_name": "social robots",
+     "score": 0.7559999823570251
+    },
+    {
+     "id": "https://openalex.org/keywords/humanoid-robots",
+     "display_name": "humanoid robots",
+     "score": 0.8809999823570251
+    },
+    {
+     "id": "https://openalex.org/keywords/nonverbal-communication",
+     "display_name": "nonverbal communication",
+     "score": 0.8379999995231628
+    },
+    {
+     "id": "https://openalex.org/keywords/gesture-perception",
+     "display_name": "gesture perception",
+     "score": 0.7149999737739563
+    },
+    {
+     "id": "https://openalex.org/keywords/body-gestures",
+     "display_name": "body gestures",
+     "score": 0.5540000200271606
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C60692881",
+     "wikidata": "https://www.wikidata.org/wiki/Q584529",
+     "display_name": "Humanoid robot",
+     "level": 3,
+     "score": 0.7840585708618164
+    },
+    {
+     "id": "https://openalex.org/C207347870",
+     "wikidata": "https://www.wikidata.org/wiki/Q371174",
+     "display_name": "Gesture",
+     "level": 2,
+     "score": 0.7099103927612305
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.6885234713554382
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.6733112335205078
+    },
+    {
+     "id": "https://openalex.org/C107457646",
+     "wikidata": "https://www.wikidata.org/wiki/Q207434",
+     "display_name": "Human–computer interaction",
+     "level": 1,
+     "score": 0.6654296517372131
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.6150851249694824
+    },
+    {
+     "id": "https://openalex.org/C162947575",
+     "wikidata": "https://www.wikidata.org/wiki/Q2005645",
+     "display_name": "Social robot",
+     "level": 5,
+     "score": 0.5673891305923462
+    },
+    {
+     "id": "https://openalex.org/C26760741",
+     "wikidata": "https://www.wikidata.org/wiki/Q160402",
+     "display_name": "Perception",
+     "level": 2,
+     "score": 0.5336096286773682
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.45335590839385986
+    },
+    {
+     "id": "https://openalex.org/C19966478",
+     "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+     "display_name": "Mobile robot",
+     "level": 3,
+     "score": 0.30039674043655396
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.28638535737991333
+    },
+    {
+     "id": "https://openalex.org/C65401140",
+     "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+     "display_name": "Robot control",
+     "level": 4,
+     "score": 0.2528342008590698
+    },
+    {
+     "id": "https://openalex.org/C169760540",
+     "wikidata": "https://www.wikidata.org/wiki/Q207011",
+     "display_name": "Neuroscience",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 3,
+   "locations": [
+    {
+     "id": "doi:10.1051/matecconf/201816101001",
+     "doi": "https://doi.org/10.1051/matecconf/201816101001",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1051/matecconf/201816101001",
+     "pdf_url": "https://www.matec-conferences.org/articles/matecconf/pdf/2018/20/matecconf_erzr2018_01001.pdf",
+     "source": {
+      "id": "https://openalex.org/S4210175061",
+      "display_name": "MATEC Web of Conferences",
+      "issn_l": "2261-236X",
+      "issn": [
+       "2261-236X",
+       "2274-7214"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "ddh",
+       "doaj",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319748",
+      "host_organization_name": "EDP Sciences",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319748",
+       "https://openalex.org/P4310319982"
+      ],
+      "host_organization_lineage_names": [
+       "EDP Sciences",
+       "Science Press"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "MATEC Web of Conferences",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "pmh:oai:edpsciences.org:dkey/10.1051/matecconf/201816101001",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://www.matec-conferences.org/10.1051/matecconf/201816101001/pdf",
+     "pdf_url": "https://www.matec-conferences.org/10.1051/matecconf/201816101001/pdf",
+     "source": {
+      "id": "https://openalex.org/S4210175061",
+      "display_name": "MATEC Web of Conferences",
+      "issn_l": "2261-236X",
+      "issn": [
+       "2261-236X",
+       "2274-7214"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "ddh",
+       "doaj",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319748",
+      "host_organization_name": "EDP Sciences",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319748",
+       "https://openalex.org/P4310319982"
+      ],
+      "host_organization_lineage_names": [
+       "EDP Sciences",
+       "Science Press"
+      ],
+      "type": "conference"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "https://doi.org/10.1051/matecconf/201816101001",
+     "raw_type": "Text"
+    },
+    {
+     "id": "pmh:oai:doaj.org/article:2d2acd1cab59496f9801bfc465854401",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://doaj.org/article/2d2acd1cab59496f9801bfc465854401",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306401280",
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "MATEC Web of Conferences, Vol 161, p 01001 (2018)",
+     "raw_type": "article"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.1051/matecconf/201816101001",
+    "doi": "https://doi.org/10.1051/matecconf/201816101001",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1051/matecconf/201816101001",
+    "pdf_url": "https://www.matec-conferences.org/articles/matecconf/pdf/2018/20/matecconf_erzr2018_01001.pdf",
+    "source": {
+     "id": "https://openalex.org/S4210175061",
+     "display_name": "MATEC Web of Conferences",
+     "issn_l": "2261-236X",
+     "issn": [
+      "2261-236X",
+      "2274-7214"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "ddh",
+      "doaj",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319748",
+     "host_organization_name": "EDP Sciences",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319748",
+      "https://openalex.org/P4310319982"
+     ],
+     "host_organization_lineage_names": [
+      "EDP Sciences",
+      "Science Press"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "MATEC Web of Conferences",
+    "raw_type": "journal-article"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2802511003.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2802511003.grobid-xml"
+   },
+   "referenced_works_count": 12,
+   "referenced_works": [
+    "https://openalex.org/W1545641654",
+    "https://openalex.org/W2001074427",
+    "https://openalex.org/W2017422148",
+    "https://openalex.org/W2101205555",
+    "https://openalex.org/W2116966274",
+    "https://openalex.org/W2135826624",
+    "https://openalex.org/W2140338891",
+    "https://openalex.org/W2343317323",
+    "https://openalex.org/W2541312590",
+    "https://openalex.org/W2912213923",
+    "https://openalex.org/W3109704197",
+    "https://openalex.org/W6981430796"
+   ],
+   "related_works": [
+    "https://openalex.org/W2528837364",
+    "https://openalex.org/W2059949914",
+    "https://openalex.org/W2294630734",
+    "https://openalex.org/W2608296387",
+    "https://openalex.org/W2122376170",
+    "https://openalex.org/W4365791312",
+    "https://openalex.org/W7139979580",
+    "https://openalex.org/W2775442585",
+    "https://openalex.org/W750410466",
+    "https://openalex.org/W2111072037"
+   ],
+   "abstract_inverted_index": {
+    "Human-machine": [
+     0
+    ],
+    "interaction": [
+     1,
+     56,
+     64
+    ],
+    "is": [
+     2,
+     90
+    ],
+    "a": [
+     3,
+     51,
+     54,
+     67
+    ],
+    "major": [
+     4
+    ],
+    "challenge": [
+     5
+    ],
+    "in": [
+     6,
+     53,
+     66,
+     92
+    ],
+    "the": [
+     7,
+     18,
+     34,
+     37,
+     40,
+     43,
+     58,
+     73,
+     84,
+     87,
+     93
+    ],
+    "development": [
+     8
+    ],
+    "of": [
+     9,
+     20,
+     36,
+     39,
+     50,
+     76,
+     83,
+     86,
+     95
+    ],
+    "complex": [
+     10
+    ],
+    "humanoid": [
+     11,
+     59
+    ],
+    "robots.": [
+     12
+    ],
+    "In": [
+     13,
+     70
+    ],
+    "addition": [
+     14
+    ],
+    "to": [
+     15
+    ],
+    "verbal": [
+     16
+    ],
+    "communication": [
+     17
+    ],
+    "use": [
+     19
+    ],
+    "non-verbal": [
+     21
+    ],
+    "cues": [
+     22
+    ],
+    "such": [
+     23,
+     48
+    ],
+    "as": [
+     24
+    ],
+    "hand,": [
+     25,
+     45
+    ],
+    "arm": [
+     26
+    ],
+    "and": [
+     27,
+     81
+    ],
+    "body": [
+     28
+    ],
+    "gestures": [
+     29
+    ],
+    "or": [
+     30
+    ],
+    "mimics": [
+     31
+    ],
+    "can": [
+     32,
+     61
+    ],
+    "improve": [
+     33
+    ],
+    "understanding": [
+     35
+    ],
+    "intention": [
+     38
+    ],
+    "robot.": [
+     41
+    ],
+    "On": [
+     42
+    ],
+    "other": [
+     44
+    ],
+    "by": [
+     46
+    ],
+    "perceiving": [
+     47
+    ],
+    "mechanisms": [
+     49
+    ],
+    "human": [
+     52
+    ],
+    "typical": [
+     55
+    ],
+    "scenario": [
+     57
+    ],
+    "robot": [
+     60
+    ],
+    "adapt": [
+     62
+    ],
+    "its": [
+     63
+    ],
+    "skills": [
+     65
+    ],
+    "better": [
+     68
+    ],
+    "way.": [
+     69
+    ],
+    "this": [
+     71
+    ],
+    "work,": [
+     72
+    ],
+    "perception": [
+     74
+    ],
+    "system": [
+     75
+    ],
+    "two": [
+     77
+    ],
+    "social": [
+     78
+    ],
+    "robots,": [
+     79
+    ],
+    "ROMAN": [
+     80
+    ],
+    "ROBIN": [
+     82
+    ],
+    "RRLAB": [
+     85
+    ],
+    "TU": [
+     88
+    ],
+    "Kaiserslautern,": [
+     89
+    ],
+    "presented": [
+     91
+    ],
+    "range": [
+     94
+    ],
+    "human-robot": [
+     96
+    ],
+    "interaction.": [
+     97
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2802511003",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2018,
+     "cited_by_count": 2
+    }
+   ],
+   "updated_date": "2026-12-14T07:07:11.269271",
+   "created_date": "2018-05-17T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W3131958508",
+   "doi": "https://doi.org/10.5220/0010161801110118",
+   "title": "Personality Traits Assessment using P.A.D. Emotional Space in Human-robot Interaction",
+   "display_name": "Personality Traits Assessment using P.A.D. Emotional Space in Human-robot Interaction",
+   "alternate_titles": [],
+   "publication_year": 2021,
+   "publication_date": "2021-01-01",
+   "publication_date_precision": "year",
+   "ids": {
+    "openalex": "https://openalex.org/W3131958508",
+    "doi": "https://doi.org/10.5220/0010161801110118",
+    "mag": "3131958508"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.5220/0010161801110118",
+    "doi": "https://doi.org/10.5220/0010161801110118",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5220/0010161801110118",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363608825",
+     "display_name": "International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications (VISIGRAPP)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 16th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4206875536",
+     "display_name": "Proceedings of the 16th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W3131958508",
+    "https://openalex.org/W4206875536"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.5220/0010161801110118",
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab, Department of Computer Science, Technische Universität Kaiserslautern, Germany, --- Select a Country ---"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab, Department of Computer Science, Technische Universität Kaiserslautern, Germany, --- Select a Country ---",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5029298396",
+      "display_name": "Ashita Ashok",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0000-1346-0629",
+      "observed_orcids": [
+       "https://orcid.org/0009-0000-1346-0629"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ashita Ashok",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab, Department of Computer Science, Technische Universität Kaiserslautern, Germany, --- Select a Country ---"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab, Department of Computer Science, Technische Universität Kaiserslautern, Germany, --- Select a Country ---",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Robotics Research Lab, Department of Computer Science, Technische Universität Kaiserslautern, Germany, --- Select a Country ---"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Robotics Research Lab, Department of Computer Science, Technische Universität Kaiserslautern, Germany, --- Select a Country ---",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.9819,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 5,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.73815907,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 71,
+    "max": 73
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "111",
+    "last_page": "118"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10709",
+    "display_name": "Social Robot Interaction and HRI",
+    "score": 0.6298999786376953,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.6298999786376953,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.36329999566078186,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11707",
+     "display_name": "Gaze Tracking and Assistive Technology",
+     "score": 0.0003000000142492354,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1709",
+      "display_name": "Human-Computer Interaction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/pleasure-arousal-dominance",
+     "display_name": "pleasure-arousal-dominance",
+     "score": 0.8799999952316284
+    },
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.9070000052452087
+    },
+    {
+     "id": "https://openalex.org/keywords/adaptive-robot-behavior",
+     "display_name": "adaptive robot behavior",
+     "score": 0.6320000290870667
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.6123823523521423
+    },
+    {
+     "id": "https://openalex.org/C2778572836",
+     "wikidata": "https://www.wikidata.org/wiki/Q380933",
+     "display_name": "Space (punctuation)",
+     "level": 2,
+     "score": 0.5678582191467285
+    },
+    {
+     "id": "https://openalex.org/C187288502",
+     "wikidata": "https://www.wikidata.org/wiki/Q641118",
+     "display_name": "Personality",
+     "level": 2,
+     "score": 0.5525109171867371
+    },
+    {
+     "id": "https://openalex.org/C2865642",
+     "wikidata": "https://www.wikidata.org/wiki/Q378132",
+     "display_name": "Big Five personality traits",
+     "level": 3,
+     "score": 0.507481038570404
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.4714936912059784
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.46538156270980835
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.4065089821815491
+    },
+    {
+     "id": "https://openalex.org/C107457646",
+     "wikidata": "https://www.wikidata.org/wiki/Q207434",
+     "display_name": "Human–computer interaction",
+     "level": 1,
+     "score": 0.38983118534088135
+    },
+    {
+     "id": "https://openalex.org/C180747234",
+     "wikidata": "https://www.wikidata.org/wiki/Q23373",
+     "display_name": "Cognitive psychology",
+     "level": 1,
+     "score": 0.3654991388320923
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.3572540879249573
+    },
+    {
+     "id": "https://openalex.org/C77805123",
+     "wikidata": "https://www.wikidata.org/wiki/Q161272",
+     "display_name": "Social psychology",
+     "level": 1,
+     "score": 0.24549707770347595
+    },
+    {
+     "id": "https://openalex.org/C111919701",
+     "wikidata": "https://www.wikidata.org/wiki/Q9135",
+     "display_name": "Operating system",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.5220/0010161801110118",
+     "doi": "https://doi.org/10.5220/0010161801110118",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5220/0010161801110118",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363608825",
+      "display_name": "International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications (VISIGRAPP)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 16th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.5220/0010161801110118",
+    "doi": "https://doi.org/10.5220/0010161801110118",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5220/0010161801110118",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363608825",
+     "display_name": "International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications (VISIGRAPP)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 16th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+    "raw_type": "proceedings-article"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 0,
+   "referenced_works": [],
+   "related_works": [
+    "https://openalex.org/W2887414342",
+    "https://openalex.org/W3150614564",
+    "https://openalex.org/W6903663116",
+    "https://openalex.org/W2941583646",
+    "https://openalex.org/W2953330369",
+    "https://openalex.org/W2902091965",
+    "https://openalex.org/W3121289588",
+    "https://openalex.org/W3144279519",
+    "https://openalex.org/W7061117824"
+   ],
+   "abstract_inverted_index": {
+    "Cognitive": [
+     0
+    ],
+    "social": [
+     1,
+     13,
+     124
+    ],
+    "robotics": [
+     2
+    ],
+    "is": [
+     3,
+     9,
+     48
+    ],
+    "the": [
+     4,
+     25,
+     67,
+     74,
+     95,
+     102,
+     108,
+     131,
+     152,
+     156
+    ],
+    "field": [
+     5
+    ],
+    "of": [
+     6,
+     29,
+     45,
+     71,
+     97,
+     104,
+     155
+    ],
+    "research": [
+     7
+    ],
+    "that": [
+     8,
+     15,
+     130
+    ],
+    "committed": [
+     10
+    ],
+    "to": [
+     11,
+     17,
+     32,
+     39,
+     86,
+     116,
+     151
+    ],
+    "building": [
+     12
+    ],
+    "robots": [
+     14
+    ],
+    "facilitate": [
+     16
+    ],
+    "draw": [
+     18
+    ],
+    "parallels": [
+     19
+    ],
+    "with": [
+     20,
+     138
+    ],
+    "human": [
+     21,
+     46,
+     135
+    ],
+    "beings.": [
+     22
+    ],
+    "Humans": [
+     23
+    ],
+    "assess": [
+     24,
+     117,
+     134
+    ],
+    "behavior": [
+     26,
+     35,
+     149
+    ],
+    "and": [
+     27,
+     36,
+     54,
+     90
+    ],
+    "personality": [
+     28,
+     47,
+     59,
+     77,
+     98,
+     120,
+     136,
+     154
+    ],
+    "their": [
+     30,
+     34
+    ],
+    "counterparts": [
+     31
+    ],
+    "adapt": [
+     33,
+     147
+    ],
+    "show": [
+     37,
+     129
+    ],
+    "empathy": [
+     38
+    ],
+    "flourish": [
+     40
+    ],
+    "human-human": [
+     41
+    ],
+    "interaction.": [
+     42,
+     57
+    ],
+    "Similarly,": [
+     43
+    ],
+    "assessment": [
+     44,
+     61,
+     96
+    ],
+    "highly": [
+     49
+    ],
+    "critical": [
+     50
+    ],
+    "in": [
+     51,
+     66,
+     141
+    ],
+    "realizing": [
+     52
+    ],
+    "natural": [
+     53
+    ],
+    "intelligent": [
+     55
+    ],
+    "human-robot": [
+     56
+    ],
+    "Numerous": [
+     58
+    ],
+    "traits": [
+     60,
+     99,
+     121,
+     137
+    ],
+    "systems": [
+     62
+    ],
+    "have": [
+     63,
+     113
+    ],
+    "been": [
+     64,
+     114
+    ],
+    "reported": [
+     65
+    ],
+    "literature;": [
+     68
+    ],
+    "however,": [
+     69
+    ],
+    "most": [
+     70
+    ],
+    "them": [
+     72
+    ],
+    "target": [
+     73
+    ],
+    "big": [
+     75
+    ],
+    "five": [
+     76
+    ],
+    "traits.": [
+     78
+    ],
+    "From": [
+     79
+    ],
+    "only": [
+     80
+    ],
+    "visual": [
+     81
+    ],
+    "information,": [
+     82
+    ],
+    "this": [
+     83
+    ],
+    "work": [
+     84,
+     103
+    ],
+    "proposes": [
+     85
+    ],
+    "use": [
+     87
+    ],
+    "pleasure,": [
+     88
+    ],
+    "arousal,": [
+     89
+    ],
+    "dominance": [
+     91
+    ],
+    "emotional": [
+     92
+    ],
+    "space": [
+     93
+    ],
+    "for": [
+     94
+    ],
+    "based": [
+     100
+    ],
+    "on": [
+     101,
+     122
+    ],
+    "Mehrabian.": [
+     105
+    ],
+    "To": [
+     106
+    ],
+    "validate": [
+     107
+    ],
+    "system,": [
+     109
+    ],
+    "three": [
+     110
+    ],
+    "different": [
+     111,
+     119
+    ],
+    "scenarios": [
+     112
+    ],
+    "developed": [
+     115
+    ],
+    "12": [
+     118
+    ],
+    "a": [
+     123
+    ],
+    "humanoid": [
+     125
+    ],
+    "robot.": [
+     126
+    ],
+    "Experimental": [
+     127
+    ],
+    "results": [
+     128
+    ],
+    "system": [
+     132
+    ],
+    "can": [
+     133,
+     146
+    ],
+    "84%": [
+     139
+    ],
+    "accuracy": [
+     140
+    ],
+    "real-time": [
+     142
+    ],
+    "and,": [
+     143
+    ],
+    "hence,": [
+     144
+    ],
+    "it": [
+     145
+    ],
+    "its": [
+     148
+    ],
+    "according": [
+     150
+    ],
+    "perceived": [
+     153
+    ],
+    "interaction": [
+     157
+    ],
+    "partner.": [
+     158
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3131958508",
+   "counts_by_year": [
+    {
+     "year": 2025,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-11T08:11:17.765722",
+   "created_date": "2021-03-01T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2894085277",
+   "doi": "https://doi.org/10.1007/978-3-030-00232-9_7",
+   "title": "Real-Time Recognition of Extroversion-Introversion Trait in Context of Human-Robot Interaction",
+   "display_name": "Real-Time Recognition of Extroversion-Introversion Trait in Context of Human-Robot Interaction",
+   "alternate_titles": [],
+   "publication_year": 2018,
+   "publication_date": "2018-09-29",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W2894085277",
+    "doi": "https://doi.org/10.1007/978-3-030-00232-9_7",
+    "mag": "2894085277"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1007/978-3-030-00232-9_7",
+    "doi": "https://doi.org/10.1007/978-3-030-00232-9_7",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-3-030-00232-9_7",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210194614",
+     "display_name": "Mechanisms and machine science",
+     "issn_l": "2211-0984",
+     "issn": [
+      "2211-0984",
+      "2211-0992"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320108",
+     "host_organization_name": "Springer Nature (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320108",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature (Netherlands)",
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Mechanisms and Machine Science",
+    "raw_type": "book-chapter"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4288860337",
+     "display_name": "Advances in Service and Industrial Robotics: Proceedings of the 27th International Conference on Robotics in Alpe-Adria Danube Region (RAAD 2018)",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W2894085277",
+    "https://openalex.org/W4288860337"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, RRLab, Technical University of Kaiserslautern, 67663, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, RRLab, Technical University of Kaiserslautern, 67663, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5084036802",
+      "display_name": "Sarwar Hussain Paplu",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Sarwar Hussain Paplu",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, RRLab, Technical University of Kaiserslautern, 67663, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, RRLab, Technical University of Kaiserslautern, 67663, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, RRLab, Technical University of Kaiserslautern, 67663, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, RRLab, Technical University of Kaiserslautern, 67663, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5057145250"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.1422,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 4,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.37749709,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 70,
+    "max": 72
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "63",
+    "last_page": "70"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10667",
+    "display_name": "Emotion and Mood Recognition",
+    "score": 0.7089999914169312,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1702",
+     "display_name": "Artificial Intelligence"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.7089999914169312,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.23190000653266907,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11040",
+     "display_name": "Personality Traits and Psychology",
+     "score": 0.010099999606609344,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3203",
+      "display_name": "Clinical Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/extraversion-introversion",
+     "display_name": "extraversion-introversion",
+     "score": 0.9269999861717224
+    },
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.8949999809265137
+    },
+    {
+     "id": "https://openalex.org/keywords/nonverbal-cues",
+     "display_name": "nonverbal cues",
+     "score": 0.8640000224113464
+    },
+    {
+     "id": "https://openalex.org/keywords/big-five-personality-traits",
+     "display_name": "Big Five personality traits",
+     "score": 0.8479999899864197
+    },
+    {
+     "id": "https://openalex.org/keywords/job-interviews",
+     "display_name": "job interviews",
+     "score": 0.503000020980835
+    },
+    {
+     "id": "https://openalex.org/keywords/facial-expressions",
+     "display_name": "facial expressions",
+     "score": 0.7509999871253967
+    },
+    {
+     "id": "https://openalex.org/keywords/posture",
+     "display_name": "posture",
+     "score": 0.8299999833106995
+    },
+    {
+     "id": "https://openalex.org/keywords/speech-duration",
+     "display_name": "speech duration",
+     "score": 0.9430000185966492
+    },
+    {
+     "id": "https://openalex.org/keywords/body-movement",
+     "display_name": "body movement",
+     "score": 0.6520000100135803
+    },
+    {
+     "id": "https://openalex.org/keywords/personality-prediction",
+     "display_name": "personality prediction",
+     "score": 0.5009999871253967
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C127816348",
+     "wikidata": "https://www.wikidata.org/wiki/Q127588",
+     "display_name": "Extraversion and introversion",
+     "level": 4,
+     "score": 0.802718997001648
+    },
+    {
+     "id": "https://openalex.org/C187288502",
+     "wikidata": "https://www.wikidata.org/wiki/Q641118",
+     "display_name": "Personality",
+     "level": 2,
+     "score": 0.7722058892250061
+    },
+    {
+     "id": "https://openalex.org/C43122875",
+     "wikidata": "https://www.wikidata.org/wiki/Q5428522",
+     "display_name": "Facet (psychology)",
+     "level": 4,
+     "score": 0.6701027154922485
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.6661710739135742
+    },
+    {
+     "id": "https://openalex.org/C106934330",
+     "wikidata": "https://www.wikidata.org/wiki/Q1971873",
+     "display_name": "Trait",
+     "level": 2,
+     "score": 0.6430491209030151
+    },
+    {
+     "id": "https://openalex.org/C2865642",
+     "wikidata": "https://www.wikidata.org/wiki/Q378132",
+     "display_name": "Big Five personality traits",
+     "level": 3,
+     "score": 0.5959562659263611
+    },
+    {
+     "id": "https://openalex.org/C9652623",
+     "wikidata": "https://www.wikidata.org/wiki/Q190109",
+     "display_name": "Field (mathematics)",
+     "level": 2,
+     "score": 0.4909091591835022
+    },
+    {
+     "id": "https://openalex.org/C180747234",
+     "wikidata": "https://www.wikidata.org/wiki/Q23373",
+     "display_name": "Cognitive psychology",
+     "level": 1,
+     "score": 0.4901767373085022
+    },
+    {
+     "id": "https://openalex.org/C2779343474",
+     "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+     "display_name": "Context (archaeology)",
+     "level": 2,
+     "score": 0.48941341042518616
+    },
+    {
+     "id": "https://openalex.org/C31670503",
+     "wikidata": "https://www.wikidata.org/wiki/Q18773",
+     "display_name": "Trait theory",
+     "level": 4,
+     "score": 0.47706472873687744
+    },
+    {
+     "id": "https://openalex.org/C145633318",
+     "wikidata": "https://www.wikidata.org/wiki/Q207125",
+     "display_name": "Nonverbal communication",
+     "level": 2,
+     "score": 0.4356618821620941
+    },
+    {
+     "id": "https://openalex.org/C90559484",
+     "wikidata": "https://www.wikidata.org/wiki/Q778379",
+     "display_name": "Expression (computer science)",
+     "level": 2,
+     "score": 0.4200586676597595
+    },
+    {
+     "id": "https://openalex.org/C77805123",
+     "wikidata": "https://www.wikidata.org/wiki/Q161272",
+     "display_name": "Social psychology",
+     "level": 1,
+     "score": 0.4139867424964905
+    },
+    {
+     "id": "https://openalex.org/C138496976",
+     "wikidata": "https://www.wikidata.org/wiki/Q175002",
+     "display_name": "Developmental psychology",
+     "level": 1,
+     "score": 0.2315051257610321
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.2097785770893097
+    },
+    {
+     "id": "https://openalex.org/C202444582",
+     "wikidata": "https://www.wikidata.org/wiki/Q837863",
+     "display_name": "Pure mathematics",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C33923547",
+     "wikidata": "https://www.wikidata.org/wiki/Q395",
+     "display_name": "Mathematics",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C151730666",
+     "wikidata": "https://www.wikidata.org/wiki/Q7205",
+     "display_name": "Paleontology",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1007/978-3-030-00232-9_7",
+     "doi": "https://doi.org/10.1007/978-3-030-00232-9_7",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1007/978-3-030-00232-9_7",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210194614",
+      "display_name": "Mechanisms and machine science",
+      "issn_l": "2211-0984",
+      "issn": [
+       "2211-0984",
+       "2211-0992"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320108",
+      "host_organization_name": "Springer Nature (Netherlands)",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320108",
+       "https://openalex.org/P4310319965"
+      ],
+      "host_organization_lineage_names": [
+       "Springer Nature (Netherlands)",
+       "Springer Nature"
+      ],
+      "type": "book series"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Mechanisms and Machine Science",
+     "raw_type": "book-chapter"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 11,
+   "referenced_works": [
+    "https://openalex.org/W2064112138",
+    "https://openalex.org/W2070654409",
+    "https://openalex.org/W2127536482",
+    "https://openalex.org/W2150889185",
+    "https://openalex.org/W2151756636",
+    "https://openalex.org/W2295851872",
+    "https://openalex.org/W2325967156",
+    "https://openalex.org/W2549902835",
+    "https://openalex.org/W2591567997",
+    "https://openalex.org/W3109704197",
+    "https://openalex.org/W4252757812"
+   ],
+   "related_works": [
+    "https://openalex.org/W2911797222",
+    "https://openalex.org/W2592533659",
+    "https://openalex.org/W2293648385",
+    "https://openalex.org/W4306250585",
+    "https://openalex.org/W3032988931",
+    "https://openalex.org/W3094512700",
+    "https://openalex.org/W2972609228",
+    "https://openalex.org/W4298128047",
+    "https://openalex.org/W2165522939",
+    "https://openalex.org/W3129148229"
+   ],
+   "abstract_inverted_index": null,
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2894085277",
+   "counts_by_year": [
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2020,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2019,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-14T07:07:11.269271",
+   "created_date": "2018-10-05T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W3033989996",
+   "doi": null,
+   "title": "Mutlimodal Fusion of Human Behavioural Traits: A Step Towards Emotionally Intelligent Human-Robot Interaction",
+   "display_name": "Mutlimodal Fusion of Human Behavioural Traits: A Step Towards Emotionally Intelligent Human-Robot Interaction",
+   "alternate_titles": [],
+   "publication_year": 2020,
+   "publication_date": "2020-01-01",
+   "publication_date_precision": null,
+   "ids": {
+    "openalex": "https://openalex.org/W3033989996",
+    "mag": "3033989996"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "pmh:oai:kluedo.ub.uni-kl.de:5980",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-59800",
+    "pdf_url": "https://kluedo.ub.uni-kl.de/files/5980/Dissertation_Zafar.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306402046",
+     "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I153267046",
+     "host_organization_name": "University of Kaiserslautern",
+     "host_organization_lineage": [
+      "https://openalex.org/I153267046"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "doctoralthesis"
+   },
+   "parent_works": [],
+   "lineage": [
+    "https://openalex.org/W3033989996"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "dissertation",
+   "is_traditional": true,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://kluedo.ub.uni-kl.de/files/5980/Dissertation_Zafar.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Kaiserslautern, Technische Universität Kaiserslautern"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Kaiserslautern, Technische Universität Kaiserslautern",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5057145250"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I153267046"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "is_authors_truncated": false,
+   "has_fulltext": true,
+   "cited_by_count": 2,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": {
+    "min": 60,
+    "max": 65
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10709",
+    "display_name": "Social Robot Interaction and HRI",
+    "score": 0.9603999853134155,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.9603999853134155,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.03370000049471855,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12031",
+     "display_name": "Speech and dialogue systems",
+     "score": 0.00039999998989515007,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.9300000071525574
+    },
+    {
+     "id": "https://openalex.org/keywords/multimodal-fusion",
+     "display_name": "multimodal fusion",
+     "score": 0.824999988079071
+    },
+    {
+     "id": "https://openalex.org/keywords/big-five-personality-traits",
+     "display_name": "Big Five personality traits",
+     "score": 0.8090000152587891
+    },
+    {
+     "id": "https://openalex.org/keywords/social-robots",
+     "display_name": "social robots",
+     "score": 0.8050000071525574
+    },
+    {
+     "id": "https://openalex.org/keywords/affective-computing",
+     "display_name": "affective computing",
+     "score": 0.5809999704360962
+    },
+    {
+     "id": "https://openalex.org/keywords/emotional-intelligence",
+     "display_name": "emotional intelligence",
+     "score": 0.6359999775886536
+    },
+    {
+     "id": "https://openalex.org/keywords/human-behavior-recognition",
+     "display_name": "human behavior recognition",
+     "score": 0.421999990940094
+    },
+    {
+     "id": "https://openalex.org/keywords/egocentrism",
+     "display_name": "self-centeredness",
+     "score": 0.6399999856948853
+    },
+    {
+     "id": "https://openalex.org/keywords/self-control",
+     "display_name": "self-control",
+     "score": 0.46000000834465027
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C187288502",
+     "wikidata": "https://www.wikidata.org/wiki/Q641118",
+     "display_name": "Personality",
+     "level": 2,
+     "score": 0.6787261366844177
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.6514540314674377
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.5830494165420532
+    },
+    {
+     "id": "https://openalex.org/C106934330",
+     "wikidata": "https://www.wikidata.org/wiki/Q1971873",
+     "display_name": "Trait",
+     "level": 2,
+     "score": 0.5827131867408752
+    },
+    {
+     "id": "https://openalex.org/C26760741",
+     "wikidata": "https://www.wikidata.org/wiki/Q160402",
+     "display_name": "Perception",
+     "level": 2,
+     "score": 0.5482467412948608
+    },
+    {
+     "id": "https://openalex.org/C2865642",
+     "wikidata": "https://www.wikidata.org/wiki/Q378132",
+     "display_name": "Big Five personality traits",
+     "level": 3,
+     "score": 0.5465937256813049
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.4701136648654938
+    },
+    {
+     "id": "https://openalex.org/C180747234",
+     "wikidata": "https://www.wikidata.org/wiki/Q23373",
+     "display_name": "Cognitive psychology",
+     "level": 1,
+     "score": 0.4542180001735687
+    },
+    {
+     "id": "https://openalex.org/C162947575",
+     "wikidata": "https://www.wikidata.org/wiki/Q2005645",
+     "display_name": "Social robot",
+     "level": 5,
+     "score": 0.4442581832408905
+    },
+    {
+     "id": "https://openalex.org/C77805123",
+     "wikidata": "https://www.wikidata.org/wiki/Q161272",
+     "display_name": "Social psychology",
+     "level": 1,
+     "score": 0.38567399978637695
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.34832924604415894
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.25457465648651123
+    },
+    {
+     "id": "https://openalex.org/C19966478",
+     "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+     "display_name": "Mobile robot",
+     "level": 3,
+     "score": 0.1216273307800293
+    },
+    {
+     "id": "https://openalex.org/C65401140",
+     "wikidata": "https://www.wikidata.org/wiki/Q7353385",
+     "display_name": "Robot control",
+     "level": 4,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C169760540",
+     "wikidata": "https://www.wikidata.org/wiki/Q207011",
+     "display_name": "Neuroscience",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C199360897",
+     "wikidata": "https://www.wikidata.org/wiki/Q9143",
+     "display_name": "Programming language",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 2,
+   "locations": [
+    {
+     "id": "pmh:oai:kluedo.ub.uni-kl.de:5980",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-59800",
+     "pdf_url": "https://kluedo.ub.uni-kl.de/files/5980/Dissertation_Zafar.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306402046",
+      "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I153267046",
+      "host_organization_name": "University of Kaiserslautern",
+      "host_organization_lineage": [
+       "https://openalex.org/I153267046"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "doctoralthesis"
+    },
+    {
+     "id": "mag:3033989996",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://kluedo.ub.uni-kl.de/files/5980/Dissertation_Zafar.pdf",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:kluedo.ub.uni-kl.de:5980",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://nbn-resolving.org/urn:nbn:de:hbz:386-kluedo-59800",
+    "pdf_url": "https://kluedo.ub.uni-kl.de/files/5980/Dissertation_Zafar.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306402046",
+     "display_name": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I153267046",
+     "host_organization_name": "University of Kaiserslautern",
+     "host_organization_lineage": [
+      "https://openalex.org/I153267046"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "doctoralthesis"
+   },
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [
+    {
+     "id": "https://openalex.org/F4320310969",
+     "display_name": "Technische Universität Kaiserslautern",
+     "ror": "https://ror.org/04zrf7b53"
+    }
+   ],
+   "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W3033989996.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W3033989996.grobid-xml"
+   },
+   "referenced_works_count": 151,
+   "referenced_works": [
+    "https://openalex.org/W13421538",
+    "https://openalex.org/W117395805",
+    "https://openalex.org/W151717339",
+    "https://openalex.org/W164107987",
+    "https://openalex.org/W231872519",
+    "https://openalex.org/W335867701",
+    "https://openalex.org/W425467209",
+    "https://openalex.org/W596929313",
+    "https://openalex.org/W1498368596",
+    "https://openalex.org/W1503198053",
+    "https://openalex.org/W1525463249",
+    "https://openalex.org/W1541709368",
+    "https://openalex.org/W1551519658",
+    "https://openalex.org/W1637446025",
+    "https://openalex.org/W1698159209",
+    "https://openalex.org/W1745450907",
+    "https://openalex.org/W1793953714",
+    "https://openalex.org/W1854318472",
+    "https://openalex.org/W1970100852",
+    "https://openalex.org/W1970621441",
+    "https://openalex.org/W1977369713",
+    "https://openalex.org/W1983189201",
+    "https://openalex.org/W1984089822",
+    "https://openalex.org/W1984134242",
+    "https://openalex.org/W1986142271",
+    "https://openalex.org/W1987250353",
+    "https://openalex.org/W1990713510",
+    "https://openalex.org/W1992114466",
+    "https://openalex.org/W1994320930",
+    "https://openalex.org/W1994745305",
+    "https://openalex.org/W1996251797",
+    "https://openalex.org/W1998639264",
+    "https://openalex.org/W2003653478",
+    "https://openalex.org/W2009658355",
+    "https://openalex.org/W2017422148",
+    "https://openalex.org/W2019075073",
+    "https://openalex.org/W2019975729",
+    "https://openalex.org/W2025982077",
+    "https://openalex.org/W2026133922",
+    "https://openalex.org/W2028422222",
+    "https://openalex.org/W2028792630",
+    "https://openalex.org/W2029918958",
+    "https://openalex.org/W2030110634",
+    "https://openalex.org/W2030149351",
+    "https://openalex.org/W2041952049",
+    "https://openalex.org/W2043181832",
+    "https://openalex.org/W2045883408",
+    "https://openalex.org/W2046873183",
+    "https://openalex.org/W2049844512",
+    "https://openalex.org/W2053442090",
+    "https://openalex.org/W2056227367",
+    "https://openalex.org/W2056381240",
+    "https://openalex.org/W2057894089",
+    "https://openalex.org/W2058818389",
+    "https://openalex.org/W2059949914",
+    "https://openalex.org/W2064112138",
+    "https://openalex.org/W2064171501",
+    "https://openalex.org/W2069432516",
+    "https://openalex.org/W2070654409",
+    "https://openalex.org/W2075248145",
+    "https://openalex.org/W2076406743",
+    "https://openalex.org/W2076579832",
+    "https://openalex.org/W2077638917",
+    "https://openalex.org/W2080505358",
+    "https://openalex.org/W2080764840",
+    "https://openalex.org/W2085003717",
+    "https://openalex.org/W2085662862",
+    "https://openalex.org/W2089809964",
+    "https://openalex.org/W2090042335",
+    "https://openalex.org/W2090735116",
+    "https://openalex.org/W2098676269",
+    "https://openalex.org/W2099019320",
+    "https://openalex.org/W2108825477",
+    "https://openalex.org/W2109135966",
+    "https://openalex.org/W2109626108",
+    "https://openalex.org/W2116702827",
+    "https://openalex.org/W2117373981",
+    "https://openalex.org/W2118142207",
+    "https://openalex.org/W2119102184",
+    "https://openalex.org/W2119893097",
+    "https://openalex.org/W2125127226",
+    "https://openalex.org/W2126094226",
+    "https://openalex.org/W2127429655",
+    "https://openalex.org/W2130912818",
+    "https://openalex.org/W2133017516",
+    "https://openalex.org/W2134818908",
+    "https://openalex.org/W2137067420",
+    "https://openalex.org/W2137099741",
+    "https://openalex.org/W2137928875",
+    "https://openalex.org/W2138079527",
+    "https://openalex.org/W2138494896",
+    "https://openalex.org/W2142234623",
+    "https://openalex.org/W2146324387",
+    "https://openalex.org/W2146910990",
+    "https://openalex.org/W2147380952",
+    "https://openalex.org/W2149628368",
+    "https://openalex.org/W2150889185",
+    "https://openalex.org/W2151756636",
+    "https://openalex.org/W2154374262",
+    "https://openalex.org/W2155100223",
+    "https://openalex.org/W2157105625",
+    "https://openalex.org/W2158268505",
+    "https://openalex.org/W2161151711",
+    "https://openalex.org/W2162090451",
+    "https://openalex.org/W2162417293",
+    "https://openalex.org/W2163965432",
+    "https://openalex.org/W2164772857",
+    "https://openalex.org/W2165940408",
+    "https://openalex.org/W2168432963",
+    "https://openalex.org/W2171221410",
+    "https://openalex.org/W2189410119",
+    "https://openalex.org/W2194077912",
+    "https://openalex.org/W2277567211",
+    "https://openalex.org/W2295851872",
+    "https://openalex.org/W2325967156",
+    "https://openalex.org/W2508673506",
+    "https://openalex.org/W2526393097",
+    "https://openalex.org/W2528106895",
+    "https://openalex.org/W2532126343",
+    "https://openalex.org/W2538499711",
+    "https://openalex.org/W2549902835",
+    "https://openalex.org/W2550533750",
+    "https://openalex.org/W2551643658",
+    "https://openalex.org/W2554972835",
+    "https://openalex.org/W2558355904",
+    "https://openalex.org/W2565542385",
+    "https://openalex.org/W2565712934",
+    "https://openalex.org/W2568255842",
+    "https://openalex.org/W2584014069",
+    "https://openalex.org/W2591567997",
+    "https://openalex.org/W2603294612",
+    "https://openalex.org/W2735866559",
+    "https://openalex.org/W2737168273",
+    "https://openalex.org/W2740597431",
+    "https://openalex.org/W2741266309",
+    "https://openalex.org/W2744216557",
+    "https://openalex.org/W2787956211",
+    "https://openalex.org/W2789613366",
+    "https://openalex.org/W2800962636",
+    "https://openalex.org/W2802511003",
+    "https://openalex.org/W2889346180",
+    "https://openalex.org/W2894085277",
+    "https://openalex.org/W2911797222",
+    "https://openalex.org/W2949457936",
+    "https://openalex.org/W3097096317",
+    "https://openalex.org/W3109704197",
+    "https://openalex.org/W4230193733",
+    "https://openalex.org/W4253024038",
+    "https://openalex.org/W4253285916",
+    "https://openalex.org/W7000692534",
+    "https://openalex.org/W7003539324"
+   ],
+   "related_works": [
+    "https://openalex.org/W2911797222",
+    "https://openalex.org/W2972609228",
+    "https://openalex.org/W4390481096",
+    "https://openalex.org/W2934537004",
+    "https://openalex.org/W4390702829",
+    "https://openalex.org/W7007147375",
+    "https://openalex.org/W2531448013",
+    "https://openalex.org/W1604371559",
+    "https://openalex.org/W4200163391",
+    "https://openalex.org/W2922235922"
+   ],
+   "abstract_inverted_index": {
+    "With": [
+     0
+    ],
+    "the": [
+     1,
+     5,
+     16,
+     29,
+     34,
+     79,
+     112,
+     116,
+     123,
+     156,
+     166,
+     175,
+     194,
+     210,
+     214,
+     218,
+     237,
+     247,
+     255,
+     259,
+     296,
+     315,
+     318,
+     323,
+     331,
+     356,
+     367,
+     379,
+     387,
+     398,
+     408,
+     411,
+     417,
+     425
+    ],
+    "technological": [
+     2
+    ],
+    "advancement": [
+     3
+    ],
+    "in": [
+     4,
+     28,
+     48,
+     141,
+     165,
+     169,
+     217,
+     258,
+     273,
+     431
+    ],
+    "field": [
+     6,
+     260
+    ],
+    "of": [
+     7,
+     18,
+     24,
+     64,
+     74,
+     84,
+     115,
+     125,
+     174,
+     196,
+     229,
+     236,
+     249,
+     261,
+     269,
+     410
+    ],
+    "robotics,": [
+     8
+    ],
+    "it": [
+     9,
+     395
+    ],
+    "is": [
+     10,
+     68,
+     87,
+     97,
+     101,
+     139,
+     152,
+     239,
+     254,
+     381,
+     419
+    ],
+    "now": [
+     11
+    ],
+    "quite": [
+     12
+    ],
+    "practical": [
+     13
+    ],
+    "to": [
+     14,
+     42,
+     50,
+     58,
+     70,
+     122,
+     158,
+     171,
+     192,
+     212,
+     221,
+     294,
+     333,
+     339,
+     370,
+     384,
+     402,
+     422,
+     433
+    ],
+    "acknowledge": [
+     15
+    ],
+    "actuality": [
+     17
+    ],
+    "social": [
+     19,
+     39
+    ],
+    "robots": [
+     20
+    ],
+    "being": [
+     21
+    ],
+    "a": [
+     22,
+     38,
+     72
+    ],
+    "part": [
+     23
+    ],
+    "human's": [
+     25
+    ],
+    "daily": [
+     26
+    ],
+    "life": [
+     27
+    ],
+    "next": [
+     30
+    ],
+    "decades.": [
+     31
+    ],
+    "Concerning": [
+     32
+    ],
+    "HRI,": [
+     33
+    ],
+    "basic": [
+     35
+    ],
+    "expectations": [
+     36
+    ],
+    "from": [
+     37,
+     103,
+     317
+    ],
+    "robot": [
+     40,
+     80,
+     157,
+     211,
+     238,
+     332,
+     388,
+     426
+    ],
+    "are": [
+     41
+    ],
+    "perceive": [
+     43
+    ],
+    "words,": [
+     44
+    ],
+    "emotions,": [
+     45
+    ],
+    "and": [
+     46,
+     54,
+     76,
+     94,
+     161,
+     180,
+     280,
+     306,
+     320,
+     365,
+     406
+    ],
+    "behaviours,": [
+     47
+    ],
+    "order": [
+     49,
+     170,
+     224,
+     432
+    ],
+    "draw": [
+     51
+    ],
+    "several": [
+     52,
+     182
+    ],
+    "conclusions": [
+     53
+    ],
+    "adapt": [
+     55,
+     403
+    ],
+    "its": [
+     56,
+     404
+    ],
+    "behaviour": [
+     57,
+     337,
+     405
+    ],
+    "realize": [
+     59
+    ],
+    "natural": [
+     60,
+     93
+    ],
+    "HRI.": [
+     61
+    ],
+    "Henceforth,": [
+     62
+    ],
+    "assessment": [
+     63,
+     128,
+     137,
+     228,
+     268,
+     299,
+     305
+    ],
+    "human": [
+     65,
+     85,
+     104,
+     163,
+     230,
+     243,
+     270,
+     340
+    ],
+    "personality": [
+     66,
+     86,
+     113,
+     126,
+     135,
+     200,
+     231,
+     244,
+     271,
+     297,
+     303,
+     310,
+     341,
+     360,
+     374,
+     409
+    ],
+    "traits": [
+     67,
+     272,
+     304,
+     311,
+     361
+    ],
+    "essential": [
+     69
+    ],
+    "bring": [
+     71
+    ],
+    "sense": [
+     73,
+     173
+    ],
+    "appeal": [
+     75
+    ],
+    "acceptance": [
+     77
+    ],
+    "towards": [
+     78,
+     199
+    ],
+    "during": [
+     81,
+     363
+    ],
+    "interaction.": [
+     82,
+     133,
+     436
+    ],
+    "Knowledge": [
+     83
+    ],
+    "highly": [
+     88
+    ],
+    "relevant": [
+     89
+    ],
+    "as": [
+     90,
+     92,
+     149,
+     206,
+     227,
+     327
+    ],
+    "far": [
+     91
+    ],
+    "efficient": [
+     95
+    ],
+    "HRI": [
+     96
+    ],
+    "concerned.": [
+     98
+    ],
+    "The": [
+     99,
+     134,
+     145,
+     202,
+     233
+    ],
+    "idea": [
+     100
+    ],
+    "taken": [
+     102
+    ],
+    "behaviourism,": [
+     105
+    ],
+    "with": [
+     106,
+     348,
+     372
+    ],
+    "humans": [
+     107
+    ],
+    "behaving": [
+     108
+    ],
+    "differently": [
+     109
+    ],
+    "based": [
+     110
+    ],
+    "on": [
+     111
+    ],
+    "trait": [
+     114,
+     127,
+     136,
+     298
+    ],
+    "communicating": [
+     117
+    ],
+    "partners.": [
+     118
+    ],
+    "This": [
+     119
+    ],
+    "thesis": [
+     120,
+     253
+    ],
+    "contributes": [
+     121
+    ],
+    "development": [
+     124
+    ],
+    "system": [
+     129,
+     138,
+     235
+    ],
+    "for": [
+     130,
+     154,
+     241,
+     309
+    ],
+    "intelligent": [
+     131
+    ],
+    "human-robot": [
+     132,
+     262,
+     435
+    ],
+    "organized": [
+     140
+    ],
+    "three": [
+     142
+    ],
+    "separate": [
+     143
+    ],
+    "levels.": [
+     144
+    ],
+    "first": [
+     146,
+     219,
+     256
+    ],
+    "level,": [
+     147,
+     151,
+     204,
+     208,
+     322,
+     325,
+     329
+    ],
+    "known": [
+     148,
+     205,
+     326
+    ],
+    "perceptual": [
+     150,
+     319
+    ],
+    "responsible": [
+     153,
+     240
+    ],
+    "enabling": [
+     155
+    ],
+    "perceive,": [
+     159
+    ],
+    "recognize": [
+     160
+    ],
+    "understand": [
+     162
+    ],
+    "actions": [
+     164
+    ],
+    "surrounding": [
+     167
+    ],
+    "environment": [
+     168
+    ],
+    "make": [
+     172,
+     222
+    ],
+    "situation.": [
+     176
+    ],
+    "Using": [
+     177,
+     278
+    ],
+    "psychological": [
+     178
+    ],
+    "concepts": [
+     179
+    ],
+    "theories,": [
+     181
+    ],
+    "percepts": [
+     183,
+     198
+    ],
+    "have": [
+     184,
+     290,
+     345
+    ],
+    "been": [
+     185,
+     190,
+     286,
+     291,
+     292,
+     346,
+     353
+    ],
+    "extracted.": [
+     186
+    ],
+    "A": [
+     187
+    ],
+    "study": [
+     188
+    ],
+    "has": [
+     189,
+     285,
+     352
+    ],
+    "conducted": [
+     191,
+     347
+    ],
+    "validate": [
+     193
+    ],
+    "significance": [
+     195
+    ],
+    "these": [
+     197
+    ],
+    "traits.": [
+     201,
+     232,
+     245,
+     342
+    ],
+    "second": [
+     203
+    ],
+    "affective": [
+     207,
+     234,
+     321
+    ],
+    "helps": [
+     209
+    ],
+    "connect": [
+     213
+    ],
+    "knowledge": [
+     215
+    ],
+    "acquired": [
+     216
+    ],
+    "level": [
+     220
+    ],
+    "higher": [
+     223
+    ],
+    "evaluations": [
+     225
+    ],
+    "such": [
+     226
+    ],
+    "analysing": [
+     242
+    ],
+    "To": [
+     246
+    ],
+    "best": [
+     248
+    ],
+    "our": [
+     250
+    ],
+    "knowledge,": [
+     251
+    ],
+    "this": [
+     252
+    ],
+    "work": [
+     257
+    ],
+    "interaction": [
+     263,
+     364,
+     412
+    ],
+    "that": [
+     264,
+     355
+    ],
+    "presents": [
+     265
+    ],
+    "an": [
+     266,
+     335,
+     392,
+     429
+    ],
+    "automatic": [
+     267
+    ],
+    "real-time": [
+     274
+    ],
+    "using": [
+     275,
+     314
+    ],
+    "visual": [
+     276
+    ],
+    "information.": [
+     277
+    ],
+    "psychology": [
+     279
+    ],
+    "cognitive": [
+     281
+    ],
+    "studies,": [
+     282
+    ],
+    "many": [
+     283
+    ],
+    "theories": [
+     284,
+     289
+    ],
+    "studied.": [
+     287
+    ],
+    "Two": [
+     288
+    ],
+    "used": [
+     293
+    ],
+    "build": [
+     295
+    ],
+    "system:": [
+     300
+    ],
+    "Big": [
+     301
+    ],
+    "Five": [
+     302
+    ],
+    "temperament": [
+     307
+    ],
+    "framework": [
+     308
+    ],
+    "assessment.": [
+     312
+    ],
+    "By": [
+     313
+    ],
+    "information": [
+     316
+    ],
+    "last": [
+     324
+    ],
+    "behavioural": [
+     328
+    ],
+    "enables": [
+     330
+    ],
+    "synthesize": [
+     334
+    ],
+    "appropriate": [
+     336
+    ],
+    "adapted": [
+     338
+    ],
+    "Multiple": [
+     343
+    ],
+    "experiments": [
+     344
+    ],
+    "different": [
+     349
+    ],
+    "scenarios.": [
+     350
+    ],
+    "It": [
+     351
+    ],
+    "shown": [
+     354
+    ],
+    "robot,": [
+     357
+    ],
+    "ROBIN,": [
+     358
+    ],
+    "assesses": [
+     359
+    ],
+    "correctly": [
+     362
+    ],
+    "uses": [
+     366,
+     397
+    ],
+    "similarity-attraction": [
+     368
+    ],
+    "principle": [
+     369
+    ],
+    "behave": [
+     371
+    ],
+    "similar": [
+     373
+    ],
+    "type.": [
+     375
+    ],
+    "For": [
+     376,
+     414
+    ],
+    "example,": [
+     377,
+     415
+    ],
+    "if": [
+     378,
+     416
+    ],
+    "person": [
+     380,
+     418
+    ],
+    "found": [
+     382,
+     420
+    ],
+    "out": [
+     383,
+     421
+    ],
+    "be": [
+     385,
+     423
+    ],
+    "extrovert,": [
+     386
+    ],
+    "also": [
+     389,
+     396
+    ],
+    "behaves": [
+     390,
+     427
+    ],
+    "like": [
+     391,
+     428
+    ],
+    "extrovert.": [
+     393
+    ],
+    "However,": [
+     394
+    ],
+    "complementary": [
+     399
+    ],
+    "attraction": [
+     400
+    ],
+    "theory": [
+     401
+    ],
+    "complement": [
+     407
+    ],
+    "partner.": [
+     413
+    ],
+    "self-centred,": [
+     424
+    ],
+    "agreeable": [
+     430
+    ],
+    "flourish": [
+     434
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3033989996",
+   "counts_by_year": [
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-16T07:09:27.436939",
+   "created_date": "2020-06-12T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W3091404514",
+   "doi": "https://doi.org/10.1145/3399715.3399949",
+   "title": "Space-free Gesture Interaction with Humanoid Robot",
+   "display_name": "Space-free Gesture Interaction with Humanoid Robot",
+   "alternate_titles": [],
+   "publication_year": 2020,
+   "publication_date": "2020-09-28",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W3091404514",
+    "doi": "https://doi.org/10.1145/3399715.3399949",
+    "mag": "3091404514"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1145/3399715.3399949",
+    "doi": "https://doi.org/10.1145/3399715.3399949",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1145/3399715.3399949",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407089135",
+     "display_name": "International Conference on Advanced Visual Interfaces (AVI)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the International Conference on Advanced Visual Interfaces",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W3126185271",
+     "display_name": "Proceedings of the International Conference on Advanced Visual Interfaces",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W3091404514",
+    "https://openalex.org/W3126185271"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5086902270",
+      "display_name": "Shah Rukh Humayoun",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-4645-8223",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4645-8223"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I71838634",
+       "display_name": "San Francisco State University",
+       "ror": "https://ror.org/05ykr0121",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I71838634"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Shah Rukh Humayoun",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, San Francisco State University, San Francisco, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, San Francisco State University, San Francisco, USA",
+       "institution_ids": [
+        "https://openalex.org/I71838634"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5101496596",
+      "display_name": "Muhammad Faizan",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0008-9176-1361",
+      "observed_orcids": [
+       "https://orcid.org/0009-0008-9176-1361"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Muhammad Faizan",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science, University of Kaiserslautern, Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 2,
+   "institutions_distinct_count": 2,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.2983,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 2,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.40208003,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 60,
+    "max": 65
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "3"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T11398",
+    "display_name": "Hand Gesture Recognition Systems",
+    "score": 0.9940999746322632,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1709",
+     "display_name": "Human-Computer Interaction"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T11398",
+     "display_name": "Hand Gesture Recognition Systems",
+     "score": 0.9940999746322632,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1709",
+      "display_name": "Human-Computer Interaction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.003000000026077032,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10789",
+     "display_name": "Interactive and Immersive Displays",
+     "score": 0.000699999975040555,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1709",
+      "display_name": "Human-Computer Interaction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/humanoid-robots",
+     "display_name": "humanoid robots",
+     "score": 0.7239999771118164
+    },
+    {
+     "id": "https://openalex.org/keywords/myo-armband",
+     "display_name": "Myo armband",
+     "score": 0.9079999923706055
+    },
+    {
+     "id": "https://openalex.org/keywords/wearable-sensors",
+     "display_name": "wearable sensors",
+     "score": 0.6620000004768372
+    },
+    {
+     "id": "https://openalex.org/keywords/hand-gestures",
+     "display_name": "hand gestures",
+     "score": 0.7039999961853027
+    },
+    {
+     "id": "https://openalex.org/keywords/arm-gestures",
+     "display_name": "arm gestures",
+     "score": 0.9760000109672546
+    },
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.9700000286102295
+    },
+    {
+     "id": "https://openalex.org/keywords/nonverbal-communication",
+     "display_name": "nonverbal communication",
+     "score": 0.7049999833106995
+    },
+    {
+     "id": "https://openalex.org/keywords/real-time-gesture-recognition",
+     "display_name": "real-time gesture recognition",
+     "score": 0.6650000214576721
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C207347870",
+     "wikidata": "https://www.wikidata.org/wiki/Q371174",
+     "display_name": "Gesture",
+     "level": 2,
+     "score": 0.9255432486534119
+    },
+    {
+     "id": "https://openalex.org/C60692881",
+     "wikidata": "https://www.wikidata.org/wiki/Q584529",
+     "display_name": "Humanoid robot",
+     "level": 3,
+     "score": 0.8545454740524292
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7115301489830017
+    },
+    {
+     "id": "https://openalex.org/C107457646",
+     "wikidata": "https://www.wikidata.org/wiki/Q207434",
+     "display_name": "Human–computer interaction",
+     "level": 1,
+     "score": 0.6132906079292297
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.582438588142395
+    },
+    {
+     "id": "https://openalex.org/C150594956",
+     "wikidata": "https://www.wikidata.org/wiki/Q1334829",
+     "display_name": "Wearable computer",
+     "level": 2,
+     "score": 0.569886326789856
+    },
+    {
+     "id": "https://openalex.org/C31972630",
+     "wikidata": "https://www.wikidata.org/wiki/Q844240",
+     "display_name": "Computer vision",
+     "level": 1,
+     "score": 0.5098689794540405
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.46919605135917664
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.4624844193458557
+    },
+    {
+     "id": "https://openalex.org/C2778572836",
+     "wikidata": "https://www.wikidata.org/wiki/Q380933",
+     "display_name": "Space (punctuation)",
+     "level": 2,
+     "score": 0.412047415971756
+    },
+    {
+     "id": "https://openalex.org/C149635348",
+     "wikidata": "https://www.wikidata.org/wiki/Q193040",
+     "display_name": "Embedded system",
+     "level": 1,
+     "score": 0.13246652483940125
+    },
+    {
+     "id": "https://openalex.org/C111919701",
+     "wikidata": "https://www.wikidata.org/wiki/Q9135",
+     "display_name": "Operating system",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1145/3399715.3399949",
+     "doi": "https://doi.org/10.1145/3399715.3399949",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1145/3399715.3399949",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S7407089135",
+      "display_name": "International Conference on Advanced Visual Interfaces (AVI)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319798",
+      "host_organization_name": "Association for Computing Machinery",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319798"
+      ],
+      "host_organization_lineage_names": [
+       "Association for Computing Machinery"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the International Conference on Advanced Visual Interfaces",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 9,
+   "referenced_works": [
+    "https://openalex.org/W2056381240",
+    "https://openalex.org/W2075248145",
+    "https://openalex.org/W2194077912",
+    "https://openalex.org/W2558355904",
+    "https://openalex.org/W2565712934",
+    "https://openalex.org/W2724024594",
+    "https://openalex.org/W2744216557",
+    "https://openalex.org/W2750772229",
+    "https://openalex.org/W2787956211"
+   ],
+   "related_works": [
+    "https://openalex.org/W4252398690",
+    "https://openalex.org/W2953030227",
+    "https://openalex.org/W2528837364",
+    "https://openalex.org/W2551643658",
+    "https://openalex.org/W2592394525",
+    "https://openalex.org/W1981564687",
+    "https://openalex.org/W1541042054",
+    "https://openalex.org/W7084146895",
+    "https://openalex.org/W2127118622",
+    "https://openalex.org/W2756777179"
+   ],
+   "abstract_inverted_index": {
+    "In": [
+     0
+    ],
+    "general,": [
+     1
+    ],
+    "humanoid": [
+     2,
+     74
+    ],
+    "robots": [
+     3
+    ],
+    "mostly": [
+     4
+    ],
+    "use": [
+     5
+    ],
+    "fixed-devices": [
+     6
+    ],
+    "(e.g.,": [
+     7
+    ],
+    "camera": [
+     8
+    ],
+    "or": [
+     9
+    ],
+    "sensors)": [
+     10
+    ],
+    "to": [
+     11,
+     60,
+     70
+    ],
+    "detect": [
+     12
+    ],
+    "human": [
+     13
+    ],
+    "non-verbal": [
+     14
+    ],
+    "communication,": [
+     15
+    ],
+    "which": [
+     16
+    ],
+    "have": [
+     17
+    ],
+    "limitations": [
+     18
+    ],
+    "in": [
+     19,
+     30,
+     78
+    ],
+    "many": [
+     20,
+     31
+    ],
+    "real-life": [
+     21,
+     32
+    ],
+    "scenarios.": [
+     22,
+     33
+    ],
+    "Wearable": [
+     23
+    ],
+    "devices": [
+     24
+    ],
+    "could": [
+     25
+    ],
+    "play": [
+     26
+    ],
+    "an": [
+     27
+    ],
+    "important": [
+     28
+    ],
+    "role": [
+     29
+    ],
+    "To": [
+     34
+    ],
+    "address": [
+     35
+    ],
+    "this,": [
+     36
+    ],
+    "we": [
+     37
+    ],
+    "propose": [
+     38
+    ],
+    "using": [
+     39,
+     45,
+     65,
+     80
+    ],
+    "Myo": [
+     40,
+     66
+    ],
+    "armband": [
+     41,
+     67
+    ],
+    "for": [
+     42
+    ],
+    "human-robot": [
+     43
+    ],
+    "interaction": [
+     44
+    ],
+    "hand-": [
+     46
+    ],
+    "and": [
+     47,
+     68
+    ],
+    "arm-based": [
+     48
+    ],
+    "gestures.": [
+     49,
+     82
+    ],
+    "We": [
+     50
+    ],
+    "present": [
+     51
+    ],
+    "our": [
+     52
+    ],
+    "end-to-end": [
+     53
+    ],
+    "Spagti": [
+     54
+    ],
+    "framework": [
+     55
+    ],
+    "that": [
+     56
+    ],
+    "is": [
+     57
+    ],
+    "used": [
+     58
+    ],
+    "first": [
+     59
+    ],
+    "train": [
+     61
+    ],
+    "the": [
+     62
+    ],
+    "user": [
+     63
+    ],
+    "gestures": [
+     64
+    ],
+    "then": [
+     69
+    ],
+    "interact": [
+     71
+    ],
+    "with": [
+     72
+    ],
+    "a": [
+     73
+    ],
+    "robot,": [
+     75
+    ],
+    "called": [
+     76
+    ],
+    "ROBIN,": [
+     77
+    ],
+    "real-time": [
+     79
+    ],
+    "space-free": [
+     81
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3091404514",
+   "counts_by_year": [
+    {
+     "year": 2023,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2022,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-07T08:38:52.554165",
+   "created_date": "2020-10-08T00:00:00"
+  }
+ ],
+ "group_by": []
+}

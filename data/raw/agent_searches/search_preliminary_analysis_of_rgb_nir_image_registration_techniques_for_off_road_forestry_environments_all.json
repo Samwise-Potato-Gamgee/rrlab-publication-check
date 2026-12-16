@@ -1,0 +1,7223 @@
+{
+ "query": "Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 175,
+   "db_response_time_ms": 110,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W7135218490",
+    "doi": "https://doi.org/10.48550/arxiv.2603.11952",
+    "title": "Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments",
+    "display_name": "Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments",
+    "alternate_titles": [],
+    "relevance_score": 424.08716,
+    "publication_year": 2026,
+    "publication_date": "2026-03-12",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7135218490",
+     "doi": "https://doi.org/10.48550/arxiv.2603.11952",
+     "arxiv": "https://arxiv.org/abs/2603.11952"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:arXiv.org:2603.11952",
+     "doi": "https://doi.org/10.48550/arxiv.2603.11952",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2603.11952",
+     "pdf_url": "https://arxiv.org/pdf/2603.11952",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7135218490"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "preprint",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/2603.11952",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5041571246",
+       "display_name": "Pankaj Deoli",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-0876-7367",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-0876-7367"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Deoli, Pankaj",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5006616082",
+       "display_name": "Karthik Ranganath",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ranganath, Karthik",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5136047707",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Berns, Karsten",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11659",
+     "display_name": "Advanced Image Fusion Techniques",
+     "score": 0.3662000000476837,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2214",
+      "display_name": "Media Technology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11659",
+      "display_name": "Advanced Image Fusion Techniques",
+      "score": 0.3662000000476837,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2214",
+       "display_name": "Media Technology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10627",
+      "display_name": "Advanced Image and Video Retrieval Techniques",
+      "score": 0.18850000202655792,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12983",
+      "display_name": "Satellite Image Processing and Photogrammetry",
+      "score": 0.16140000522136688,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/multispectral-imagery",
+      "display_name": "multispectral imagery",
+      "score": 0.5669999718666077
+     },
+     {
+      "id": "https://openalex.org/keywords/sensor-fusion",
+      "display_name": "sensor fusion",
+      "score": 0.753000020980835
+     },
+     {
+      "id": "https://openalex.org/keywords/deep-learning-registration",
+      "display_name": "deep learning registration",
+      "score": 0.7770000100135803
+     },
+     {
+      "id": "https://openalex.org/keywords/murf",
+      "display_name": "MurF",
+      "score": 0.9139999747276306
+     },
+     {
+      "id": "https://openalex.org/keywords/generative-adversarial-networks",
+      "display_name": "generative adversarial networks",
+      "score": 0.800000011920929
+     },
+     {
+      "id": "https://openalex.org/keywords/geometric-consistency",
+      "display_name": "geometric consistency",
+      "score": 0.7120000123977661
+     },
+     {
+      "id": "https://openalex.org/keywords/dense-vegetation",
+      "display_name": "dense vegetation",
+      "score": 0.6700000166893005
+     },
+     {
+      "id": "https://openalex.org/keywords/feature-alignment",
+      "display_name": "feature alignment",
+      "score": 0.6420000195503235
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C166704113",
+      "wikidata": "https://www.wikidata.org/wiki/Q861092",
+      "display_name": "Image registration",
+      "level": 3,
+      "score": 0.6940000057220459
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.6349999904632568
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.6014000177383423
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.5009999871253967
+     },
+     {
+      "id": "https://openalex.org/C2778755073",
+      "wikidata": "https://www.wikidata.org/wiki/Q10858537",
+      "display_name": "Scale (ratio)",
+      "level": 2,
+      "score": 0.4927000105381012
+     },
+     {
+      "id": "https://openalex.org/C62649853",
+      "wikidata": "https://www.wikidata.org/wiki/Q199687",
+      "display_name": "Remote sensing",
+      "level": 1,
+      "score": 0.4814000129699707
+     },
+     {
+      "id": "https://openalex.org/C115961682",
+      "wikidata": "https://www.wikidata.org/wiki/Q860623",
+      "display_name": "Image (mathematics)",
+      "level": 2,
+      "score": 0.4693000018596649
+     },
+     {
+      "id": "https://openalex.org/C52622490",
+      "wikidata": "https://www.wikidata.org/wiki/Q1026626",
+      "display_name": "Feature extraction",
+      "level": 2,
+      "score": 0.447299987077713
+     },
+     {
+      "id": "https://openalex.org/C97137747",
+      "wikidata": "https://www.wikidata.org/wiki/Q38112",
+      "display_name": "Forestry",
+      "level": 1,
+      "score": 0.4368000030517578
+     },
+     {
+      "id": "https://openalex.org/C2776401178",
+      "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+      "display_name": "Feature (linguistics)",
+      "level": 2,
+      "score": 0.38199999928474426
+     },
+     {
+      "id": "https://openalex.org/C2987933465",
+      "wikidata": "https://www.wikidata.org/wiki/Q141130",
+      "display_name": "Image manipulation",
+      "level": 3,
+      "score": 0.31929999589920044
+     },
+     {
+      "id": "https://openalex.org/C112972136",
+      "wikidata": "https://www.wikidata.org/wiki/Q7595718",
+      "display_name": "Stability (learning theory)",
+      "level": 2,
+      "score": 0.3075000047683716
+     },
+     {
+      "id": "https://openalex.org/C2986492983",
+      "wikidata": "https://www.wikidata.org/wiki/Q861092",
+      "display_name": "Image matching",
+      "level": 3,
+      "score": 0.2962000072002411
+     },
+     {
+      "id": "https://openalex.org/C108583219",
+      "wikidata": "https://www.wikidata.org/wiki/Q197536",
+      "display_name": "Deep learning",
+      "level": 2,
+      "score": 0.28769999742507935
+     },
+     {
+      "id": "https://openalex.org/C124101348",
+      "wikidata": "https://www.wikidata.org/wiki/Q172491",
+      "display_name": "Data mining",
+      "level": 1,
+      "score": 0.28690001368522644
+     },
+     {
+      "id": "https://openalex.org/C195807954",
+      "wikidata": "https://www.wikidata.org/wiki/Q1662562",
+      "display_name": "Information extraction",
+      "level": 2,
+      "score": 0.27790001034736633
+     },
+     {
+      "id": "https://openalex.org/C3017601658",
+      "wikidata": "https://www.wikidata.org/wiki/Q545981",
+      "display_name": "Image enhancement",
+      "level": 3,
+      "score": 0.2736000120639801
+     },
+     {
+      "id": "https://openalex.org/C51632099",
+      "wikidata": "https://www.wikidata.org/wiki/Q3985153",
+      "display_name": "Training set",
+      "level": 2,
+      "score": 0.2689000070095062
+     },
+     {
+      "id": "https://openalex.org/C9417928",
+      "wikidata": "https://www.wikidata.org/wiki/Q1070689",
+      "display_name": "Image processing",
+      "level": 3,
+      "score": 0.2676999866962433
+     },
+     {
+      "id": "https://openalex.org/C2776429412",
+      "wikidata": "https://www.wikidata.org/wiki/Q4688011",
+      "display_name": "Aerial image",
+      "level": 3,
+      "score": 0.2565000057220459
+     },
+     {
+      "id": "https://openalex.org/C160633673",
+      "wikidata": "https://www.wikidata.org/wiki/Q355198",
+      "display_name": "Pixel",
+      "level": 2,
+      "score": 0.25270000100135803
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "pmh:oai:arXiv.org:2603.11952",
+      "doi": "https://doi.org/10.48550/arxiv.2603.11952",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2603.11952",
+      "pdf_url": "https://arxiv.org/pdf/2603.11952",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:2603.11952",
+     "doi": "https://doi.org/10.48550/arxiv.2603.11952",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2603.11952",
+     "pdf_url": "https://arxiv.org/pdf/2603.11952",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/15",
+      "display_name": "Life on land",
+      "score": 0.4390000104904175
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7135218490.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7135218490.grobid-xml"
+    },
+    "referenced_works_count": 22,
+    "referenced_works": [
+     "https://openalex.org/W2085261163",
+     "https://openalex.org/W2117228865",
+     "https://openalex.org/W2151103935",
+     "https://openalex.org/W2981828152",
+     "https://openalex.org/W3012345107",
+     "https://openalex.org/W4205185999",
+     "https://openalex.org/W4210468613",
+     "https://openalex.org/W4210608724",
+     "https://openalex.org/W4241103812",
+     "https://openalex.org/W4248716086",
+     "https://openalex.org/W4283820755",
+     "https://openalex.org/W4308233961",
+     "https://openalex.org/W4309769681",
+     "https://openalex.org/W4312750622",
+     "https://openalex.org/W4379741379",
+     "https://openalex.org/W4386301261",
+     "https://openalex.org/W4390639361",
+     "https://openalex.org/W4399252613",
+     "https://openalex.org/W4401018620",
+     "https://openalex.org/W4402916059",
+     "https://openalex.org/W4405091962",
+     "https://openalex.org/W4413147376"
+    ],
+    "related_works": [
+     "https://openalex.org/W1617962234",
+     "https://openalex.org/W2938142129",
+     "https://openalex.org/W4285169956",
+     "https://openalex.org/W2460810756",
+     "https://openalex.org/W4405785789",
+     "https://openalex.org/W7084167296",
+     "https://openalex.org/W2781572866",
+     "https://openalex.org/W4415481214",
+     "https://openalex.org/W4200472716"
+    ],
+    "abstract_inverted_index": {
+     "RGB-NIR": [
+      0
+     ],
+     "image": [
+      1,
+      9,
+      26
+     ],
+     "registration": [
+      2,
+      27,
+      98
+     ],
+     "plays": [
+      3
+     ],
+     "an": [
+      4
+     ],
+     "important": [
+      5
+     ],
+     "role": [
+      6
+     ],
+     "in": [
+      7,
+      53,
+      79
+     ],
+     "sensor-fusion,": [
+      8
+     ],
+     "enhancement": [
+      10
+     ],
+     "and": [
+      11,
+      21
+     ],
+     "off-road": [
+      12,
+      34,
+      61,
+      100
+     ],
+     "autonomy.": [
+      13
+     ],
+     "In": [
+      14
+     ],
+     "this": [
+      15,
+      84
+     ],
+     "work,": [
+      16
+     ],
+     "we": [
+      17
+     ],
+     "evaluate": [
+      18
+     ],
+     "both": [
+      19
+     ],
+     "classical": [
+      20
+     ],
+     "Deep": [
+      22
+     ],
+     "Learning": [
+      23
+     ],
+     "(DL)": [
+      24
+     ],
+     "based": [
+      25
+     ],
+     "techniques": [
+      28
+     ],
+     "to": [
+      29
+     ],
+     "access": [
+      30
+     ],
+     "their": [
+      31
+     ],
+     "suitability": [
+      32
+     ],
+     "for": [
+      33,
+      95,
+      99
+     ],
+     "forestry": [
+      35,
+      62
+     ],
+     "applications.": [
+      36,
+      102
+     ],
+     "NeMAR,": [
+      37
+     ],
+     "trained": [
+      38
+     ],
+     "under": [
+      39
+     ],
+     "6": [
+      40
+     ],
+     "different": [
+      41
+     ],
+     "configurations,": [
+      42
+     ],
+     "demonstrates": [
+      43
+     ],
+     "partial": [
+      44
+     ],
+     "success": [
+      45
+     ],
+     "however,": [
+      46
+     ],
+     "its": [
+      47
+     ],
+     "GAN": [
+      48
+     ],
+     "loss": [
+      49
+     ],
+     "instability": [
+      50
+     ],
+     "suggests": [
+      51
+     ],
+     "challenges": [
+      52
+     ],
+     "preserving": [
+      54
+     ],
+     "geometric": [
+      55
+     ],
+     "consistency.": [
+      56
+     ],
+     "MURF,": [
+      57
+     ],
+     "when": [
+      58
+     ],
+     "tested": [
+      59
+     ],
+     "on": [
+      60
+     ],
+     "data": [
+      63
+     ],
+     "shows": [
+      64
+     ],
+     "promising": [
+      65
+     ],
+     "large": [
+      66
+     ],
+     "scale": [
+      67
+     ],
+     "feature": [
+      68
+     ],
+     "alignment": [
+      69
+     ],
+     "during": [
+      70
+     ],
+     "shared": [
+      71
+     ],
+     "information": [
+      72
+     ],
+     "extraction": [
+      73
+     ],
+     "but": [
+      74
+     ],
+     "struggles": [
+      75
+     ],
+     "with": [
+      76
+     ],
+     "fine": [
+      77
+     ],
+     "details": [
+      78
+     ],
+     "dense": [
+      80
+     ],
+     "vegetation.": [
+      81
+     ],
+     "Even": [
+      82
+     ],
+     "though": [
+      83
+     ],
+     "is": [
+      85
+     ],
+     "just": [
+      86
+     ],
+     "a": [
+      87
+     ],
+     "preliminary": [
+      88
+     ],
+     "evaluation,": [
+      89
+     ],
+     "our": [
+      90
+     ],
+     "study": [
+      91
+     ],
+     "necessitates": [
+      92
+     ],
+     "further": [
+      93
+     ],
+     "refinements": [
+      94
+     ],
+     "robust,": [
+      96
+     ],
+     "multi-scale": [
+      97
+     ],
+     "forest": [
+      101
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7135218490",
+    "counts_by_year": [],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2026-03-14T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W1570368252",
+    "doi": null,
+    "title": "An investigation into using textural analysis and change detection techniques on medium and high spatial resolution imagery for monitoring plantation forestry operations.",
+    "display_name": "An investigation into using textural analysis and change detection techniques on medium and high spatial resolution imagery for monitoring plantation forestry operations.",
+    "alternate_titles": [],
+    "relevance_score": 25.548178,
+    "publication_year": 2006,
+    "publication_date": "2006-01-01",
+    "publication_date_precision": null,
+    "ids": {
+     "openalex": "https://openalex.org/W1570368252",
+     "mag": "1570368252"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:researchspace.ukzn.ac.za:10413/5517",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/10413/5517",
+     "pdf_url": "https://researchspace.ukzn.ac.za/bitstreams/93451a56-00d0-4dfb-a2cf-e8e7b9f17219/download",
+     "source": {
+      "id": "https://openalex.org/S4306402416",
+      "display_name": "ResearchSpace (University of KwaZulu-Natal)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I95023434",
+      "host_organization_name": "University of KwaZulu-Natal",
+      "host_organization_lineage": [
+       "https://openalex.org/I95023434"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Thesis"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W1570368252"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://researchspace.ukzn.ac.za/bitstreams/93451a56-00d0-4dfb-a2cf-e8e7b9f17219/download",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5083224731",
+       "display_name": "Mark Norris-Rogers",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I95023434",
+        "display_name": "University of KwaZulu-Natal",
+        "ror": "https://ror.org/04qzfn040",
+        "country_code": "ZA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I95023434"
+        ]
+       }
+      ],
+      "countries": [
+       "ZA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Mark Norris-Rogers",
+      "raw_affiliation_strings": [
+       "Faculty of Science and Agriculture, University of KwaZulu-Natal"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Faculty of Science and Agriculture, University of KwaZulu-Natal",
+        "institution_ids": [
+         "https://openalex.org/I95023434"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5083224731"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I95023434"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 1,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": {
+     "min": 55,
+     "max": 64
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10689",
+     "display_name": "Remote-Sensing Image Classification",
+     "score": 0.9404000043869019,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10689",
+      "display_name": "Remote-Sensing Image Classification",
+      "score": 0.9404000043869019,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10111",
+      "display_name": "Remote Sensing in Agriculture",
+      "score": 0.049800001084804535,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2303",
+       "display_name": "Ecology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/23",
+       "display_name": "Environmental Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T13890",
+      "display_name": "Remote Sensing and Land Use",
+      "score": 0.0071000000461936,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3305",
+       "display_name": "Geography, Planning and Development"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/forest-plantations",
+      "display_name": "forest plantations",
+      "score": 0.9129999876022339
+     },
+     {
+      "id": "https://openalex.org/keywords/forest-monitoring",
+      "display_name": "forest monitoring",
+      "score": 0.6449999809265137
+     },
+     {
+      "id": "https://openalex.org/keywords/clear-cutting",
+      "display_name": "clear-cutting",
+      "score": 0.902999997138977
+     },
+     {
+      "id": "https://openalex.org/keywords/re-establishment",
+      "display_name": "re-establishment",
+      "score": 0.6740000247955322
+     },
+     {
+      "id": "https://openalex.org/keywords/weed-control",
+      "display_name": "weed control",
+      "score": 0.9909999966621399
+     },
+     {
+      "id": "https://openalex.org/keywords/texture-analysis",
+      "display_name": "texture analysis",
+      "score": 0.8830000162124634
+     },
+     {
+      "id": "https://openalex.org/keywords/change-detection",
+      "display_name": "change detection",
+      "score": 0.9829999804496765
+     },
+     {
+      "id": "https://openalex.org/keywords/landsat-7",
+      "display_name": "Landsat 7",
+      "score": 0.8009999990463257
+     },
+     {
+      "id": "https://openalex.org/keywords/quickbird-imagery",
+      "display_name": "QuickBird imagery",
+      "score": 0.925000011920929
+     },
+     {
+      "id": "https://openalex.org/keywords/normalized-difference-vegetation-index",
+      "display_name": "NDVI",
+      "score": 0.9010000228881836
+     },
+     {
+      "id": "https://openalex.org/keywords/unsupervised-classification",
+      "display_name": "unsupervised classification",
+      "score": 0.7929999828338623
+     },
+     {
+      "id": "https://openalex.org/keywords/image-differencing",
+      "display_name": "image differencing",
+      "score": 0.7409999966621399
+     },
+     {
+      "id": "https://openalex.org/keywords/edge-enhancement",
+      "display_name": "edge enhancement",
+      "score": 0.7329999804496765
+     },
+     {
+      "id": "https://openalex.org/keywords/panchromatic-band",
+      "display_name": "panchromatic band",
+      "score": 0.6259999871253967
+     },
+     {
+      "id": "https://openalex.org/keywords/kwazulu-natal",
+      "display_name": "KwaZulu-Natal",
+      "score": 0.7450000047683716
+     },
+     {
+      "id": "https://openalex.org/keywords/forest-management",
+      "display_name": "forest management",
+      "score": 0.3109999895095825
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C97137747",
+      "wikidata": "https://www.wikidata.org/wiki/Q38112",
+      "display_name": "Forestry",
+      "level": 1,
+      "score": 0.6836665868759155
+     },
+     {
+      "id": "https://openalex.org/C203595873",
+      "wikidata": "https://www.wikidata.org/wiki/Q25389927",
+      "display_name": "Change detection",
+      "level": 2,
+      "score": 0.526086688041687
+     },
+     {
+      "id": "https://openalex.org/C62649853",
+      "wikidata": "https://www.wikidata.org/wiki/Q199687",
+      "display_name": "Remote sensing",
+      "level": 1,
+      "score": 0.46119996905326843
+     },
+     {
+      "id": "https://openalex.org/C3020199158",
+      "wikidata": "https://www.wikidata.org/wiki/Q210521",
+      "display_name": "High resolution",
+      "level": 2,
+      "score": 0.44242218136787415
+     },
+     {
+      "id": "https://openalex.org/C2987819851",
+      "wikidata": "https://www.wikidata.org/wiki/Q191839",
+      "display_name": "Aerial imagery",
+      "level": 2,
+      "score": 0.4355129897594452
+     },
+     {
+      "id": "https://openalex.org/C58640448",
+      "wikidata": "https://www.wikidata.org/wiki/Q42515",
+      "display_name": "Cartography",
+      "level": 1,
+      "score": 0.3877240717411041
+     },
+     {
+      "id": "https://openalex.org/C205649164",
+      "wikidata": "https://www.wikidata.org/wiki/Q1071",
+      "display_name": "Geography",
+      "level": 0,
+      "score": 0.3495737314224243
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.3382081687450409
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "pmh:oai:researchspace.ukzn.ac.za:10413/5517",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://hdl.handle.net/10413/5517",
+      "pdf_url": "https://researchspace.ukzn.ac.za/bitstreams/93451a56-00d0-4dfb-a2cf-e8e7b9f17219/download",
+      "source": {
+       "id": "https://openalex.org/S4306402416",
+       "display_name": "ResearchSpace (University of KwaZulu-Natal)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I95023434",
+       "host_organization_name": "University of KwaZulu-Natal",
+       "host_organization_lineage": [
+        "https://openalex.org/I95023434"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "Thesis"
+     },
+     {
+      "id": "mag:1570368252",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://researchspace.ukzn.ac.za/xmlui/handle/10413/5517",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": null
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:researchspace.ukzn.ac.za:10413/5517",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/10413/5517",
+     "pdf_url": "https://researchspace.ukzn.ac.za/bitstreams/93451a56-00d0-4dfb-a2cf-e8e7b9f17219/download",
+     "source": {
+      "id": "https://openalex.org/S4306402416",
+      "display_name": "ResearchSpace (University of KwaZulu-Natal)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I95023434",
+      "host_organization_name": "University of KwaZulu-Natal",
+      "host_organization_lineage": [
+       "https://openalex.org/I95023434"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Thesis"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/15",
+      "display_name": "Life on land",
+      "score": 0.9599999785423279
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W1570368252.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W1570368252.grobid-xml"
+    },
+    "referenced_works_count": 59,
+    "referenced_works": [
+     "https://openalex.org/W101123842",
+     "https://openalex.org/W1217110073",
+     "https://openalex.org/W1548256706",
+     "https://openalex.org/W1608592809",
+     "https://openalex.org/W1965751936",
+     "https://openalex.org/W1966798775",
+     "https://openalex.org/W1967466740",
+     "https://openalex.org/W1970746706",
+     "https://openalex.org/W1972923945",
+     "https://openalex.org/W1974886679",
+     "https://openalex.org/W1978221185",
+     "https://openalex.org/W1983279516",
+     "https://openalex.org/W1984839778",
+     "https://openalex.org/W1990533704",
+     "https://openalex.org/W1992023680",
+     "https://openalex.org/W1997821674",
+     "https://openalex.org/W1999787260",
+     "https://openalex.org/W2002078957",
+     "https://openalex.org/W2017907987",
+     "https://openalex.org/W2019864827",
+     "https://openalex.org/W2021390493",
+     "https://openalex.org/W2036798369",
+     "https://openalex.org/W2044465660",
+     "https://openalex.org/W2051320529",
+     "https://openalex.org/W2061017548",
+     "https://openalex.org/W2062277418",
+     "https://openalex.org/W2065036531",
+     "https://openalex.org/W2065676755",
+     "https://openalex.org/W2066227866",
+     "https://openalex.org/W2069609746",
+     "https://openalex.org/W2070177605",
+     "https://openalex.org/W2071343683",
+     "https://openalex.org/W2076130632",
+     "https://openalex.org/W2076601391",
+     "https://openalex.org/W2086316193",
+     "https://openalex.org/W2087278589",
+     "https://openalex.org/W2091041426",
+     "https://openalex.org/W2091523418",
+     "https://openalex.org/W2093781966",
+     "https://openalex.org/W2094434658",
+     "https://openalex.org/W2104596872",
+     "https://openalex.org/W2110504380",
+     "https://openalex.org/W2114668774",
+     "https://openalex.org/W2117304621",
+     "https://openalex.org/W2131228247",
+     "https://openalex.org/W2136635809",
+     "https://openalex.org/W2138508232",
+     "https://openalex.org/W2140023211",
+     "https://openalex.org/W2144994528",
+     "https://openalex.org/W2148115499",
+     "https://openalex.org/W2153680678",
+     "https://openalex.org/W2158864811",
+     "https://openalex.org/W2163970536",
+     "https://openalex.org/W2167468363",
+     "https://openalex.org/W2172063876",
+     "https://openalex.org/W2183693619",
+     "https://openalex.org/W2323433283",
+     "https://openalex.org/W4231363326",
+     "https://openalex.org/W7015186510"
+    ],
+    "related_works": [
+     "https://openalex.org/W849992993",
+     "https://openalex.org/W7097647285",
+     "https://openalex.org/W2016137125",
+     "https://openalex.org/W2114527611",
+     "https://openalex.org/W1990576311",
+     "https://openalex.org/W1620738536",
+     "https://openalex.org/W1484049108",
+     "https://openalex.org/W2131228247",
+     "https://openalex.org/W4377942461",
+     "https://openalex.org/W4386830442"
+    ],
+    "abstract_inverted_index": {
+     "Plantation": [
+      0
+     ],
+     "forestry": [
+      1,
+      59,
+      69,
+      81,
+      288
+     ],
+     "involves": [
+      2
+     ],
+     "the": [
+      3,
+      10,
+      17,
+      36,
+      64,
+      68,
+      80,
+      96,
+      127,
+      137,
+      148,
+      160,
+      190,
+      217,
+      244,
+      260,
+      272,
+      276,
+      326,
+      333,
+      337,
+      378,
+      389,
+      413,
+      443,
+      471,
+      480,
+      484,
+      503,
+      527,
+      587,
+      598,
+      609,
+      620,
+      664,
+      681
+     ],
+     "management": [
+      4,
+      66
+     ],
+     "of": [
+      5,
+      12,
+      30,
+      38,
+      43,
+      57,
+      67,
+      73,
+      83,
+      98,
+      112,
+      150,
+      175,
+      282,
+      285,
+      295,
+      351,
+      367,
+      381,
+      473,
+      483,
+      494,
+      512,
+      540,
+      571,
+      601,
+      611,
+      622,
+      660,
+      669,
+      683
+     ],
+     "man-made": [
+      6
+     ],
+     "industrial": [
+      7
+     ],
+     "forests": [
+      8,
+      32
+     ],
+     "for": [
+      9,
+      16
+     ],
+     "purpose": [
+      11
+     ],
+     "producing": [
+      13
+     ],
+     "raw": [
+      14
+     ],
+     "materials": [
+      15
+     ],
+     "pulp": [
+      18
+     ],
+     "and": [
+      19,
+      23,
+      41,
+      55,
+      86,
+      92,
+      100,
+      109,
+      115,
+      154,
+      197,
+      204,
+      228,
+      292,
+      298,
+      329,
+      344,
+      377,
+      425,
+      537,
+      597,
+      655,
+      667,
+      686
+     ],
+     "paper,": [
+      20
+     ],
+     "saw": [
+      21
+     ],
+     "milling": [
+      22
+     ],
+     "other": [
+      24
+     ],
+     "related": [
+      25
+     ],
+     "wood": [
+      26
+     ],
+     "products": [
+      27
+     ],
+     "industries.": [
+      28
+     ],
+     "Management": [
+      29
+     ],
+     "these": [
+      31,
+      58,
+      176,
+      508,
+      612,
+      644
+     ],
+     "is": [
+      33,
+      51,
+      61
+     ],
+     "based": [
+      34,
+      158
+     ],
+     "on": [
+      35,
+      119,
+      159,
+      325,
+      332,
+      502,
+      526,
+      663
+     ],
+     "cycle": [
+      37
+     ],
+     "planting,": [
+      39
+     ],
+     "tending": [
+      40
+     ],
+     "felling": [
+      42
+     ],
+     "forest": [
+      44,
+      310,
+      382,
+      477,
+      702
+     ],
+     "stands": [
+      45,
+      311,
+      383,
+      403,
+      629
+     ],
+     "such": [
+      46,
+      688
+     ],
+     "that": [
+      47,
+      357,
+      459,
+      575,
+      639,
+      694
+     ],
+     "a": [
+      48,
+      110,
+      155,
+      280,
+      286,
+      293,
+      345,
+      521,
+      676
+     ],
+     "sustainable": [
+      49
+     ],
+     "operation": [
+      50
+     ],
+     "maintained.": [
+      52
+     ],
+     "The": [
+      53,
+      71,
+      178,
+      455,
+      569,
+      658
+     ],
+     "monitoring": [
+      54,
+      703
+     ],
+     "reporting": [
+      56
+     ],
+     "operations": [
+      60,
+      82,
+      231,
+      359
+     ],
+     "critical": [
+      62
+     ],
+     "to": [
+      63,
+      77,
+      104,
+      142,
+      173,
+      206,
+      216,
+      223,
+      243,
+      259,
+      271,
+      304,
+      348,
+      395,
+      409,
+      438,
+      491,
+      535,
+      555,
+      593,
+      607,
+      618,
+      642,
+      646,
+      674,
+      679
+     ],
+     "successful": [
+      65,
+      580
+     ],
+     "industry.": [
+      70
+     ],
+     "aim": [
+      72
+     ],
+     "this": [
+      74,
+      463,
+      572,
+      633,
+      684
+     ],
+     "study": [
+      75,
+      573
+     ],
+     "was": [
+      76,
+      193,
+      201,
+      241,
+      257,
+      269,
+      302,
+      318,
+      355,
+      392,
+      489,
+      533,
+      552,
+      579,
+      591,
+      615,
+      637,
+      672
+     ],
+     "test": [
+      78,
+      556
+     ],
+     "whether": [
+      79,
+      557
+     ],
+     "clear-felling,": [
+      84,
+      226
+     ],
+     "re-establishment": [
+      85
+     ],
+     "weed": [
+      87,
+      229,
+      306,
+      379,
+      397,
+      474,
+      514,
+      529,
+      541,
+      564,
+      599,
+      623
+     ],
+     "control": [
+      88,
+      230
+     ],
+     "could": [
+      89,
+      360,
+      465,
+      516,
+      559,
+      566,
+      695
+     ],
+     "be": [
+      90,
+      361,
+      410,
+      439,
+      517,
+      567,
+      675,
+      696
+     ],
+     "qualitatively": [
+      91
+     ],
+     "quantitatively": [
+      93
+     ],
+     "monitored": [
+      94
+     ],
+     "through": [
+      95
+     ],
+     "application": [
+      97
+     ],
+     "classification": [
+      99,
+      169,
+      180,
+      192,
+      219,
+      324,
+      668
+     ],
+     "change": [
+      101,
+      116,
+      211,
+      238,
+      254,
+      299,
+      523
+     ],
+     "detection": [
+      102,
+      117,
+      212,
+      239,
+      255,
+      300,
+      524
+     ],
+     "techniques": [
+      103,
+      118,
+      213,
+      301
+     ],
+     "multi-temporal": [
+      105
+     ],
+     "medium": [
+      106,
+      128,
+      371,
+      576
+     ],
+     "(15-30": [
+      107
+     ],
+     "m)": [
+      108,
+      123
+     ],
+     "combination": [
+      111,
+      294,
+      659
+     ],
+     "textural": [
+      113,
+      296,
+      661
+     ],
+     "analysis": [
+      114,
+      297,
+      662
+     ],
+     "high": [
+      120,
+      277,
+      352,
+      485,
+      513,
+      528,
+      588
+     ],
+     "resolution": [
+      121,
+      129,
+      278,
+      372,
+      391,
+      486,
+      577,
+      589
+     ],
+     "(0.6-2.4": [
+      122
+     ],
+     "satellite": [
+      124
+     ],
+     "imagery.": [
+      125
+     ],
+     "For": [
+      126,
+      275
+     ],
+     "imagery,": [
+      130,
+      279,
+      373
+     ],
+     "four": [
+      131
+     ],
+     "Landsat": [
+      132
+     ],
+     "7": [
+      133
+     ],
+     "multi-spectral": [
+      134,
+      327,
+      481,
+      670
+     ],
+     "images": [
+      135,
+      284
+     ],
+     "covering": [
+      136
+     ],
+     "period": [
+      138
+     ],
+     "from": [
+      139,
+      186,
+      399,
+      562
+     ],
+     "March": [
+      140
+     ],
+     "2002": [
+      141
+     ],
+     "April": [
+      143
+     ],
+     "2003": [
+      144
+     ],
+     "were": [
+      145,
+      171,
+      214,
+      290,
+      340,
+      384,
+      430,
+      452,
+      500,
+      630,
+      689
+     ],
+     "obtained": [
+      146
+     ],
+     "over": [
+      147
+     ],
+     "midlands": [
+      149
+     ],
+     "KwaZulu-Natal,": [
+      151
+     ],
+     "South": [
+      152
+     ],
+     "Africa,": [
+      153
+     ],
+     "supervised": [
+      156,
+      179
+     ],
+     "classification,": [
+      157
+     ],
+     "Maximum": [
+      161
+     ],
+     "Likelihood": [
+      162
+     ],
+     "classifier,": [
+      163
+     ],
+     "as": [
+      164,
+      166,
+      388,
+      416,
+      446,
+      687,
+      691
+     ],
+     "well": [
+      165
+     ],
+     "two": [
+      167,
+      509
+     ],
+     "unsupervised": [
+      168,
+      191,
+      218,
+      323
+     ],
+     "routines": [
+      170
+     ],
+     "applied": [
+      172,
+      215,
+      242,
+      258,
+      270,
+      697
+     ],
+     "each": [
+      174
+     ],
+     "images.": [
+      177,
+      264,
+      274,
+      547
+     ],
+     "routine": [
+      181
+     ],
+     "used": [
+      182,
+      205,
+      291
+     ],
+     "12": [
+      183
+     ],
+     "classes": [
+      184
+     ],
+     "identified": [
+      185,
+      362,
+      387
+     ],
+     "ground-truthing": [
+      187
+     ],
+     "data,": [
+      188
+     ],
+     "while": [
+      189,
+      249,
+      497
+     ],
+     "done": [
+      194
+     ],
+     "using": [
+      195,
+      370
+     ],
+     "10": [
+      196
+     ],
+     "4": [
+      198
+     ],
+     "classes.": [
+      199
+     ],
+     "NDVI": [
+      200,
+      273,
+      456
+     ],
+     "also": [
+      202,
+      553,
+      616,
+      650
+     ],
+     "calculated": [
+      203
+     ],
+     "estimate": [
+      207
+     ],
+     "vegetation": [
+      208
+     ],
+     "status.": [
+      209
+     ],
+     "Three": [
+      210
+     ],
+     "images,": [
+      220,
+      248
+     ],
+     "in": [
+      221,
+      308,
+      365,
+      412,
+      442,
+      476,
+      581,
+      605,
+      632,
+      640,
+      653,
+      698
+     ],
+     "order": [
+      222
+     ],
+     "determine": [
+      224,
+      349
+     ],
+     "where": [
+      225,
+      450
+     ],
+     "planting": [
+      227
+     ],
+     "had": [
+      232
+     ],
+     "occurred.": [
+      233
+     ],
+     "An": [
+      234,
+      265
+     ],
+     "Assisted": [
+      235,
+      251
+     ],
+     "\"Classified\"": [
+      236
+     ],
+     "Image": [
+      237,
+      266
+     ],
+     "technique": [
+      240,
+      256,
+      268,
+      525
+     ],
+     "Ten-Class": [
+      245
+     ],
+     "Unsupervised": [
+      246,
+      262
+     ],
+     "Classification": [
+      247,
+      263
+     ],
+     "an": [
+      250,
+      322,
+      330,
+      699
+     ],
+     "\"Quantified": [
+      252
+     ],
+     "Classified\"": [
+      253
+     ],
+     "Four-Class": [
+      261
+     ],
+     "differencing": [
+      267
+     ],
+     "series": [
+      281
+     ],
+     "QuickBird": [
+      283
+     ],
+     "plantation": [
+      287,
+      701
+     ],
+     "site": [
+      289
+     ],
+     "tested": [
+      303,
+      631,
+      652
+     ],
+     "quantify": [
+      305,
+      538,
+      619
+     ],
+     "development": [
+      307
+     ],
+     "replanted": [
+      309,
+      595
+     ],
+     "less": [
+      312
+     ],
+     "than": [
+      313,
+      405,
+      434
+     ],
+     "24": [
+      314
+     ],
+     "months": [
+      315
+     ],
+     "old.": [
+      316
+     ],
+     "This": [
+      317
+     ],
+     "achieved": [
+      319
+     ],
+     "by": [
+      320
+     ],
+     "doing": [
+      321
+     ],
+     "bands,": [
+      328
+     ],
+     "edge-enhancement": [
+      331
+     ],
+     "panchromatic": [
+      334,
+      504,
+      665
+     ],
+     "band.": [
+      335,
+      505
+     ],
+     "Both": [
+      336
+     ],
+     "resultant": [
+      338
+     ],
+     "datasets": [
+      339
+     ],
+     "then": [
+      341
+     ],
+     "vectorised,": [
+      342
+     ],
+     "unioned": [
+      343
+     ],
+     "matrix": [
+      346
+     ],
+     "derived": [
+      347,
+      554
+     ],
+     "areas": [
+      350,
+      376,
+      493,
+      511,
+      539
+     ],
+     "weed.": [
+      353
+     ],
+     "It": [
+      354
+     ],
+     "found": [
+      356,
+      673
+     ],
+     "clear-felling": [
+      358
+     ],
+     "with": [
+      363,
+      422
+     ],
+     "accuracy": [
+      364
+     ],
+     "excess": [
+      366
+     ],
+     "95%.": [
+      368
+     ],
+     "However,": [
+      369,
+      604
+     ],
+     "newly": [
+      374
+     ],
+     "planted": [
+      375
+     ],
+     "status": [
+      380,
+      475,
+      600,
+      610
+     ],
+     "not": [
+      385,
+      453
+     ],
+     "definitively": [
+      386
+     ],
+     "spatial": [
+      390
+     ],
+     "too": [
+      393
+     ],
+     "coarse": [
+      394
+     ],
+     "separate": [
+      396
+     ],
+     "growth": [
+      398,
+      515,
+      530
+     ],
+     "tree": [
+      400
+     ],
+     "stands.": [
+      401,
+      478,
+      603,
+      657
+     ],
+     "Planted": [
+      402
+     ],
+     "younger": [
+      404
+     ],
+     "one": [
+      406,
+      435
+     ],
+     "year": [
+      407,
+      436
+     ],
+     "tended": [
+      408,
+      437
+     ],
+     "classified": [
+      411,
+      440
+     ],
+     "same": [
+      414,
+      444
+     ],
+     "class": [
+      415,
+      445
+     ],
+     "bare": [
+      417
+     ],
+     "ground": [
+      418,
+      420
+     ],
+     "or": [
+      419,
+      543
+     ],
+     "covered": [
+      421
+     ],
+     "dead": [
+      423
+     ],
+     "branches": [
+      424
+     ],
+     "leaves,": [
+      426
+     ],
+     "even": [
+      427,
+      449
+     ],
+     "if": [
+      428
+     ],
+     "weeds": [
+      429,
+      451
+     ],
+     "present.": [
+      431,
+      454
+     ],
+     "Stands": [
+      432
+     ],
+     "older": [
+      433
+     ],
+     "together": [
+      441
+     ],
+     "weedy": [
+      447
+     ],
+     "stands,": [
+      448,
+      585,
+      596,
+      613,
+      648
+     ],
+     "results": [
+      457
+     ],
+     "indicated": [
+      458,
+      574
+     ],
+     "further": [
+      460
+     ],
+     "research": [
+      461
+     ],
+     "into": [
+      462
+     ],
+     "aspect": [
+      464
+     ],
+     "provide": [
+      466
+     ],
+     "more": [
+      467
+     ],
+     "useful": [
+      468
+     ],
+     "information": [
+      469
+     ],
+     "regarding": [
+      470
+     ],
+     "identification": [
+      472
+     ],
+     "Using": [
+      479
+     ],
+     "bands": [
+      482,
+      671
+     ],
+     "imagery": [
+      487,
+      578,
+      590
+     ],
+     "it": [
+      488,
+      532,
+      558,
+      614,
+      636
+     ],
+     "possible": [
+      490,
+      534,
+      617
+     ],
+     "identify": [
+      492,
+      536,
+      560,
+      594
+     ],
+     "strong": [
+      495
+     ],
+     "vegetation,": [
+      496
+     ],
+     "crop": [
+      498
+     ],
+     "rows": [
+      499
+     ],
+     "identifiable": [
+      501
+     ],
+     "By": [
+      506,
+      519
+     ],
+     "combining": [
+      507
+     ],
+     "attributes,": [
+      510
+     ],
+     "identified.": [
+      518
+     ],
+     "applying": [
+      520,
+      643
+     ],
+     "post-classification": [
+      522
+     ],
+     "classes,": [
+      531
+     ],
+     "increase": [
+      542
+     ],
+     "decrease": [
+      544
+     ],
+     "between": [
+      545
+     ],
+     "consecutive": [
+      546
+     ],
+     "A": [
+      548
+     ],
+     "theoretical": [
+      549
+     ],
+     "canopy": [
+      550
+     ],
+     "model": [
+      551
+     ],
+     "thresholds": [
+      561
+     ],
+     "which": [
+      563
+     ],
+     "infestations": [
+      565
+     ],
+     "determined.": [
+      568
+     ],
+     "conclusions": [
+      570
+     ],
+     "accurately": [
+      582
+     ],
+     "identifying": [
+      583,
+      608
+     ],
+     "clear-felled": [
+      584
+     ],
+     "but": [
+      586,
+      635
+     ],
+     "required": [
+      592
+     ],
+     "those": [
+      602
+     ],
+     "addition": [
+      606,
+      641
+     ],
+     "level": [
+      621
+     ],
+     "infestation.": [
+      624
+     ],
+     "Only": [
+      625
+     ],
+     "wattle": [
+      626,
+      647
+     ],
+     "(Acacia": [
+      627
+     ],
+     "mearnsii)": [
+      628
+     ],
+     "manner": [
+      634
+     ],
+     "recommended": [
+      638,
+      690
+     ],
+     "procedures": [
+      645,
+      693
+     ],
+     "they": [
+      649
+     ],
+     "are": [
+      651
+     ],
+     "Eucalyptus": [
+      654
+     ],
+     "Pinus": [
+      656
+     ],
+     "band": [
+      666
+     ],
+     "suitable": [
+      677
+     ],
+     "process": [
+      678
+     ],
+     "achieve": [
+      680
+     ],
+     "aims": [
+      682
+     ],
+     "study,": [
+      685
+     ],
+     "standard": [
+      692
+     ],
+     "operational": [
+      700
+     ],
+     "environment.": [
+      704
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1570368252",
+    "counts_by_year": [],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2016-06-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7017293891",
+    "doi": null,
+    "title": "Analysis of fallow system development in Laos using historical satellite images",
+    "display_name": "Analysis of fallow system development in Laos using historical satellite images",
+    "alternate_titles": [],
+    "relevance_score": 20.390984,
+    "publication_year": 2007,
+    "publication_date": "2007-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W7017293891"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:epub.boku.ac.at/:1036488",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://resolver.obvsg.at/urn:nbn:at:at-ubbw:1-6282",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402306",
+      "display_name": "BOK:ePub (Universitätsbibliothek der Universität f Bodenkultur Wien)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I92869138",
+      "host_organization_name": "BOKU University",
+      "host_organization_lineage": [
+       "https://openalex.org/I92869138"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Thesis"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7017293891"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "http://resolver.obvsg.at/urn:nbn:at:at-ubbw:1-6282",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Forster, Antonia Fay Georgina",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I64492213",
+        "display_name": "International Center for Tropical Agriculture",
+        "ror": "https://ror.org/037wny167",
+        "country_code": "CO",
+        "type": "nonprofit",
+        "lineage": [
+         "https://openalex.org/I1286583668",
+         "https://openalex.org/I64492213"
+        ]
+       }
+      ],
+      "countries": [
+       "CO"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Forster, Antonia Fay Georgina",
+      "raw_affiliation_strings": [
+       "Centre for International Tropical Agriculture) in Columbia , Laos ,",
+       "the Institute of Surveying , Remote Sensing and Land Information"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre for International Tropical Agriculture) in Columbia , Laos ,",
+        "institution_ids": [
+         "https://openalex.org/I64492213"
+        ]
+       },
+       {
+        "raw_affiliation_string": "the Institute of Surveying , Remote Sensing and Land Information",
+        "institution_ids": []
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I64492213"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 1,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": {
+     "min": 56,
+     "max": 65
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": true,
+    "primary_topic": {
+     "id": "https://openalex.org/T10111",
+     "display_name": "Remote Sensing in Agriculture",
+     "score": 0.6273999810218811,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2303",
+      "display_name": "Ecology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10111",
+      "display_name": "Remote Sensing in Agriculture",
+      "score": 0.6273999810218811,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2303",
+       "display_name": "Ecology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/23",
+       "display_name": "Environmental Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T13890",
+      "display_name": "Remote Sensing and Land Use",
+      "score": 0.24379999935626984,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3305",
+       "display_name": "Geography, Planning and Development"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10689",
+      "display_name": "Remote-Sensing Image Classification",
+      "score": 0.06539999693632126,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/fallow-management",
+      "display_name": "fallow management",
+      "score": 0.8460000157356262
+     },
+     {
+      "id": "https://openalex.org/keywords/shifting-cultivation",
+      "display_name": "shifting cultivation",
+      "score": 0.8690000176429749
+     },
+     {
+      "id": "https://openalex.org/keywords/land-cover-change",
+      "display_name": "land cover change",
+      "score": 0.906000018119812
+     },
+     {
+      "id": "https://openalex.org/keywords/land-pressure",
+      "display_name": "land pressure",
+      "score": 0.460999995470047
+     },
+     {
+      "id": "https://openalex.org/keywords/normalized-difference-vegetation-index",
+      "display_name": "NDVI",
+      "score": 0.5130000114440918
+     },
+     {
+      "id": "https://openalex.org/keywords/unsupervised-classification",
+      "display_name": "unsupervised classification",
+      "score": 0.9369999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/landsat-etm",
+      "display_name": "Landsat Enhanced Thematic Mapper",
+      "score": 0.7200000286102295
+     },
+     {
+      "id": "https://openalex.org/keywords/agricultural-intensification",
+      "display_name": "agricultural intensification",
+      "score": 0.8009999990463257
+     },
+     {
+      "id": "https://openalex.org/keywords/population-growth",
+      "display_name": "population growth",
+      "score": 0.7070000171661377
+     },
+     {
+      "id": "https://openalex.org/keywords/protected-areas",
+      "display_name": "protected areas",
+      "score": 0.5339999794960022
+     },
+     {
+      "id": "https://openalex.org/keywords/historical-satellite-imagery",
+      "display_name": "historical satellite imagery",
+      "score": 0.597000002861023
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C1549246",
+      "wikidata": "https://www.wikidata.org/wiki/Q718775",
+      "display_name": "Normalized Difference Vegetation Index",
+      "level": 3,
+      "score": 0.7127000093460083
+     },
+     {
+      "id": "https://openalex.org/C205649164",
+      "wikidata": "https://www.wikidata.org/wiki/Q1071",
+      "display_name": "Geography",
+      "level": 0,
+      "score": 0.6794999837875366
+     },
+     {
+      "id": "https://openalex.org/C62649853",
+      "wikidata": "https://www.wikidata.org/wiki/Q199687",
+      "display_name": "Remote sensing",
+      "level": 1,
+      "score": 0.5924000144004822
+     },
+     {
+      "id": "https://openalex.org/C93692415",
+      "wikidata": "https://www.wikidata.org/wiki/Q1502030",
+      "display_name": "Thematic map",
+      "level": 2,
+      "score": 0.5787000060081482
+     },
+     {
+      "id": "https://openalex.org/C2778102629",
+      "wikidata": "https://www.wikidata.org/wiki/Q725252",
+      "display_name": "Satellite imagery",
+      "level": 2,
+      "score": 0.522599995136261
+     },
+     {
+      "id": "https://openalex.org/C100970517",
+      "wikidata": "https://www.wikidata.org/wiki/Q52107",
+      "display_name": "Physical geography",
+      "level": 1,
+      "score": 0.4731999933719635
+     },
+     {
+      "id": "https://openalex.org/C58640448",
+      "wikidata": "https://www.wikidata.org/wiki/Q42515",
+      "display_name": "Cartography",
+      "level": 1,
+      "score": 0.4693000018596649
+     },
+     {
+      "id": "https://openalex.org/C2908647359",
+      "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+      "display_name": "Population",
+      "level": 2,
+      "score": 0.4684000015258789
+     },
+     {
+      "id": "https://openalex.org/C2776133958",
+      "wikidata": "https://www.wikidata.org/wiki/Q7918366",
+      "display_name": "Vegetation (pathology)",
+      "level": 2,
+      "score": 0.445499986410141
+     },
+     {
+      "id": "https://openalex.org/C2775938548",
+      "wikidata": "https://www.wikidata.org/wiki/Q1565182",
+      "display_name": "Thematic Mapper",
+      "level": 3,
+      "score": 0.40450000762939453
+     },
+     {
+      "id": "https://openalex.org/C4792198",
+      "wikidata": "https://www.wikidata.org/wiki/Q1165944",
+      "display_name": "Land use",
+      "level": 2,
+      "score": 0.3971000015735626
+     },
+     {
+      "id": "https://openalex.org/C118518473",
+      "wikidata": "https://www.wikidata.org/wiki/Q11451",
+      "display_name": "Agriculture",
+      "level": 2,
+      "score": 0.3849000036716461
+     },
+     {
+      "id": "https://openalex.org/C173163844",
+      "wikidata": "https://www.wikidata.org/wiki/Q1761440",
+      "display_name": "Multispectral image",
+      "level": 2,
+      "score": 0.358599990606308
+     },
+     {
+      "id": "https://openalex.org/C552854447",
+      "wikidata": "https://www.wikidata.org/wiki/Q131201",
+      "display_name": "Sustainable development",
+      "level": 2,
+      "score": 0.35249999165534973
+     },
+     {
+      "id": "https://openalex.org/C107826830",
+      "wikidata": "https://www.wikidata.org/wiki/Q929380",
+      "display_name": "Environmental resource management",
+      "level": 1,
+      "score": 0.35040000081062317
+     },
+     {
+      "id": "https://openalex.org/C146849305",
+      "wikidata": "https://www.wikidata.org/wiki/Q370766",
+      "display_name": "Ground truth",
+      "level": 2,
+      "score": 0.3303000032901764
+     },
+     {
+      "id": "https://openalex.org/C9652623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190109",
+      "display_name": "Field (mathematics)",
+      "level": 2,
+      "score": 0.3257000148296356
+     },
+     {
+      "id": "https://openalex.org/C39399123",
+      "wikidata": "https://www.wikidata.org/wiki/Q1348989",
+      "display_name": "Earth observation",
+      "level": 3,
+      "score": 0.3248000144958496
+     },
+     {
+      "id": "https://openalex.org/C203595873",
+      "wikidata": "https://www.wikidata.org/wiki/Q25389927",
+      "display_name": "Change detection",
+      "level": 2,
+      "score": 0.3167000114917755
+     },
+     {
+      "id": "https://openalex.org/C77352025",
+      "wikidata": "https://www.wikidata.org/wiki/Q386191",
+      "display_name": "Population growth",
+      "level": 3,
+      "score": 0.3165000081062317
+     },
+     {
+      "id": "https://openalex.org/C104541649",
+      "wikidata": "https://www.wikidata.org/wiki/Q6935090",
+      "display_name": "Multispectral pattern recognition",
+      "level": 3,
+      "score": 0.2906999886035919
+     },
+     {
+      "id": "https://openalex.org/C176262533",
+      "wikidata": "https://www.wikidata.org/wiki/Q4688034",
+      "display_name": "Aerial survey",
+      "level": 2,
+      "score": 0.26669999957084656
+     },
+     {
+      "id": "https://openalex.org/C141005173",
+      "wikidata": "https://www.wikidata.org/wiki/Q287854",
+      "display_name": "Shifting cultivation",
+      "level": 3,
+      "score": 0.2637999951839447
+     },
+     {
+      "id": "https://openalex.org/C58489278",
+      "wikidata": "https://www.wikidata.org/wiki/Q1172284",
+      "display_name": "Data set",
+      "level": 2,
+      "score": 0.2628999948501587
+     },
+     {
+      "id": "https://openalex.org/C5274069",
+      "wikidata": "https://www.wikidata.org/wiki/Q2285707",
+      "display_name": "Categorical variable",
+      "level": 2,
+      "score": 0.25619998574256897
+     },
+     {
+      "id": "https://openalex.org/C19269812",
+      "wikidata": "https://www.wikidata.org/wiki/Q26540",
+      "display_name": "Satellite",
+      "level": 2,
+      "score": 0.2549999952316284
+     },
+     {
+      "id": "https://openalex.org/C129536444",
+      "wikidata": "https://www.wikidata.org/wiki/Q1354045",
+      "display_name": "Foothills",
+      "level": 2,
+      "score": 0.2540999948978424
+     },
+     {
+      "id": "https://openalex.org/C133214962",
+      "wikidata": "https://www.wikidata.org/wiki/Q191839",
+      "display_name": "Aerial photography",
+      "level": 2,
+      "score": 0.25220000743865967
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "pmh:oai:epub.boku.ac.at/:1036488",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://resolver.obvsg.at/urn:nbn:at:at-ubbw:1-6282",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306402306",
+       "display_name": "BOK:ePub (Universitätsbibliothek der Universität f Bodenkultur Wien)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I92869138",
+       "host_organization_name": "BOKU University",
+       "host_organization_lineage": [
+        "https://openalex.org/I92869138"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "Thesis"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:epub.boku.ac.at/:1036488",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://resolver.obvsg.at/urn:nbn:at:at-ubbw:1-6282",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402306",
+      "display_name": "BOK:ePub (Universitätsbibliothek der Universität f Bodenkultur Wien)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I92869138",
+      "host_organization_name": "BOKU University",
+      "host_organization_lineage": [
+       "https://openalex.org/I92869138"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Thesis"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/15",
+      "display_name": "Life on land",
+      "score": 0.9599999785423279
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320323242",
+      "display_name": "Centro Internacional de Agricultura Tropical",
+      "ror": "https://ror.org/037wny167"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7017293891.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7017293891.grobid-xml"
+    },
+    "referenced_works_count": 24,
+    "referenced_works": [
+     "https://openalex.org/W1935800",
+     "https://openalex.org/W1965872347",
+     "https://openalex.org/W1972923945",
+     "https://openalex.org/W2011341975",
+     "https://openalex.org/W2013160204",
+     "https://openalex.org/W2022792380",
+     "https://openalex.org/W2023114212",
+     "https://openalex.org/W2027373634",
+     "https://openalex.org/W2046339565",
+     "https://openalex.org/W2072113769",
+     "https://openalex.org/W2073821328",
+     "https://openalex.org/W2085175075",
+     "https://openalex.org/W2091230924",
+     "https://openalex.org/W2091844025",
+     "https://openalex.org/W2093378913",
+     "https://openalex.org/W2099508699",
+     "https://openalex.org/W2104306077",
+     "https://openalex.org/W2107583574",
+     "https://openalex.org/W2130830176",
+     "https://openalex.org/W2163980598",
+     "https://openalex.org/W2170584874",
+     "https://openalex.org/W2185340035",
+     "https://openalex.org/W7024643483",
+     "https://openalex.org/W7097117888"
+    ],
+    "related_works": [
+     "https://openalex.org/W2293784807",
+     "https://openalex.org/W1976573273",
+     "https://openalex.org/W2775956417",
+     "https://openalex.org/W4393066109",
+     "https://openalex.org/W2079572307",
+     "https://openalex.org/W3169779580",
+     "https://openalex.org/W2568247791",
+     "https://openalex.org/W2048952253",
+     "https://openalex.org/W2801078966",
+     "https://openalex.org/W3091363121"
+    ],
+    "abstract_inverted_index": {
+     "For": [
+      0
+     ],
+     "more": [
+      1
+     ],
+     "than": [
+      2
+     ],
+     "400": [
+      3
+     ],
+     "years": [
+      4,
+      34
+     ],
+     "the": [
+      5,
+      9,
+      31,
+      37,
+      41,
+      60,
+      73,
+      97,
+      142,
+      146,
+      150,
+      155,
+      174,
+      207,
+      218,
+      222,
+      235,
+      240,
+      252,
+      257,
+      274,
+      289,
+      314
+     ],
+     "Khmu,": [
+      6
+     ],
+     "one": [
+      7
+     ],
+     "of": [
+      8,
+      13,
+      43,
+      62,
+      75,
+      78,
+      86,
+      101,
+      106,
+      122,
+      127,
+      133,
+      145,
+      160,
+      180,
+      198,
+      221,
+      234,
+      242,
+      254,
+      259,
+      265,
+      281
+     ],
+     "oldest": [
+      10
+     ],
+     "ethnic": [
+      11
+     ],
+     "groups": [
+      12
+     ],
+     "Oudomxay": [
+      14,
+      255
+     ],
+     "province,": [
+      15
+     ],
+     "Northern": [
+      16
+     ],
+     "Laos,": [
+      17
+     ],
+     "South-east": [
+      18
+     ],
+     "Asia,": [
+      19
+     ],
+     "coexisted": [
+      20
+     ],
+     "in": [
+      21,
+      30,
+      136,
+      149,
+      189,
+      249,
+      251,
+      273,
+      288
+     ],
+     "relative": [
+      22
+     ],
+     "harmony": [
+      23
+     ],
+     "with": [
+      24,
+      306
+     ],
+     "their": [
+      25
+     ],
+     "environment.": [
+      26
+     ],
+     "Rapid": [
+      27
+     ],
+     "population": [
+      28
+     ],
+     "growth": [
+      29
+     ],
+     "last": [
+      32
+     ],
+     "50": [
+      33
+     ],
+     "has": [
+      35
+     ],
+     "been": [
+      36
+     ],
+     "main": [
+      38
+     ],
+     "cause": [
+      39
+     ],
+     "for": [
+      40,
+      80
+     ],
+     "abandonment": [
+      42
+     ],
+     "a": [
+      44,
+      92,
+      161,
+      184,
+      204,
+      243,
+      260
+     ],
+     "sustainable": [
+      45
+     ],
+     "fallow": [
+      46,
+      117
+     ],
+     "management": [
+      47
+     ],
+     "practice.": [
+      48
+     ],
+     "Other": [
+      49
+     ],
+     "factors": [
+      50
+     ],
+     "included:": [
+      51
+     ],
+     "state": [
+      52
+     ],
+     "policies": [
+      53
+     ],
+     "to": [
+      54,
+      58,
+      69,
+      90,
+      116,
+      172,
+      186,
+      228,
+      246,
+      313
+     ],
+     "intensify": [
+      55
+     ],
+     "agriculture": [
+      56
+     ],
+     "and": [
+      57,
+      72,
+      99,
+      103,
+      125,
+      195,
+      217,
+      277,
+      291,
+      300,
+      309,
+      316
+     ],
+     "discourage": [
+      59
+     ],
+     "use": [
+      61
+     ],
+     "slash-and-burn": [
+      63,
+      123
+     ],
+     "cultivation,": [
+      64
+     ],
+     "wilderness": [
+      65
+     ],
+     "areas": [
+      66,
+      126,
+      270,
+      285
+     ],
+     "given": [
+      67,
+      115
+     ],
+     "over": [
+      68
+     ],
+     "protected": [
+      70
+     ],
+     "sites": [
+      71
+     ],
+     "selling": [
+      74
+     ],
+     "large": [
+      76,
+      296
+     ],
+     "tracts": [
+      77
+     ],
+     "land": [
+      79,
+      266
+     ],
+     "rubber": [
+      81
+     ],
+     "tree": [
+      82
+     ],
+     "plantations.": [
+      83
+     ],
+     "The": [
+      84,
+      131
+     ],
+     "aim": [
+      85
+     ],
+     "this": [
+      87,
+      137
+     ],
+     "research": [
+      88,
+      138
+     ],
+     "is": [
+      89,
+      114,
+      139,
+      303
+     ],
+     "develop": [
+      91
+     ],
+     "methodology": [
+      93
+     ],
+     "that": [
+      94
+     ],
+     "can": [
+      95
+     ],
+     "identify": [
+      96,
+      247
+     ],
+     "pattern": [
+      98
+     ],
+     "magnitude": [
+      100
+     ],
+     "spatial": [
+      102
+     ],
+     "temporal": [
+      104
+     ],
+     "changes": [
+      105,
+      176
+     ],
+     "land-cover": [
+      107,
+      134,
+      147,
+      175,
+      190
+     ],
+     "using": [
+      108,
+      191
+     ],
+     "remote": [
+      109
+     ],
+     "sensing": [
+      110
+     ],
+     "techniques.": [
+      111
+     ],
+     "Particular": [
+      112
+     ],
+     "attention": [
+      113
+     ],
+     "age": [
+      118
+     ],
+     "class": [
+      119
+     ],
+     "distribution,": [
+      120
+     ],
+     "frequency": [
+      121
+     ],
+     "events,": [
+      124
+     ],
+     "intensive": [
+      128
+     ],
+     "agricultural": [
+      129
+     ],
+     "production.": [
+      130
+     ],
+     "definition": [
+      132
+     ],
+     "classes": [
+      135
+     ],
+     "based": [
+      140
+     ],
+     "on": [
+      141,
+      203
+     ],
+     "reflectance": [
+      143
+     ],
+     "characteristics": [
+      144
+     ],
+     "types": [
+      148
+     ],
+     "spectral": [
+      151
+     ],
+     "bands": [
+      152
+     ],
+     "registered": [
+      153
+     ],
+     "by": [
+      154
+     ],
+     "Landsat?ETM+": [
+      156
+     ],
+     "sensor.": [
+      157
+     ],
+     "Unsupervised": [
+      158
+     ],
+     "classification": [
+      159
+     ],
+     "multi-temporal": [
+      162,
+      192
+     ],
+     "Normalised": [
+      163
+     ],
+     "Difference": [
+      164
+     ],
+     "Vegetation": [
+      165
+     ],
+     "Index": [
+      166
+     ],
+     "(NDVI)": [
+      167
+     ],
+     "data": [
+      168,
+      213
+     ],
+     "set": [
+      169
+     ],
+     "was": [
+      170,
+      226,
+      256
+     ],
+     "used": [
+      171
+     ],
+     "analyse": [
+      173
+     ],
+     "between": [
+      177,
+      209
+     ],
+     "three": [
+      178
+     ],
+     "dates": [
+      179
+     ],
+     "imageryThis": [
+      181
+     ],
+     "method": [
+      182
+     ],
+     "adopts": [
+      183
+     ],
+     "technique": [
+      185
+     ],
+     "visualize": [
+      187
+     ],
+     "change": [
+      188,
+      248
+     ],
+     "NDVI": [
+      193
+     ],
+     "imagery": [
+      194
+     ],
+     "interpretation": [
+      196
+     ],
+     "concepts": [
+      197
+     ],
+     "colour": [
+      199
+     ],
+     "additive": [
+      200
+     ],
+     "theory.": [
+      201
+     ],
+     "Comparing": [
+      202
+     ],
+     "category-bycategory": [
+      205
+     ],
+     "basis": [
+      206
+     ],
+     "relationship": [
+      208
+     ],
+     "known": [
+      210
+     ],
+     "ground": [
+      211
+     ],
+     "reference": [
+      212
+     ],
+     "from": [
+      214,
+      239
+     ],
+     "field": [
+      215
+     ],
+     "work": [
+      216
+     ],
+     "corresponding": [
+      219
+     ],
+     "results": [
+      220
+     ],
+     "unsupervised": [
+      223
+     ],
+     "classification,": [
+      224
+     ],
+     "it": [
+      225
+     ],
+     "possible": [
+      227
+     ],
+     "carry": [
+      229
+     ],
+     "out": [
+      230
+     ],
+     "an": [
+      231
+     ],
+     "accuracy": [
+      232
+     ],
+     "assessment": [
+      233
+     ],
+     "classification.": [
+      236
+     ],
+     "One": [
+      237
+     ],
+     "outcome": [
+      238
+     ],
+     "development": [
+      241
+     ],
+     "methodological": [
+      244
+     ],
+     "approach": [
+      245
+     ],
+     "landcover": [
+      250
+     ],
+     "province": [
+      253
+     ],
+     "production": [
+      258
+     ],
+     "thematic": [
+      261
+     ],
+     "map": [
+      262
+     ],
+     "indicating": [
+      263
+     ],
+     "levels": [
+      264
+     ],
+     "pressure.": [
+      267
+     ],
+     "Low": [
+      268
+     ],
+     "pressure": [
+      269,
+      284
+     ],
+     "were": [
+      271,
+      286
+     ],
+     "found": [
+      272,
+      287
+     ],
+     "less": [
+      275
+     ],
+     "populated": [
+      276
+     ],
+     "inaccessible": [
+      278
+     ],
+     "mountainous": [
+      279
+     ],
+     "regions": [
+      280
+     ],
+     "Oudomxay.": [
+      282
+     ],
+     "High": [
+      283
+     ],
+     "wider": [
+      290
+     ],
+     "low": [
+      292
+     ],
+     "lying": [
+      293
+     ],
+     "valleys": [
+      294
+     ],
+     "where": [
+      295,
+      301
+     ],
+     "populations": [
+      297
+     ],
+     "have": [
+      298
+     ],
+     "settled": [
+      299
+     ],
+     "there": [
+      302
+     ],
+     "good": [
+      304
+     ],
+     "infrastructure": [
+      305
+     ],
+     "major": [
+      307
+     ],
+     "rivers": [
+      308
+     ],
+     "roads": [
+      310
+     ],
+     "providing": [
+      311
+     ],
+     "links": [
+      312
+     ],
+     "provincial": [
+      315
+     ],
+     "international": [
+      317
+     ],
+     "markets.": [
+      318
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7017293891",
+    "counts_by_year": [],
+    "updated_date": "2026-12-04T08:57:22.847569",
+    "created_date": "2025-10-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7162784265",
+    "doi": "https://doi.org/10.14288/1.0452597",
+    "title": "The use of PlanetScope CubeSats for forestry : a literature review and a case study",
+    "display_name": "The use of PlanetScope CubeSats for forestry : a literature review and a case study",
+    "alternate_titles": [],
+    "relevance_score": 19.845634,
+    "publication_year": 2026,
+    "publication_date": "2026-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W7162784265",
+     "doi": "https://doi.org/10.14288/1.0452597"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:circle.library.ubc.ca:2429/94468",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/2429/94468",
+     "pdf_url": "https://open.library.ubc.ca/media/download/pdf/24/1.0452597/3",
+     "source": {
+      "id": "https://openalex.org/S4377196297",
+      "display_name": "cIRcle (University of British Columbia)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I141945490",
+      "host_organization_name": "University of British Columbia",
+      "host_organization_lineage": [
+       "https://openalex.org/I141945490"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "Thesis/Dissertation"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7162784265"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://open.library.ubc.ca/media/download/pdf/24/1.0452597/3",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5120012654",
+       "display_name": "Spencer G. Shields",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0002-2176-3261",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-2176-3261"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I141945490",
+        "display_name": "University of British Columbia",
+        "ror": "https://ror.org/03rmrcq20",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I141945490"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Shields, Spencer",
+      "raw_affiliation_strings": [
+       "THE FACULTY OF GRADUATE AND POSTDOCTORAL STUDIES (Forestry), THE UNIVERSITY OF BRITISH COLUMBIA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "THE FACULTY OF GRADUATE AND POSTDOCTORAL STUDIES (Forestry), THE UNIVERSITY OF BRITISH COLUMBIA",
+        "institution_ids": [
+         "https://openalex.org/I141945490"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5120012654"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I141945490"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": true,
+    "ai_disclosure": "ChatGPT and Claude were used to help with coding to analyze the data and generate figures as well as for limited proofreading of the manuscript.",
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10111",
+     "display_name": "Remote Sensing in Agriculture",
+     "score": 0.9688000082969666,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2303",
+      "display_name": "Ecology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10111",
+      "display_name": "Remote Sensing in Agriculture",
+      "score": 0.9688000082969666,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2303",
+       "display_name": "Ecology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/23",
+       "display_name": "Environmental Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11164",
+      "display_name": "Remote Sensing and LiDAR Applications",
+      "score": 0.00860000029206276,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1107",
+       "display_name": "Forestry"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/11",
+       "display_name": "Agricultural and Biological Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/1",
+       "display_name": "Life Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10689",
+      "display_name": "Remote-Sensing Image Classification",
+      "score": 0.005400000140070915,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/planetscope",
+      "display_name": "PlanetScope",
+      "score": 0.949999988079071
+     },
+     {
+      "id": "https://openalex.org/keywords/cubesat",
+      "display_name": "CubeSat",
+      "score": 0.9589999914169312
+     },
+     {
+      "id": "https://openalex.org/keywords/forest-monitoring",
+      "display_name": "forest monitoring",
+      "score": 0.7739999890327454
+     },
+     {
+      "id": "https://openalex.org/keywords/forest-management",
+      "display_name": "forest management",
+      "score": 0.5170000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/satellite-imagery",
+      "display_name": "satellite imagery",
+      "score": 0.4690000116825104
+     },
+     {
+      "id": "https://openalex.org/keywords/cross-calibration",
+      "display_name": "cross-calibration",
+      "score": 0.7229999899864197
+     },
+     {
+      "id": "https://openalex.org/keywords/data-normalization",
+      "display_name": "data normalization",
+      "score": 0.7110000252723694
+     },
+     {
+      "id": "https://openalex.org/keywords/z-score-transformation",
+      "display_name": "z-score transformation",
+      "score": 0.6200000047683716
+     },
+     {
+      "id": "https://openalex.org/keywords/forest-disturbance-detection",
+      "display_name": "forest disturbance detection",
+      "score": 0.5630000233650208
+     },
+     {
+      "id": "https://openalex.org/keywords/time-series-denoising",
+      "display_name": "time series denoising",
+      "score": 0.7099999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/high-resolution-imagery",
+      "display_name": "high-resolution imagery",
+      "score": 0.41200000047683716
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C62649853",
+      "wikidata": "https://www.wikidata.org/wiki/Q199687",
+      "display_name": "Remote sensing",
+      "level": 1,
+      "score": 0.4505000114440918
+     },
+     {
+      "id": "https://openalex.org/C39432304",
+      "wikidata": "https://www.wikidata.org/wiki/Q188847",
+      "display_name": "Environmental science",
+      "level": 0,
+      "score": 0.4205999970436096
+     },
+     {
+      "id": "https://openalex.org/C19269812",
+      "wikidata": "https://www.wikidata.org/wiki/Q26540",
+      "display_name": "Satellite",
+      "level": 2,
+      "score": 0.3273000121116638
+     },
+     {
+      "id": "https://openalex.org/C107218244",
+      "wikidata": "https://www.wikidata.org/wiki/Q42762",
+      "display_name": "Biosphere",
+      "level": 2,
+      "score": 0.28029999136924744
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.2554999887943268
+     },
+     {
+      "id": "https://openalex.org/C24756922",
+      "wikidata": "https://www.wikidata.org/wiki/Q1757694",
+      "display_name": "Data quality",
+      "level": 3,
+      "score": 0.23929999768733978
+     },
+     {
+      "id": "https://openalex.org/C149086130",
+      "wikidata": "https://www.wikidata.org/wiki/Q1115753",
+      "display_name": "Committee on Space Research",
+      "level": 2,
+      "score": 0.23340000212192535
+     },
+     {
+      "id": "https://openalex.org/C2987528665",
+      "wikidata": "https://www.wikidata.org/wiki/Q854845",
+      "display_name": "Earth observation satellite",
+      "level": 3,
+      "score": 0.23010000586509705
+     },
+     {
+      "id": "https://openalex.org/C168167062",
+      "wikidata": "https://www.wikidata.org/wiki/Q1117970",
+      "display_name": "Component (thermodynamics)",
+      "level": 2,
+      "score": 0.2281000018119812
+     },
+     {
+      "id": "https://openalex.org/C39399123",
+      "wikidata": "https://www.wikidata.org/wiki/Q1348989",
+      "display_name": "Earth observation",
+      "level": 3,
+      "score": 0.22589999437332153
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "pmh:oai:circle.library.ubc.ca:2429/94468",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://hdl.handle.net/2429/94468",
+      "pdf_url": "https://open.library.ubc.ca/media/download/pdf/24/1.0452597/3",
+      "source": {
+       "id": "https://openalex.org/S4377196297",
+       "display_name": "cIRcle (University of British Columbia)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I141945490",
+       "host_organization_name": "University of British Columbia",
+       "host_organization_lineage": [
+        "https://openalex.org/I141945490"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Thesis/Dissertation"
+     },
+     {
+      "id": "doi:10.14288/1.0452597",
+      "doi": "https://doi.org/10.14288/1.0452597",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.14288/1.0452597",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S7407053062",
+       "display_name": "Open Collections",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "article-journal"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:circle.library.ubc.ca:2429/94468",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/2429/94468",
+     "pdf_url": "https://open.library.ubc.ca/media/download/pdf/24/1.0452597/3",
+     "source": {
+      "id": "https://openalex.org/S4377196297",
+      "display_name": "cIRcle (University of British Columbia)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I141945490",
+      "host_organization_name": "University of British Columbia",
+      "host_organization_lineage": [
+       "https://openalex.org/I141945490"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "Thesis/Dissertation"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/15",
+      "display_name": "Life on land",
+      "score": 0.9599999785423279
+     }
+    ],
+    "study_designs": [
+     {
+      "id": "https://openalex.org/study-designs/systematic-review",
+      "display_name": "Systematic Review"
+     }
+    ],
+    "awards": [
+     {
+      "id": "https://openalex.org/G2818463132",
+      "display_name": null,
+      "funder_award_id": "ALLRP 556265 –20",
+      "funder_id": "https://openalex.org/F4320334593",
+      "funder_display_name": "Natural Sciences and Engineering Research Council of Canada"
+     },
+     {
+      "id": "https://openalex.org/G4053760469",
+      "display_name": null,
+      "funder_award_id": "556265-20",
+      "funder_id": "https://openalex.org/F4320334593",
+      "funder_display_name": "Natural Sciences and Engineering Research Council of Canada"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320334436",
+      "display_name": "Canadian Space Agency",
+      "ror": "https://ror.org/03a1gte98"
+     },
+     {
+      "id": "https://openalex.org/F4320334593",
+      "display_name": "Natural Sciences and Engineering Research Council of Canada",
+      "ror": "https://ror.org/01h531d29"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7162784265.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7162784265.grobid-xml"
+    },
+    "referenced_works_count": 206,
+    "referenced_works": [
+     "https://openalex.org/W127179581",
+     "https://openalex.org/W657379855",
+     "https://openalex.org/W1439452229",
+     "https://openalex.org/W1454784531",
+     "https://openalex.org/W1700449338",
+     "https://openalex.org/W1730937402",
+     "https://openalex.org/W1835530525",
+     "https://openalex.org/W1901129140",
+     "https://openalex.org/W1964217023",
+     "https://openalex.org/W1965431014",
+     "https://openalex.org/W1984792953",
+     "https://openalex.org/W1998997260",
+     "https://openalex.org/W1999312795",
+     "https://openalex.org/W2000102737",
+     "https://openalex.org/W2000613913",
+     "https://openalex.org/W2000779965",
+     "https://openalex.org/W2009269885",
+     "https://openalex.org/W2028240797",
+     "https://openalex.org/W2044465660",
+     "https://openalex.org/W2052716900",
+     "https://openalex.org/W2060418711",
+     "https://openalex.org/W2063789326",
+     "https://openalex.org/W2077509829",
+     "https://openalex.org/W2084057070",
+     "https://openalex.org/W2089441588",
+     "https://openalex.org/W2090633205",
+     "https://openalex.org/W2105058098",
+     "https://openalex.org/W2120885005",
+     "https://openalex.org/W2132048536",
+     "https://openalex.org/W2133059825",
+     "https://openalex.org/W2137933418",
+     "https://openalex.org/W2140908571",
+     "https://openalex.org/W2148336391",
+     "https://openalex.org/W2159352923",
+     "https://openalex.org/W2164453447",
+     "https://openalex.org/W2167583754",
+     "https://openalex.org/W2213155418",
+     "https://openalex.org/W2272473773",
+     "https://openalex.org/W2307094448",
+     "https://openalex.org/W2315994349",
+     "https://openalex.org/W2436494909",
+     "https://openalex.org/W2518211819",
+     "https://openalex.org/W2522472015",
+     "https://openalex.org/W2560311620",
+     "https://openalex.org/W2584552141",
+     "https://openalex.org/W2585014453",
+     "https://openalex.org/W2604292667",
+     "https://openalex.org/W2618708155",
+     "https://openalex.org/W2625461642",
+     "https://openalex.org/W2726622130",
+     "https://openalex.org/W2752439463",
+     "https://openalex.org/W2757003988",
+     "https://openalex.org/W2766138163",
+     "https://openalex.org/W2788577430",
+     "https://openalex.org/W2793603191",
+     "https://openalex.org/W2795173889",
+     "https://openalex.org/W2801684017",
+     "https://openalex.org/W2804737541",
+     "https://openalex.org/W2883518512",
+     "https://openalex.org/W2888842680",
+     "https://openalex.org/W2889670574",
+     "https://openalex.org/W2891403580",
+     "https://openalex.org/W2893700198",
+     "https://openalex.org/W2897021373",
+     "https://openalex.org/W2897285410",
+     "https://openalex.org/W2898402710",
+     "https://openalex.org/W2902807116",
+     "https://openalex.org/W2909871890",
+     "https://openalex.org/W2923798314",
+     "https://openalex.org/W2938547012",
+     "https://openalex.org/W2948890477",
+     "https://openalex.org/W2963401764",
+     "https://openalex.org/W2965689387",
+     "https://openalex.org/W2989736827",
+     "https://openalex.org/W2998558761",
+     "https://openalex.org/W2998768928",
+     "https://openalex.org/W2999850262",
+     "https://openalex.org/W3015846714",
+     "https://openalex.org/W3026341921",
+     "https://openalex.org/W3027299578",
+     "https://openalex.org/W3031909544",
+     "https://openalex.org/W3034792000",
+     "https://openalex.org/W3040457521",
+     "https://openalex.org/W3043213779",
+     "https://openalex.org/W3045120308",
+     "https://openalex.org/W3089150741",
+     "https://openalex.org/W3090216892",
+     "https://openalex.org/W3090999729",
+     "https://openalex.org/W3092258479",
+     "https://openalex.org/W3096124480",
+     "https://openalex.org/W3101252928",
+     "https://openalex.org/W3114427951",
+     "https://openalex.org/W3120907940",
+     "https://openalex.org/W3122099883",
+     "https://openalex.org/W3122680723",
+     "https://openalex.org/W3134180846",
+     "https://openalex.org/W3154756229",
+     "https://openalex.org/W3158713734",
+     "https://openalex.org/W3159532871",
+     "https://openalex.org/W3168964680",
+     "https://openalex.org/W3174389373",
+     "https://openalex.org/W3178168147",
+     "https://openalex.org/W3184748435",
+     "https://openalex.org/W3187251221",
+     "https://openalex.org/W3197882222",
+     "https://openalex.org/W3199856193",
+     "https://openalex.org/W3201897474",
+     "https://openalex.org/W3203592713",
+     "https://openalex.org/W3206475109",
+     "https://openalex.org/W3206706034",
+     "https://openalex.org/W3206731954",
+     "https://openalex.org/W4200177347",
+     "https://openalex.org/W4205864149",
+     "https://openalex.org/W4210323917",
+     "https://openalex.org/W4214628513",
+     "https://openalex.org/W4214734746",
+     "https://openalex.org/W4220790408",
+     "https://openalex.org/W4220794050",
+     "https://openalex.org/W4224220567",
+     "https://openalex.org/W4224224861",
+     "https://openalex.org/W4225164804",
+     "https://openalex.org/W4236261977",
+     "https://openalex.org/W4241176979",
+     "https://openalex.org/W4244491138",
+     "https://openalex.org/W4283766709",
+     "https://openalex.org/W4283818206",
+     "https://openalex.org/W4286299948",
+     "https://openalex.org/W4288420805",
+     "https://openalex.org/W4292084540",
+     "https://openalex.org/W4292417322",
+     "https://openalex.org/W4292553519",
+     "https://openalex.org/W4297094007",
+     "https://openalex.org/W4306876799",
+     "https://openalex.org/W4311711276",
+     "https://openalex.org/W4313405111",
+     "https://openalex.org/W4313434923",
+     "https://openalex.org/W4313639733",
+     "https://openalex.org/W4319083649",
+     "https://openalex.org/W4319600013",
+     "https://openalex.org/W4320494389",
+     "https://openalex.org/W4320710182",
+     "https://openalex.org/W4320733708",
+     "https://openalex.org/W4321382169",
+     "https://openalex.org/W4321781654",
+     "https://openalex.org/W4366827549",
+     "https://openalex.org/W4366997803",
+     "https://openalex.org/W4367676034",
+     "https://openalex.org/W4367693696",
+     "https://openalex.org/W4376139050",
+     "https://openalex.org/W4377090543",
+     "https://openalex.org/W4379232206",
+     "https://openalex.org/W4379382458",
+     "https://openalex.org/W4379644436",
+     "https://openalex.org/W4379806061",
+     "https://openalex.org/W4380357248",
+     "https://openalex.org/W4380990504",
+     "https://openalex.org/W4381278755",
+     "https://openalex.org/W4381664783",
+     "https://openalex.org/W4385282379",
+     "https://openalex.org/W4386364976",
+     "https://openalex.org/W4386463717",
+     "https://openalex.org/W4387591787",
+     "https://openalex.org/W4388507541",
+     "https://openalex.org/W4389149668",
+     "https://openalex.org/W4389388852",
+     "https://openalex.org/W4389485899",
+     "https://openalex.org/W4390175073",
+     "https://openalex.org/W4390583259",
+     "https://openalex.org/W4390589304",
+     "https://openalex.org/W4390646082",
+     "https://openalex.org/W4391015266",
+     "https://openalex.org/W4391053175",
+     "https://openalex.org/W4391223321",
+     "https://openalex.org/W4391589097",
+     "https://openalex.org/W4391946845",
+     "https://openalex.org/W4392298565",
+     "https://openalex.org/W4394771373",
+     "https://openalex.org/W4395465255",
+     "https://openalex.org/W4395674344",
+     "https://openalex.org/W4396885763",
+     "https://openalex.org/W4397033913",
+     "https://openalex.org/W4398137835",
+     "https://openalex.org/W4398250632",
+     "https://openalex.org/W4399247254",
+     "https://openalex.org/W4399750957",
+     "https://openalex.org/W4400270484",
+     "https://openalex.org/W4400315937",
+     "https://openalex.org/W4401193608",
+     "https://openalex.org/W4401363914",
+     "https://openalex.org/W4401407778",
+     "https://openalex.org/W4402093955",
+     "https://openalex.org/W4402187667",
+     "https://openalex.org/W4402635739",
+     "https://openalex.org/W4402759399",
+     "https://openalex.org/W4402797470",
+     "https://openalex.org/W4402883438",
+     "https://openalex.org/W4403707559",
+     "https://openalex.org/W4403943059",
+     "https://openalex.org/W4404035157",
+     "https://openalex.org/W4404473888",
+     "https://openalex.org/W4404501653",
+     "https://openalex.org/W4405721782",
+     "https://openalex.org/W4405805108",
+     "https://openalex.org/W4408016369",
+     "https://openalex.org/W4413337264",
+     "https://openalex.org/W4416734784"
+    ],
+    "related_works": [
+     "https://openalex.org/W4415219457",
+     "https://openalex.org/W3090216892",
+     "https://openalex.org/W4313405111",
+     "https://openalex.org/W3034792000",
+     "https://openalex.org/W7049069523",
+     "https://openalex.org/W2970740060",
+     "https://openalex.org/W2520487695",
+     "https://openalex.org/W3016290210",
+     "https://openalex.org/W7212935557",
+     "https://openalex.org/W3155012629"
+    ],
+    "abstract_inverted_index": {
+     "Constellations": [
+      0
+     ],
+     "of": [
+      1,
+      10,
+      46,
+      59,
+      63,
+      103,
+      129,
+      141,
+      151,
+      163,
+      171,
+      185,
+      204,
+      234
+     ],
+     "Earth": [
+      2
+     ],
+     "observation": [
+      3
+     ],
+     "satellites": [
+      4,
+      44
+     ],
+     "have": [
+      5,
+      100,
+      113,
+      189
+     ],
+     "become": [
+      6
+     ],
+     "a": [
+      7,
+      77,
+      137,
+      217
+     ],
+     "critical": [
+      8
+     ],
+     "component": [
+      9
+     ],
+     "forest": [
+      11,
+      83,
+      133,
+      240,
+      305
+     ],
+     "management": [
+      12,
+      312
+     ],
+     "due": [
+      13,
+      198
+     ],
+     "to": [
+      14,
+      17,
+      54,
+      70,
+      199,
+      220,
+      230,
+      301
+     ],
+     "their": [
+      15,
+      200
+     ],
+     "ability": [
+      16
+     ],
+     "acquire": [
+      18
+     ],
+     "data": [
+      19,
+      131,
+      172,
+      188,
+      236,
+      255,
+      294
+     ],
+     "over": [
+      20
+     ],
+     "large": [
+      21
+     ],
+     "spatial": [
+      22,
+      93,
+      159
+     ],
+     "areas": [
+      23,
+      269,
+      279
+     ],
+     "at": [
+      24,
+      91
+     ],
+     "regular": [
+      25
+     ],
+     "intervals.": [
+      26
+     ],
+     "First": [
+      27
+     ],
+     "launched": [
+      28
+     ],
+     "in": [
+      29,
+      38,
+      89,
+      119,
+      167,
+      206,
+      264,
+      307
+     ],
+     "2014,": [
+      30
+     ],
+     "PlanetScope": [
+      31,
+      51,
+      76,
+      120,
+      130,
+      164,
+      187,
+      235,
+      297
+     ],
+     "is": [
+      32,
+      52,
+      173
+     ],
+     "the": [
+      33,
+      60,
+      64,
+      66,
+      97,
+      124,
+      157,
+      254,
+      258
+     ],
+     "largest": [
+      34
+     ],
+     "such": [
+      35
+     ],
+     "constellation": [
+      36
+     ],
+     "currently": [
+      37
+     ],
+     "operation.": [
+      39
+     ],
+     "By": [
+      40
+     ],
+     "using": [
+      41
+     ],
+     "100–200": [
+      42
+     ],
+     "CubeSats—small": [
+      43
+     ],
+     "made": [
+      45
+     ],
+     "relatively": [
+      47
+     ],
+     "inexpensive": [
+      48
+     ],
+     "standardized": [
+      49
+     ],
+     "components—": [
+      50
+     ],
+     "able": [
+      53
+     ],
+     "provide": [
+      55
+     ],
+     "high-resolution": [
+      56
+     ],
+     "daily": [
+      57
+     ],
+     "imagery": [
+      58
+     ],
+     "entire": [
+      61
+     ],
+     "surface": [
+      62
+     ],
+     "Earth,": [
+      65
+     ],
+     "first": [
+      67
+     ],
+     "satellite": [
+      68,
+      109
+     ],
+     "system": [
+      69
+     ],
+     "do": [
+      71
+     ],
+     "so.": [
+      72
+     ],
+     "These": [
+      73
+     ],
+     "qualities": [
+      74
+     ],
+     "make": [
+      75
+     ],
+     "promising": [
+      78
+     ],
+     "technology": [
+      79
+     ],
+     "for": [
+      80,
+      86,
+      132,
+      237,
+      252,
+      261
+     ],
+     "near-real": [
+      81
+     ],
+     "time": [
+      82,
+      232
+     ],
+     "monitoring": [
+      84,
+      87,
+      306
+     ],
+     "or": [
+      85
+     ],
+     "changes": [
+      88
+     ],
+     "forests": [
+      90
+     ],
+     "fine": [
+      92
+     ],
+     "scales.": [
+      94
+     ],
+     "However,": [
+      95
+     ],
+     "because": [
+      96
+     ],
+     "CubeSat": [
+      98
+     ],
+     "sensors": [
+      99
+     ],
+     "lower": [
+      101
+     ],
+     "levels": [
+      102
+     ],
+     "cross-calibration": [
+      104
+     ],
+     "when": [
+      105
+     ],
+     "compared": [
+      106
+     ],
+     "with": [
+      107,
+      116,
+      178,
+      290
+     ],
+     "other": [
+      108
+     ],
+     "constellations,": [
+      110
+     ],
+     "many": [
+      111,
+      168
+     ],
+     "users": [
+      112
+     ],
+     "reported": [
+      114
+     ],
+     "challenges": [
+      115
+     ],
+     "inconsistent": [
+      117
+     ],
+     "quality": [
+      118,
+      180
+     ],
+     "data.": [
+      121
+     ],
+     "To": [
+      122,
+      210
+     ],
+     "understand": [
+      123
+     ],
+     "relative": [
+      125
+     ],
+     "strengths": [
+      126
+     ],
+     "and": [
+      127,
+      160,
+      181,
+      202,
+      248,
+      256,
+      292,
+      310
+     ],
+     "limitations": [
+      128
+     ],
+     "monitoring,": [
+      134
+     ],
+     "I": [
+      135,
+      214,
+      242
+     ],
+     "completed": [
+      136,
+      216
+     ],
+     "systematic": [
+      138
+     ],
+     "literature": [
+      139
+     ],
+     "review": [
+      140,
+      153
+     ],
+     "more": [
+      142,
+      275
+     ],
+     "than": [
+      143
+     ],
+     "150": [
+      144
+     ],
+     "relevant": [
+      145
+     ],
+     "peer": [
+      146
+     ],
+     "reviewed": [
+      147
+     ],
+     "publications.": [
+      148
+     ],
+     "The": [
+      149
+     ],
+     "findings": [
+      150,
+      287
+     ],
+     "this": [
+      152,
+      212
+     ],
+     "indicate": [
+      154
+     ],
+     "that": [
+      155,
+      244,
+      270,
+      280,
+      289
+     ],
+     "while": [
+      156
+     ],
+     "high": [
+      158
+     ],
+     "temporal": [
+      161
+     ],
+     "resolutions": [
+      162
+     ],
+     "are": [
+      165
+     ],
+     "beneficial": [
+      166
+     ],
+     "contexts,": [
+      169
+     ],
+     "uptake": [
+      170
+     ],
+     "potentially": [
+      174
+     ],
+     "limited": [
+      175
+     ],
+     "by": [
+      176
+     ],
+     "issues": [
+      177
+     ],
+     "its": [
+      179
+     ],
+     "consistency.": [
+      182
+     ],
+     "Many": [
+      183
+     ],
+     "methods": [
+      184,
+      194
+     ],
+     "normalizing": [
+      186
+     ],
+     "been": [
+      190
+     ],
+     "developed;": [
+      191
+     ],
+     "however,": [
+      192
+     ],
+     "these": [
+      193,
+      286
+     ],
+     "remain": [
+      195
+     ],
+     "underutilized,": [
+      196
+     ],
+     "likely": [
+      197
+     ],
+     "complexity": [
+      201
+     ],
+     "lack": [
+      203
+     ],
+     "availability": [
+      205
+     ],
+     "public": [
+      207
+     ],
+     "software": [
+      208
+     ],
+     "packages.": [
+      209
+     ],
+     "address": [
+      211
+     ],
+     "barrier,": [
+      213
+     ],
+     "subsequently": [
+      215
+     ],
+     "case": [
+      218
+     ],
+     "study": [
+      219
+     ],
+     "test": [
+      221
+     ],
+     "whether": [
+      222
+     ],
+     "several": [
+      223,
+      262
+     ],
+     "simple": [
+      224
+     ],
+     "statistical": [
+      225
+     ],
+     "transformations": [
+      226
+     ],
+     "could": [
+      227
+     ],
+     "be": [
+      228
+     ],
+     "used": [
+      229
+     ],
+     "normalize": [
+      231
+     ],
+     "series": [
+      233
+     ],
+     "detecting": [
+      238
+     ],
+     "fine-scale": [
+      239,
+      304
+     ],
+     "disturbances.": [
+      241
+     ],
+     "found": [
+      243
+     ],
+     "two": [
+      245
+     ],
+     "transformations—the": [
+      246
+     ],
+     "Z-score": [
+      247
+     ],
+     "robust": [
+      249
+     ],
+     "Z-score—were": [
+      250
+     ],
+     "effective": [
+      251
+     ],
+     "denoising": [
+      253
+     ],
+     "suppressing": [
+      257
+     ],
+     "phenological": [
+      259
+     ],
+     "signal": [
+      260
+     ],
+     "stands": [
+      263
+     ],
+     "British": [
+      265
+     ],
+     "Columbia,": [
+      266
+     ],
+     "Canada,": [
+      267
+     ],
+     "thus,": [
+      268
+     ],
+     "had": [
+      271,
+      281
+     ],
+     "undergone": [
+      272,
+      283
+     ],
+     "thinning": [
+      273
+     ],
+     "were": [
+      274
+     ],
+     "easily": [
+      276
+     ],
+     "differentiated": [
+      277
+     ],
+     "from": [
+      278
+     ],
+     "not": [
+      282
+     ],
+     "thinning.": [
+      284
+     ],
+     "Overall,": [
+      285
+     ],
+     "suggest": [
+      288
+     ],
+     "appropriate": [
+      291
+     ],
+     "accessible": [
+      293
+     ],
+     "processing": [
+      295
+     ],
+     "methods,": [
+      296
+     ],
+     "has": [
+      298
+     ],
+     "strong": [
+      299
+     ],
+     "potential": [
+      300
+     ],
+     "support": [
+      302
+     ],
+     "reliable,": [
+      303
+     ],
+     "both": [
+      308
+     ],
+     "research": [
+      309
+     ],
+     "operational": [
+      311
+     ],
+     "contexts.": [
+      313
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7162784265",
+    "counts_by_year": [],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2026-05-30T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2588210267",
+    "doi": null,
+    "title": "Calibration of DART Radiative Transfer Model with Satellite Images for Simulating Albedo and Thermal Irradiance Images and 3D Radiative Budget of Urban Environment",
+    "display_name": "Calibration of DART Radiative Transfer Model with Satellite Images for Simulating Albedo and Thermal Irradiance Images and 3D Radiative Budget of Urban Environment",
+    "alternate_titles": [],
+    "relevance_score": 19.68255,
+    "publication_year": 2016,
+    "publication_date": "2016-01-01",
+    "publication_date_precision": null,
+    "ids": {
+     "openalex": "https://openalex.org/W2588210267",
+     "mag": "2588210267"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:elib.dlr.de:107764",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://elib.dlr.de/107764/1/Abstract_Book_EARSeL_Symp_2016.pdf",
+     "pdf_url": "https://elib.dlr.de/107764/1/Abstract_Book_EARSeL_Symp_2016.pdf",
+     "source": {
+      "id": "https://openalex.org/S4377196266",
+      "display_name": "elib (German Aerospace Center)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I2898391981",
+      "host_organization_name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+      "host_organization_lineage": [
+       "https://openalex.org/I2898391981"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "info:eu-repo/semantics/conferenceObject"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2588210267"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://elib.dlr.de/107764/1/Abstract_Book_EARSeL_Symp_2016.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5027652839",
+       "display_name": "Lucas Landier",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Lucas Landier",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5056854334",
+       "display_name": "Nicolas Lauret",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0594-6252",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0594-6252"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nicolas Lauret",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5078740130",
+       "display_name": "Jean‐Philippe Gastellu‐Etchegorry",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-6645-8837",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6645-8837"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Jean‐Philippe Gastellu‐Etchegorry",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5071791784",
+       "display_name": "Ahmad Al Bitar",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1756-1096",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1756-1096"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ahmad Al Bitar",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5059990320",
+       "display_name": "Zina Mitraka",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5884-1860",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5884-1860"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Zina Mitraka",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5000203921",
+       "display_name": "Christian Feigenwinter",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2447-5492",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2447-5492"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Christian Feigenwinter",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5011448576",
+       "display_name": "Eberhard Parlow",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0020-337X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0020-337X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Eberhard Parlow",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5081149282",
+       "display_name": "Wieke Heldens",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6209-5664",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6209-5664"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Wieke Heldens",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5019051383",
+       "display_name": "Simone Kotthaus",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4051-0705",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4051-0705",
+        "https://orcid.org/0000-0003-3064-6737"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Simone Kotthaus",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5024402179",
+       "display_name": "Sue Grimmond",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3166-9415",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3166-9415"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Sue Grimmond",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5076555982",
+       "display_name": "Fredrik Lindberg",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9648-4542",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9648-4542"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Fredrik Lindberg",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5050615763",
+       "display_name": "Nektarios Chrysoulakis",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5208-626X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5208-626X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Nektarios Chrysoulakis",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 1,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 55,
+     "max": 64
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10766",
+     "display_name": "Urban Heat Island Mitigation",
+     "score": 0.5264000296592712,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2305",
+      "display_name": "Environmental Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10766",
+      "display_name": "Urban Heat Island Mitigation",
+      "score": 0.5264000296592712,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2305",
+       "display_name": "Environmental Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/23",
+       "display_name": "Environmental Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T13890",
+      "display_name": "Remote Sensing and Land Use",
+      "score": 0.1348000019788742,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3305",
+       "display_name": "Geography, Planning and Development"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12019",
+      "display_name": "Calibration and Measurement Techniques",
+      "score": 0.09700000286102295,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2202",
+       "display_name": "Aerospace Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/dart-radiative-transfer-model",
+      "display_name": "DART radiative transfer model",
+      "score": 0.9079999923706055
+     },
+     {
+      "id": "https://openalex.org/keywords/model-calibration",
+      "display_name": "model calibration",
+      "score": 0.8769999742507935
+     },
+     {
+      "id": "https://openalex.org/keywords/urban-albedo",
+      "display_name": "urban albedo",
+      "score": 0.9789999723434448
+     },
+     {
+      "id": "https://openalex.org/keywords/landsat-8",
+      "display_name": "Landsat 8",
+      "score": 0.7860000133514404
+     },
+     {
+      "id": "https://openalex.org/keywords/sentinel-2",
+      "display_name": "Sentinel-2",
+      "score": 0.9010000228881836
+     },
+     {
+      "id": "https://openalex.org/keywords/thermal-infrared",
+      "display_name": "thermal infrared",
+      "score": 0.6140000224113464
+     },
+     {
+      "id": "https://openalex.org/keywords/urban-heat-flux",
+      "display_name": "urban heat flux",
+      "score": 0.593999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/high-resolution-satellite-imagery",
+      "display_name": "high-resolution satellite imagery",
+      "score": 0.671999990940094
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C62649853",
+      "wikidata": "https://www.wikidata.org/wiki/Q199687",
+      "display_name": "Remote sensing",
+      "level": 1,
+      "score": 0.817623496055603
+     },
+     {
+      "id": "https://openalex.org/C74902906",
+      "wikidata": "https://www.wikidata.org/wiki/Q1190858",
+      "display_name": "Radiative transfer",
+      "level": 2,
+      "score": 0.7791938781738281
+     },
+     {
+      "id": "https://openalex.org/C199390426",
+      "wikidata": "https://www.wikidata.org/wiki/Q2353151",
+      "display_name": "Atmospheric radiative transfer codes",
+      "level": 3,
+      "score": 0.664341926574707
+     },
+     {
+      "id": "https://openalex.org/C46423501",
+      "wikidata": "https://www.wikidata.org/wiki/Q830654",
+      "display_name": "Irradiance",
+      "level": 2,
+      "score": 0.6097522377967834
+     },
+     {
+      "id": "https://openalex.org/C39432304",
+      "wikidata": "https://www.wikidata.org/wiki/Q188847",
+      "display_name": "Environmental science",
+      "level": 0,
+      "score": 0.5575202107429504
+     },
+     {
+      "id": "https://openalex.org/C2779343474",
+      "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+      "display_name": "Context (archaeology)",
+      "level": 2,
+      "score": 0.5528311133384705
+     },
+     {
+      "id": "https://openalex.org/C19269812",
+      "wikidata": "https://www.wikidata.org/wiki/Q26540",
+      "display_name": "Satellite",
+      "level": 2,
+      "score": 0.49738767743110657
+     },
+     {
+      "id": "https://openalex.org/C23690007",
+      "wikidata": "https://www.wikidata.org/wiki/Q1411145",
+      "display_name": "Radiance",
+      "level": 2,
+      "score": 0.4731779396533966
+     },
+     {
+      "id": "https://openalex.org/C195886398",
+      "wikidata": "https://www.wikidata.org/wiki/Q2110050",
+      "display_name": "Albedo (alchemy)",
+      "level": 3,
+      "score": 0.43305307626724243
+     },
+     {
+      "id": "https://openalex.org/C153294291",
+      "wikidata": "https://www.wikidata.org/wiki/Q25261",
+      "display_name": "Meteorology",
+      "level": 1,
+      "score": 0.3714456558227539
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.35658472776412964
+     },
+     {
+      "id": "https://openalex.org/C205649164",
+      "wikidata": "https://www.wikidata.org/wiki/Q1071",
+      "display_name": "Geography",
+      "level": 0,
+      "score": 0.204323410987854
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.1525312066078186
+     },
+     {
+      "id": "https://openalex.org/C120665830",
+      "wikidata": "https://www.wikidata.org/wiki/Q14620",
+      "display_name": "Optics",
+      "level": 1,
+      "score": 0.13679587841033936
+     },
+     {
+      "id": "https://openalex.org/C52119013",
+      "wikidata": "https://www.wikidata.org/wiki/Q50637",
+      "display_name": "Art history",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C554144382",
+      "wikidata": "https://www.wikidata.org/wiki/Q213156",
+      "display_name": "Performance art",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C1276947",
+      "wikidata": "https://www.wikidata.org/wiki/Q333",
+      "display_name": "Astronomy",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C166957645",
+      "wikidata": "https://www.wikidata.org/wiki/Q23498",
+      "display_name": "Archaeology",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C142362112",
+      "wikidata": "https://www.wikidata.org/wiki/Q735",
+      "display_name": "Art",
+      "level": 0,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "pmh:oai:elib.dlr.de:107764",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://elib.dlr.de/107764/1/Abstract_Book_EARSeL_Symp_2016.pdf",
+      "pdf_url": "https://elib.dlr.de/107764/1/Abstract_Book_EARSeL_Symp_2016.pdf",
+      "source": {
+       "id": "https://openalex.org/S4377196266",
+       "display_name": "elib (German Aerospace Center)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I2898391981",
+       "host_organization_name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+       "host_organization_lineage": [
+        "https://openalex.org/I2898391981"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "info:eu-repo/semantics/conferenceObject"
+     },
+     {
+      "id": "mag:2588210267",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://elib.dlr.de/107764/",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": null
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:elib.dlr.de:107764",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://elib.dlr.de/107764/1/Abstract_Book_EARSeL_Symp_2016.pdf",
+     "pdf_url": "https://elib.dlr.de/107764/1/Abstract_Book_EARSeL_Symp_2016.pdf",
+     "source": {
+      "id": "https://openalex.org/S4377196266",
+      "display_name": "elib (German Aerospace Center)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I2898391981",
+      "host_organization_name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+      "host_organization_lineage": [
+       "https://openalex.org/I2898391981"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "info:eu-repo/semantics/conferenceObject"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/11",
+      "display_name": "Sustainable cities and communities",
+      "score": 0.8787999749183655
+     },
+     {
+      "id": "https://metadata.un.org/sdg/13",
+      "display_name": "Climate action",
+      "score": 0.5351999998092651
+     }
+    ],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G4543961760",
+      "display_name": null,
+      "funder_award_id": "198571",
+      "funder_id": "https://openalex.org/F4320335039",
+      "funder_display_name": "Narodowe Centrum Badań i Rozwoju"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320324900",
+      "display_name": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+      "ror": "https://ror.org/041nas322"
+     },
+     {
+      "id": "https://openalex.org/F4320335039",
+      "display_name": "Narodowe Centrum Badań i Rozwoju",
+      "ror": "https://ror.org/05pwfyy15"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2588210267.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2588210267.grobid-xml"
+    },
+    "referenced_works_count": 12,
+    "referenced_works": [
+     "https://openalex.org/W2004210288",
+     "https://openalex.org/W2009066556",
+     "https://openalex.org/W2009213713",
+     "https://openalex.org/W2055992258",
+     "https://openalex.org/W2067523082",
+     "https://openalex.org/W2088474560",
+     "https://openalex.org/W2106780395",
+     "https://openalex.org/W2125005227",
+     "https://openalex.org/W2134806955",
+     "https://openalex.org/W2156224032",
+     "https://openalex.org/W2169095385",
+     "https://openalex.org/W2344253982"
+    ],
+    "related_works": [
+     "https://openalex.org/W4379806203",
+     "https://openalex.org/W2527160063",
+     "https://openalex.org/W7202018413",
+     "https://openalex.org/W2297438633",
+     "https://openalex.org/W2605582374",
+     "https://openalex.org/W1997346858",
+     "https://openalex.org/W2812043010",
+     "https://openalex.org/W2900643197",
+     "https://openalex.org/W2547713496"
+    ],
+    "abstract_inverted_index": {
+     "Remote": [
+      0
+     ],
+     "sensing": [
+      1,
+      99,
+      459
+     ],
+     "is": [
+      2,
+      62,
+      110,
+      136,
+      147,
+      253,
+      429
+     ],
+     "increasingly": [
+      3
+     ],
+     "used": [
+      4,
+      430
+     ],
+     "for": [
+      5,
+      105,
+      114,
+      187,
+      209,
+      279,
+      431
+     ],
+     "managing": [
+      6
+     ],
+     "urban": [
+      7,
+      22,
+      45,
+      68,
+      72,
+      94,
+      131,
+      183,
+      267,
+      286,
+      342
+     ],
+     "environment.": [
+      8
+     ],
+     "In": [
+      9,
+      397
+     ],
+     "this": [
+      10
+     ],
+     "context,": [
+      11
+     ],
+     "the": [
+      12,
+      27,
+      50,
+      56,
+      91,
+      121,
+      134,
+      139,
+      161,
+      178,
+      215,
+      235,
+      245,
+      251,
+      273,
+      281,
+      314,
+      325,
+      330,
+      341,
+      367,
+      372,
+      380,
+      383,
+      411,
+      433,
+      442,
+      453,
+      463,
+      468,
+      474,
+      477
+     ],
+     "H2020": [
+      13
+     ],
+     "project": [
+      14
+     ],
+     "URBANFLUXES": [
+      15
+     ],
+     "aims": [
+      16
+     ],
+     "to": [
+      17,
+      40,
+      199,
+      313,
+      399
+     ],
+     "improve": [
+      18
+     ],
+     "our": [
+      19
+     ],
+     "knowledge": [
+      20
+     ],
+     "on": [
+      21,
+      169
+     ],
+     "anthropogenic": [
+      23
+     ],
+     "heat": [
+      24
+     ],
+     "fluxes,": [
+      25
+     ],
+     "with": [
+      26,
+      138,
+      220,
+      255,
+      265,
+      452
+     ],
+     "specific": [
+      28,
+      312
+     ],
+     "study": [
+      29
+     ],
+     "of": [
+      30,
+      58,
+      67,
+      93,
+      118,
+      125,
+      163,
+      171,
+      182,
+      217,
+      285,
+      295,
+      321,
+      329,
+      340,
+      355,
+      366,
+      371,
+      379,
+      382,
+      404,
+      413,
+      467,
+      476
+     ],
+     "three": [
+      31
+     ],
+     "cities:": [
+      32
+     ],
+     "London,": [
+      33
+     ],
+     "Basel": [
+      34
+     ],
+     "and": [
+      35,
+      52,
+      74,
+      81,
+      128,
+      166,
+      173,
+      184,
+      192,
+      243,
+      262,
+      357,
+      386,
+      406,
+      421
+     ],
+     "Heraklion.": [
+      36
+     ],
+     "Usually,": [
+      37
+     ],
+     "one": [
+      38
+     ],
+     "expects": [
+      39
+     ],
+     "derive": [
+      41
+     ],
+     "directly": [
+      42
+     ],
+     "2": [
+      43
+     ],
+     "major": [
+      44,
+      112
+     ],
+     "parameters": [
+      46,
+      61
+     ],
+     "from": [
+      47,
+      79,
+      352,
+      457
+     ],
+     "remote": [
+      48,
+      98,
+      119,
+      458
+     ],
+     "sensing:": [
+      49,
+      120
+     ],
+     "albedo": [
+      51,
+      287,
+      369,
+      385,
+      405
+     ],
+     "thermal": [
+      53,
+      200,
+      246,
+      435,
+      443
+     ],
+     "irradiance.": [
+      54
+     ],
+     "However,": [
+      55
+     ],
+     "determination": [
+      57
+     ],
+     "these": [
+      59,
+      106
+     ],
+     "two": [
+      60
+     ],
+     "seriously": [
+      63
+     ],
+     "hampered": [
+      64
+     ],
+     "by": [
+      65
+     ],
+     "complexity": [
+      66,
+      92
+     ],
+     "architecture.": [
+      69
+     ],
+     "For": [
+      70
+     ],
+     "example,": [
+      71
+     ],
+     "reflectance": [
+      73
+     ],
+     "brightness": [
+      75
+     ],
+     "temperature": [
+      76
+     ],
+     "are": [
+      77,
+      82,
+      101,
+      232,
+      311,
+      424,
+      450
+     ],
+     "far": [
+      78
+     ],
+     "isotropic": [
+      80
+     ],
+     "spatially": [
+      83
+     ],
+     "heterogeneous.": [
+      84
+     ],
+     "Hence,": [
+      85
+     ],
+     "radiative": [
+      86,
+      153,
+      180,
+      465
+     ],
+     "transfer": [
+      87,
+      154
+     ],
+     "models": [
+      88
+     ],
+     "that": [
+      89,
+      156,
+      231,
+      449
+     ],
+     "consider": [
+      90
+     ],
+     "architecture": [
+      95
+     ],
+     "when": [
+      96
+     ],
+     "simulating": [
+      97
+     ],
+     "signals": [
+      100,
+      159
+     ],
+     "essential": [
+      102
+     ],
+     "tools.": [
+      103
+     ],
+     "Even": [
+      104
+     ],
+     "sophisticated": [
+      107
+     ],
+     "models,": [
+      108
+     ],
+     "there": [
+      109
+     ],
+     "a": [
+      111,
+      148,
+      401
+     ],
+     "constraint": [
+      113
+     ],
+     "an": [
+      115,
+      256,
+      390
+     ],
+     "operational": [
+      116
+     ],
+     "use": [
+      117
+     ],
+     "complex": [
+      122
+     ],
+     "3D": [
+      123,
+      152,
+      179,
+      464
+     ],
+     "distribution": [
+      124,
+      283
+     ],
+     "optical": [
+      126,
+      158,
+      348,
+      454
+     ],
+     "properties": [
+      127,
+      349,
+      455
+     ],
+     "temperatures": [
+      129
+     ],
+     "in": [
+      130,
+      234,
+      244,
+      272,
+      410,
+      441
+     ],
+     "environments.": [
+      132
+     ],
+     "Here,": [
+      133,
+      250
+     ],
+     "work": [
+      135,
+      252
+     ],
+     "conducted": [
+      137,
+      254,
+      451
+     ],
+     "DART": [
+      140,
+      218,
+      293,
+      322,
+      356,
+      447
+     ],
+     "(Discrete": [
+      141
+     ],
+     "Anisotropic": [
+      142
+     ],
+     "Radiative": [
+      143
+     ],
+     "Transfer)": [
+      144
+     ],
+     "model.": [
+      145
+     ],
+     "It": [
+      146
+     ],
+     "comprehensive": [
+      149
+     ],
+     "physically": [
+      150
+     ],
+     "based": [
+      151
+     ],
+     "model": [
+      155,
+      219
+     ],
+     "simulates": [
+      157
+     ],
+     "at": [
+      160,
+      288,
+      298,
+      324,
+      470
+     ],
+     "entrance": [
+      162
+     ],
+     "imaging": [
+      164
+     ],
+     "spectro-radiometers": [
+      165
+     ],
+     "LiDAR": [
+      167
+     ],
+     "scanners": [
+      168
+     ],
+     "board": [
+      170
+     ],
+     "satellites": [
+      172
+     ],
+     "airplanes,": [
+      174
+     ],
+     "as": [
+      175,
+      177,
+      350,
+      389
+     ],
+     "well": [
+      176
+     ],
+     "budget,": [
+      181
+     ],
+     "natural": [
+      185
+     ],
+     "landscapes": [
+      186
+     ],
+     "any": [
+      188,
+      471
+     ],
+     "experimental": [
+      189
+     ],
+     "(atmosphere,": [
+      190
+     ],
+     "topography,…)": [
+      191
+     ],
+     "instrumental": [
+      193
+     ],
+     "(sensor": [
+      194
+     ],
+     "altitude,": [
+      195
+     ],
+     "spatial": [
+      196,
+      222,
+      290,
+      301,
+      327
+     ],
+     "resolution,": [
+      197
+     ],
+     "UV": [
+      198
+     ],
+     "infrared,…)": [
+      201
+     ],
+     "configuration.": [
+      202
+     ],
+     "Paul": [
+      203
+     ],
+     "Sabatier": [
+      204
+     ],
+     "University": [
+      205
+     ],
+     "distributes": [
+      206
+     ],
+     "free": [
+      207
+     ],
+     "licenses": [
+      208
+     ],
+     "research": [
+      210
+     ],
+     "activities.": [
+      211
+     ],
+     "This": [
+      212
+     ],
+     "paper": [
+      213
+     ],
+     "presents": [
+      214
+     ],
+     "calibration": [
+      216,
+      270
+     ],
+     "high": [
+      221,
+      300
+     ],
+     "resolution": [
+      223,
+      302,
+      328
+     ],
+     "satellite": [
+      224,
+      289,
+      296,
+      306,
+      315,
+      332,
+      358,
+      394,
+      414,
+      438,
+      478
+     ],
+     "images": [
+      225,
+      439,
+      460
+     ],
+     "(Landsat": [
+      226
+     ],
+     "8,": [
+      227
+     ],
+     "Sentinel": [
+      228
+     ],
+     "2,": [
+      229
+     ],
+     "etc.)": [
+      230
+     ],
+     "acquired": [
+      233,
+      440
+     ],
+     "visible": [
+      236
+     ],
+     "(VIS)": [
+      237
+     ],
+     "/": [
+      238
+     ],
+     "near": [
+      239
+     ],
+     "infrared": [
+      240,
+      247,
+      444
+     ],
+     "(NIR)": [
+      241
+     ],
+     "domain": [
+      242,
+      275
+     ],
+     "(TIR)": [
+      248
+     ],
+     "domain.": [
+      249,
+      445
+     ],
+     "atmospherically": [
+      257
+     ],
+     "corrected": [
+      258
+     ],
+     "Landsat": [
+      259
+     ],
+     "8": [
+      260
+     ],
+     "image": [
+      261,
+      297,
+      316,
+      323,
+      370,
+      381,
+      479
+     ],
+     "Bale": [
+      263
+     ],
+     "city,": [
+      264,
+      373
+     ],
+     "its": [
+      266
+     ],
+     "database.": [
+      268
+     ],
+     "The": [
+      269
+     ],
+     "approach": [
+      271,
+      428
+     ],
+     "VIS/IR": [
+      274
+     ],
+     "encompasses": [
+      276
+     ],
+     "5": [
+      277
+     ],
+     "steps": [
+      278
+     ],
+     "computing": [
+      280
+     ],
+     "2D": [
+      282
+     ],
+     "(image)": [
+      284
+     ],
+     "resolution.": [
+      291
+     ],
+     "(1)": [
+      292
+     ],
+     "simulation": [
+      294
+     ],
+     "very": [
+      299
+     ],
+     "(e.g.,": [
+      303
+     ],
+     "50cm)": [
+      304
+     ],
+     "per": [
+      305,
+      334,
+      361,
+      374
+     ],
+     "spectral": [
+      307,
+      335,
+      362,
+      375,
+      395
+     ],
+     "band.": [
+      308,
+      336,
+      363,
+      376
+     ],
+     "Atmosphere": [
+      309
+     ],
+     "conditions": [
+      310,
+      423
+     ],
+     "acquisition.": [
+      317,
+      480
+     ],
+     "(2)": [
+      318
+     ],
+     "Spatial": [
+      319
+     ],
+     "resampling": [
+      320
+     ],
+     "coarser": [
+      326
+     ],
+     "available": [
+      331
+     ],
+     "image,": [
+      333
+     ],
+     "(3)": [
+      337
+     ],
+     "Iterative": [
+      338
+     ],
+     "derivation": [
+      339
+     ],
+     "surfaces": [
+      343
+     ],
+     "(roofs,": [
+      344
+     ],
+     "walls,": [
+      345
+     ],
+     "streets,": [
+      346
+     ],
+     "vegetation,…)": [
+      347
+     ],
+     "derived": [
+      351,
+      456
+     ],
+     "pixel-wise": [
+      353
+     ],
+     "comparison": [
+      354
+     ],
+     "images,": [
+      359,
+      415
+     ],
+     "independently": [
+      360
+     ],
+     "(4)": [
+      364
+     ],
+     "Computation": [
+      365,
+      378
+     ],
+     "band": [
+      368
+     ],
+     "(5)": [
+      377
+     ],
+     "city": [
+      384,
+      434,
+      469
+     ],
+     "VIS/NIR": [
+      387,
+      407
+     ],
+     "exitance,": [
+      388,
+      408
+     ],
+     "integral": [
+      391
+     ],
+     "over": [
+      392
+     ],
+     "all": [
+      393
+     ],
+     "bands.": [
+      396
+     ],
+     "order": [
+      398
+     ],
+     "get": [
+      400
+     ],
+     "time": [
+      402
+     ],
+     "series": [
+      403
+     ],
+     "even": [
+      409
+     ],
+     "absence": [
+      412
+     ],
+     "ECMWF": [
+      416
+     ],
+     "information": [
+      417
+     ],
+     "about": [
+      418
+     ],
+     "local": [
+      419
+     ],
+     "irradiance": [
+      420
+     ],
+     "atmosphere": [
+      422
+     ],
+     "used.": [
+      425
+     ],
+     "A": [
+      426
+     ],
+     "similar": [
+      427
+     ],
+     "calculating": [
+      432
+     ],
+     "exitance": [
+      436
+     ],
+     "using": [
+      437
+     ],
+     "Finally,": [
+      446
+     ],
+     "simulations": [
+      448
+     ],
+     "give": [
+      461
+     ],
+     "also": [
+      462
+     ],
+     "budget": [
+      466
+     ],
+     "date": [
+      472,
+      475
+     ],
+     "including": [
+      473
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2588210267",
+    "counts_by_year": [
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-14T07:07:11.269271",
+    "created_date": "2017-02-24T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

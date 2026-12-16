@@ -1,0 +1,437 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     16
+    ]
+   ],
+   "date-time": "2026-11-16T00:35:58Z",
+   "timestamp": 1794789358401,
+   "version": "4.9.1"
+  },
+  "publisher-location": "Wiesbaden",
+  "reference-count": 21,
+  "publisher": "Springer Fachmedien Wiesbaden",
+  "isbn-type": [
+   {
+    "value": "9783658456986",
+    "type": "print"
+   },
+   {
+    "value": "9783658456993",
+    "type": "electronic"
+   }
+  ],
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2024-01-01T00:00:00Z",
+     "timestamp": 1704067200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2024-01-01T00:00:00Z",
+     "timestamp": 1704067200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-658-45699-3_20",
+  "type": "book-chapter",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     1
+    ]
+   ],
+   "date-time": "2024-10-01T23:32:37Z",
+   "timestamp": 1727825557000
+  },
+  "page": "345-362",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 6,
+  "title": [
+   "Tree-SLAM: Localization and Mapping in Dense Forest Environments for Autonomous Vehicles"
+  ],
+  "prefix": "10.1007",
+  "author": [
+   {
+    "given": "Christian",
+    "family": "Heupel",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrick",
+    "family": "Wolf",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     2
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "20_CR1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Agarwal, P., Tipaldi, G.D., Spinello, L., Stachniss, C., Burgard, W.: Robust map optimization using dynamic covariance scaling (2013)",
+    "DOI": "10.1109/ICRA.2013.6630557"
+   },
+   {
+    "key": "20_CR2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen, X., Jiang, K., Zhu, Y., Wang, X., Yun, T.: Individual tree crown segmentation directly from uav-borne lidar data using the pointnet of deep learning. Forests 12(2) (2021)",
+    "DOI": "10.3390/f12020131"
+   },
+   {
+    "key": "20_CR3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chisholm, R.A., Cui, J., Lum, S.K.Y., Chen, B.M.: Uav lidar for below-canopy forest surveys. Journal of Unmanned Vehicle Systems 01(01), 61\u201368 (2013)",
+    "DOI": "10.1139/juvs-2013-0017"
+   },
+   {
+    "key": "20_CR4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Doherty, K.J., Baxter, D.P., Schneeweiss, E., Leonard, J.J.: Probabilistic data association via mixture models for robust semantic slam (2020)",
+    "DOI": "10.1109/ICRA40945.2020.9197382"
+   },
+   {
+    "key": "20_CR5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Graham, M.C., How, J.P., Gustafson, D.E.: Robust incremental slam with consistency-checking. vol. 2015-December (2015)",
+    "DOI": "10.1109/IROS.2015.7353363"
+   },
+   {
+    "key": "20_CR6",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hess, W., Kohler, D., Rapp, H., Andor, D.: Real-time loop closure in 2d lidar slam. vol. 2016-June (2016)",
+    "DOI": "10.1109/ICRA.2016.7487258"
+   },
+   {
+    "key": "20_CR7",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jaskierniak, D., Lucieer, A., Kuczera, G., Turner, D., Lane, P., Benyon, R., Haydon, S.: Individual tree detection and crown delineation from unmanned aircraft system (uas) lidar in structurally complex mixed species eucalypt forests. ISPRS Journal of Photogrammetry and Remote Sensing 171, 171\u2013187 (2021)",
+    "DOI": "10.1016/j.isprsjprs.2020.10.016"
+   },
+   {
+    "key": "20_CR8",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jiang, B., Zhu, Y., Liu, M.: A triangle feature based map-to-map matching and loop closure for 2d graph slam (2019)",
+    "DOI": "10.1109/ROBIO49542.2019.8961777"
+   },
+   {
+    "key": "20_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kaess, M., Johannsson, H., Roberts, R., Ila, V., Leonard, J.J., Dellaert, F.: Isam2: Incremental smoothing and mapping using the bayes tree. International Journal of Robotics Research 31 (2012)",
+    "DOI": "10.1177/0278364911430419"
+   },
+   {
+    "key": "20_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liu, X., Nardari, G., Cladera, F., Tao, Y., Zhou, A., Donnelly, T., Qu, C., Chen, S., Romero, R., Taylor, C., Kumar, V.: Large-scale autonomous flight with real-time semantic slam under dense forest canopy (4 2021)",
+    "DOI": "10.1109/LRA.2022.3154047"
+   },
+   {
+    "key": "20_CR11",
+    "doi-asserted-by": "crossref",
+    "unstructured": "McDaniel, M.W., Nishihata, T., Brooks, C.A., Salesses, P., Iagnemma, K.: Terrain classification and identification of tree stems using ground-based lidar. Journal of Field Robotics 29(6), 891\u2013910 (2012)",
+    "DOI": "10.1002/rob.21422"
+   },
+   {
+    "key": "20_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Mohan, M., Silva, C.A., Klauberg, C., Jat, P., Catts, G., Cardil, A., Hudak, A.T., Dia, M.: Individual tree detection from unmanned aerial vehicle (uav) derived canopy height model in an open canopy mixed conifer forest. Forests 8(9) (2017)",
+    "DOI": "10.3390/f8090340"
+   },
+   {
+    "key": "20_CR13",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nie, F., Zhang, W., Wang, Y., Shi, Y., Huang, Q.: A forest 3-d lidar slam system for rubber-tapping robot based on trunk center atlas. IEEE/ASME Transactions on Mechatronics (2021)",
+    "DOI": "10.1109/TMECH.2021.3120407"
+   },
+   {
+    "key": "20_CR14",
+    "unstructured": "Pfister, T.: Robust Localization for Mobile Robots in Forest Environments. RRLab Dissertations, Verlag Dr. Hut, M\u00a8unchen (April 2017)"
+   },
+   {
+    "key": "20_CR15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Pierzcha la, M., Gigu`ere, P., Astrup, R.: Mapping forests using an unmanned ground vehicle with 3d lidar and graph-slam. Computers and Electronics in Agriculture 145, 217\u2013225 (2018)",
+    "DOI": "10.1016/j.compag.2017.12.034"
+   },
+   {
+    "key": "20_CR16",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Qian, C., Liu, H., Tang, J., Chen, Y., Kaartinen, H., Kukko, A., Zhu, L., Liang, X., Chen, L., Hyypp\u00a8a, J.: An integrated gnss/ins/lidar-slam positioning method for highly accurate forest stem mapping. Remote Sensing 9 (2017)",
+    "DOI": "10.3390/rs9010003"
+   },
+   {
+    "key": "20_CR17",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sihvo, S., Virjonen, P., Nevalainen, P., Heikkonen, J.: Tree detection around forest harvester based on onboard lidar measurements. In: 2018 Baltic Geodetic Congress (BGC Geomatics). pp. 364\u2013367 (2018)",
+    "DOI": "10.1109/BGC-Geomatics.2018.00075"
+   },
+   {
+    "key": "20_CR18",
+    "unstructured": "Wolf, P.: Cognitive Processing in Behavior-Based Perception of Autonomous Off- Road Vehicles. Ph.D. thesis, Technische Universit\u00a8at Kaiserslautern (2022)"
+   },
+   {
+    "key": "20_CR19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wolf, P., Berns, K.: Data-fusion for robust off-road perception considering data quality of uncertain sensors. In: 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). pp. 6876\u20136883 (2021)",
+    "DOI": "10.1109/IROS51168.2021.9636541"
+   },
+   {
+    "key": "20_CR20",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wolf, P., Groll, T., Hemer, S., Berns, K.: Evolution of robotic simulators: Using UE 4 to enable real-world quality testing of complex autonomous robots in unstructured environments. In: Rango, F.D., \u00a8 Oren, T., Obaidat, M. (eds.) Proceedings of the 10th International Conference on Simulation and Modeling Methodologies, Technologies and Applications (SIMULTECH 2020). pp. 271\u2013278. INSTICC, SCITEPRESS (July 8\u201310 2020)",
+    "DOI": "10.5220/0009911502710278"
+   },
+   {
+    "key": "20_CR21",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zarco-Tejada, P., Diaz-Varela, R., Angileri, V., Loudjani, P.: Tree height quantification using very high resolution imagery acquired from an unmanned aerial vehicle (uav) and automatic 3d photo-reconstruction methods. European Journal of Agronomy 55, 89\u201399 (2014)",
+    "DOI": "10.1016/j.eja.2014.01.004"
+   }
+  ],
+  "container-title": [
+   "Commercial Vehicle Technology 2024"
+  ],
+  "original-title": [],
+  "language": "de",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/978-3-658-45699-3_20",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     1
+    ]
+   ],
+   "date-time": "2024-10-01T23:55:07Z",
+   "timestamp": 1727826907000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://link.springer.com/10.1007/978-3-658-45699-3_20"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "ISBN": [
+   "9783658456986",
+   "9783658456993"
+  ],
+  "references-count": 21,
+  "URL": "https://doi.org/10.1007/978-3-658-45699-3_20",
+  "relation": {
+   "is-part-of": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1007/978-3-658-45699-3",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2 October 2024",
+    "order": 1,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ChapterHistory",
+     "label": "Chapter History"
+    }
+   },
+   {
+    "value": "ICVTS",
+    "order": 1,
+    "name": "conference_acronym",
+    "label": "Conference Acronym",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "International Commercial Vehicle Technology Symposium",
+    "order": 2,
+    "name": "conference_name",
+    "label": "Conference Name",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Kaiserslautern",
+    "order": 3,
+    "name": "conference_city",
+    "label": "Conference City",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Deutschland",
+    "order": 4,
+    "name": "conference_country",
+    "label": "Conference Country",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "2024",
+    "order": 5,
+    "name": "conference_year",
+    "label": "Conference Year",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "13 March 2024",
+    "order": 7,
+    "name": "conference_start_date",
+    "label": "Conference Start Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "14 March 2024",
+    "order": 8,
+    "name": "conference_end_date",
+    "label": "Conference End Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "icvts2024",
+    "order": 10,
+    "name": "conference_id",
+    "label": "Conference ID",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "https://www.cvt-symposium.de/",
+    "order": 11,
+    "name": "conference_url",
+    "label": "Conference URL",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,5257 @@
+{
+ "query": "Towards Autonomous Suction Excavation: Overview, Application and Approaches",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 321,
+   "db_response_time_ms": 88,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Towards Autonomous Suction Excavation: Overview Application \"and\" Approaches) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Towards Autonomous Suction Excavation: Overview Application \"and\" Approaches) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Towards Autonomous Suction Excavation: Overview Application and Approaches",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Towards Autonomous Suction Excavation: Overview Application and Approaches&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W7163911208",
+    "doi": "https://doi.org/10.13140/rg.2.2.29676.12166",
+    "title": "Towards Autonomous Suction Excavation: Overview, Application and Approaches",
+    "display_name": "Towards Autonomous Suction Excavation: Overview, Application and Approaches",
+    "alternate_titles": [],
+    "relevance_score": 319.40738,
+    "publication_year": 2026,
+    "publication_date": "2026-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W7163911208",
+     "doi": "https://doi.org/10.13140/rg.2.2.29676.12166"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.13140/rg.2.2.29676.12166",
+     "doi": "https://doi.org/10.13140/rg.2.2.29676.12166",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.13140/rg.2.2.29676.12166",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "article-journal"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7163911208"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5138125596",
+       "display_name": "Qi Li",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Li, Qi",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5041571246",
+       "display_name": "Pankaj Deoli",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-0876-7367",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-0876-7367"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Deoli, Pankaj",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5138193730",
+       "display_name": "Dawood Khan",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Dawood Khan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5046630046",
+       "display_name": "Jannis Egelhof",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Egelhof, Jannis",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5138153671",
+       "display_name": "Tobias Riedel",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Riedel, Tobias",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5138121089",
+       "display_name": "Patrick Wolf",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Wolf, Patrick",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5136047707",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Berns, Karsten",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11978",
+     "display_name": "Soil Mechanics and Vehicle Dynamics",
+     "score": 0.19020000100135803,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2203",
+      "display_name": "Automotive Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11978",
+      "display_name": "Soil Mechanics and Vehicle Dynamics",
+      "score": 0.19020000100135803,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2203",
+       "display_name": "Automotive Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12482",
+      "display_name": "Tunneling and Rock Mechanics",
+      "score": 0.16459999978542328,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2205",
+       "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T14446",
+      "display_name": "Civil and Geotechnical Engineering Research",
+      "score": 0.08049999922513962,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2200",
+       "display_name": "General Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/autonomous-excavation",
+      "display_name": "autonomous excavation",
+      "score": 0.4449999928474426
+     },
+     {
+      "id": "https://openalex.org/keywords/robotic-excavation",
+      "display_name": "robotic excavation",
+      "score": 0.42399999499320984
+     },
+     {
+      "id": "https://openalex.org/keywords/construction-automation",
+      "display_name": "construction automation",
+      "score": 0.3100000023841858
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.3926999866962433
+     },
+     {
+      "id": "https://openalex.org/C23795335",
+      "wikidata": "https://www.wikidata.org/wiki/Q1790295",
+      "display_name": "Suction",
+      "level": 2,
+      "score": 0.34630000591278076
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.3292999863624573
+     },
+     {
+      "id": "https://openalex.org/C127313418",
+      "wikidata": "https://www.wikidata.org/wiki/Q1069",
+      "display_name": "Geology",
+      "level": 0,
+      "score": 0.2815000116825104
+     },
+     {
+      "id": "https://openalex.org/C39432304",
+      "wikidata": "https://www.wikidata.org/wiki/Q188847",
+      "display_name": "Environmental science",
+      "level": 0,
+      "score": 0.27469998598098755
+     },
+     {
+      "id": "https://openalex.org/C18762648",
+      "wikidata": "https://www.wikidata.org/wiki/Q42213",
+      "display_name": "Work (physics)",
+      "level": 2,
+      "score": 0.2630999982357025
+     },
+     {
+      "id": "https://openalex.org/C199104240",
+      "wikidata": "https://www.wikidata.org/wiki/Q118291",
+      "display_name": "Marine engineering",
+      "level": 1,
+      "score": 0.23479999601840973
+     },
+     {
+      "id": "https://openalex.org/C9652623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190109",
+      "display_name": "Field (mathematics)",
+      "level": 2,
+      "score": 0.2296999990940094
+     },
+     {
+      "id": "https://openalex.org/C133731056",
+      "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+      "display_name": "Control engineering",
+      "level": 1,
+      "score": 0.22130000591278076
+     },
+     {
+      "id": "https://openalex.org/C99498987",
+      "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+      "display_name": "Noise (video)",
+      "level": 3,
+      "score": 0.2152000069618225
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.13140/rg.2.2.29676.12166",
+      "doi": "https://doi.org/10.13140/rg.2.2.29676.12166",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.13140/rg.2.2.29676.12166",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "article-journal"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": false,
+     "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W1672082948",
+     "https://openalex.org/W7220768881",
+     "https://openalex.org/W2142357626",
+     "https://openalex.org/W7047746546",
+     "https://openalex.org/W2967227499",
+     "https://openalex.org/W18862752",
+     "https://openalex.org/W3139259804",
+     "https://openalex.org/W2008621180",
+     "https://openalex.org/W2730897072",
+     "https://openalex.org/W2594182798"
+    ],
+    "abstract_inverted_index": null,
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163911208",
+    "counts_by_year": [],
+    "updated_date": "2026-11-14T11:04:58.165337",
+    "created_date": "2026-06-09T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4281989501",
+    "doi": "https://doi.org/10.1002/rob.22090",
+    "title": "Evaluation of excavation motion sequence for hydraulic excavators based on extraction of excavation style and phase",
+    "display_name": "Evaluation of excavation motion sequence for hydraulic excavators based on extraction of excavation style and phase",
+    "alternate_titles": [],
+    "relevance_score": 26.308496,
+    "publication_year": 2022,
+    "publication_date": "2022-05-31",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4281989501",
+     "doi": "https://doi.org/10.1002/rob.22090"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1002/rob.22090",
+     "doi": "https://doi.org/10.1002/rob.22090",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/rob.22090",
+     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rob.22090",
+     "source": {
+      "id": "https://openalex.org/S151299380",
+      "display_name": "Journal of Field Robotics",
+      "issn_l": "1556-4959",
+      "issn": [
+       "1556-4959",
+       "1556-4967"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "jufo-2",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc",
+     "license_id": "https://openalex.org/licenses/cc-by-nc",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Field Robotics",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4281989501"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rob.22090",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5083338716",
+       "display_name": "Motoki Sato",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-9519-8790",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9519-8790",
+        "https://orcid.org/0000-0003-1419-3192"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I74801974",
+        "display_name": "The University of Tokyo",
+        "ror": "https://ror.org/057zh3y96",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Motoki Sato",
+      "raw_affiliation_strings": [
+       "Department of Human and Engineered Environmental Studies, School of Frontier Science, The University of Tokyo, Kashiwa, Japan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Human and Engineered Environmental Studies, School of Frontier Science, The University of Tokyo, Kashiwa, Japan",
+        "institution_ids": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5038057428",
+       "display_name": "Yuta Tsunano",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I74801974",
+        "display_name": "The University of Tokyo",
+        "ror": "https://ror.org/057zh3y96",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Yuta Tsunano",
+      "raw_affiliation_strings": [
+       "Department of Human and Engineered Environmental Studies, School of Frontier Science, The University of Tokyo, Kashiwa, Japan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Human and Engineered Environmental Studies, School of Frontier Science, The University of Tokyo, Kashiwa, Japan",
+        "institution_ids": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5058312586",
+       "display_name": "Katsuya Sano",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I74801974",
+        "display_name": "The University of Tokyo",
+        "ror": "https://ror.org/057zh3y96",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Katsuya Sano",
+      "raw_affiliation_strings": [
+       "Department of Mechanical Engineering, School of Engineering, The University of Tokyo, Kashiwa, Japan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Mechanical Engineering, School of Engineering, The University of Tokyo, Kashiwa, Japan",
+        "institution_ids": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5081838259",
+       "display_name": "Shin’ichi Warisawa",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-9815-6801",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-9815-6801"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I74801974",
+        "display_name": "The University of Tokyo",
+        "ror": "https://ror.org/057zh3y96",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Shin'ichi Warisawa",
+      "raw_affiliation_strings": [
+       "Department of Human and Engineered Environmental Studies, School of Frontier Science, The University of Tokyo, Kashiwa, Japan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Human and Engineered Environmental Studies, School of Frontier Science, The University of Tokyo, Kashiwa, Japan",
+        "institution_ids": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5025652230",
+       "display_name": "Masanori Aizawa",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I882656400",
+        "display_name": "Komatsu (Japan)",
+        "ror": "https://ror.org/03s23ay81",
+        "country_code": "JP",
+        "type": "company",
+        "lineage": [
+         "https://openalex.org/I882656400"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Masanori Aizawa",
+      "raw_affiliation_strings": [
+       "Komatsu Ltd., Minato-ku, Japan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Komatsu Ltd., Minato-ku, Japan",
+        "institution_ids": [
+         "https://openalex.org/I882656400"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5010130574",
+       "display_name": "Kiwa Nishimura",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I882656400",
+        "display_name": "Komatsu (Japan)",
+        "ror": "https://ror.org/03s23ay81",
+        "country_code": "JP",
+        "type": "company",
+        "lineage": [
+         "https://openalex.org/I882656400"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Kiwa Nishimura",
+      "raw_affiliation_strings": [
+       "Komatsu Ltd., Minato-ku, Japan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Komatsu Ltd., Minato-ku, Japan",
+        "institution_ids": [
+         "https://openalex.org/I882656400"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5043323310",
+       "display_name": "Rui Fukui",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3940-8279",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3940-8279"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I74801974",
+        "display_name": "The University of Tokyo",
+        "ror": "https://ror.org/057zh3y96",
+        "country_code": "JP",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ],
+      "countries": [
+       "JP"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Rui Fukui",
+      "raw_affiliation_strings": [
+       "Department of Human and Engineered Environmental Studies, School of Frontier Science, The University of Tokyo, Kashiwa, Japan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Human and Engineered Environmental Studies, School of Frontier Science, The University of Tokyo, Kashiwa, Japan",
+        "institution_ids": [
+         "https://openalex.org/I74801974"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5083338716"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I74801974"
+    ],
+    "apc_list": {
+     "value": 4300,
+     "currency": "USD",
+     "value_usd": 4300
+    },
+    "apc_paid": {
+     "value": 4300,
+     "currency": "USD",
+     "value_usd": 4300
+    },
+    "fwci": 0.3235,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 5,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.43181617,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 71,
+     "max": 74
+    },
+    "biblio": {
+     "volume": "39",
+     "issue": "7",
+     "first_page": "1110",
+     "last_page": "1120"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10653",
+     "display_name": "Robot Manipulation and Learning",
+     "score": 0.24379999935626984,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10653",
+      "display_name": "Robot Manipulation and Learning",
+      "score": 0.24379999935626984,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10444",
+      "display_name": "Context-Aware Activity Recognition Systems",
+      "score": 0.0843999981880188,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T13373",
+      "display_name": "Data Mining and Machine Learning Applications",
+      "score": 0.04610000178217888,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1710",
+       "display_name": "Information Systems"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/hydraulic-excavator",
+      "display_name": "hydraulic excavator",
+      "score": 0.9990000128746033
+     },
+     {
+      "id": "https://openalex.org/keywords/pattern-recognition",
+      "display_name": "pattern recognition",
+      "score": 0.718999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/transition-frequencies",
+      "display_name": "transition frequencies",
+      "score": 0.7360000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/construction-automation",
+      "display_name": "construction automation",
+      "score": 0.4699999988079071
+     },
+     {
+      "id": "https://openalex.org/keywords/operator-support-systems",
+      "display_name": "operator support systems",
+      "score": 0.5270000100135803
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C141392084",
+      "wikidata": "https://www.wikidata.org/wiki/Q182661",
+      "display_name": "Excavator",
+      "level": 2,
+      "score": 0.9798078536987305
+     },
+     {
+      "id": "https://openalex.org/C31858485",
+      "wikidata": "https://www.wikidata.org/wiki/Q959782",
+      "display_name": "Excavation",
+      "level": 2,
+      "score": 0.9306647777557373
+     },
+     {
+      "id": "https://openalex.org/C2778112365",
+      "wikidata": "https://www.wikidata.org/wiki/Q3511065",
+      "display_name": "Sequence (biology)",
+      "level": 2,
+      "score": 0.5502529144287109
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.5287430286407471
+     },
+     {
+      "id": "https://openalex.org/C104114177",
+      "wikidata": "https://www.wikidata.org/wiki/Q79782",
+      "display_name": "Motion (physics)",
+      "level": 2,
+      "score": 0.46945637464523315
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.36483150720596313
+     },
+     {
+      "id": "https://openalex.org/C187320778",
+      "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+      "display_name": "Geotechnical engineering",
+      "level": 1,
+      "score": 0.34726381301879883
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.33845198154449463
+     },
+     {
+      "id": "https://openalex.org/C66938386",
+      "wikidata": "https://www.wikidata.org/wiki/Q633538",
+      "display_name": "Structural engineering",
+      "level": 1,
+      "score": 0.25800347328186035
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C54355233",
+      "wikidata": "https://www.wikidata.org/wiki/Q7162",
+      "display_name": "Genetics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1002/rob.22090",
+      "doi": "https://doi.org/10.1002/rob.22090",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1002/rob.22090",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rob.22090",
+      "source": {
+       "id": "https://openalex.org/S151299380",
+       "display_name": "Journal of Field Robotics",
+       "issn_l": "1556-4959",
+       "issn": [
+        "1556-4959",
+        "1556-4967"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "dongbi-d",
+        "jufo-2",
+        "norway-1",
+        "poland-140",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310320595",
+       "host_organization_name": "Wiley",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+       ],
+       "host_organization_lineage_names": [
+        "Wiley"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc",
+      "license_id": "https://openalex.org/licenses/cc-by-nc",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of Field Robotics",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1002/rob.22090",
+     "doi": "https://doi.org/10.1002/rob.22090",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1002/rob.22090",
+     "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rob.22090",
+     "source": {
+      "id": "https://openalex.org/S151299380",
+      "display_name": "Journal of Field Robotics",
+      "issn_l": "1556-4959",
+      "issn": [
+       "1556-4959",
+       "1556-4967"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-d",
+       "jufo-2",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc",
+     "license_id": "https://openalex.org/licenses/cc-by-nc",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Field Robotics",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4281989501.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4281989501.grobid-xml"
+    },
+    "referenced_works_count": 25,
+    "referenced_works": [
+     "https://openalex.org/W1570975970",
+     "https://openalex.org/W1921740338",
+     "https://openalex.org/W1970105388",
+     "https://openalex.org/W2055201760",
+     "https://openalex.org/W2073459066",
+     "https://openalex.org/W2079215664",
+     "https://openalex.org/W2111688374",
+     "https://openalex.org/W2143776582",
+     "https://openalex.org/W2524404487",
+     "https://openalex.org/W2543386152",
+     "https://openalex.org/W2597234992",
+     "https://openalex.org/W2754453099",
+     "https://openalex.org/W2775884307",
+     "https://openalex.org/W2792650573",
+     "https://openalex.org/W2883469352",
+     "https://openalex.org/W2903456034",
+     "https://openalex.org/W2921625748",
+     "https://openalex.org/W2952691404",
+     "https://openalex.org/W2981852284",
+     "https://openalex.org/W3006593729",
+     "https://openalex.org/W3028820810",
+     "https://openalex.org/W3040320990",
+     "https://openalex.org/W3072250194",
+     "https://openalex.org/W3117141553",
+     "https://openalex.org/W4231761304"
+    ],
+    "related_works": [
+     "https://openalex.org/W3107866372",
+     "https://openalex.org/W4225985262",
+     "https://openalex.org/W2129548681",
+     "https://openalex.org/W2581057996",
+     "https://openalex.org/W2685432580",
+     "https://openalex.org/W2625206000",
+     "https://openalex.org/W4400966208",
+     "https://openalex.org/W2669834050",
+     "https://openalex.org/W7104721136",
+     "https://openalex.org/W2093687007"
+    ],
+    "abstract_inverted_index": {
+     "In": [
+      0
+     ],
+     "recent": [
+      1
+     ],
+     "times,": [
+      2
+     ],
+     "research": [
+      3
+     ],
+     "on": [
+      4,
+      80
+     ],
+     "highly": [
+      5
+     ],
+     "efficient": [
+      6,
+      36
+     ],
+     "construction": [
+      7,
+      13
+     ],
+     "has": [
+      8
+     ],
+     "gained": [
+      9
+     ],
+     "increasing": [
+      10
+     ],
+     "popularity.": [
+      11
+     ],
+     "During": [
+      12
+     ],
+     "with": [
+      14,
+      112,
+      147
+     ],
+     "hydraulic": [
+      15,
+      90
+     ],
+     "excavators,": [
+      16
+     ],
+     "the": [
+      17,
+      24,
+      29,
+      44,
+      65,
+      86,
+      105,
+      118,
+      126,
+      136,
+      141,
+      145,
+      152
+     ],
+     "sequence": [
+      18,
+      121
+     ],
+     "of": [
+      19,
+      28,
+      49,
+      89,
+      144,
+      149,
+      154
+     ],
+     "excavation": [
+      20,
+      66,
+      76,
+      97,
+      110,
+      114,
+      119,
+      130,
+      155,
+      167
+     ],
+     "motions": [
+      21,
+      92
+     ],
+     "significantly": [
+      22
+     ],
+     "affects": [
+      23
+     ],
+     "duration": [
+      25
+     ],
+     "and": [
+      26
+     ],
+     "precision": [
+      27
+     ],
+     "work;": [
+      30
+     ],
+     "therefore,": [
+      31
+     ],
+     "it": [
+      32
+     ],
+     "should": [
+      33
+     ],
+     "be": [
+      34,
+      159
+     ],
+     "as": [
+      35,
+      37,
+      161
+     ],
+     "possible.": [
+      38
+     ],
+     "Because": [
+      39
+     ],
+     "automation": [
+      40
+     ],
+     "is": [
+      41,
+      52,
+      93,
+      122
+     ],
+     "still": [
+      42
+     ],
+     "difficult,": [
+      43
+     ],
+     "ability": [
+      45
+     ],
+     "improvement": [
+      46
+     ],
+     "support": [
+      47
+     ],
+     "system": [
+      48
+     ],
+     "nonskilled": [
+      50
+     ],
+     "operators": [
+      51
+     ],
+     "required.": [
+      53
+     ],
+     "However,": [
+      54
+     ],
+     "currently,": [
+      55
+     ],
+     "there": [
+      56
+     ],
+     "exists": [
+      57
+     ],
+     "no": [
+      58
+     ],
+     "effective": [
+      59
+     ],
+     "method": [
+      60,
+      73
+     ],
+     "for": [
+      61,
+      74,
+      165
+     ],
+     "evaluating": [
+      62,
+      75,
+      166
+     ],
+     "or": [
+      63
+     ],
+     "planning": [
+      64
+     ],
+     "motion": [
+      67,
+      77,
+      115,
+      120,
+      168
+     ],
+     "sequence.": [
+      68
+     ],
+     "This": [
+      69
+     ],
+     "study": [
+      70
+     ],
+     "proposes": [
+      71
+     ],
+     "a": [
+      72,
+      81,
+      101,
+      162
+     ],
+     "sequences": [
+      78
+     ],
+     "based": [
+      79
+     ],
+     "pattern": [
+      82
+     ],
+     "recognition": [
+      83
+     ],
+     "technique.": [
+      84
+     ],
+     "First,": [
+      85
+     ],
+     "data": [
+      87
+     ],
+     "array": [
+      88
+     ],
+     "excavator": [
+      91
+     ],
+     "divided": [
+      94,
+      108
+     ],
+     "into": [
+      95,
+      109
+     ],
+     "unit": [
+      96
+     ],
+     "motions,": [
+      98
+     ],
+     "characterized": [
+      99
+     ],
+     "using": [
+      100
+     ],
+     "clustering": [
+      102
+     ],
+     "method.": [
+      103
+     ],
+     "Second,": [
+      104
+     ],
+     "patterns": [
+      106
+     ],
+     "are": [
+      107
+     ],
+     "phases": [
+      111
+     ],
+     "similar": [
+      113
+     ],
+     "patterns.": [
+      116
+     ],
+     "Finally,": [
+      117
+     ],
+     "evaluated": [
+      123
+     ],
+     "by": [
+      124
+     ],
+     "calculating": [
+      125
+     ],
+     "transition": [
+      127
+     ],
+     "frequency": [
+      128,
+      153
+     ],
+     "between": [
+      129
+     ],
+     "phases.": [
+      131
+     ],
+     "The": [
+      132
+     ],
+     "result": [
+      133
+     ],
+     "shows": [
+      134
+     ],
+     "that": [
+      135
+     ],
+     "proposed": [
+      137
+     ],
+     "approach": [
+      138
+     ],
+     "can": [
+      139,
+      158
+     ],
+     "classify": [
+      140
+     ],
+     "skill": [
+      142
+     ],
+     "level": [
+      143
+     ],
+     "operator": [
+      146
+     ],
+     "accuracy": [
+      148
+     ],
+     "0.8.": [
+      150
+     ],
+     "Therefore,": [
+      151
+     ],
+     "phase": [
+      156
+     ],
+     "transitions": [
+      157
+     ],
+     "used": [
+      160
+     ],
+     "useful": [
+      163
+     ],
+     "indicator": [
+      164
+     ],
+     "sequences.": [
+      169
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4281989501",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-11-20T13:11:24.684918",
+    "created_date": "2022-06-13T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2198250785",
+    "doi": null,
+    "title": "Autonomous dredging of mud",
+    "display_name": "Autonomous dredging of mud",
+    "alternate_titles": [],
+    "relevance_score": 20.907743,
+    "publication_year": 2015,
+    "publication_date": "2015-12-07",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W2198250785",
+     "mag": "2198250785"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:oai.tudelft.nl:uuid:56d31a63-975d-4cd3-8c99-ea20f46202a8",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://resolver.tudelft.nl/56d31a63-975d-4cd3-8c99-ea20f46202a8",
+     "pdf_url": "https://repository.tudelft.nl/file/File_1d769586-8dbe-4058-a624-55e1e9a4bb26",
+     "source": {
+      "id": "https://openalex.org/S4306400906",
+      "display_name": "Research Repository (Delft University of Technology)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I98358874",
+      "host_organization_name": "Delft University of Technology",
+      "host_organization_lineage": [
+       "https://openalex.org/I98358874"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "master thesis"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2198250785"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://repository.tudelft.nl/file/File_1d769586-8dbe-4058-a624-55e1e9a4bb26",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5067244623",
+       "display_name": "R.N. Swart",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I98358874",
+        "display_name": "Delft University of Technology",
+        "ror": "https://ror.org/02e2c7k09",
+        "country_code": "NL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I98358874"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "R.N. Swart",
+      "raw_affiliation_strings": [
+       "Faculty of Civil Engineering and Geosciences, Department of Hydraulic Engineering, Delft University of Technology"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Faculty of Civil Engineering and Geosciences, Department of Hydraulic Engineering, Delft University of Technology",
+        "institution_ids": [
+         "https://openalex.org/I98358874"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5067244623"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I98358874"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 5,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": {
+     "min": 75,
+     "max": 76
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T14106",
+     "display_name": "Environmental and Sediment Control",
+     "score": 0.6776999831199646,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2308",
+      "display_name": "Management, Monitoring, Policy and Law"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T14106",
+      "display_name": "Environmental and Sediment Control",
+      "score": 0.6776999831199646,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2308",
+       "display_name": "Management, Monitoring, Policy and Law"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/23",
+       "display_name": "Environmental Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12022",
+      "display_name": "Hydraulic flow and structures",
+      "score": 0.07980000227689743,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2205",
+       "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10233",
+      "display_name": "Geotechnical Engineering and Soil Mechanics",
+      "score": 0.05290000140666962,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2205",
+       "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/mud-removal",
+      "display_name": "mud removal",
+      "score": 0.6859999895095825
+     },
+     {
+      "id": "https://openalex.org/keywords/autonomous-underwater-vehicles",
+      "display_name": "autonomous underwater vehicles",
+      "score": 0.4779999852180481
+     },
+     {
+      "id": "https://openalex.org/keywords/jet-discharge",
+      "display_name": "jet discharge",
+      "score": 0.5139999985694885
+     },
+     {
+      "id": "https://openalex.org/keywords/entrainment",
+      "display_name": "entrainment",
+      "score": 0.7549999952316284
+     },
+     {
+      "id": "https://openalex.org/keywords/hydraulic-jump",
+      "display_name": "hydraulic jump",
+      "score": 0.843999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/density-driven-flow",
+      "display_name": "gravity currents",
+      "score": 0.890999972820282
+     },
+     {
+      "id": "https://openalex.org/keywords/chezy-formula",
+      "display_name": "Chezy formula",
+      "score": 0.7429999709129333
+     },
+     {
+      "id": "https://openalex.org/keywords/sediment-transport",
+      "display_name": "sediment transport",
+      "score": 0.4399999976158142
+     },
+     {
+      "id": "https://openalex.org/keywords/lake-sedimentation",
+      "display_name": "lake sedimentation",
+      "score": 0.5400000214576721
+     },
+     {
+      "id": "https://openalex.org/keywords/energy-supply",
+      "display_name": "energy supply",
+      "score": 0.6129999756813049
+     },
+     {
+      "id": "https://openalex.org/keywords/supercritical-to-subcritical-flow-transition",
+      "display_name": "supercritical to subcritical flow transition",
+      "score": 0.6570000052452087
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2781279111",
+      "wikidata": "https://www.wikidata.org/wiki/Q852170",
+      "display_name": "Dredging",
+      "level": 2,
+      "score": 0.9575539827346802
+     },
+     {
+      "id": "https://openalex.org/C104054115",
+      "wikidata": "https://www.wikidata.org/wiki/Q216828",
+      "display_name": "Cohesion (chemistry)",
+      "level": 2,
+      "score": 0.4432763159275055
+     },
+     {
+      "id": "https://openalex.org/C158251709",
+      "wikidata": "https://www.wikidata.org/wiki/Q354025",
+      "display_name": "Intrusion",
+      "level": 2,
+      "score": 0.43817681074142456
+     },
+     {
+      "id": "https://openalex.org/C39432304",
+      "wikidata": "https://www.wikidata.org/wiki/Q188847",
+      "display_name": "Environmental science",
+      "level": 0,
+      "score": 0.43539905548095703
+     },
+     {
+      "id": "https://openalex.org/C127313418",
+      "wikidata": "https://www.wikidata.org/wiki/Q1069",
+      "display_name": "Geology",
+      "level": 0,
+      "score": 0.36615294218063354
+     },
+     {
+      "id": "https://openalex.org/C187320778",
+      "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+      "display_name": "Geotechnical engineering",
+      "level": 1,
+      "score": 0.3378526568412781
+     },
+     {
+      "id": "https://openalex.org/C17409809",
+      "wikidata": "https://www.wikidata.org/wiki/Q161764",
+      "display_name": "Geochemistry",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C185592680",
+      "wikidata": "https://www.wikidata.org/wiki/Q2329",
+      "display_name": "Chemistry",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C111368507",
+      "wikidata": "https://www.wikidata.org/wiki/Q43518",
+      "display_name": "Oceanography",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C178790620",
+      "wikidata": "https://www.wikidata.org/wiki/Q11351",
+      "display_name": "Organic chemistry",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "pmh:oai:oai.tudelft.nl:uuid:56d31a63-975d-4cd3-8c99-ea20f46202a8",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://resolver.tudelft.nl/56d31a63-975d-4cd3-8c99-ea20f46202a8",
+      "pdf_url": "https://repository.tudelft.nl/file/File_1d769586-8dbe-4058-a624-55e1e9a4bb26",
+      "source": {
+       "id": "https://openalex.org/S4306400906",
+       "display_name": "Research Repository (Delft University of Technology)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I98358874",
+       "host_organization_name": "Delft University of Technology",
+       "host_organization_lineage": [
+        "https://openalex.org/I98358874"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "master thesis"
+     },
+     {
+      "id": "mag:2198250785",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://resolver.tudelft.nl/uuid:56d31a63-975d-4cd3-8c99-ea20f46202a8",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": null
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:oai.tudelft.nl:uuid:56d31a63-975d-4cd3-8c99-ea20f46202a8",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://resolver.tudelft.nl/56d31a63-975d-4cd3-8c99-ea20f46202a8",
+     "pdf_url": "https://repository.tudelft.nl/file/File_1d769586-8dbe-4058-a624-55e1e9a4bb26",
+     "source": {
+      "id": "https://openalex.org/S4306400906",
+      "display_name": "Research Repository (Delft University of Technology)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I98358874",
+      "host_organization_name": "Delft University of Technology",
+      "host_organization_lineage": [
+       "https://openalex.org/I98358874"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "master thesis"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Clean water and sanitation",
+      "score": 0.6618000268936157,
+      "id": "https://metadata.un.org/sdg/6"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2198250785.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2198250785.grobid-xml"
+    },
+    "referenced_works_count": 21,
+    "referenced_works": [
+     "https://openalex.org/W3297439",
+     "https://openalex.org/W35138207",
+     "https://openalex.org/W71874549",
+     "https://openalex.org/W98091676",
+     "https://openalex.org/W99859501",
+     "https://openalex.org/W202873824",
+     "https://openalex.org/W589988274",
+     "https://openalex.org/W619901351",
+     "https://openalex.org/W652189897",
+     "https://openalex.org/W1602440304",
+     "https://openalex.org/W1843379965",
+     "https://openalex.org/W2000633023",
+     "https://openalex.org/W2063168772",
+     "https://openalex.org/W2089114797",
+     "https://openalex.org/W2111596308",
+     "https://openalex.org/W2123829707",
+     "https://openalex.org/W2159336482",
+     "https://openalex.org/W2406130005",
+     "https://openalex.org/W4252105751",
+     "https://openalex.org/W7033584175",
+     "https://openalex.org/W7058453299"
+    ],
+    "related_works": [
+     "https://openalex.org/W2133448394",
+     "https://openalex.org/W7167616407",
+     "https://openalex.org/W3148515584",
+     "https://openalex.org/W4297828086",
+     "https://openalex.org/W7143420371",
+     "https://openalex.org/W65114901",
+     "https://openalex.org/W7067248087",
+     "https://openalex.org/W2883896416",
+     "https://openalex.org/W6903758737",
+     "https://openalex.org/W4285134150"
+    ],
+    "abstract_inverted_index": {
+     "There": [
+      0
+     ],
+     "are": [
+      1,
+      36,
+      168,
+      239,
+      274,
+      310,
+      566
+     ],
+     "many": [
+      2
+     ],
+     "locations": [
+      3,
+      567
+     ],
+     "where": [
+      4,
+      209
+     ],
+     "the": [
+      5,
+      21,
+      45,
+      49,
+      54,
+      120,
+      137,
+      146,
+      157,
+      176,
+      203,
+      210,
+      219,
+      222,
+      225,
+      229,
+      231,
+      237,
+      268,
+      281,
+      289,
+      299,
+      307,
+      337,
+      342,
+      354,
+      357,
+      366,
+      370,
+      373,
+      385,
+      396,
+      399,
+      413,
+      416,
+      420,
+      428,
+      437,
+      455,
+      495,
+      499,
+      507,
+      514,
+      520,
+      528,
+      531,
+      537,
+      540,
+      562,
+      569
+     ],
+     "accumulation": [
+      6
+     ],
+     "of": [
+      7,
+      48,
+      56,
+      60,
+      130,
+      148,
+      165,
+      180,
+      221,
+      228,
+      236,
+      344,
+      356,
+      369,
+      388,
+      401,
+      415,
+      464,
+      481,
+      501,
+      510,
+      516,
+      530,
+      543,
+      549,
+      561
+     ],
+     "mud": [
+      8,
+      34,
+      50,
+      70,
+      181,
+      402
+     ],
+     "poses": [
+      9
+     ],
+     "a": [
+      10,
+      17,
+      111,
+      127,
+      133,
+      191,
+      199,
+      207,
+      242,
+      245,
+      248,
+      262,
+      331,
+      380,
+      461,
+      471,
+      478,
+      485,
+      547
+     ],
+     "problem.": [
+      11
+     ],
+     "In": [
+      12,
+      161,
+      253
+     ],
+     "lakes": [
+      13
+     ],
+     "it": [
+      14,
+      28,
+      256,
+      317
+     ],
+     "can": [
+      15,
+      29,
+      71,
+      318
+     ],
+     "have": [
+      16,
+      444
+     ],
+     "negative": [
+      18
+     ],
+     "influence": [
+      19
+     ],
+     "on": [
+      20,
+      80,
+      104,
+      336,
+      494,
+      506
+     ],
+     "ecological": [
+      22
+     ],
+     "situation": [
+      23
+     ],
+     "and": [
+      24,
+      52,
+      67,
+      83,
+      89,
+      173,
+      178,
+      234,
+      261,
+      306,
+      348,
+      419,
+      441,
+      449,
+      476,
+      513
+     ],
+     "in": [
+      25,
+      86,
+      278,
+      313,
+      498,
+      533,
+      546
+     ],
+     "port": [
+      26
+     ],
+     "basins": [
+      27
+     ],
+     "hinder": [
+      30
+     ],
+     "traffic.": [
+      31
+     ],
+     "Usually": [
+      32
+     ],
+     "these": [
+      33,
+      272
+     ],
+     "deposits": [
+      35
+     ],
+     "removed": [
+      37,
+      73
+     ],
+     "periodically": [
+      38
+     ],
+     "with": [
+      39,
+      170,
+      353,
+      379,
+      460
+     ],
+     "regular": [
+      40
+     ],
+     "dredging": [
+      41,
+      81,
+      107,
+      112
+     ],
+     "vessels.": [
+      42
+     ],
+     "Looking": [
+      43
+     ],
+     "at": [
+      44,
+      53,
+      132,
+      291,
+      322
+     ],
+     "continuous": [
+      46
+     ],
+     "nature": [
+      47
+     ],
+     "deposition": [
+      51
+     ],
+     "trend": [
+      55
+     ],
+     "an": [
+      57,
+      62,
+      363,
+      393,
+      522
+     ],
+     "increasing": [
+      58
+     ],
+     "autonomy": [
+      59
+     ],
+     "machines,": [
+      61
+     ],
+     "interesting": [
+      63
+     ],
+     "question": [
+      64
+     ],
+     "is": [
+      65,
+      102,
+      110,
+      123,
+      182,
+      188,
+      196,
+      213,
+      294,
+      334,
+      376,
+      404,
+      484
+     ],
+     "whether": [
+      66
+     ],
+     "how": [
+      68
+     ],
+     "this": [
+      69,
+      162,
+      292,
+      314,
+      329,
+      424,
+      517,
+      534
+     ],
+     "be": [
+      72,
+      319,
+      454
+     ],
+     "by": [
+      74,
+      125
+     ],
+     "autonomous": [
+      75
+     ],
+     "dredgers.": [
+      76
+     ],
+     "A": [
+      77,
+      150,
+      447,
+      458,
+      488
+     ],
+     "literature": [
+      78
+     ],
+     "study": [
+      79,
+      490
+     ],
+     "processes": [
+      82,
+      290
+     ],
+     "their": [
+      84,
+      556
+     ],
+     "application": [
+      85
+     ],
+     "both": [
+      87
+     ],
+     "existing": [
+      88
+     ],
+     "conceptual": [
+      90
+     ],
+     "machines": [
+      91
+     ],
+     "was": [
+      92,
+      152,
+      257
+     ],
+     "conducted": [
+      93
+     ],
+     "to": [
+      94,
+      118,
+      155,
+      206,
+      215,
+      247,
+      284,
+      303,
+      340,
+      362,
+      382,
+      453,
+      539
+     ],
+     "find": [
+      95
+     ],
+     "potential": [
+      96
+     ],
+     "solutions.": [
+      97
+     ],
+     "The": [
+      98,
+      139,
+      184,
+      346
+     ],
+     "most": [
+      99,
+      456
+     ],
+     "viable": [
+      100
+     ],
+     "concept": [
+      101
+     ],
+     "based": [
+      103
+     ],
+     "water": [
+      105,
+      116,
+      131
+     ],
+     "injection": [
+      106
+     ],
+     "(WID),": [
+      108
+     ],
+     "which": [
+      109,
+      423
+     ],
+     "technology": [
+      113
+     ],
+     "that": [
+      114,
+      198,
+      259,
+      321,
+      553,
+      565
+     ],
+     "uses": [
+      115
+     ],
+     "jets": [
+      117
+     ],
+     "fluidize": [
+      119
+     ],
+     "soil.": [
+      121,
+      138,
+      223
+     ],
+     "This": [
+      122,
+      408
+     ],
+     "done": [
+      124,
+      493
+     ],
+     "injecting": [
+      126
+     ],
+     "high": [
+      128
+     ],
+     "volume": [
+      129,
+      509
+     ],
+     "low": [
+      134
+     ],
+     "pressure": [
+      135,
+      212
+     ],
+     "into": [
+      136,
+      202,
+      288,
+      406
+     ],
+     "created": [
+      140
+     ],
+     "soil-water": [
+      141
+     ],
+     "mixture": [
+      142,
+      238
+     ],
+     "flows": [
+      143
+     ],
+     "away": [
+      144
+     ],
+     "under": [
+      145,
+      390
+     ],
+     "force": [
+      147
+     ],
+     "gravity.": [
+      149
+     ],
+     "model": [
+      151,
+      163,
+      341
+     ],
+     "set": [
+      153
+     ],
+     "up": [
+      154,
+      205
+     ],
+     "describe": [
+      156
+     ],
+     "full": [
+      158,
+      541
+     ],
+     "WID": [
+      159
+     ],
+     "process.": [
+      160
+     ],
+     "parts": [
+      164
+     ],
+     "available": [
+      166,
+      504
+     ],
+     "models": [
+      167
+     ],
+     "combined": [
+      169
+     ],
+     "new": [
+      171
+     ],
+     "insights": [
+      172
+     ],
+     "approximations.": [
+      174
+     ],
+     "Firstly,": [
+      175
+     ],
+     "jetting": [
+      177,
+      269
+     ],
+     "loosening": [
+      179
+     ],
+     "described.": [
+      183
+     ],
+     "jet": [
+      185,
+      200,
+      338,
+      462
+     ],
+     "intrusion": [
+      186,
+      193
+     ],
+     "depth": [
+      187,
+      208
+     ],
+     "estimated": [
+      189
+     ],
+     "using": [
+      190
+     ],
+     "perpendicular": [
+      192
+     ],
+     "model.": [
+      194
+     ],
+     "It": [
+      195
+     ],
+     "assumed": [
+      197,
+      320
+     ],
+     "intrudes": [
+      201
+     ],
+     "soil": [
+      204
+     ],
+     "thrust": [
+      211
+     ],
+     "equal": [
+      214
+     ],
+     "about": [
+      216
+     ],
+     "6": [
+      217
+     ],
+     "times": [
+      218
+     ],
+     "cohesion": [
+      220
+     ],
+     "Using": [
+      224,
+      392,
+      503
+     ],
+     "hauling": [
+      226
+     ],
+     "velocity": [
+      227,
+      235
+     ],
+     "dredge": [
+      230
+     ],
+     "discharge,": [
+      232
+     ],
+     "density": [
+      233,
+      358,
+      371,
+      417
+     ],
+     "estimated.": [
+      240
+     ],
+     "Secondly,": [
+      241
+     ],
+     "transition": [
+      243
+     ],
+     "from": [
+      244
+     ],
+     "supercritical": [
+      246
+     ],
+     "subcritical": [
+      249
+     ],
+     "flow": [
+      250
+     ],
+     "takes": [
+      251,
+      326
+     ],
+     "place.": [
+      252
+     ],
+     "previous": [
+      254
+     ],
+     "reports": [
+      255
+     ],
+     "thought": [
+      258
+     ],
+     "entrainment": [
+      260,
+      305,
+      325,
+      343
+     ],
+     "hydraulic": [
+      263,
+      308
+     ],
+     "jump": [
+      264,
+      309
+     ],
+     "take": [
+      265
+     ],
+     "place": [
+      266,
+      327
+     ],
+     "after": [
+      267
+     ],
+     "process,": [
+      270
+     ],
+     "although": [
+      271
+     ],
+     "effects": [
+      273
+     ],
+     "not": [
+      275,
+      311
+     ],
+     "clearly": [
+      276
+     ],
+     "visible": [
+      277
+     ],
+     "experiments.": [
+      279
+     ],
+     "Probably": [
+      280
+     ],
+     "only": [
+      282
+     ],
+     "way": [
+      283
+     ],
+     "get": [
+      285
+     ],
+     "more": [
+      286
+     ],
+     "insight": [
+      287
+     ],
+     "location": [
+      293
+     ],
+     "advanced": [
+      295
+     ],
+     "fluid": [
+      296
+     ],
+     "modelling.": [
+      297
+     ],
+     "Therefore,": [
+      298
+     ],
+     "previously": [
+      300
+     ],
+     "used": [
+      301
+     ],
+     "methods": [
+      302
+     ],
+     "calculate": [
+      304
+     ],
+     "applied": [
+      312,
+      335
+     ],
+     "report.": [
+      315
+     ],
+     "Since": [
+      316
+     ],
+     "least": [
+      323
+     ],
+     "some": [
+      324
+     ],
+     "during": [
+      328
+     ],
+     "phase,": [
+      330
+     ],
+     "multiplication": [
+      332
+     ],
+     "factor": [
+      333,
+      443
+     ],
+     "discharge": [
+      339,
+      403
+     ],
+     "water.": [
+      345,
+      391
+     ],
+     "third": [
+      347
+     ],
+     "last": [
+      349
+     ],
+     "sub": [
+      350
+     ],
+     "process": [
+      351
+     ],
+     "deals": [
+      352
+     ],
+     "outflow": [
+      355
+     ],
+     "current.": [
+      359
+     ],
+     "To": [
+      360
+     ],
+     "come": [
+      361
+     ],
+     "estimation": [
+      364,
+      394,
+      523
+     ],
+     "for": [
+      365,
+      384,
+      395,
+      412,
+      436,
+      527
+     ],
+     "travel": [
+      367
+     ],
+     "distance": [
+      368,
+      421
+     ],
+     "current,": [
+      372
+     ],
+     "Chézy": [
+      374
+     ],
+     "formulation": [
+      375
+     ],
+     "applied,": [
+      377
+     ],
+     "altered": [
+      378
+     ],
+     "term": [
+      381
+     ],
+     "account": [
+      383
+     ],
+     "reduced": [
+      386
+     ],
+     "effect": [
+      387
+     ],
+     "gravity": [
+      389
+     ],
+     "settlement": [
+      397
+     ],
+     "velocity,": [
+      398
+     ],
+     "decrease": [
+      400
+     ],
+     "taken": [
+      405
+     ],
+     "account.": [
+      407
+     ],
+     "gives": [
+      409
+     ],
+     "reasonable": [
+      410
+     ],
+     "results": [
+      411,
+      538,
+      545
+     ],
+     "properties": [
+      414
+     ],
+     "current": [
+      418,
+      425
+     ],
+     "over": [
+      422,
+      519
+     ],
+     "propagates.": [
+      426
+     ],
+     "For": [
+      427
+     ],
+     "AWID": [
+      429,
+      532,
+      551
+     ],
+     "(autonomous": [
+      430
+     ],
+     "WID)": [
+      431
+     ],
+     "device": [
+      432,
+      451,
+      459
+     ],
+     "itself": [
+      433
+     ],
+     "several": [
+      434
+     ],
+     "options": [
+      435
+     ],
+     "propulsion,": [
+      438
+     ],
+     "energy": [
+      439
+     ],
+     "supply": [
+      440
+     ],
+     "form": [
+      442
+     ],
+     "been": [
+      445,
+      492,
+      525
+     ],
+     "considered.": [
+      446
+     ],
+     "small": [
+      448
+     ],
+     "floating": [
+      450
+     ],
+     "seems": [
+      452
+     ],
+     "realistic.": [
+      457
+     ],
+     "beam": [
+      463
+     ],
+     "4": [
+      465
+     ],
+     "m,": [
+      466
+     ],
+     "500": [
+      467
+     ],
+     "kW": [
+      468
+     ],
+     "installed": [
+      469
+     ],
+     "power,": [
+      470
+     ],
+     "2000": [
+      472
+     ],
+     "kWh": [
+      473
+     ],
+     "battery": [
+      474
+     ],
+     "pack": [
+      475
+     ],
+     "therefore": [
+      477
+     ],
+     "working": [
+      479
+     ],
+     "time": [
+      480
+     ],
+     "four": [
+      482
+     ],
+     "hours": [
+      483
+     ],
+     "realistic": [
+      486
+     ],
+     "option.": [
+      487
+     ],
+     "case": [
+      489
+     ],
+     "has": [
+      491,
+      524
+     ],
+     "Botlek": [
+      496
+     ],
+     "harbour": [
+      497
+     ],
+     "Port": [
+      500,
+      542
+     ],
+     "Rotterdam.": [
+      502
+     ],
+     "data": [
+      505
+     ],
+     "yearly": [
+      508
+     ],
+     "dredged": [
+      511
+     ],
+     "material": [
+      512,
+      518
+     ],
+     "distribution": [
+      515
+     ],
+     "basins,": [
+      521
+     ],
+     "made": [
+      526
+     ],
+     "production": [
+      529
+     ],
+     "harbour.": [
+      535
+     ],
+     "Extrapolating": [
+      536
+     ],
+     "Rotterdam": [
+      544
+     ],
+     "system": [
+      548
+     ],
+     "six": [
+      550,
+      563
+     ],
+     "devices": [
+      552
+     ],
+     "each": [
+      554
+     ],
+     "serve": [
+      555
+     ],
+     "own": [
+      557
+     ],
+     "area": [
+      558
+     ],
+     "around": [
+      559
+     ],
+     "one": [
+      560
+     ],
+     "docks": [
+      564
+     ],
+     "throughout": [
+      568
+     ],
+     "port.": [
+      570
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2198250785",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2019,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-14T07:07:11.269271",
+    "created_date": "2016-06-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7005041548",
+    "doi": null,
+    "title": "An Overview of Legged Robots",
+    "display_name": "An Overview of Legged Robots",
+    "alternate_titles": [],
+    "relevance_score": 17.698963,
+    "publication_year": 2006,
+    "publication_date": "2006-04-01",
+    "publication_date_precision": "month",
+    "ids": {
+     "openalex": "https://openalex.org/W7005041548"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:recipp.ipp.pt:10400.22/13247",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/10400.22/13247",
+     "pdf_url": "https://recipp.ipp.pt/bitstreams/5512d314-3a69-4c2f-b489-fcfa461082ed/download",
+     "source": {
+      "id": "https://openalex.org/S4306402433",
+      "display_name": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "conference object"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7005041548"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://recipp.ipp.pt/bitstreams/5512d314-3a69-4c2f-b489-fcfa461082ed/download",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Tenreiro Machado, J. A.",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Tenreiro Machado, J. A.",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": null,
+       "display_name": "Silva, Manuel",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [
+       "PT"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Silva, Manuel",
+      "raw_affiliation_strings": [
+       "Department of Electrical Engineering Institute of Engineering of Porto , Porto , Portugal"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Electrical Engineering Institute of Engineering of Porto , Porto , Portugal",
+        "institution_ids": []
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 47,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 91,
+     "max": 92
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": true,
+    "primary_topic": {
+     "id": "https://openalex.org/T10879",
+     "display_name": "Robotic Locomotion and Control",
+     "score": 1.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10879",
+      "display_name": "Robotic Locomotion and Control",
+      "score": 1.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11615",
+      "display_name": "Control and Dynamics of Mobile Robots",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11023",
+      "display_name": "Prosthetics and Rehabilitation Robotics",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2204",
+       "display_name": "Biomedical Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/legged-robots",
+      "display_name": "legged robots",
+      "score": 0.9980000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/legged-locomotion",
+      "display_name": "legged locomotion",
+      "score": 0.9860000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/mobile-robots",
+      "display_name": "mobile robots",
+      "score": 0.9629999995231628
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-design",
+      "display_name": "robot design",
+      "score": 0.4410000145435333
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C34413123",
+      "wikidata": "https://www.wikidata.org/wiki/Q170978",
+      "display_name": "Robotics",
+      "level": 3,
+      "score": 0.6317999958992004
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.6172000169754028
+     },
+     {
+      "id": "https://openalex.org/C2779908020",
+      "wikidata": "https://www.wikidata.org/wiki/Q1424704",
+      "display_name": "Legged robot",
+      "level": 3,
+      "score": 0.6093999743461609
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.5123999714851379
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5055000185966492
+     },
+     {
+      "id": "https://openalex.org/C44280652",
+      "wikidata": "https://www.wikidata.org/wiki/Q104837",
+      "display_name": "Phase (matter)",
+      "level": 2,
+      "score": 0.43389999866485596
+     },
+     {
+      "id": "https://openalex.org/C19966478",
+      "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+      "display_name": "Mobile robot",
+      "level": 3,
+      "score": 0.4325999915599823
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.41449999809265137
+     },
+     {
+      "id": "https://openalex.org/C44154836",
+      "wikidata": "https://www.wikidata.org/wiki/Q45045",
+      "display_name": "Simulation",
+      "level": 1,
+      "score": 0.25209999084472656
+     },
+     {
+      "id": "https://openalex.org/C19273510",
+      "wikidata": "https://www.wikidata.org/wiki/Q263847",
+      "display_name": "Artificial life",
+      "level": 2,
+      "score": 0.23919999599456787
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "pmh:oai:recipp.ipp.pt:10400.22/13247",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://hdl.handle.net/10400.22/13247",
+      "pdf_url": "https://recipp.ipp.pt/bitstreams/5512d314-3a69-4c2f-b489-fcfa461082ed/download",
+      "source": {
+       "id": "https://openalex.org/S4306402433",
+       "display_name": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "conference object"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:recipp.ipp.pt:10400.22/13247",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://hdl.handle.net/10400.22/13247",
+     "pdf_url": "https://recipp.ipp.pt/bitstreams/5512d314-3a69-4c2f-b489-fcfa461082ed/download",
+     "source": {
+      "id": "https://openalex.org/S4306402433",
+      "display_name": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "conference object"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7005041548.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7005041548.grobid-xml"
+    },
+    "referenced_works_count": 109,
+    "referenced_works": [
+     "https://openalex.org/W16017025",
+     "https://openalex.org/W32407626",
+     "https://openalex.org/W590204194",
+     "https://openalex.org/W1516715816",
+     "https://openalex.org/W1524968551",
+     "https://openalex.org/W1529076775",
+     "https://openalex.org/W1545688563",
+     "https://openalex.org/W1551588517",
+     "https://openalex.org/W1558179311",
+     "https://openalex.org/W1562769399",
+     "https://openalex.org/W1575294293",
+     "https://openalex.org/W1579428315",
+     "https://openalex.org/W1581909396",
+     "https://openalex.org/W1597655206",
+     "https://openalex.org/W1598340027",
+     "https://openalex.org/W1607797084",
+     "https://openalex.org/W1608286119",
+     "https://openalex.org/W1608288896",
+     "https://openalex.org/W1670969129",
+     "https://openalex.org/W1735664310",
+     "https://openalex.org/W1822001265",
+     "https://openalex.org/W1908100853",
+     "https://openalex.org/W1958471081",
+     "https://openalex.org/W1964168076",
+     "https://openalex.org/W1974945435",
+     "https://openalex.org/W1980417234",
+     "https://openalex.org/W1985862825",
+     "https://openalex.org/W1993700184",
+     "https://openalex.org/W2003840687",
+     "https://openalex.org/W2006084348",
+     "https://openalex.org/W2041360280",
+     "https://openalex.org/W2054902580",
+     "https://openalex.org/W2060052814",
+     "https://openalex.org/W2062661751",
+     "https://openalex.org/W2062966171",
+     "https://openalex.org/W2063128485",
+     "https://openalex.org/W2084272594",
+     "https://openalex.org/W2094465195",
+     "https://openalex.org/W2095730182",
+     "https://openalex.org/W2097030166",
+     "https://openalex.org/W2097421663",
+     "https://openalex.org/W2098484883",
+     "https://openalex.org/W2098569425",
+     "https://openalex.org/W2098788419",
+     "https://openalex.org/W2099029831",
+     "https://openalex.org/W2099660316",
+     "https://openalex.org/W2100312186",
+     "https://openalex.org/W2102762991",
+     "https://openalex.org/W2103427474",
+     "https://openalex.org/W2104442470",
+     "https://openalex.org/W2105219792",
+     "https://openalex.org/W2107480774",
+     "https://openalex.org/W2108411677",
+     "https://openalex.org/W2109697690",
+     "https://openalex.org/W2110263088",
+     "https://openalex.org/W2110339875",
+     "https://openalex.org/W2112501550",
+     "https://openalex.org/W2114689627",
+     "https://openalex.org/W2115569300",
+     "https://openalex.org/W2117792450",
+     "https://openalex.org/W2118814674",
+     "https://openalex.org/W2121304387",
+     "https://openalex.org/W2122369027",
+     "https://openalex.org/W2122400691",
+     "https://openalex.org/W2122943624",
+     "https://openalex.org/W2124281621",
+     "https://openalex.org/W2125303974",
+     "https://openalex.org/W2125532579",
+     "https://openalex.org/W2125577800",
+     "https://openalex.org/W2129486481",
+     "https://openalex.org/W2129527655",
+     "https://openalex.org/W2129651248",
+     "https://openalex.org/W2130304923",
+     "https://openalex.org/W2135086169",
+     "https://openalex.org/W2136593130",
+     "https://openalex.org/W2137128155",
+     "https://openalex.org/W2138671676",
+     "https://openalex.org/W2142473411",
+     "https://openalex.org/W2142992961",
+     "https://openalex.org/W2145499285",
+     "https://openalex.org/W2146532483",
+     "https://openalex.org/W2146709755",
+     "https://openalex.org/W2146746326",
+     "https://openalex.org/W2146760274",
+     "https://openalex.org/W2150034870",
+     "https://openalex.org/W2150475083",
+     "https://openalex.org/W2150972802",
+     "https://openalex.org/W2152550978",
+     "https://openalex.org/W2153355016",
+     "https://openalex.org/W2153738685",
+     "https://openalex.org/W2154922926",
+     "https://openalex.org/W2157056019",
+     "https://openalex.org/W2160278644",
+     "https://openalex.org/W2164738491",
+     "https://openalex.org/W2166162370",
+     "https://openalex.org/W2166229958",
+     "https://openalex.org/W2166562301",
+     "https://openalex.org/W2166924469",
+     "https://openalex.org/W2167370873",
+     "https://openalex.org/W2169501349",
+     "https://openalex.org/W2170239251",
+     "https://openalex.org/W2170762661",
+     "https://openalex.org/W2171612464",
+     "https://openalex.org/W2405566571",
+     "https://openalex.org/W2914170158",
+     "https://openalex.org/W4243816900",
+     "https://openalex.org/W6980261897",
+     "https://openalex.org/W7100315209",
+     "https://openalex.org/W7100523148"
+    ],
+    "related_works": [
+     "https://openalex.org/W2036669761",
+     "https://openalex.org/W3081336937",
+     "https://openalex.org/W2601610124",
+     "https://openalex.org/W152044667",
+     "https://openalex.org/W4402827533",
+     "https://openalex.org/W2337991911",
+     "https://openalex.org/W2335231788",
+     "https://openalex.org/W7115177437",
+     "https://openalex.org/W2141967387",
+     "https://openalex.org/W4406779533"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0
+     ],
+     "objective": [
+      1
+     ],
+     "of": [
+      2,
+      16,
+      34,
+      52,
+      55,
+      81,
+      115,
+      120
+     ],
+     "this": [
+      3,
+      77
+     ],
+     "paper": [
+      4
+     ],
+     "is": [
+      5,
+      58,
+      91
+     ],
+     "to": [
+      6
+     ],
+     "present": [
+      7,
+      83
+     ],
+     "the": [
+      8,
+      11,
+      14,
+      32,
+      53,
+      71,
+      82,
+      100,
+      113,
+      121
+     ],
+     "evolution": [
+      9,
+      54
+     ],
+     "and": [
+      10,
+      43,
+      73,
+      88,
+      105
+     ],
+     "state-of-theart": [
+      12
+     ],
+     "in": [
+      13,
+      61,
+      112
+     ],
+     "area": [
+      15
+     ],
+     "legged": [
+      17,
+      36,
+      116
+     ],
+     "locomotion": [
+      18,
+      37
+     ],
+     "systems.": [
+      19
+     ],
+     "In": [
+      20,
+      45,
+      93
+     ],
+     "a": [
+      21,
+      46,
+      94
+     ],
+     "first": [
+      22
+     ],
+     "phase": [
+      23,
+      48,
+      96
+     ],
+     "different": [
+      24
+     ],
+     "possibilities": [
+      25
+     ],
+     "for": [
+      26,
+      103
+     ],
+     "mobile": [
+      27
+     ],
+     "robots": [
+      28
+     ],
+     "are": [
+      29,
+      86,
+      97,
+      108,
+      130
+     ],
+     "discussed,": [
+      30
+     ],
+     "namely": [
+      31
+     ],
+     "case": [
+      33
+     ],
+     "artificial": [
+      35
+     ],
+     "systems,": [
+      38
+     ],
+     "while": [
+      39
+     ],
+     "emphasizing": [
+      40
+     ],
+     "their": [
+      41,
+      89
+     ],
+     "advantages": [
+      42
+     ],
+     "limitations.": [
+      44
+     ],
+     "second": [
+      47
+     ],
+     "an": [
+      49
+     ],
+     "historical": [
+      50,
+      78
+     ],
+     "overview": [
+      51
+     ],
+     "these": [
+      56
+     ],
+     "systems": [
+      57,
+      85
+     ],
+     "presented,": [
+      59
+     ],
+     "bearing": [
+      60
+     ],
+     "mind": [
+      62
+     ],
+     "several": [
+      63
+     ],
+     "particular": [
+      64
+     ],
+     "cases": [
+      65
+     ],
+     "often": [
+      66
+     ],
+     "considered": [
+      67
+     ],
+     "as": [
+      68
+     ],
+     "milestones": [
+      69
+     ],
+     "on": [
+      70
+     ],
+     "technological": [
+      72
+     ],
+     "scientific": [
+      74
+     ],
+     "progress.": [
+      75
+     ],
+     "After": [
+      76
+     ],
+     "timeline,": [
+      79
+     ],
+     "some": [
+      80,
+      119
+     ],
+     "day": [
+      84
+     ],
+     "examined": [
+      87
+     ],
+     "performance": [
+      90
+     ],
+     "analyzed.": [
+      92
+     ],
+     "third": [
+      95
+     ],
+     "pointed": [
+      98
+     ],
+     "out": [
+      99
+     ],
+     "major": [
+      101
+     ],
+     "areas": [
+      102
+     ],
+     "research": [
+      104
+     ],
+     "development": [
+      106
+     ],
+     "that": [
+      107,
+      125
+     ],
+     "presently": [
+      109
+     ],
+     "being": [
+      110
+     ],
+     "followed": [
+      111
+     ],
+     "construction": [
+      114
+     ],
+     "robots.": [
+      117
+     ],
+     "Finally,": [
+      118
+     ],
+     "problems": [
+      122
+     ],
+     "still": [
+      123
+     ],
+     "unsolved,": [
+      124
+     ],
+     "remain": [
+      126
+     ],
+     "defying": [
+      127
+     ],
+     "robotics": [
+      128
+     ],
+     "research,": [
+      129
+     ],
+     "also": [
+      131
+     ],
+     "addressed.": [
+      132
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7005041548",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 7
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 5
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 6
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2019,
+      "cited_by_count": 6
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 6
+     },
+     {
+      "year": 2017,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2016,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2015,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-16T07:09:27.436939",
+    "created_date": "2025-10-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2172994506",
+    "doi": null,
+    "title": "Proceedings of the 2015 Conference on Autonomous and Robotic Construction of Infrastructure",
+    "display_name": "Proceedings of the 2015 Conference on Autonomous and Robotic Construction of Infrastructure",
+    "alternate_titles": [],
+    "relevance_score": 16.707693,
+    "publication_year": 2015,
+    "publication_date": "2015-01-01",
+    "publication_date_precision": null,
+    "ids": {
+     "openalex": "https://openalex.org/W2172994506",
+     "mag": "2172994506"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:lib.dr.iastate.edu:intrans_reports-1140",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://lib.dr.iastate.edu/intrans_reports/141",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4377196104",
+      "display_name": "Iowa State University Digital Repository (Iowa State University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I173911158",
+      "host_organization_name": "Iowa State University",
+      "host_organization_lineage": [
+       "https://openalex.org/I173911158"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "InTrans Project Reports",
+     "raw_type": "text"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W2172994506"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://lib.dr.iastate.edu/intrans_reports/141",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5101847980",
+       "display_name": "David Joshua White",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-0802-1167",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-0802-1167"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "David J. White",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5060584558",
+       "display_name": "Ahmad Alhasan",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0091-9899",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0091-9899"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ahmad Alhasan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5110123203",
+       "display_name": "Pavana K. R. Vennapusa",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Pavana Kumar Re Vennapusa",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.7081,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 14,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.74712381,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 84,
+     "max": 85
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11006",
+     "display_name": "BIM and Construction Integration",
+     "score": 0.6406000256538391,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2215",
+      "display_name": "Building and Construction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11006",
+      "display_name": "BIM and Construction Integration",
+      "score": 0.6406000256538391,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2215",
+       "display_name": "Building and Construction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12190",
+      "display_name": "Innovations in Concrete and Construction Materials",
+      "score": 0.14329999685287476,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2215",
+       "display_name": "Building and Construction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11606",
+      "display_name": "Infrastructure Maintenance and Monitoring",
+      "score": 0.06260000169277191,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2205",
+       "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/infrastructure-construction",
+      "display_name": "infrastructure construction",
+      "score": 0.7760000228881836
+     },
+     {
+      "id": "https://openalex.org/keywords/mobile-robots",
+      "display_name": "mobile robots",
+      "score": 0.8569999933242798
+     },
+     {
+      "id": "https://openalex.org/keywords/visual-analysis",
+      "display_name": "visual analysis",
+      "score": 0.8610000014305115
+     },
+     {
+      "id": "https://openalex.org/keywords/terrain-modeling",
+      "display_name": "terrain modeling",
+      "score": 0.9990000128746033
+     },
+     {
+      "id": "https://openalex.org/keywords/multidimensional-modeling",
+      "display_name": "multidimensional modeling",
+      "score": 0.5580000281333923
+     },
+     {
+      "id": "https://openalex.org/keywords/3d-printing",
+      "display_name": "3D printing",
+      "score": 0.9929999709129333
+     },
+     {
+      "id": "https://openalex.org/keywords/sensors",
+      "display_name": "sensors",
+      "score": 0.6600000262260437
+     },
+     {
+      "id": "https://openalex.org/keywords/data-processing",
+      "display_name": "data processing",
+      "score": 0.6880000233650208
+     },
+     {
+      "id": "https://openalex.org/keywords/photogrammetry",
+      "display_name": "photogrammetry",
+      "score": 0.9570000171661377
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.44249793887138367
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.34408628940582275
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "pmh:oai:lib.dr.iastate.edu:intrans_reports-1140",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://lib.dr.iastate.edu/intrans_reports/141",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4377196104",
+       "display_name": "Iowa State University Digital Repository (Iowa State University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I173911158",
+       "host_organization_name": "Iowa State University",
+       "host_organization_lineage": [
+        "https://openalex.org/I173911158"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "InTrans Project Reports",
+      "raw_type": "text"
+     },
+     {
+      "id": "mag:2172994506",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://lib.dr.iastate.edu/intrans_reports/141/",
+      "pdf_url": null,
+      "source": null,
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": null
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:lib.dr.iastate.edu:intrans_reports-1140",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://lib.dr.iastate.edu/intrans_reports/141",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4377196104",
+      "display_name": "Iowa State University Digital Repository (Iowa State University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I173911158",
+      "host_organization_name": "Iowa State University",
+      "host_organization_lineage": [
+       "https://openalex.org/I173911158"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "InTrans Project Reports",
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Industry, innovation and infrastructure",
+      "score": 1.0,
+      "id": "https://metadata.un.org/sdg/9"
+     },
+     {
+      "display_name": "Sustainable cities and communities",
+      "score": 0.47999998927116394,
+      "id": "https://metadata.un.org/sdg/11"
+     }
+    ],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G4491945154",
+      "display_name": "AIR Option 1: Technology Translation:  Development and Evaluation of Field Prototype for Determining Excavator Proximity to Buried Utilities",
+      "funder_award_id": "1343124",
+      "funder_id": "https://openalex.org/F4320306076",
+      "funder_display_name": "National Science Foundation"
+     },
+     {
+      "id": "https://openalex.org/G8763110268",
+      "display_name": "CAREER: Hybrid 3D Unstructured Workspace Modeling: A Critical Component in Developing an Automated Construction Site",
+      "funder_award_id": "1055788",
+      "funder_id": "https://openalex.org/F4320306076",
+      "funder_display_name": "National Science Foundation"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320306076",
+      "display_name": "National Science Foundation",
+      "ror": "https://ror.org/021nxhr62"
+     },
+     {
+      "id": "https://openalex.org/F4320309979",
+      "display_name": "Georgia Department of Transportation",
+      "ror": "https://ror.org/00ktzqz45"
+     },
+     {
+      "id": "https://openalex.org/F4320311090",
+      "display_name": "Iowa State University",
+      "ror": "https://ror.org/04rswrd78"
+     },
+     {
+      "id": "https://openalex.org/F4320337538",
+      "display_name": "U.S. Army Corps of Engineers",
+      "ror": "https://ror.org/05w4e8v21"
+     }
+    ],
+    "has_content": {
+     "pdf": true,
+     "grobid_xml": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2172994506.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2172994506.grobid-xml"
+    },
+    "referenced_works_count": 288,
+    "referenced_works": [
+     "https://openalex.org/W5337492",
+     "https://openalex.org/W19309724",
+     "https://openalex.org/W40397213",
+     "https://openalex.org/W50180086",
+     "https://openalex.org/W65964555",
+     "https://openalex.org/W71960630",
+     "https://openalex.org/W77898624",
+     "https://openalex.org/W98188630",
+     "https://openalex.org/W142620700",
+     "https://openalex.org/W148615303",
+     "https://openalex.org/W153298446",
+     "https://openalex.org/W153421720",
+     "https://openalex.org/W185649507",
+     "https://openalex.org/W188151180",
+     "https://openalex.org/W196692439",
+     "https://openalex.org/W201712637",
+     "https://openalex.org/W221046306",
+     "https://openalex.org/W270424157",
+     "https://openalex.org/W291650412",
+     "https://openalex.org/W323634451",
+     "https://openalex.org/W390321386",
+     "https://openalex.org/W410867821",
+     "https://openalex.org/W415339898",
+     "https://openalex.org/W580935669",
+     "https://openalex.org/W588350833",
+     "https://openalex.org/W600231907",
+     "https://openalex.org/W611471239",
+     "https://openalex.org/W621813320",
+     "https://openalex.org/W638793805",
+     "https://openalex.org/W649088467",
+     "https://openalex.org/W942253733",
+     "https://openalex.org/W1479682106",
+     "https://openalex.org/W1485843859",
+     "https://openalex.org/W1487197069",
+     "https://openalex.org/W1500416082",
+     "https://openalex.org/W1503668806",
+     "https://openalex.org/W1511070890",
+     "https://openalex.org/W1524964392",
+     "https://openalex.org/W1525605108",
+     "https://openalex.org/W1527657226",
+     "https://openalex.org/W1527911497",
+     "https://openalex.org/W1542901595",
+     "https://openalex.org/W1544167663",
+     "https://openalex.org/W1553275970",
+     "https://openalex.org/W1564635022",
+     "https://openalex.org/W1568245934",
+     "https://openalex.org/W1581898953",
+     "https://openalex.org/W1590932131",
+     "https://openalex.org/W1661871015",
+     "https://openalex.org/W1677409904",
+     "https://openalex.org/W1896930264",
+     "https://openalex.org/W1940623076",
+     "https://openalex.org/W1964598692",
+     "https://openalex.org/W1965250166",
+     "https://openalex.org/W1965789524",
+     "https://openalex.org/W1966423213",
+     "https://openalex.org/W1968200193",
+     "https://openalex.org/W1968286622",
+     "https://openalex.org/W1968424563",
+     "https://openalex.org/W1968939492",
+     "https://openalex.org/W1970099751",
+     "https://openalex.org/W1970669752",
+     "https://openalex.org/W1971700099",
+     "https://openalex.org/W1975318518",
+     "https://openalex.org/W1975696032",
+     "https://openalex.org/W1975904651",
+     "https://openalex.org/W1976004406",
+     "https://openalex.org/W1977186894",
+     "https://openalex.org/W1981771134",
+     "https://openalex.org/W1983186110",
+     "https://openalex.org/W1986648188",
+     "https://openalex.org/W1987160585",
+     "https://openalex.org/W1987552838",
+     "https://openalex.org/W1989502406",
+     "https://openalex.org/W1991130240",
+     "https://openalex.org/W1991532169",
+     "https://openalex.org/W1992506602",
+     "https://openalex.org/W1992585081",
+     "https://openalex.org/W1994267825",
+     "https://openalex.org/W1994549802",
+     "https://openalex.org/W1996087633",
+     "https://openalex.org/W1996226738",
+     "https://openalex.org/W1996512004",
+     "https://openalex.org/W1996772577",
+     "https://openalex.org/W1997488333",
+     "https://openalex.org/W1998082219",
+     "https://openalex.org/W1998413630",
+     "https://openalex.org/W1998805044",
+     "https://openalex.org/W1999016010",
+     "https://openalex.org/W1999036025",
+     "https://openalex.org/W1999993274",
+     "https://openalex.org/W2005346184",
+     "https://openalex.org/W2006318536",
+     "https://openalex.org/W2006986571",
+     "https://openalex.org/W2007256929",
+     "https://openalex.org/W2009666729",
+     "https://openalex.org/W2011765392",
+     "https://openalex.org/W2012708800",
+     "https://openalex.org/W2017351764",
+     "https://openalex.org/W2017585657",
+     "https://openalex.org/W2017634428",
+     "https://openalex.org/W2019394337",
+     "https://openalex.org/W2019949051",
+     "https://openalex.org/W2020484853",
+     "https://openalex.org/W2022749020",
+     "https://openalex.org/W2023138554",
+     "https://openalex.org/W2025138352",
+     "https://openalex.org/W2025243670",
+     "https://openalex.org/W2025821533",
+     "https://openalex.org/W2028515670",
+     "https://openalex.org/W2029075524",
+     "https://openalex.org/W2030488271",
+     "https://openalex.org/W2031365112",
+     "https://openalex.org/W2031391130",
+     "https://openalex.org/W2031772492",
+     "https://openalex.org/W2031813026",
+     "https://openalex.org/W2031850322",
+     "https://openalex.org/W2032162415",
+     "https://openalex.org/W2032647111",
+     "https://openalex.org/W2032747191",
+     "https://openalex.org/W2032759423",
+     "https://openalex.org/W2033552406",
+     "https://openalex.org/W2034508597",
+     "https://openalex.org/W2035605169",
+     "https://openalex.org/W2035981208",
+     "https://openalex.org/W2036436377",
+     "https://openalex.org/W2037563399",
+     "https://openalex.org/W2037938121",
+     "https://openalex.org/W2037950610",
+     "https://openalex.org/W2037957823",
+     "https://openalex.org/W2038406388",
+     "https://openalex.org/W2038944326",
+     "https://openalex.org/W2040173324",
+     "https://openalex.org/W2040186462",
+     "https://openalex.org/W2040617414",
+     "https://openalex.org/W2041253470",
+     "https://openalex.org/W2041332864",
+     "https://openalex.org/W2042138396",
+     "https://openalex.org/W2044592842",
+     "https://openalex.org/W2044612773",
+     "https://openalex.org/W2044772156",
+     "https://openalex.org/W2046061649",
+     "https://openalex.org/W2046351921",
+     "https://openalex.org/W2046710923",
+     "https://openalex.org/W2050484682",
+     "https://openalex.org/W2050671668",
+     "https://openalex.org/W2051361949",
+     "https://openalex.org/W2051754112",
+     "https://openalex.org/W2054242744",
+     "https://openalex.org/W2054780155",
+     "https://openalex.org/W2054945187",
+     "https://openalex.org/W2055176769",
+     "https://openalex.org/W2056275843",
+     "https://openalex.org/W2059376844",
+     "https://openalex.org/W2060376915",
+     "https://openalex.org/W2061118736",
+     "https://openalex.org/W2062506406",
+     "https://openalex.org/W2062935613",
+     "https://openalex.org/W2063072736",
+     "https://openalex.org/W2064840361",
+     "https://openalex.org/W2065596913",
+     "https://openalex.org/W2065752836",
+     "https://openalex.org/W2066306368",
+     "https://openalex.org/W2067114962",
+     "https://openalex.org/W2068478756",
+     "https://openalex.org/W2068679000",
+     "https://openalex.org/W2070704467",
+     "https://openalex.org/W2071478559",
+     "https://openalex.org/W2072738167",
+     "https://openalex.org/W2072921235",
+     "https://openalex.org/W2073775990",
+     "https://openalex.org/W2074799845",
+     "https://openalex.org/W2077749426",
+     "https://openalex.org/W2079387068",
+     "https://openalex.org/W2082299583",
+     "https://openalex.org/W2084783153",
+     "https://openalex.org/W2086067762",
+     "https://openalex.org/W2086908079",
+     "https://openalex.org/W2087219786",
+     "https://openalex.org/W2087952184",
+     "https://openalex.org/W2090014632",
+     "https://openalex.org/W2090176208",
+     "https://openalex.org/W2093311332",
+     "https://openalex.org/W2101286829",
+     "https://openalex.org/W2104114891",
+     "https://openalex.org/W2104372990",
+     "https://openalex.org/W2104509690",
+     "https://openalex.org/W2106206396",
+     "https://openalex.org/W2107034362",
+     "https://openalex.org/W2107150786",
+     "https://openalex.org/W2108328714",
+     "https://openalex.org/W2108467170",
+     "https://openalex.org/W2109192831",
+     "https://openalex.org/W2109363405",
+     "https://openalex.org/W2109869888",
+     "https://openalex.org/W2110526145",
+     "https://openalex.org/W2111104611",
+     "https://openalex.org/W2112164016",
+     "https://openalex.org/W2113047066",
+     "https://openalex.org/W2113950786",
+     "https://openalex.org/W2115781623",
+     "https://openalex.org/W2116716880",
+     "https://openalex.org/W2117307746",
+     "https://openalex.org/W2118401377",
+     "https://openalex.org/W2120726293",
+     "https://openalex.org/W2122755080",
+     "https://openalex.org/W2124084702",
+     "https://openalex.org/W2125188427",
+     "https://openalex.org/W2128042612",
+     "https://openalex.org/W2131038901",
+     "https://openalex.org/W2131210577",
+     "https://openalex.org/W2131326531",
+     "https://openalex.org/W2131569937",
+     "https://openalex.org/W2132919379",
+     "https://openalex.org/W2135002907",
+     "https://openalex.org/W2135445305",
+     "https://openalex.org/W2135702045",
+     "https://openalex.org/W2136385079",
+     "https://openalex.org/W2137629461",
+     "https://openalex.org/W2138289892",
+     "https://openalex.org/W2138664833",
+     "https://openalex.org/W2141586833",
+     "https://openalex.org/W2141749736",
+     "https://openalex.org/W2142825900",
+     "https://openalex.org/W2143802618",
+     "https://openalex.org/W2146232358",
+     "https://openalex.org/W2146846809",
+     "https://openalex.org/W2146887203",
+     "https://openalex.org/W2149360298",
+     "https://openalex.org/W2151089537",
+     "https://openalex.org/W2153800085",
+     "https://openalex.org/W2155465595",
+     "https://openalex.org/W2156167000",
+     "https://openalex.org/W2156846750",
+     "https://openalex.org/W2157978836",
+     "https://openalex.org/W2158539429",
+     "https://openalex.org/W2158592697",
+     "https://openalex.org/W2158837503",
+     "https://openalex.org/W2161879536",
+     "https://openalex.org/W2162531320",
+     "https://openalex.org/W2162734360",
+     "https://openalex.org/W2164041372",
+     "https://openalex.org/W2167003902",
+     "https://openalex.org/W2170440329",
+     "https://openalex.org/W2170876537",
+     "https://openalex.org/W2171403655",
+     "https://openalex.org/W2185808446",
+     "https://openalex.org/W2187212380",
+     "https://openalex.org/W2187993972",
+     "https://openalex.org/W2212460595",
+     "https://openalex.org/W2221371040",
+     "https://openalex.org/W2230382396",
+     "https://openalex.org/W2279814306",
+     "https://openalex.org/W2280006202",
+     "https://openalex.org/W2293747114",
+     "https://openalex.org/W2294890318",
+     "https://openalex.org/W2295977886",
+     "https://openalex.org/W2305242940",
+     "https://openalex.org/W2309754514",
+     "https://openalex.org/W2314067256",
+     "https://openalex.org/W2317165188",
+     "https://openalex.org/W2325894609",
+     "https://openalex.org/W2328926310",
+     "https://openalex.org/W2333346257",
+     "https://openalex.org/W2340057795",
+     "https://openalex.org/W2478414372",
+     "https://openalex.org/W2509138468",
+     "https://openalex.org/W2512256428",
+     "https://openalex.org/W2550501119",
+     "https://openalex.org/W2577314479",
+     "https://openalex.org/W2744614101",
+     "https://openalex.org/W2746736324",
+     "https://openalex.org/W2758737889",
+     "https://openalex.org/W3083648773",
+     "https://openalex.org/W3159771017",
+     "https://openalex.org/W3200755530",
+     "https://openalex.org/W4241230010",
+     "https://openalex.org/W4251781836",
+     "https://openalex.org/W6986604229",
+     "https://openalex.org/W6997141178",
+     "https://openalex.org/W7000790057",
+     "https://openalex.org/W7010584991",
+     "https://openalex.org/W7018118999",
+     "https://openalex.org/W7018472308",
+     "https://openalex.org/W7095583922",
+     "https://openalex.org/W7096018340",
+     "https://openalex.org/W7097604574",
+     "https://openalex.org/W7098370963"
+    ],
+    "related_works": [
+     "https://openalex.org/W2200588385",
+     "https://openalex.org/W4412094040",
+     "https://openalex.org/W4413220904",
+     "https://openalex.org/W2340952424",
+     "https://openalex.org/W7160771652",
+     "https://openalex.org/W2073357577",
+     "https://openalex.org/W7220409221",
+     "https://openalex.org/W7162995752",
+     "https://openalex.org/W2286538239",
+     "https://openalex.org/W4403155738"
+    ],
+    "abstract_inverted_index": {
+     "This": [
+      0
+     ],
+     "is": [
+      1,
+      102
+     ],
+     "a": [
+      2,
+      62
+     ],
+     "proceedings": [
+      3
+     ],
+     "of": [
+      4,
+      17,
+      56,
+      64,
+      99,
+      108,
+      115
+     ],
+     "21": [
+      5
+     ],
+     "papers": [
+      6,
+      60,
+      101
+     ],
+     "presented": [
+      7
+     ],
+     "at": [
+      8,
+      19
+     ],
+     "the": [
+      9,
+      54,
+      100,
+      113
+     ],
+     "2015": [
+      10
+     ],
+     "Conference": [
+      11
+     ],
+     "on": [
+      12,
+      25,
+      33
+     ],
+     "Autonomous": [
+      13
+     ],
+     "and": [
+      14,
+      46,
+      86,
+      109
+     ],
+     "Robotic": [
+      15
+     ],
+     "Construction": [
+      16
+     ],
+     "Infrastructure": [
+      18
+     ],
+     "Iowa": [
+      20
+     ],
+     "State": [
+      21
+     ],
+     "University,": [
+      22
+     ],
+     "Ames,": [
+      23
+     ],
+     "Iowa,": [
+      24
+     ],
+     "June": [
+      26
+     ],
+     "2–3,": [
+      27
+     ],
+     "2015.": [
+      28
+     ],
+     "The": [
+      29,
+      59
+     ],
+     "conference": [
+      30
+     ],
+     "provided": [
+      31
+     ],
+     "information": [
+      32
+     ],
+     "how": [
+      34
+     ],
+     "autonomous": [
+      35
+     ],
+     "robotics": [
+      36
+     ],
+     "systems": [
+      37
+     ],
+     "are": [
+      38
+     ],
+     "being": [
+      39,
+      118
+     ],
+     "applied": [
+      40
+     ],
+     "in": [
+      41
+     ],
+     "practice,": [
+      42
+     ],
+     "discussed": [
+      43
+     ],
+     "emerging": [
+      44
+     ],
+     "technologies,": [
+      45
+     ],
+     "described": [
+      47
+     ],
+     "theories": [
+      48
+     ],
+     "that": [
+      49
+     ],
+     "will": [
+      50
+     ],
+     "no": [
+      51
+     ],
+     "doubt": [
+      52
+     ],
+     "shape": [
+      53
+     ],
+     "future": [
+      55
+     ],
+     "this": [
+      57
+     ],
+     "field.": [
+      58
+     ],
+     "cover": [
+      61
+     ],
+     "range": [
+      63
+     ],
+     "topics": [
+      65
+     ],
+     "including": [
+      66
+     ],
+     "mobile": [
+      67
+     ],
+     "robotic": [
+      68
+     ],
+     "operations,": [
+      69
+     ],
+     "visual": [
+      70
+     ],
+     "analysis,": [
+      71
+     ],
+     "terrain": [
+      72
+     ],
+     "modeling,": [
+      73,
+      80
+     ],
+     "simulations": [
+      74
+     ],
+     "inspired": [
+      75
+     ],
+     "by": [
+      76
+     ],
+     "natural": [
+      77
+     ],
+     "processes,": [
+      78
+     ],
+     "multi-dimensional": [
+      79
+     ],
+     "3D": [
+      81
+     ],
+     "printing,": [
+      82
+     ],
+     "sensors,": [
+      83,
+      130
+     ],
+     "data": [
+      84,
+      103,
+      116
+     ],
+     "processing,": [
+      85
+     ],
+     "new": [
+      87
+     ],
+     "applications": [
+      88
+     ],
+     "for": [
+      89,
+      97
+     ],
+     "construction": [
+      90,
+      121
+     ],
+     "technologies": [
+      91
+     ],
+     "like": [
+      92
+     ],
+     "photogrammetry.": [
+      93
+     ],
+     "An": [
+      94
+     ],
+     "underlying": [
+      95
+     ],
+     "theme": [
+      96
+     ],
+     "many": [
+      98
+     ],
+     "analytics—trying": [
+      104
+     ],
+     "to": [
+      105,
+      112
+     ],
+     "make": [
+      106
+     ],
+     "sense": [
+      107
+     ],
+     "bring": [
+      110
+     ],
+     "value": [
+      111
+     ],
+     "deluge": [
+      114
+     ],
+     "now": [
+      117
+     ],
+     "generated": [
+      119
+     ],
+     "during": [
+      120
+     ],
+     "operations": [
+      122
+     ],
+     "(e.g.,": [
+      123
+     ],
+     "machine": [
+      124
+     ],
+     "telematics,": [
+      125
+     ],
+     "digital": [
+      126
+     ],
+     "photos,": [
+      127
+     ],
+     "weather": [
+      128
+     ],
+     "data,": [
+      129
+     ],
+     "etc.).": [
+      131
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2172994506",
+    "counts_by_year": [
+     {
+      "year": 2025,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2019,
+      "cited_by_count": 3
+     },
+     {
+      "year": 2018,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2017,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-14T07:07:11.269271",
+    "created_date": "2016-06-24T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "case_id": "case_f6d2328c50",
+ "input": {
+  "problem": "missing",
+  "title": "Intralogistics application with a fleet of robots on a private 5G campus network.",
+  "first_author": "Kalter",
+  "lab_year": "2023",
+  "openalex_year": "2023",
+  "venue": "Digitalen Hochschulbibliothek Sachsen-Anhalt (Universitäts- und Landesbibliothek Sachsen-Anhalt)",
+  "doi": "10.25673/111744",
+  "openalex_url": "https://openalex.org/W6927395031",
+  "other_authors": "Marc Kalter; Karbach, Dennis; Christian Schellenberger; Eric Schöneberg; Axel Vierling; Schotten, Hans D.; Görges, Daniel; Berns, Karsten",
+  "case_id": "case_f6d2328c50"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"missing\", \"title\": \"Intralogistics application with a fleet of robots on a private 5G campus network.\", \"first_author\": \"Kalter\", \"lab_year\": \"2023\", \"openalex_year\": \"2023\", \"venue\": \"Digitalen Hochschulbibliothek Sachsen-Anhalt (Universitäts- und Landesbibliothek Sachsen-Anhalt)\", \"doi\": \"10.25673/111744\", \"openalex_url\": \"https://openalex.org/W6927395031\", \"other_authors\": \"Marc Kalter; Karbach, Dennis; Christian Schellenberger; Eric Schöneberg; Axel Vierling; Schotten, Hans D.; Görges, Daniel; Berns, Karsten\", \"case_id\": \"case_f6d2328c50\"}}\nFACTS:\n[C1] Crossref: not in Crossref for DOI 10.25673/111744\n[O1] OpenAlex title: Intralogistics application with a fleet of robots on a private 5G campus network\n[O2] OpenAlex year: 2023; publication date: 2023-01-01\n[O3] OpenAlex author 1: Marc Kalter (no affiliation); author ID: A5107421517\n[O4] OpenAlex author 2: Karbach, Dennis (no affiliation); author ID: none\n[O5] OpenAlex author 3: Christian Schellenberger (no affiliation); author ID: A5056930666\n[O6] OpenAlex author 8: Berns, Karsten (no affiliation); author ID: none\n[O7] OpenAlex location: Digitalen Hochschulbibliothek Sachsen-Anhalt (Universitäts- und Landesbibliothek Sachsen-Anhalt); version: unknown; DOI: 10.25673/111744; landing page: https://doi.org/10.25673/111744; primary: False\n[S1] OpenAlex search result 1 (local): Intralogistics application with a fleet of robots on a private 5G campus network; year: 2023; DOI: 10.25673/111744; authors: Marc Kalter, Karbach, Dennis, Christian Schellenberger, Berns, Karsten (8 authors); similarity: 1.0\n[L1] Lab list match 1 (golden): Intralogistics application with a fleet of robots on a private 5G campus network.; first author: Kalter; year: 2023; venue: ; similarity: 1.0\n[L2] Lab list match 2 (golden): Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.; first author: Jahn; year: 2025; venue: 2025 IEEE Cyber Science and Technology Congress (CyberSciTech); similarity: 0.435\n[L3] Lab list match 3 (golden): Ontologies for Autonomous Agricultural Robots and Implements.; first author: Gassen; year: 2025; venue: 2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.414"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": false,
+    "doi": "10.25673/111744",
+    "note": "not in Crossref"
+   },
+   "fact_ids": [
+    "C1"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W6927395031",
+    "title": "Intralogistics application with a fleet of robots on a private 5G campus network",
+    "year": 2023,
+    "date": "2023-01-01",
+    "type": "other",
+    "author_count": 8,
+    "authors": [
+     {
+      "name": "Marc Kalter",
+      "family": "Kalter",
+      "position": 1,
+      "author_id": "A5107421517",
+      "affiliations": []
+     },
+     {
+      "name": "Karbach, Dennis",
+      "family": "Dennis",
+      "position": 2,
+      "author_id": "",
+      "affiliations": []
+     },
+     {
+      "name": "Christian Schellenberger",
+      "family": "Schellenberger",
+      "position": 3,
+      "author_id": "A5056930666",
+      "affiliations": []
+     },
+     {
+      "name": "Berns, Karsten",
+      "family": "Karsten",
+      "position": 8,
+      "author_id": "",
+      "affiliations": []
+     }
+    ],
+    "locations": [
+     {
+      "source": "Digitalen Hochschulbibliothek Sachsen-Anhalt (Universitäts- und Landesbibliothek Sachsen-Anhalt)",
+      "landing_page_url": "https://doi.org/10.25673/111744",
+      "doi": "10.25673/111744",
+      "version": "",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W6927395031",
+     "title": "Intralogistics application with a fleet of robots on a private 5G campus network",
+     "year": 2023,
+     "doi": "10.25673/111744",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 8,
+     "authors": [
+      "Marc Kalter",
+      "Karbach, Dennis",
+      "Christian Schellenberger",
+      "Berns, Karsten"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Intralogistics application with a fleet of robots on a private 5G campus network.",
+     "first_author": "Kalter",
+     "year": "2023",
+     "venue": "",
+     "similarity": 1.0
+    },
+    {
+     "source": "golden",
+     "title": "Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.",
+     "first_author": "Jahn",
+     "year": "2025",
+     "venue": "2025 IEEE Cyber Science and Technology Congress (CyberSciTech)",
+     "similarity": 0.435
+    },
+    {
+     "source": "golden",
+     "title": "Ontologies for Autonomous Agricultural Robots and Implements.",
+     "first_author": "Gassen",
+     "year": "2025",
+     "venue": "2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)",
+     "similarity": 0.414
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "absence",
+   "source": "crossref",
+   "text": "Crossref: not in Crossref for DOI 10.25673/111744"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Intralogistics application with a fleet of robots on a private 5G campus network"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2023; publication date: 2023-01-01"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Marc Kalter (no affiliation); author ID: A5107421517",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Karbach, Dennis (no affiliation); author ID: none",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Christian Schellenberger (no affiliation); author ID: A5056930666",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 8: Berns, Karsten (no affiliation); author ID: none",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Digitalen Hochschulbibliothek Sachsen-Anhalt (Universitäts- und Landesbibliothek Sachsen-Anhalt); version: unknown; DOI: 10.25673/111744; landing page: https://doi.org/10.25673/111744; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Intralogistics application with a fleet of robots on a private 5G campus network; year: 2023; DOI: 10.25673/111744; authors: Marc Kalter, Karbach, Dennis, Christian Schellenberger, Berns, Karsten (8 authors); similarity: 1.0"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Intralogistics application with a fleet of robots on a private 5G campus network.; first author: Kalter; year: 2023; venue: ; similarity: 1.0"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): Understanding Human–AI Interaction in Aging Populations. Usability Differences between Robots and Avatars.; first author: Jahn; year: 2025; venue: 2025 IEEE Cyber Science and Technology Congress (CyberSciTech); similarity: 0.435"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Ontologies for Autonomous Agricultural Robots and Implements.; first author: Gassen; year: 2025; venue: 2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME); similarity: 0.414"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"name_not_linked\", \"reason\": \"OpenAlex lists Karsten Berns among the authors, but his name has no author ID. The paper is therefore present under his name but not linked to an author record.\", \"evidence\": [\"O6\", \"O1\"]}"
+ ],
+ "answer": {
+  "verdict": "name_not_linked",
+  "reason": "OpenAlex lists Karsten Berns among the authors, but his name has no author ID. The paper is therefore present under his name but not linked to an author record.",
+  "evidence": [
+   "O6",
+   "O1"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1549,
+ "completion_tokens": 461,
+ "cost_usd": 0.0010179,
+ "elapsed_seconds": 2.473,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "4"
+}

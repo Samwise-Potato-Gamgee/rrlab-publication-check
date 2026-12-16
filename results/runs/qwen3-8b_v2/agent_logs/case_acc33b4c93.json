@@ -1,0 +1,365 @@
+{
+ "case_id": "case_acc33b4c93",
+ "input": {
+  "problem": "wrong_year",
+  "title": "On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel",
+  "first_author": "Jörg Husemann",
+  "lab_year": "2022",
+  "openalex_year": "2023",
+  "venue": "Lecture notes in networks and systems",
+  "doi": "10.1007/978-3-031-22216-0_51",
+  "openalex_url": "https://openalex.org/W4316669399",
+  "other_authors": "Jörg Husemann; Simon Kunz",
+  "case_id": "case_acc33b4c93"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel\", \"first_author\": \"Jörg Husemann\", \"lab_year\": \"2022\", \"openalex_year\": \"2023\", \"venue\": \"Lecture notes in networks and systems\", \"doi\": \"10.1007/978-3-031-22216-0_51\", \"openalex_url\": \"https://openalex.org/W4316669399\", \"other_authors\": \"Jörg Husemann; Simon Kunz\", \"case_id\": \"case_acc33b4c93\"}}\nFACTS:\n[C1] Crossref title: On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel\n[C2] Crossref author 1: Jörg Husemann (no affiliation)\n[C3] Crossref author 2: Simon Kunz (no affiliation)\n[C4] Crossref author 3: Karsten Berns (no affiliation)\n[C5] Crossref issued year: 2023\n[C6] Crossref print year: 2023\n[C7] Crossref online year: 2023\n[C8] Crossref conference year: 2022 (International Conference on Intelligent Autonomous Systems)\n[C9] Crossref container: Lecture Notes in Networks and Systems; type: book-chapter\n[O1] OpenAlex title: On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel\n[O2] OpenAlex year: 2023; publication date: 2023-01-18\n[O3] OpenAlex author 1: Jörg Husemann (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5062998165\n[O4] OpenAlex author 2: Simon Kunz (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5110745366\n[O5] OpenAlex author 3: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778\n[O6] OpenAlex location: Lecture notes in networks and systems; version: publishedVersion; DOI: 10.1007/978-3-031-22216-0_51; landing page: https://doi.org/10.1007/978-3-031-22216-0_51; primary: False\n[S1] OpenAlex search result 1 (local): On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel; year: 2023; DOI: 10.1007/978-3-031-22216-0_51; authors: Jörg Husemann, Simon Kunz, Karsten Berns (3 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (local): On demand ride sharing: Scheduling of an autonomous bus fleet for last mile travel; year: 2023; DOI: 10.1016/j.robot.2023.104559; authors: Jörg Husemann, Simon Kunz, Karsten Berns (3 authors); similarity: 0.994\n[L1] Lab list match 1 (neighbour): On Demand Ride Sharing. Scheduling of an Autonoumous Bus Fleet for Last Mile Travel.; first author: Husemann; year: 2022; venue: ; similarity: 1.0\n[L2] Lab list match 2 (neighbour): Learning Vision-Based Control for Autonomous Roadside Mowing.; first author: Li; year: 2026; venue: ; similarity: 0.423\n[L3] Lab list match 3 (neighbour): Trajectory Planning for Autonomous Soil Compactors using Coverage Path Planning Strategies.; first author: Husemann; year: 2022; venue: ; similarity: 0.407"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1007/978-3-031-22216-0_51",
+    "title": "On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel",
+    "author_count": 3,
+    "authors": [
+     {
+      "name": "Jörg Husemann",
+      "given": "Jörg",
+      "family": "Husemann",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Simon Kunz",
+      "given": "Simon",
+      "family": "Kunz",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 3,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2023,
+     "print": 2023,
+     "online": 2023
+    },
+    "conference_name": "International Conference on Intelligent Autonomous Systems",
+    "conference_year": 2022,
+    "container_title": "Lecture Notes in Networks and Systems",
+    "type": "book-chapter"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4316669399",
+    "title": "On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel",
+    "year": 2023,
+    "date": "2023-01-18",
+    "type": "conference-paper",
+    "author_count": 3,
+    "authors": [
+     {
+      "name": "Jörg Husemann",
+      "family": "Husemann",
+      "position": 1,
+      "author_id": "A5062998165",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "Simon Kunz",
+      "family": "Kunz",
+      "position": 2,
+      "author_id": "A5110745366",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 3,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Lecture notes in networks and systems",
+      "landing_page_url": "https://doi.org/10.1007/978-3-031-22216-0_51",
+      "doi": "10.1007/978-3-031-22216-0_51",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4316669399",
+     "title": "On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel",
+     "year": 2023,
+     "doi": "10.1007/978-3-031-22216-0_51",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 3,
+     "authors": [
+      "Jörg Husemann",
+      "Simon Kunz",
+      "Karsten Berns"
+     ]
+    },
+    {
+     "openalex_id": "W4387576306",
+     "title": "On demand ride sharing: Scheduling of an autonomous bus fleet for last mile travel",
+     "year": 2023,
+     "doi": "10.1016/j.robot.2023.104559",
+     "source": "local",
+     "similarity": 0.994,
+     "author_count": 3,
+     "authors": [
+      "Jörg Husemann",
+      "Simon Kunz",
+      "Karsten Berns"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "neighbour",
+     "title": "On Demand Ride Sharing. Scheduling of an Autonoumous Bus Fleet for Last Mile Travel.",
+     "first_author": "Husemann",
+     "year": "2022",
+     "venue": "",
+     "similarity": 1.0
+    },
+    {
+     "source": "neighbour",
+     "title": "Learning Vision-Based Control for Autonomous Roadside Mowing.",
+     "first_author": "Li",
+     "year": "2026",
+     "venue": "",
+     "similarity": 0.423
+    },
+    {
+     "source": "neighbour",
+     "title": "Trajectory Planning for Autonomous Soil Compactors using Coverage Path Planning Strategies.",
+     "first_author": "Husemann",
+     "year": "2022",
+     "venue": "",
+     "similarity": 0.407
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Jörg Husemann (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Simon Kunz (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Karsten Berns (no affiliation)",
+   "names_karsten": true
+  },
+  {
+   "id": "C5",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2023"
+  },
+  {
+   "id": "C6",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2023"
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2023"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref conference year: 2022 (International Conference on Intelligent Autonomous Systems)"
+  },
+  {
+   "id": "C9",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Lecture Notes in Networks and Systems; type: book-chapter"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2023; publication date: 2023-01-18"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Jörg Husemann (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5062998165",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Simon Kunz (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5110745366",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O6",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Lecture notes in networks and systems; version: publishedVersion; DOI: 10.1007/978-3-031-22216-0_51; landing page: https://doi.org/10.1007/978-3-031-22216-0_51; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): On Demand Ride Sharing: Scheduling of an Autonoumous Bus Fleet for Last Mile Travel; year: 2023; DOI: 10.1007/978-3-031-22216-0_51; authors: Jörg Husemann, Simon Kunz, Karsten Berns (3 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (local): On demand ride sharing: Scheduling of an autonomous bus fleet for last mile travel; year: 2023; DOI: 10.1016/j.robot.2023.104559; authors: Jörg Husemann, Simon Kunz, Karsten Berns (3 authors); similarity: 0.994"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (neighbour): On Demand Ride Sharing. Scheduling of an Autonoumous Bus Fleet for Last Mile Travel.; first author: Husemann; year: 2022; venue: ; similarity: 1.0"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (neighbour): Learning Vision-Based Control for Autonomous Roadside Mowing.; first author: Li; year: 2026; venue: ; similarity: 0.423"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (neighbour): Trajectory Planning for Autonomous Soil Compactors using Coverage Path Planning Strategies.; first author: Husemann; year: 2022; venue: ; similarity: 0.407"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"openalex_right\", \"reason\": \"Crossref and OpenAlex both confirm 2023 as the publication year, while the lab list cites 2022 likely referring to a conference presentation date rather than the formal publication.\", \"evidence\": [\"C5\", \"O2\"]}"
+ ],
+ "answer": {
+  "verdict": "openalex_right",
+  "reason": "Crossref and OpenAlex both confirm 2023 as the publication year, while the lab list cites 2022 likely referring to a conference presentation date rather than the formal publication.",
+  "evidence": [
+   "C5",
+   "O2"
+  ],
+  "note": ""
+ },
+ "model": "qwen3:8b",
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "cost_usd": 0.0,
+ "elapsed_seconds": 10.881,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "10"
+}

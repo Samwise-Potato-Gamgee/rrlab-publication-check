@@ -1,0 +1,380 @@
+{
+ "case_id": "case_2a5d74228b",
+ "input": {
+  "problem": "wrong_year",
+  "title": "Global map generation using local feature grid maps for autonomous vehicles in frequently changing off-road environments.",
+  "first_author": "Kremer",
+  "lab_year": "2023",
+  "openalex_year": "2024",
+  "venue": "Lecture notes in networks and systems",
+  "doi": "10.1007/978-3-031-44851-5_2",
+  "openalex_url": "https://openalex.org/W4395098035",
+  "other_authors": "Matthias Kremer; Patrick Wolf; Dennis Meckel",
+  "case_id": "case_2a5d74228b"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Global map generation using local feature grid maps for autonomous vehicles in frequently changing off-road environments.\", \"first_author\": \"Kremer\", \"lab_year\": \"2023\", \"openalex_year\": \"2024\", \"venue\": \"Lecture notes in networks and systems\", \"doi\": \"10.1007/978-3-031-44851-5_2\", \"openalex_url\": \"https://openalex.org/W4395098035\", \"other_authors\": \"Matthias Kremer; Patrick Wolf; Dennis Meckel\", \"case_id\": \"case_2a5d74228b\"}}\nFACTS:\n[C1] Crossref title: Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments\n[C2] Crossref author 1: Matthias Kremer (no affiliation)\n[C3] Crossref author 2: Patrick Wolf (no affiliation)\n[C4] Crossref author 3: Dennis Meckel (no affiliation)\n[C5] Crossref author 4: Karsten Berns (no affiliation)\n[C6] Crossref issued year: 2024\n[C7] Crossref print year: 2024\n[C8] Crossref online year: 2024\n[C9] Crossref conference year: 2023 (International Conference on Intelligent Autonomous Systems)\n[C10] Crossref container: Lecture Notes in Networks and Systems; type: book-chapter\n[O1] OpenAlex title: Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments\n[O2] OpenAlex year: 2024; publication date: 2024-04-25\n[O3] OpenAlex author 1: Matthias Kremer (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5104286675\n[O4] OpenAlex author 2: Patrick Wolf (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5080059941\n[O5] OpenAlex author 3: Dennis Meckel (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5051216753\n[O6] OpenAlex author 4: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O7] OpenAlex location: Lecture notes in networks and systems; version: publishedVersion; DOI: 10.1007/978-3-031-44851-5_2; landing page: https://doi.org/10.1007/978-3-031-44851-5_2; primary: False\n[S1] OpenAlex search result 1 (local): Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments; year: 2024; DOI: 10.1007/978-3-031-44851-5_2; authors: Matthias Kremer, Patrick Wolf, Dennis Meckel, Karsten Berns (4 authors); similarity: 1.0\n[L1] Lab list match 1 (golden): Global map generation using local feature grid maps for autonomous vehicles in frequently changing off-road environments.; first author: Kremer; year: 2023; venue: 18th International Conference on Intelligent Autonomous Systems (IAS 2023); similarity: 1.0\n[L2] Lab list match 2 (golden): From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.; first author: Husemann; year: 2025; venue: Proceedings of the 42th International Symposium on Automation and Robotics in Construction (ISARC); similarity: 0.444\n[L3] Lab list match 3 (golden): Effective Visual Content of eHMI for Autonomous Vehicles in Pedestrian Zones.; first author: Jan; year: 2023; venue: Advances in Service and Industrial Robotics; similarity: 0.439"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1007/978-3-031-44851-5_2",
+    "title": "Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments",
+    "author_count": 4,
+    "authors": [
+     {
+      "name": "Matthias Kremer",
+      "given": "Matthias",
+      "family": "Kremer",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Patrick Wolf",
+      "given": "Patrick",
+      "family": "Wolf",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "Dennis Meckel",
+      "given": "Dennis",
+      "family": "Meckel",
+      "position": 3,
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 4,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2024,
+     "print": 2024,
+     "online": 2024
+    },
+    "conference_name": "International Conference on Intelligent Autonomous Systems",
+    "conference_year": 2023,
+    "container_title": "Lecture Notes in Networks and Systems",
+    "type": "book-chapter"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4395098035",
+    "title": "Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments",
+    "year": 2024,
+    "date": "2024-04-25",
+    "type": "conference-paper",
+    "author_count": 4,
+    "authors": [
+     {
+      "name": "Matthias Kremer",
+      "family": "Kremer",
+      "position": 1,
+      "author_id": "A5104286675",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     },
+     {
+      "name": "Patrick Wolf",
+      "family": "Wolf",
+      "position": 2,
+      "author_id": "A5080059941",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     },
+     {
+      "name": "Dennis Meckel",
+      "family": "Meckel",
+      "position": 3,
+      "author_id": "A5051216753",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 4,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Lecture notes in networks and systems",
+      "landing_page_url": "https://doi.org/10.1007/978-3-031-44851-5_2",
+      "doi": "10.1007/978-3-031-44851-5_2",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4395098035",
+     "title": "Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments",
+     "year": 2024,
+     "doi": "10.1007/978-3-031-44851-5_2",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 4,
+     "authors": [
+      "Matthias Kremer",
+      "Patrick Wolf",
+      "Dennis Meckel",
+      "Karsten Berns"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Global map generation using local feature grid maps for autonomous vehicles in frequently changing off-road environments.",
+     "first_author": "Kremer",
+     "year": "2023",
+     "venue": "18th International Conference on Intelligent Autonomous Systems (IAS 2023)",
+     "similarity": 1.0
+    },
+    {
+     "source": "golden",
+     "title": "From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.",
+     "first_author": "Husemann",
+     "year": "2025",
+     "venue": "Proceedings of the 42th International Symposium on Automation and Robotics in Construction (ISARC)",
+     "similarity": 0.444
+    },
+    {
+     "source": "golden",
+     "title": "Effective Visual Content of eHMI for Autonomous Vehicles in Pedestrian Zones.",
+     "first_author": "Jan",
+     "year": "2023",
+     "venue": "Advances in Service and Industrial Robotics",
+     "similarity": 0.439
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Matthias Kremer (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Patrick Wolf (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Dennis Meckel (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 4: Karsten Berns (no affiliation)",
+   "names_karsten": true
+  },
+  {
+   "id": "C6",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2024"
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2024"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2024"
+  },
+  {
+   "id": "C9",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref conference year: 2023 (International Conference on Intelligent Autonomous Systems)"
+  },
+  {
+   "id": "C10",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Lecture Notes in Networks and Systems; type: book-chapter"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2024; publication date: 2024-04-25"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Matthias Kremer (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5104286675",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Patrick Wolf (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5080059941",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Dennis Meckel (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5051216753",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 4: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Lecture notes in networks and systems; version: publishedVersion; DOI: 10.1007/978-3-031-44851-5_2; landing page: https://doi.org/10.1007/978-3-031-44851-5_2; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Global Map Generation Using Local Feature Grid Maps for Autonomous Vehicles in Frequently Changing Off-road Environments; year: 2024; DOI: 10.1007/978-3-031-44851-5_2; authors: Matthias Kremer, Patrick Wolf, Dennis Meckel, Karsten Berns (4 authors); similarity: 1.0"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Global map generation using local feature grid maps for autonomous vehicles in frequently changing off-road environments.; first author: Kremer; year: 2023; venue: 18th International Conference on Intelligent Autonomous Systems (IAS 2023); similarity: 1.0"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.; first author: Husemann; year: 2025; venue: Proceedings of the 42th International Symposium on Automation and Robotics in Construction (ISARC); similarity: 0.444"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Effective Visual Content of eHMI for Autonomous Vehicles in Pedestrian Zones.; first author: Jan; year: 2023; venue: Advances in Service and Industrial Robotics; similarity: 0.439"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\":\"both_ok\",\"reason\":\"Crossref gives 2024 for issued/print/online publication and 2023 for the conference year. Thus both the lab year 2023 and the OpenAlex year 2024 are supported by real dates.\",\"evidence\":[\"C6\",\"C9\"]}"
+ ],
+ "answer": {
+  "verdict": "both_ok",
+  "reason": "Crossref gives 2024 for issued/print/online publication and 2023 for the conference year. Thus both the lab year 2023 and the OpenAlex year 2024 are supported by real dates.",
+  "evidence": [
+   "C6",
+   "C9"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1780,
+ "completion_tokens": 375,
+ "cost_usd": 0.000984,
+ "elapsed_seconds": 1.889,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "14"
+}

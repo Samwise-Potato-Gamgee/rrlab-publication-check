@@ -1,0 +1,6559 @@
+{
+ "query": "Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 659,
+   "db_response_time_ms": 96,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.) in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4408146401",
+    "doi": "https://doi.org/10.1109/icmla61862.2024.00086",
+    "title": "Implementation of Off-Road Panoptic-Segmentation Under Dynamic Lighting Conditions",
+    "display_name": "Implementation of Off-Road Panoptic-Segmentation Under Dynamic Lighting Conditions",
+    "alternate_titles": [],
+    "relevance_score": 395.1519,
+    "publication_year": 2024,
+    "publication_date": "2024-12-18",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4408146401",
+     "doi": "https://doi.org/10.1109/icmla61862.2024.00086"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/icmla61862.2024.00086",
+     "doi": "https://doi.org/10.1109/icmla61862.2024.00086",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/icmla61862.2024.00086",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306419645",
+      "display_name": "International Conference on Machine Learning and Applications",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2024 International Conference on Machine Learning and Applications (ICMLA)",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4408164238",
+      "display_name": "2024 International Conference on Machine Learning and Applications (ICMLA)",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4408146401",
+     "https://openalex.org/W4408164238"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5041571246",
+       "display_name": "Pankaj Deoli",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-0876-7367",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-0876-7367"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Pankaj Deoli",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0001-0876-7367",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5116498949",
+       "display_name": "Koushik Samudrala",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0002-0711-0045",
+       "observed_orcids": [
+        "https://orcid.org/0009-0002-0711-0045"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Koushik Samudrala",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau,Kaiserslautern,Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0002-0711-0045",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau,Kaiserslautern,Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5027711778",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4387152675",
+        "display_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karsten Berns",
+      "raw_affiliation_strings": [
+       "University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-9080-1404",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Kaiserslautern-Landau,Robotics Research Laboratory,Kaiserslautern,Germany",
+        "institution_ids": [
+         "https://openalex.org/I4387152675"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4387152675"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "591",
+     "last_page": "596"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10036",
+     "display_name": "Advanced Neural Network Applications",
+     "score": 0.9702000021934509,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10036",
+      "display_name": "Advanced Neural Network Applications",
+      "score": 0.9702000021934509,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11307",
+      "display_name": "Domain Adaptation and Few-Shot Learning",
+      "score": 0.009200000204145908,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11606",
+      "display_name": "Infrastructure Maintenance and Monitoring",
+      "score": 0.003800000064074993,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2205",
+       "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/panoptic-segmentation",
+      "display_name": "panoptic segmentation",
+      "score": 0.9580000042915344
+     },
+     {
+      "id": "https://openalex.org/keywords/off-road-environments",
+      "display_name": "off-road environments",
+      "score": 0.9729999899864197
+     },
+     {
+      "id": "https://openalex.org/keywords/dynamic-lighting-conditions",
+      "display_name": "dynamic lighting conditions",
+      "score": 0.7160000205039978
+     },
+     {
+      "id": "https://openalex.org/keywords/forest-imagery",
+      "display_name": "forest imagery",
+      "score": 0.4790000021457672
+     },
+     {
+      "id": "https://openalex.org/keywords/illumination-variation",
+      "display_name": "illumination variation",
+      "score": 0.6940000057220459
+     },
+     {
+      "id": "https://openalex.org/keywords/shadow-removal",
+      "display_name": "shadow removal",
+      "score": 0.984000027179718
+     },
+     {
+      "id": "https://openalex.org/keywords/exposure-correction",
+      "display_name": "exposure correction",
+      "score": 0.996999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/semantic-segmentation",
+      "display_name": "semantic segmentation",
+      "score": 0.367000013589859
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C138569888",
+      "wikidata": "https://www.wikidata.org/wiki/Q828310",
+      "display_name": "Panopticon",
+      "level": 3,
+      "score": 0.697763979434967
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.6722411513328552
+     },
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.588869035243988
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.5671464204788208
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.42835739254951477
+     },
+     {
+      "id": "https://openalex.org/C121684516",
+      "wikidata": "https://www.wikidata.org/wiki/Q7600677",
+      "display_name": "Computer graphics (images)",
+      "level": 1,
+      "score": 0.3756863474845886
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C94625758",
+      "wikidata": "https://www.wikidata.org/wiki/Q7163",
+      "display_name": "Politics",
+      "level": 2,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1109/icmla61862.2024.00086",
+      "doi": "https://doi.org/10.1109/icmla61862.2024.00086",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/icmla61862.2024.00086",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306419645",
+       "display_name": "International Conference on Machine Learning and Applications",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319808",
+       "host_organization_name": "Institute of Electrical and Electronics Engineers",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+       ],
+       "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+       ],
+       "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2024 International Conference on Machine Learning and Applications (ICMLA)",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [
+     {
+      "display_name": "Industry, innovation and infrastructure",
+      "id": "https://metadata.un.org/sdg/9",
+      "score": 0.4943999946117401
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 32,
+    "referenced_works": [
+     "https://openalex.org/W2108598243",
+     "https://openalex.org/W2150066425",
+     "https://openalex.org/W2340897893",
+     "https://openalex.org/W2565639579",
+     "https://openalex.org/W2600777408",
+     "https://openalex.org/W2740832349",
+     "https://openalex.org/W2765757095",
+     "https://openalex.org/W2891601902",
+     "https://openalex.org/W2910628332",
+     "https://openalex.org/W2911831070",
+     "https://openalex.org/W2923942255",
+     "https://openalex.org/W2946948417",
+     "https://openalex.org/W2963014378",
+     "https://openalex.org/W2965182628",
+     "https://openalex.org/W2979971912",
+     "https://openalex.org/W2988473009",
+     "https://openalex.org/W3014826928",
+     "https://openalex.org/W3035186733",
+     "https://openalex.org/W3082357788",
+     "https://openalex.org/W3097065222",
+     "https://openalex.org/W3115608773",
+     "https://openalex.org/W3170410843",
+     "https://openalex.org/W3205665319",
+     "https://openalex.org/W3211671711",
+     "https://openalex.org/W4283367582",
+     "https://openalex.org/W4312650415",
+     "https://openalex.org/W4316669372",
+     "https://openalex.org/W4319300098",
+     "https://openalex.org/W4382240787",
+     "https://openalex.org/W4385656327",
+     "https://openalex.org/W4401018620",
+     "https://openalex.org/W7124301488"
+    ],
+    "related_works": [
+     "https://openalex.org/W3136565507",
+     "https://openalex.org/W4404035429",
+     "https://openalex.org/W4401018620",
+     "https://openalex.org/W4417300047",
+     "https://openalex.org/W4383748012",
+     "https://openalex.org/W4402571348",
+     "https://openalex.org/W4385800776",
+     "https://openalex.org/W3115608773",
+     "https://openalex.org/W3181126643",
+     "https://openalex.org/W4413697044"
+    ],
+    "abstract_inverted_index": {
+     "Understanding": [
+      0
+     ],
+     "off-road": [
+      1,
+      27,
+      47
+     ],
+     "environments,": [
+      2
+     ],
+     "especially": [
+      3
+     ],
+     "forests,": [
+      4
+     ],
+     "is": [
+      5,
+      50,
+      122
+     ],
+     "a": [
+      6,
+      45,
+      84
+     ],
+     "challenging": [
+      7
+     ],
+     "problem": [
+      8,
+      67
+     ],
+     "in": [
+      9,
+      60
+     ],
+     "computer": [
+      10
+     ],
+     "vision": [
+      11
+     ],
+     "due": [
+      12
+     ],
+     "to": [
+      13,
+      89,
+      98
+     ],
+     "factors": [
+      14
+     ],
+     "including": [
+      15
+     ],
+     "illumination,": [
+      16
+     ],
+     "features": [
+      17
+     ],
+     "extraction": [
+      18,
+      95
+     ],
+     "and": [
+      19,
+      53,
+      114,
+      120
+     ],
+     "ambiguity.": [
+      20
+     ],
+     "This": [
+      21
+     ],
+     "work": [
+      22
+     ],
+     "aims": [
+      23
+     ],
+     "at": [
+      24,
+      124
+     ],
+     "analysing": [
+      25
+     ],
+     "the": [
+      26,
+      38,
+      66,
+      91,
+      100
+     ],
+     "environments": [
+      28
+     ],
+     "by": [
+      29,
+      103
+     ],
+     "implementing": [
+      30
+     ],
+     "Panoptic": [
+      31,
+      48
+     ],
+     "segmentation": [
+      32
+     ],
+     "(PS)": [
+      33
+     ],
+     "architecture": [
+      34
+     ],
+     "taking": [
+      35
+     ],
+     "into": [
+      36
+     ],
+     "consideration": [
+      37
+     ],
+     "dynamic": [
+      39
+     ],
+     "lighting": [
+      40,
+      105
+     ],
+     "conditions.": [
+      41,
+      63,
+      106
+     ],
+     "To": [
+      42,
+      64
+     ],
+     "assist": [
+      43
+     ],
+     "this,": [
+      44
+     ],
+     "novel": [
+      46
+     ],
+     "dataset": [
+      49,
+      121
+     ],
+     "also": [
+      51,
+      97
+     ],
+     "presented": [
+      52
+     ],
+     "consists": [
+      54
+     ],
+     "of": [
+      55,
+      68,
+      93
+     ],
+     "285": [
+      56
+     ],
+     "annotated": [
+      57
+     ],
+     "forestry": [
+      58
+     ],
+     "images": [
+      59
+     ],
+     "varying": [
+      61,
+      104
+     ],
+     "illumination": [
+      62,
+      69
+     ],
+     "handle": [
+      65
+     ],
+     "variations,": [
+      70
+     ],
+     "Shadow-removal/exposure": [
+      71
+     ],
+     "correction": [
+      72,
+      81
+     ],
+     "techniques": [
+      73,
+      82
+     ],
+     "are": [
+      74,
+      109
+     ],
+     "further": [
+      75,
+      110
+     ],
+     "experimented": [
+      76
+     ],
+     "with.": [
+      77
+     ],
+     "We": [
+      78
+     ],
+     "include": [
+      79
+     ],
+     "these": [
+      80
+     ],
+     "as": [
+      83
+     ],
+     "preprocessing": [
+      85
+     ],
+     "step": [
+      86
+     ],
+     "not": [
+      87
+     ],
+     "only": [
+      88
+     ],
+     "improve": [
+      90
+     ],
+     "quality": [
+      92
+     ],
+     "feature": [
+      94
+     ],
+     "but": [
+      96
+     ],
+     "reduce": [
+      99
+     ],
+     "ambiguity": [
+      101
+     ],
+     "caused": [
+      102
+     ],
+     "The": [
+      107,
+      117
+     ],
+     "experiments": [
+      108
+     ],
+     "supported": [
+      111
+     ],
+     "with": [
+      112
+     ],
+     "qualitative": [
+      113
+     ],
+     "quantitative": [
+      115
+     ],
+     "analysis.": [
+      116
+     ],
+     "source": [
+      118
+     ],
+     "code": [
+      119
+     ],
+     "available": [
+      123
+     ],
+     "github.": [
+      125
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4408146401",
+    "counts_by_year": [],
+    "updated_date": "2026-12-07T08:38:52.554165",
+    "created_date": "2025-03-05T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4413966864",
+    "doi": "https://doi.org/10.1109/tase.2025.3605753",
+    "title": "Robustness of Panoptic Segmentation for Degraded Automotive Cameras Data",
+    "display_name": "Robustness of Panoptic Segmentation for Degraded Automotive Cameras Data",
+    "alternate_titles": [],
+    "relevance_score": 46.704018,
+    "publication_year": 2025,
+    "publication_date": "2025-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W4413966864",
+     "doi": "https://doi.org/10.1109/tase.2025.3605753",
+     "arxiv": "https://arxiv.org/abs/2402.15469"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/tase.2025.3605753",
+     "doi": "https://doi.org/10.1109/tase.2025.3605753",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/tase.2025.3605753",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S34881539",
+      "display_name": "IEEE Transactions on Automation Science and Engineering",
+      "issn_l": "1545-5955",
+      "issn": [
+       "1545-5955",
+       "1558-3783"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "ccf-b",
+       "cwts-core",
+       "dongbi-c",
+       "jufo-2",
+       "ki-jl-1",
+       "norway-1",
+       "poland-140",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "IEEE Transactions on Automation Science and Engineering",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4413966864"
+    ],
+    "child_works_count": 1,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "crossref",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://arxiv.org/pdf/2402.15469",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5107520559",
+       "display_name": "Yiting Wang",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1268-0168",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1268-0168"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I39555362",
+        "display_name": "University of Warwick",
+        "ror": "https://ror.org/01a77tt86",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Yiting Wang",
+      "raw_affiliation_strings": [
+       "University of Warwick (WMG), Coventry, U.K",
+       "WMG, University of Warwick, U.K"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-1268-0168",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Warwick (WMG), Coventry, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       },
+       {
+        "raw_affiliation_string": "WMG, University of Warwick, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5015454654",
+       "display_name": "Haonan Zhao",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0001-6263-0847",
+       "observed_orcids": [
+        "https://orcid.org/0009-0001-6263-0847"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I39555362",
+        "display_name": "University of Warwick",
+        "ror": "https://ror.org/01a77tt86",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Haonan Zhao",
+      "raw_affiliation_strings": [
+       "University of Warwick (WMG), Coventry, U.K",
+       "WMG, University of Warwick, U.K"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0001-6263-0847",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Warwick (WMG), Coventry, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       },
+       {
+        "raw_affiliation_string": "WMG, University of Warwick, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5093315675",
+       "display_name": "Daniel Gummadi",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0006-7637-3120",
+       "observed_orcids": [
+        "https://orcid.org/0009-0006-7637-3120"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I39555362",
+        "display_name": "University of Warwick",
+        "ror": "https://ror.org/01a77tt86",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Daniel Gummadi",
+      "raw_affiliation_strings": [
+       "University of Warwick (WMG), Coventry, U.K",
+       "WMG, University of Warwick, U.K"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Warwick (WMG), Coventry, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       },
+       {
+        "raw_affiliation_string": "WMG, University of Warwick, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5068530392",
+       "display_name": "Mehrdad Dianati",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-5119-4499",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-5119-4499",
+        "https://orcid.org/0009-0001-6971-0348"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I39555362",
+        "display_name": "University of Warwick",
+        "ror": "https://ror.org/01a77tt86",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mehrdad Dianati",
+      "raw_affiliation_strings": [
+       "University of Warwick (WMG), Coventry, U.K",
+       "WMG, University of Warwick, U.K"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-5119-4499",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Warwick (WMG), Coventry, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       },
+       {
+        "raw_affiliation_string": "WMG, University of Warwick, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5087052285",
+       "display_name": "Kurt Debattista",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2982-5199",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2982-5199"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I166337079",
+        "display_name": "Queen Mary University of London",
+        "ror": "https://ror.org/026zzn846",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I166337079"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I39555362",
+        "display_name": "University of Warwick",
+        "ror": "https://ror.org/01a77tt86",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Kurt Debattista",
+      "raw_affiliation_strings": [
+       "School of Engineering and Materials Science, Queen Mary University of London, London, U.K",
+       "WMG, University of Warwick, U.K"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0003-2982-5199",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Engineering and Materials Science, Queen Mary University of London, London, U.K",
+        "institution_ids": [
+         "https://openalex.org/I166337079"
+        ]
+       },
+       {
+        "raw_affiliation_string": "WMG, University of Warwick, U.K",
+        "institution_ids": [
+         "https://openalex.org/I39555362"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5032382943",
+       "display_name": "Valentina Donzella",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3408-6135",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3408-6135"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I166337079",
+        "display_name": "Queen Mary University of London",
+        "ror": "https://ror.org/026zzn846",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I124357947",
+         "https://openalex.org/I166337079"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Valentina Donzella",
+      "raw_affiliation_strings": [
+       "School of Engineering and Materials Science, Queen Mary University of London, London, U.K",
+       "School of Engineering and Materials Science, Queen Mary University of London, U.K"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Engineering and Materials Science, Queen Mary University of London, London, U.K",
+        "institution_ids": [
+         "https://openalex.org/I166337079"
+        ]
+       },
+       {
+        "raw_affiliation_string": "School of Engineering and Materials Science, Queen Mary University of London, U.K",
+        "institution_ids": [
+         "https://openalex.org/I166337079"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5107520559"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I39555362"
+    ],
+    "apc_list": {
+     "value": 2645,
+     "currency": "USD",
+     "value_usd": 2645
+    },
+    "apc_paid": null,
+    "fwci": 1.8393,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 12,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.86290267,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 95,
+     "max": 96
+    },
+    "biblio": {
+     "volume": "22",
+     "issue": null,
+     "first_page": "21020",
+     "last_page": "21032"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10036",
+     "display_name": "Advanced Neural Network Applications",
+     "score": 0.9639000296592712,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10036",
+      "display_name": "Advanced Neural Network Applications",
+      "score": 0.9639000296592712,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11165",
+      "display_name": "Image and Video Quality Assessment",
+      "score": 0.00559999980032444,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11019",
+      "display_name": "Image Enhancement Techniques",
+      "score": 0.005499999970197678,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/panoptic-segmentation",
+      "display_name": "panoptic segmentation",
+      "score": 0.9990000128746033
+     },
+     {
+      "id": "https://openalex.org/keywords/image-quality-assessment",
+      "display_name": "image quality assessment",
+      "score": 0.8450000286102295
+     },
+     {
+      "id": "https://openalex.org/keywords/image-restoration",
+      "display_name": "image restoration",
+      "score": 0.7120000123977661
+     },
+     {
+      "id": "https://openalex.org/keywords/autonomous-driving-perception",
+      "display_name": "autonomous driving perception",
+      "score": 0.7929999828338623
+     },
+     {
+      "id": "https://openalex.org/keywords/robustness-analysis",
+      "display_name": "robustness analysis",
+      "score": 0.574999988079071
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C63479239",
+      "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+      "display_name": "Robustness (evolution)",
+      "level": 3,
+      "score": 0.7927647829055786
+     },
+     {
+      "id": "https://openalex.org/C526921623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190117",
+      "display_name": "Automotive industry",
+      "level": 2,
+      "score": 0.6729384064674377
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.6333958506584167
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5994255542755127
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.5558950901031494
+     },
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.4919004440307617
+     },
+     {
+      "id": "https://openalex.org/C124504099",
+      "wikidata": "https://www.wikidata.org/wiki/Q56933",
+      "display_name": "Image segmentation",
+      "level": 3,
+      "score": 0.45881539583206177
+     },
+     {
+      "id": "https://openalex.org/C196467688",
+      "wikidata": "https://www.wikidata.org/wiki/Q1851985",
+      "display_name": "Telerobotics",
+      "level": 4,
+      "score": 0.42079809308052063
+     },
+     {
+      "id": "https://openalex.org/C79403827",
+      "wikidata": "https://www.wikidata.org/wiki/Q3988",
+      "display_name": "Real-time computing",
+      "level": 1,
+      "score": 0.3375561833381653
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.3366836607456207
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.28874439001083374
+     },
+     {
+      "id": "https://openalex.org/C19966478",
+      "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+      "display_name": "Mobile robot",
+      "level": 3,
+      "score": 0.2583059072494507
+     },
+     {
+      "id": "https://openalex.org/C55493867",
+      "wikidata": "https://www.wikidata.org/wiki/Q7094",
+      "display_name": "Biochemistry",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C104317684",
+      "wikidata": "https://www.wikidata.org/wiki/Q7187",
+      "display_name": "Gene",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C146978453",
+      "wikidata": "https://www.wikidata.org/wiki/Q3798668",
+      "display_name": "Aerospace engineering",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C185592680",
+      "wikidata": "https://www.wikidata.org/wiki/Q2329",
+      "display_name": "Chemistry",
+      "level": 0,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.1109/tase.2025.3605753",
+      "doi": "https://doi.org/10.1109/tase.2025.3605753",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/tase.2025.3605753",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S34881539",
+       "display_name": "IEEE Transactions on Automation Science and Engineering",
+       "issn_l": "1545-5955",
+       "issn": [
+        "1545-5955",
+        "1558-3783"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "ccf-b",
+        "cwts-core",
+        "dongbi-c",
+        "jufo-2",
+        "ki-jl-1",
+        "norway-1",
+        "poland-140",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310319808",
+       "host_organization_name": "Institute of Electrical and Electronics Engineers",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+       ],
+       "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "IEEE Transactions on Automation Science and Engineering",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:wrap.warwick.ac.uk:193080",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/TASE.2025.3605753",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306400665",
+       "display_name": "Warwick Research Archive Portal (University of Warwick)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I39555362",
+       "host_organization_name": "University of Warwick",
+       "host_organization_lineage": [
+        "https://openalex.org/I39555362"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "acceptedVersion",
+      "is_accepted": true,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:2402.15469",
+      "doi": "https://doi.org/10.48550/arxiv.2402.15469",
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/2402.15469",
+      "pdf_url": "https://arxiv.org/pdf/2402.15469",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:arXiv.org:2402.15469",
+     "doi": "https://doi.org/10.48550/arxiv.2402.15469",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2402.15469",
+     "pdf_url": "https://arxiv.org/pdf/2402.15469",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Industry, innovation and infrastructure",
+      "id": "https://metadata.un.org/sdg/9",
+      "score": 0.5378999710083008
+     }
+    ],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G4565646046",
+      "display_name": "Robust Automated Driving in Extreme Weather",
+      "funder_award_id": "101069576",
+      "funder_id": "https://openalex.org/F4320320300",
+      "funder_display_name": "European Commission"
+     },
+     {
+      "id": "https://openalex.org/G5997928585",
+      "display_name": "Robust Automated Driving in Extreme Weather (ROADVIEW)",
+      "funder_award_id": "10045139",
+      "funder_id": "https://openalex.org/F4320335087",
+      "funder_display_name": "Innovate UK"
+     },
+     {
+      "id": "https://openalex.org/G9000577157",
+      "display_name": "Robust Automated Driving in Extreme Weather",
+      "funder_award_id": "22.00123",
+      "funder_id": "https://openalex.org/F4320335238",
+      "funder_display_name": "Staatssekretariat für Bildung, Forschung und Innovation"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320320300",
+      "display_name": "European Commission",
+      "ror": "https://ror.org/00k4n6c32"
+     },
+     {
+      "id": "https://openalex.org/F4320329183",
+      "display_name": "High Value Manufacturing Catapult",
+      "ror": "https://ror.org/03vbj2a93"
+     },
+     {
+      "id": "https://openalex.org/F4320335087",
+      "display_name": "Innovate UK",
+      "ror": "https://ror.org/05ar5fy68"
+     },
+     {
+      "id": "https://openalex.org/F4320335238",
+      "display_name": "Staatssekretariat für Bildung, Forschung und Innovation",
+      "ror": "https://ror.org/00mt8k932"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4413966864.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4413966864.grobid-xml"
+    },
+    "referenced_works_count": 87,
+    "referenced_works": [
+     "https://openalex.org/W1965572510",
+     "https://openalex.org/W1982471090",
+     "https://openalex.org/W2102166818",
+     "https://openalex.org/W2133665775",
+     "https://openalex.org/W2141983208",
+     "https://openalex.org/W2150734399",
+     "https://openalex.org/W2340897893",
+     "https://openalex.org/W2397830550",
+     "https://openalex.org/W2727431395",
+     "https://openalex.org/W2748021867",
+     "https://openalex.org/W2748263833",
+     "https://openalex.org/W2767621168",
+     "https://openalex.org/W2798040152",
+     "https://openalex.org/W2887964057",
+     "https://openalex.org/W2893333553",
+     "https://openalex.org/W2894903065",
+     "https://openalex.org/W2896112403",
+     "https://openalex.org/W2905631704",
+     "https://openalex.org/W2910628332",
+     "https://openalex.org/W2911831070",
+     "https://openalex.org/W2921469264",
+     "https://openalex.org/W2925148167",
+     "https://openalex.org/W2940453295",
+     "https://openalex.org/W2946948417",
+     "https://openalex.org/W2954171777",
+     "https://openalex.org/W2961540362",
+     "https://openalex.org/W2962785568",
+     "https://openalex.org/W2962793481",
+     "https://openalex.org/W2963981733",
+     "https://openalex.org/W2964981172",
+     "https://openalex.org/W2965182628",
+     "https://openalex.org/W2966493829",
+     "https://openalex.org/W2967767914",
+     "https://openalex.org/W3000673855",
+     "https://openalex.org/W3014826928",
+     "https://openalex.org/W3033020497",
+     "https://openalex.org/W3034214559",
+     "https://openalex.org/W3034355852",
+     "https://openalex.org/W3035564946",
+     "https://openalex.org/W3084274556",
+     "https://openalex.org/W3090773703",
+     "https://openalex.org/W3103549414",
+     "https://openalex.org/W3138516171",
+     "https://openalex.org/W3138808092",
+     "https://openalex.org/W3158147101",
+     "https://openalex.org/W3162784696",
+     "https://openalex.org/W3168649818",
+     "https://openalex.org/W3170410843",
+     "https://openalex.org/W3180659539",
+     "https://openalex.org/W3186875255",
+     "https://openalex.org/W3194523157",
+     "https://openalex.org/W3197579076",
+     "https://openalex.org/W3201952986",
+     "https://openalex.org/W3208565045",
+     "https://openalex.org/W3209440272",
+     "https://openalex.org/W3209519737",
+     "https://openalex.org/W3215985143",
+     "https://openalex.org/W4214507781",
+     "https://openalex.org/W4226069476",
+     "https://openalex.org/W4283066310",
+     "https://openalex.org/W4286982960",
+     "https://openalex.org/W4309030581",
+     "https://openalex.org/W4312339847",
+     "https://openalex.org/W4312443924",
+     "https://openalex.org/W4312845047",
+     "https://openalex.org/W4313039600",
+     "https://openalex.org/W4366149348",
+     "https://openalex.org/W4377826014",
+     "https://openalex.org/W4382468166",
+     "https://openalex.org/W4383108450",
+     "https://openalex.org/W4386071535",
+     "https://openalex.org/W4386071839",
+     "https://openalex.org/W4386075633",
+     "https://openalex.org/W4386076667",
+     "https://openalex.org/W4386523095",
+     "https://openalex.org/W4386766592",
+     "https://openalex.org/W4388900675",
+     "https://openalex.org/W4391053327",
+     "https://openalex.org/W4391741775",
+     "https://openalex.org/W4391770563",
+     "https://openalex.org/W4396817470",
+     "https://openalex.org/W4398138244",
+     "https://openalex.org/W4402767054",
+     "https://openalex.org/W4402808322",
+     "https://openalex.org/W4406322056",
+     "https://openalex.org/W4409349224",
+     "https://openalex.org/W7075692159"
+    ],
+    "related_works": [
+     "https://openalex.org/W4391770563",
+     "https://openalex.org/W4320736467",
+     "https://openalex.org/W4312339847",
+     "https://openalex.org/W4400644924",
+     "https://openalex.org/W3134289603",
+     "https://openalex.org/W4382319283",
+     "https://openalex.org/W7223368280",
+     "https://openalex.org/W3097513885",
+     "https://openalex.org/W6928578477"
+    ],
+    "abstract_inverted_index": {
+     "Precise": [
+      0
+     ],
+     "situational": [
+      1
+     ],
+     "awareness": [
+      2
+     ],
+     "is": [
+      3,
+      28
+     ],
+     "essential": [
+      4
+     ],
+     "for": [
+      5,
+      86,
+      122,
+      216
+     ],
+     "the": [
+      6,
+      80,
+      214
+     ],
+     "safe": [
+      7
+     ],
+     "deployment": [
+      8
+     ],
+     "of": [
+      9,
+      62,
+      82,
+      174
+     ],
+     "artificial": [
+      10
+     ],
+     "intelligence": [
+      11
+     ],
+     "in": [
+      12,
+      16
+     ],
+     "real-world": [
+      13,
+      182
+     ],
+     "applications,": [
+      14
+     ],
+     "particularly": [
+      15
+     ],
+     "assisted": [
+      17
+     ],
+     "and": [
+      18,
+      34,
+      39,
+      60,
+      124,
+      154,
+      176,
+      222
+     ],
+     "automated": [
+      19
+     ],
+     "driving": [
+      20
+     ],
+     "(AAD)": [
+      21
+     ],
+     "systems.": [
+      22
+     ],
+     "Among": [
+      23
+     ],
+     "perception": [
+      24
+     ],
+     "techniques,": [
+      25
+     ],
+     "panoptic": [
+      26,
+      47,
+      83
+     ],
+     "segmentation": [
+      27,
+      84,
+      134,
+      150,
+      156,
+      194,
+      211
+     ],
+     "a": [
+      29,
+      43,
+      57,
+      70,
+      75,
+      104,
+      171
+     ],
+     "promising": [
+      30
+     ],
+     "technique": [
+      31
+     ],
+     "to": [
+      32,
+      78
+     ],
+     "identify": [
+      33
+     ],
+     "categorise": [
+      35
+     ],
+     "objects,": [
+      36
+     ],
+     "impending": [
+      37
+     ],
+     "hazards,": [
+      38
+     ],
+     "drivable": [
+      40
+     ],
+     "space": [
+      41
+     ],
+     "at": [
+      42,
+      115
+     ],
+     "pixel": [
+      44
+     ],
+     "level.": [
+      45
+     ],
+     "While": [
+      46
+     ],
+     "quality": [
+      48,
+      95
+     ],
+     "might": [
+      49
+     ],
+     "be": [
+      50
+     ],
+     "affected": [
+      51
+     ],
+     "by": [
+      52,
+      68,
+      102
+     ],
+     "automotive": [
+      53,
+      87,
+      112
+     ],
+     "camera": [
+      54
+     ],
+     "data": [
+      55
+     ],
+     "quality,": [
+      56
+     ],
+     "comprehensive": [
+      58
+     ],
+     "understanding": [
+      59
+     ],
+     "modelling": [
+      61
+     ],
+     "their": [
+      63,
+      181
+     ],
+     "relationship": [
+      64
+     ],
+     "remains": [
+      65
+     ],
+     "underexplored.": [
+      66
+     ],
+     "Motivated": [
+      67
+     ],
+     "such": [
+      69,
+      188
+     ],
+     "need,": [
+      71
+     ],
+     "this": [
+      72
+     ],
+     "work": [
+      73
+     ],
+     "proposes": [
+      74
+     ],
+     "unifying": [
+      76
+     ],
+     "pipeline": [
+      77,
+      100
+     ],
+     "evaluate": [
+      79
+     ],
+     "robustness": [
+      81
+     ],
+     "models": [
+      85,
+      121,
+      160,
+      163
+     ],
+     "cameras,": [
+      88
+     ],
+     "correlating": [
+      89
+     ],
+     "it": [
+      90
+     ],
+     "with": [
+      91,
+      127,
+      193
+     ],
+     "8": [
+      92
+     ],
+     "traditional": [
+      93
+     ],
+     "image": [
+      94
+     ],
+     "metrics": [
+      96
+     ],
+     "(IQA).": [
+      97
+     ],
+     "The": [
+      98,
+      220
+     ],
+     "proposed": [
+      99
+     ],
+     "begins": [
+      101
+     ],
+     "generating": [
+      103
+     ],
+     "novel": [
+      105,
+      120
+     ],
+     "degraded": [
+      106
+     ],
+     "dataset,": [
+      107
+     ],
+     "D-Cityscapes+,": [
+      108
+     ],
+     "featuring": [
+      109
+     ],
+     "19": [
+      110
+     ],
+     "realistic": [
+      111
+     ],
+     "degradation": [
+      113
+     ],
+     "types": [
+      114
+     ],
+     "varying": [
+      116
+     ],
+     "severity": [
+      117
+     ],
+     "levels,": [
+      118
+     ],
+     "including": [
+      119
+     ],
+     "darkness": [
+      123
+     ],
+     "snowfall": [
+      125
+     ],
+     "conditions": [
+      126
+     ],
+     "veiling": [
+      128
+     ],
+     "effect.": [
+      129
+     ],
+     "Evaluations": [
+      130
+     ],
+     "on": [
+      131
+     ],
+     "14": [
+      132
+     ],
+     "state-of-the-art": [
+      133
+     ],
+     "model": [
+      135
+     ],
+     "backbones": [
+      136
+     ],
+     "yielded": [
+      137
+     ],
+     "key": [
+      138
+     ],
+     "insights:": [
+      139
+     ],
+     "1)": [
+      140
+     ],
+     "large-particle": [
+      141
+     ],
+     "degradations": [
+      142
+     ],
+     "(e.g.,": [
+      143
+     ],
+     "lens": [
+      144
+     ],
+     "droplets,": [
+      145
+     ],
+     "heavy": [
+      146
+     ],
+     "snow)": [
+      147
+     ],
+     "severely": [
+      148
+     ],
+     "degrade": [
+      149
+     ],
+     "performance,": [
+      151,
+      195
+     ],
+     "increasing": [
+      152
+     ],
+     "uncertainty": [
+      153
+     ],
+     "edge-concentrated": [
+      155
+     ],
+     "errors;": [
+      157
+     ],
+     "2)": [
+      158
+     ],
+     "Transformer-based": [
+      159
+     ],
+     "outperform": [
+      161
+     ],
+     "CNN": [
+      162
+     ],
+     "under": [
+      164
+     ],
+     "adverse": [
+      165
+     ],
+     "conditions;": [
+      166
+     ],
+     "however,": [
+      167
+     ],
+     "longer": [
+      168
+     ],
+     "processing": [
+      169
+     ],
+     "time,": [
+      170
+     ],
+     "higher": [
+      172
+     ],
+     "number": [
+      173
+     ],
+     "parameters,": [
+      175
+     ],
+     "computational": [
+      177
+     ],
+     "cost": [
+      178
+     ],
+     "are": [
+      179
+     ],
+     "limiting": [
+      180
+     ],
+     "deployment;": [
+      183
+     ],
+     "3)": [
+      184
+     ],
+     "frequency-based": [
+      185
+     ],
+     "IQA": [
+      186
+     ],
+     "metrics,": [
+      187
+     ],
+     "as": [
+      189,
+      197
+     ],
+     "CW-SSIM,": [
+      190
+     ],
+     "strongly": [
+      191
+     ],
+     "correlate": [
+      192
+     ],
+     "serving": [
+      196
+     ],
+     "reliable": [
+      198
+     ],
+     "predictive": [
+      199
+     ],
+     "tools.": [
+      200
+     ],
+     "4)": [
+      201
+     ],
+     "visual": [
+      202
+     ],
+     "enhancements": [
+      203
+     ],
+     "via": [
+      204
+     ],
+     "restoration": [
+      205,
+      218
+     ],
+     "do": [
+      206
+     ],
+     "not": [
+      207
+     ],
+     "coherently": [
+      208
+     ],
+     "benefit": [
+      209
+     ],
+     "downstream": [
+      210
+     ],
+     "tasks,": [
+      212
+     ],
+     "underscoring": [
+      213
+     ],
+     "need": [
+      215
+     ],
+     "perception-specific": [
+      217
+     ],
+     "techniques.": [
+      219
+     ],
+     "benchmark": [
+      221
+     ],
+     "code:https://github.com/Warwick-Jocelyn/BRPS.": [
+      223
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4413966864",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 10
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2025-09-04T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7155049984",
+    "doi": "https://doi.org/10.48550/arxiv.2604.16984",
+    "title": "Adverse-to-the-eXtreme Panoptic Segmentation: URVIS 2026 Study and Benchmark",
+    "display_name": "Adverse-to-the-eXtreme Panoptic Segmentation: URVIS 2026 Study and Benchmark",
+    "alternate_titles": [],
+    "relevance_score": 42.01813,
+    "publication_year": 2026,
+    "publication_date": "2026-04-18",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7155049984",
+     "doi": "https://doi.org/10.48550/arxiv.2604.16984",
+     "arxiv": "https://arxiv.org/abs/2604.16984"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:openaccess.thecvf.com:CVPR2026W/URVIS/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://openaccess.thecvf.com/content/CVPR2026W/URVIS/html/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper.html",
+     "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026W/URVIS/papers/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper.pdf",
+     "source": {
+      "id": "https://openalex.org/S4363607748",
+      "display_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "acceptedVersion",
+     "is_accepted": true,
+     "is_published": false,
+     "raw_source_name": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops",
+     "raw_type": "info:eu-repo/semantics/conferenceObject"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7155049984"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "arxiv",
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://openaccess.thecvf.com/content/CVPR2026W/URVIS/papers/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper.pdf",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5134151949",
+       "display_name": "Yiting Wang",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Wang, Yiting",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5134172803",
+       "display_name": "Nolwenn Peyratout",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Peyratout, Nolwenn",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5042057942",
+       "display_name": "Tim Brödermann",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Brodermann, Tim",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5134190053",
+       "display_name": "Jiahui Wang",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Wang, Jiahui",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5134120553",
+       "display_name": "Yusi Cao",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Cao, Yusi",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5126855931",
+       "display_name": "Michele Cazzola",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Cazzola, Michele",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5134126140",
+       "display_name": "Elie Tarassov",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Tarassov, Elie",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5134138536",
+       "display_name": "Takuya Kobayashi",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Kobayashi, Takuya",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5047960535",
+       "display_name": "Abderrahim Kasmi",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0918-6337",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0918-6337"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Kasmi, Abderrahim",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5038700866",
+       "display_name": "Guillaume Allibert",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4534-0338",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4534-0338"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Allibert, Guillaume",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5088809198",
+       "display_name": "Cédric Demonceaux",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6916-1273",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6916-1273"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Demonceaux, Cédric",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5127540861",
+       "display_name": "Valentina Donzella",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3408-6135",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3408-6135"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Donzella, Valentina",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5087052285",
+       "display_name": "Kurt Debattista",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2982-5199",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2982-5199"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Debattista, Kurt",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5052236177",
+       "display_name": "Radu Timofte",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1478-0402",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1478-0402"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Timofte, Radu",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5102023784",
+       "display_name": "Zongwei Wu",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7772-4152",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7772-4152",
+        "https://orcid.org/0009-0008-4568-0560"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Wu, Zongwei",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5058481699",
+       "display_name": "Christos Sakaridis",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1127-8887",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1127-8887"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Sakaridis, Christos",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "8346",
+     "last_page": "8354"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10036",
+     "display_name": "Advanced Neural Network Applications",
+     "score": 0.9560999870300293,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10036",
+      "display_name": "Advanced Neural Network Applications",
+      "score": 0.9560999870300293,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11099",
+      "display_name": "Autonomous Vehicle Technology and Safety",
+      "score": 0.020500000566244125,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2203",
+       "display_name": "Automotive Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10531",
+      "display_name": "Advanced Vision and Imaging",
+      "score": 0.004900000058114529,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/panoptic-segmentation",
+      "display_name": "panoptic segmentation",
+      "score": 0.9430000185966492
+     },
+     {
+      "id": "https://openalex.org/keywords/adverse-weather",
+      "display_name": "adverse weather",
+      "score": 0.8080000281333923
+     },
+     {
+      "id": "https://openalex.org/keywords/extreme-weather-events",
+      "display_name": "extreme weather events",
+      "score": 0.9539999961853027
+     },
+     {
+      "id": "https://openalex.org/keywords/multimodal-sensing",
+      "display_name": "multimodal sensing",
+      "score": 0.6320000290870667
+     },
+     {
+      "id": "https://openalex.org/keywords/lidar",
+      "display_name": "LiDAR",
+      "score": 0.9739999771118164
+     },
+     {
+      "id": "https://openalex.org/keywords/radar",
+      "display_name": "radar",
+      "score": 0.9649999737739563
+     },
+     {
+      "id": "https://openalex.org/keywords/event-cameras",
+      "display_name": "event cameras",
+      "score": 0.8889999985694885
+     },
+     {
+      "id": "https://openalex.org/keywords/benchmark",
+      "display_name": "benchmark",
+      "score": 0.5849999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/robust-segmentation",
+      "display_name": "robust segmentation",
+      "score": 0.414000004529953
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C138569888",
+      "wikidata": "https://www.wikidata.org/wiki/Q828310",
+      "display_name": "Panopticon",
+      "level": 3,
+      "score": 0.9146999716758728
+     },
+     {
+      "id": "https://openalex.org/C185798385",
+      "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+      "display_name": "Benchmark (surveying)",
+      "level": 2,
+      "score": 0.8349999785423279
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.6281999945640564
+     },
+     {
+      "id": "https://openalex.org/C176217482",
+      "wikidata": "https://www.wikidata.org/wiki/Q860554",
+      "display_name": "Metric (unit)",
+      "level": 2,
+      "score": 0.6014999747276306
+     },
+     {
+      "id": "https://openalex.org/C126042441",
+      "wikidata": "https://www.wikidata.org/wiki/Q1324888",
+      "display_name": "Frame (networking)",
+      "level": 2,
+      "score": 0.576200008392334
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.5051000118255615
+     },
+     {
+      "id": "https://openalex.org/C2779662365",
+      "wikidata": "https://www.wikidata.org/wiki/Q5416694",
+      "display_name": "Event (particle physics)",
+      "level": 2,
+      "score": 0.46959999203681946
+     },
+     {
+      "id": "https://openalex.org/C189430467",
+      "wikidata": "https://www.wikidata.org/wiki/Q7293293",
+      "display_name": "Ranking (information retrieval)",
+      "level": 2,
+      "score": 0.4147999882698059
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.400299996137619
+     },
+     {
+      "id": "https://openalex.org/C2779530757",
+      "wikidata": "https://www.wikidata.org/wiki/Q1207505",
+      "display_name": "Quality (philosophy)",
+      "level": 2,
+      "score": 0.3725000023841858
+     },
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.2989000082015991
+     },
+     {
+      "id": "https://openalex.org/C124101348",
+      "wikidata": "https://www.wikidata.org/wiki/Q172491",
+      "display_name": "Data mining",
+      "level": 1,
+      "score": 0.26739999651908875
+     },
+     {
+      "id": "https://openalex.org/C94915269",
+      "wikidata": "https://www.wikidata.org/wiki/Q1834857",
+      "display_name": "Detector",
+      "level": 2,
+      "score": 0.25200000405311584
+     },
+     {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.2515999972820282
+     },
+     {
+      "id": "https://openalex.org/C82990744",
+      "wikidata": "https://www.wikidata.org/wiki/Q166194",
+      "display_name": "RGB color model",
+      "level": 2,
+      "score": 0.25119999051094055
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "pmh:oai:openaccess.thecvf.com:CVPR2026W/URVIS/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://openaccess.thecvf.com/content/CVPR2026W/URVIS/html/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026W/URVIS/papers/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper.pdf",
+      "source": {
+       "id": "https://openalex.org/S4363607748",
+       "display_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319808",
+       "host_organization_name": "Institute of Electrical and Electronics Engineers",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+       ],
+       "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+       ],
+       "type": "conference"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "acceptedVersion",
+      "is_accepted": true,
+      "is_published": false,
+      "raw_source_name": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops",
+      "raw_type": "info:eu-repo/semantics/conferenceObject"
+     },
+     {
+      "id": "pmh:oai:arXiv.org:2604.16984",
+      "doi": "https://doi.org/10.48550/arxiv.2604.16984",
+      "is_oa": true,
+      "landing_page_url": "https://arxiv.org/abs/2604.16984",
+      "pdf_url": "https://arxiv.org/pdf/2604.16984",
+      "source": {
+       "id": "https://openalex.org/S4306400194",
+       "display_name": "arXiv",
+       "issn_l": "2331-8422",
+       "issn": [
+        "2331-8422"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I4402554005",
+       "host_organization_name": "arXiv",
+       "host_organization_lineage": [
+        "https://openalex.org/I4402554005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:openaccess.thecvf.com:CVPR2026W/URVIS/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://openaccess.thecvf.com/content/CVPR2026W/URVIS/html/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper.html",
+     "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026W/URVIS/papers/Wang_Adverse-to-the-eXtreme_Panoptic_Segmentation_URVIS_2026_Study_and_Benchmark_CVPRW_2026_paper.pdf",
+     "source": {
+      "id": "https://openalex.org/S4363607748",
+      "display_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": "other-oa",
+     "license_id": "https://openalex.org/licenses/other-oa",
+     "version": "acceptedVersion",
+     "is_accepted": true,
+     "is_published": false,
+     "raw_source_name": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops",
+     "raw_type": "info:eu-repo/semantics/conferenceObject"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7155049984.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7155049984.grobid-xml"
+    },
+    "referenced_works_count": 15,
+    "referenced_works": [
+     "https://openalex.org/W2760103357",
+     "https://openalex.org/W2798040152",
+     "https://openalex.org/W3034355852",
+     "https://openalex.org/W3180659539",
+     "https://openalex.org/W4226069476",
+     "https://openalex.org/W4283462007",
+     "https://openalex.org/W4386071535",
+     "https://openalex.org/W4386071839",
+     "https://openalex.org/W4386075819",
+     "https://openalex.org/W4391770563",
+     "https://openalex.org/W4404534453",
+     "https://openalex.org/W4406983313",
+     "https://openalex.org/W4413966864",
+     "https://openalex.org/W7125648642",
+     "https://openalex.org/W7220729823"
+    ],
+    "related_works": [
+     "https://openalex.org/W4320736467",
+     "https://openalex.org/W3216610038",
+     "https://openalex.org/W7162132545",
+     "https://openalex.org/W4407729341",
+     "https://openalex.org/W4399554882",
+     "https://openalex.org/W7223084703",
+     "https://openalex.org/W4380093870",
+     "https://openalex.org/W3108527767",
+     "https://openalex.org/W4413966864",
+     "https://openalex.org/W7160198856"
+    ],
+    "abstract_inverted_index": {
+     "This": [
+      0
+     ],
+     "paper": [
+      1
+     ],
+     "presents": [
+      2
+     ],
+     "the": [
+      3,
+      6,
+      15,
+      33,
+      41,
+      72,
+      87,
+      94,
+      97
+     ],
+     "report": [
+      4
+     ],
+     "of": [
+      5,
+      18,
+      96
+     ],
+     "URVIS": [
+      7
+     ],
+     "2026": [
+      8
+     ],
+     "challenge": [
+      9,
+      17,
+      37,
+      88
+     ],
+     "on": [
+      10,
+      40
+     ],
+     "adverse-to-extreme": [
+      11,
+      51
+     ],
+     "panoptic": [
+      12,
+      48,
+      110
+     ],
+     "segmentation.": [
+      13,
+      111
+     ],
+     "As": [
+      14
+     ],
+     "first": [
+      16
+     ],
+     "its": [
+      19
+     ],
+     "kind,": [
+      20
+     ],
+     "it": [
+      21
+     ],
+     "attracted": [
+      22
+     ],
+     "17": [
+      23
+     ],
+     "registered": [
+      24
+     ],
+     "participants": [
+      25
+     ],
+     "and": [
+      26,
+      59,
+      69,
+      90,
+      100,
+      104
+     ],
+     "47": [
+      27
+     ],
+     "submissions,": [
+      28
+     ],
+     "with": [
+      29
+     ],
+     "4": [
+      30
+     ],
+     "teams": [
+      31
+     ],
+     "reaching": [
+      32
+     ],
+     "final": [
+      34
+     ],
+     "phase.": [
+      35
+     ],
+     "The": [
+      36
+     ],
+     "is": [
+      38,
+      67
+     ],
+     "based": [
+      39
+     ],
+     "MUSES": [
+      42
+     ],
+     "dataset,": [
+      43
+     ],
+     "a": [
+      44
+     ],
+     "multi-sensor": [
+      45
+     ],
+     "benchmark": [
+      46,
+      91
+     ],
+     "for": [
+      47,
+      76,
+      107
+     ],
+     "segmentation": [
+      49
+     ],
+     "in": [
+      50
+     ],
+     "weather,": [
+      52
+     ],
+     "including": [
+      53
+     ],
+     "RGB": [
+      54
+     ],
+     "frame": [
+      55
+     ],
+     "camera,": [
+      56
+     ],
+     "LiDAR,": [
+      57
+     ],
+     "radar,": [
+      58
+     ],
+     "event": [
+      60
+     ],
+     "camera": [
+      61
+     ],
+     "data.": [
+      62
+     ],
+     "Weighted": [
+      63
+     ],
+     "Panoptic": [
+      64
+     ],
+     "Quality": [
+      65
+     ],
+     "(wPQ)": [
+      66
+     ],
+     "designed": [
+      68
+     ],
+     "adopted": [
+      70
+     ],
+     "as": [
+      71
+     ],
+     "official": [
+      73
+     ],
+     "ranking": [
+      74
+     ],
+     "metric": [
+      75
+     ],
+     "fair": [
+      77
+     ],
+     "evaluation": [
+      78
+     ],
+     "across": [
+      79
+     ],
+     "weather": [
+      80
+     ],
+     "conditions.": [
+      81
+     ],
+     "In": [
+      82
+     ],
+     "this": [
+      83
+     ],
+     "report,": [
+      84
+     ],
+     "we": [
+      85
+     ],
+     "summarise": [
+      86
+     ],
+     "setting": [
+      89
+     ],
+     "results,": [
+      92
+     ],
+     "analyse": [
+      93
+     ],
+     "performance": [
+      95
+     ],
+     "submitted": [
+      98
+     ],
+     "methods,": [
+      99
+     ],
+     "discuss": [
+      101
+     ],
+     "current": [
+      102
+     ],
+     "progress": [
+      103
+     ],
+     "remaining": [
+      105
+     ],
+     "challenges": [
+      106
+     ],
+     "robust": [
+      108
+     ],
+     "multimodal": [
+      109
+     ],
+     "Link:": [
+      112
+     ],
+     "https://urvis-workshop.github.io/challenge-Muses.html": [
+      113
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155049984",
+    "counts_by_year": [],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2026-04-22T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7204517529",
+    "doi": "https://doi.org/10.1016/j.aej.2026.08.009",
+    "title": "UAV-PanoSeg: A large-scale dual-modality benchmark for UAV-based panoptic segmentation",
+    "display_name": "UAV-PanoSeg: A large-scale dual-modality benchmark for UAV-based panoptic segmentation",
+    "alternate_titles": [],
+    "relevance_score": 39.26541,
+    "publication_year": 2026,
+    "publication_date": "2026-08-28",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7204517529",
+     "doi": "https://doi.org/10.1016/j.aej.2026.08.009"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1016/j.aej.2026.08.009",
+     "doi": "https://doi.org/10.1016/j.aej.2026.08.009",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.aej.2026.08.009",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S111001682600462X/pdf",
+     "source": {
+      "id": "https://openalex.org/S2764413287",
+      "display_name": "Alexandria Engineering Journal",
+      "issn_l": "1110-0168",
+      "issn": [
+       "1110-0168",
+       "2090-2670"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Alexandria Engineering Journal",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7204517529"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://www.sciencedirect.com/science/article/pii/S111001682600462X/pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5147990934",
+       "display_name": "Falak Niaz",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0000-9064-1618",
+       "observed_orcids": [
+        "https://orcid.org/0009-0000-9064-1618"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I110273157",
+        "display_name": "Kookmin University",
+        "ror": "https://ror.org/0049erg63",
+        "country_code": "KR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I110273157"
+        ]
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       }
+      ],
+      "raw_author_name": "Falak Niaz",
+      "raw_affiliation_strings": [
+       "Department of Electronics Engineering, Kookmin University, Jeongneung-ro 77, Seongbuk-gu, 02707, Seoul, Republic of Korea"
+      ],
+      "raw_orcid": "https://orcid.org/0009-0000-9064-1618",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Electronics Engineering, Kookmin University, Jeongneung-ro 77, Seongbuk-gu, 02707, Seoul, Republic of Korea",
+        "institution_ids": [
+         "https://openalex.org/I110273157"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5012702248",
+       "display_name": "Ida Bagus Krishna Yoga Utama",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9926-9020",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9926-9020"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I110273157",
+        "display_name": "Kookmin University",
+        "ror": "https://ror.org/0049erg63",
+        "country_code": "KR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I110273157"
+        ]
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/data-curation",
+        "display_name": "Data curation"
+       }
+      ],
+      "raw_author_name": "Ida Bagus Krishna Yoga Utama",
+      "raw_affiliation_strings": [
+       "Department of Electronics Engineering, Kookmin University, Jeongneung-ro 77, Seongbuk-gu, 02707, Seoul, Republic of Korea"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Electronics Engineering, Kookmin University, Jeongneung-ro 77, Seongbuk-gu, 02707, Seoul, Republic of Korea",
+        "institution_ids": [
+         "https://openalex.org/I110273157"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5057555914",
+       "display_name": "Su Mon Ko",
+       "type": null,
+       "orcid": "https://orcid.org/0009-0007-9075-9182",
+       "observed_orcids": [
+        "https://orcid.org/0009-0007-9075-9182"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I110273157",
+        "display_name": "Kookmin University",
+        "ror": "https://ror.org/0049erg63",
+        "country_code": "KR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I110273157"
+        ]
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Su Mon Ko",
+      "raw_affiliation_strings": [
+       "Department of Electronics Engineering, Kookmin University, Jeongneung-ro 77, Seongbuk-gu, 02707, Seoul, Republic of Korea"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Electronics Engineering, Kookmin University, Jeongneung-ro 77, Seongbuk-gu, 02707, Seoul, Republic of Korea",
+        "institution_ids": [
+         "https://openalex.org/I110273157"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5022518982",
+       "display_name": "Yeong Min Jang",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9963-303X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9963-303X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I110273157",
+        "display_name": "Kookmin University",
+        "ror": "https://ror.org/0049erg63",
+        "country_code": "KR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I110273157"
+        ]
+       }
+      ],
+      "countries": [
+       "KR"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/funding-acquisition",
+        "display_name": "Funding acquisition"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       }
+      ],
+      "raw_author_name": "Yeong Min Jang",
+      "raw_affiliation_strings": [
+       "Department of Electronics Engineering, Kookmin University, Jeongneung-ro 77, Seongbuk-gu, 02707, Seoul, Republic of Korea"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Electronics Engineering, Kookmin University, Jeongneung-ro 77, Seongbuk-gu, 02707, Seoul, Republic of Korea",
+        "institution_ids": [
+         "https://openalex.org/I110273157"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5022518982"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I110273157"
+    ],
+    "apc_list": {
+     "value": 1900,
+     "currency": "USD",
+     "value_usd": 1900
+    },
+    "apc_paid": {
+     "value": 1900,
+     "currency": "USD",
+     "value_usd": 1900
+    },
+    "fwci": 1.8398,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 2,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.84282123,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 95,
+     "max": 97
+    },
+    "biblio": {
+     "volume": "152-153",
+     "issue": null,
+     "first_page": "77",
+     "last_page": "93"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10036",
+     "display_name": "Advanced Neural Network Applications",
+     "score": 0.9911999702453613,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10036",
+      "display_name": "Advanced Neural Network Applications",
+      "score": 0.9911999702453613,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10689",
+      "display_name": "Remote-Sensing Image Classification",
+      "score": 0.00279999990016222,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11606",
+      "display_name": "Infrastructure Maintenance and Monitoring",
+      "score": 0.0020000000949949026,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2205",
+       "display_name": "Civil and Structural Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/panoptic-segmentation",
+      "display_name": "panoptic segmentation",
+      "score": 0.8740000128746033
+     },
+     {
+      "id": "https://openalex.org/keywords/uav-imagery",
+      "display_name": "UAV imagery",
+      "score": 0.9229999780654907
+     },
+     {
+      "id": "https://openalex.org/keywords/instance-segmentation",
+      "display_name": "instance segmentation",
+      "score": 0.7099999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/semantic-segmentation",
+      "display_name": "semantic segmentation",
+      "score": 0.9160000085830688
+     },
+     {
+      "id": "https://openalex.org/keywords/scene-understanding",
+      "display_name": "scene understanding",
+      "score": 0.6370000243186951
+     },
+     {
+      "id": "https://openalex.org/keywords/annotation-pipeline",
+      "display_name": "annotation pipeline",
+      "score": 0.5820000171661377
+     },
+     {
+      "id": "https://openalex.org/keywords/uav-surveillance",
+      "display_name": "UAV surveillance",
+      "score": 0.6710000038146973
+     },
+     {
+      "id": "https://openalex.org/keywords/search-and-rescue",
+      "display_name": "search and rescue",
+      "score": 0.8889999985694885
+     },
+     {
+      "id": "https://openalex.org/keywords/traffic-monitoring",
+      "display_name": "traffic monitoring",
+      "score": 0.6959999799728394
+     },
+     {
+      "id": "https://openalex.org/keywords/disaster-response",
+      "display_name": "disaster response",
+      "score": 0.9700000286102295
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C185798385",
+      "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+      "display_name": "Benchmark (surveying)",
+      "level": 2,
+      "score": 0.6388999819755554
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.6333000063896179
+     },
+     {
+      "id": "https://openalex.org/C89600930",
+      "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+      "display_name": "Segmentation",
+      "level": 2,
+      "score": 0.6182000041007996
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.6032000184059143
+     },
+     {
+      "id": "https://openalex.org/C31972630",
+      "wikidata": "https://www.wikidata.org/wiki/Q844240",
+      "display_name": "Computer vision",
+      "level": 1,
+      "score": 0.5515000224113464
+     },
+     {
+      "id": "https://openalex.org/C138569888",
+      "wikidata": "https://www.wikidata.org/wiki/Q828310",
+      "display_name": "Panopticon",
+      "level": 3,
+      "score": 0.43619999289512634
+     },
+     {
+      "id": "https://openalex.org/C124504099",
+      "wikidata": "https://www.wikidata.org/wiki/Q56933",
+      "display_name": "Image segmentation",
+      "level": 3,
+      "score": 0.3846000134944916
+     },
+     {
+      "id": "https://openalex.org/C153180895",
+      "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+      "display_name": "Pattern recognition (psychology)",
+      "level": 2,
+      "score": 0.31630000472068787
+     },
+     {
+      "id": "https://openalex.org/C65885262",
+      "wikidata": "https://www.wikidata.org/wiki/Q7429708",
+      "display_name": "Scale-space segmentation",
+      "level": 4,
+      "score": 0.3127000033855438
+     },
+     {
+      "id": "https://openalex.org/C124101348",
+      "wikidata": "https://www.wikidata.org/wiki/Q172491",
+      "display_name": "Data mining",
+      "level": 1,
+      "score": 0.27230000495910645
+     },
+     {
+      "id": "https://openalex.org/C2776151529",
+      "wikidata": "https://www.wikidata.org/wiki/Q3045304",
+      "display_name": "Object detection",
+      "level": 3,
+      "score": 0.2702000141143799
+     },
+     {
+      "id": "https://openalex.org/C2776401178",
+      "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+      "display_name": "Feature (linguistics)",
+      "level": 2,
+      "score": 0.2639000117778778
+     },
+     {
+      "id": "https://openalex.org/C9652623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190109",
+      "display_name": "Field (mathematics)",
+      "level": 2,
+      "score": 0.2605000138282776
+     },
+     {
+      "id": "https://openalex.org/C99498987",
+      "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+      "display_name": "Noise (video)",
+      "level": 3,
+      "score": 0.25529998540878296
+     },
+     {
+      "id": "https://openalex.org/C94915269",
+      "wikidata": "https://www.wikidata.org/wiki/Q1834857",
+      "display_name": "Detector",
+      "level": 2,
+      "score": 0.2524000108242035
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.1016/j.aej.2026.08.009",
+      "doi": "https://doi.org/10.1016/j.aej.2026.08.009",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1016/j.aej.2026.08.009",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S111001682600462X/pdf",
+      "source": {
+       "id": "https://openalex.org/S2764413287",
+       "display_name": "Alexandria Engineering Journal",
+       "issn_l": "1110-0168",
+       "issn": [
+        "1110-0168",
+        "2090-2670"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "dongbi-b",
+        "jufo-1",
+        "ki-jl-1",
+        "norway-1",
+        "poland-70"
+       ],
+       "host_organization": "https://openalex.org/P4310320990",
+       "host_organization_name": "Elsevier BV",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320990"
+       ],
+       "host_organization_lineage_names": [
+        "Elsevier BV"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Alexandria Engineering Journal",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:500dc36183934d1997194febc59690c3",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/500dc36183934d1997194febc59690c3",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Alexandria Engineering Journal, Vol 152, Iss , Pp 77-93 (2026)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1016/j.aej.2026.08.009",
+     "doi": "https://doi.org/10.1016/j.aej.2026.08.009",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.aej.2026.08.009",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S111001682600462X/pdf",
+     "source": {
+      "id": "https://openalex.org/S2764413287",
+      "display_name": "Alexandria Engineering Journal",
+      "issn_l": "1110-0168",
+      "issn": [
+       "1110-0168",
+       "2090-2670"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "doaj",
+       "dongbi-b",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-70"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Alexandria Engineering Journal",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G2721145607",
+      "display_name": null,
+      "funder_award_id": "2022R1A2C1007884",
+      "funder_id": "https://openalex.org/F4320328359",
+      "funder_display_name": "Ministry of Science and ICT, South Korea"
+     },
+     {
+      "id": "https://openalex.org/G4811539926",
+      "display_name": null,
+      "funder_award_id": "2022R1A2C1007884",
+      "funder_id": "https://openalex.org/F4320322120",
+      "funder_display_name": "National Research Foundation of Korea"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320322120",
+      "display_name": "National Research Foundation of Korea",
+      "ror": "https://ror.org/013aysd81"
+     },
+     {
+      "id": "https://openalex.org/F4320328359",
+      "display_name": "Ministry of Science and ICT, South Korea",
+      "ror": "https://ror.org/01wpjm123"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7204517529.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7204517529.grobid-xml"
+    },
+    "referenced_works_count": 55,
+    "referenced_works": [
+     "https://openalex.org/W1576445103",
+     "https://openalex.org/W1846799578",
+     "https://openalex.org/W1958236864",
+     "https://openalex.org/W2017814585",
+     "https://openalex.org/W2031489346",
+     "https://openalex.org/W2107775979",
+     "https://openalex.org/W2108598243",
+     "https://openalex.org/W2340897893",
+     "https://openalex.org/W2737258237",
+     "https://openalex.org/W2781228439",
+     "https://openalex.org/W2798543382",
+     "https://openalex.org/W2910628332",
+     "https://openalex.org/W2963150697",
+     "https://openalex.org/W3127753524",
+     "https://openalex.org/W3138033608",
+     "https://openalex.org/W3200264958",
+     "https://openalex.org/W3205100603",
+     "https://openalex.org/W3214549945",
+     "https://openalex.org/W4210728791",
+     "https://openalex.org/W4221142320",
+     "https://openalex.org/W4226069476",
+     "https://openalex.org/W4226456028",
+     "https://openalex.org/W4281630963",
+     "https://openalex.org/W4288083516",
+     "https://openalex.org/W4366598917",
+     "https://openalex.org/W4386075819",
+     "https://openalex.org/W4390872037",
+     "https://openalex.org/W4391130440",
+     "https://openalex.org/W4396237730",
+     "https://openalex.org/W4400062053",
+     "https://openalex.org/W4401070841",
+     "https://openalex.org/W4401307635",
+     "https://openalex.org/W4401414779",
+     "https://openalex.org/W4402733565",
+     "https://openalex.org/W4402753886",
+     "https://openalex.org/W4403390316",
+     "https://openalex.org/W4404722284",
+     "https://openalex.org/W4405112481",
+     "https://openalex.org/W4406661115",
+     "https://openalex.org/W4407953107",
+     "https://openalex.org/W4408419527",
+     "https://openalex.org/W4411710303",
+     "https://openalex.org/W4412424005",
+     "https://openalex.org/W4412753512",
+     "https://openalex.org/W4413145122",
+     "https://openalex.org/W4413145504",
+     "https://openalex.org/W4413145995",
+     "https://openalex.org/W4415183214",
+     "https://openalex.org/W4416470802",
+     "https://openalex.org/W4416748746",
+     "https://openalex.org/W6891811738",
+     "https://openalex.org/W6929253085",
+     "https://openalex.org/W6929446027",
+     "https://openalex.org/W7138014230",
+     "https://openalex.org/W7160148082"
+    ],
+    "related_works": [
+     "https://openalex.org/W7172125583",
+     "https://openalex.org/W3011033910",
+     "https://openalex.org/W3028752951",
+     "https://openalex.org/W7223129045",
+     "https://openalex.org/W4386850012",
+     "https://openalex.org/W7154944674",
+     "https://openalex.org/W3158063732",
+     "https://openalex.org/W7160109113",
+     "https://openalex.org/W4390189932",
+     "https://openalex.org/W7151330262"
+    ],
+    "abstract_inverted_index": {
+     "We": [
+      0,
+      122
+     ],
+     "present": [
+      1
+     ],
+     "a": [
+      2,
+      103,
+      124
+     ],
+     "novel": [
+      3
+     ],
+     "UAV-based": [
+      4,
+      83
+     ],
+     "dataset": [
+      5,
+      24,
+      77,
+      130,
+      144
+     ],
+     "to": [
+      6,
+      82,
+      117,
+      147
+     ],
+     "advance": [
+      7
+     ],
+     "research": [
+      8
+     ],
+     "in": [
+      9,
+      48,
+      162
+     ],
+     "panoptic": [
+      10,
+      120
+     ],
+     "segmentation": [
+      11
+     ],
+     "by": [
+      12
+     ],
+     "integrating": [
+      13
+     ],
+     "object": [
+      14,
+      50,
+      70
+     ],
+     "recognition": [
+      15
+     ],
+     "within": [
+      16
+     ],
+     "the": [
+      17,
+      129
+     ],
+     "broader": [
+      18
+     ],
+     "context": [
+      19
+     ],
+     "of": [
+      20,
+      128
+     ],
+     "scene": [
+      21,
+      74
+     ],
+     "understanding.": [
+      22
+     ],
+     "The": [
+      23,
+      76,
+      99,
+      143
+     ],
+     "is": [
+      25,
+      59,
+      145
+     ],
+     "constructed": [
+      26
+     ],
+     "from": [
+      27
+     ],
+     "aerial": [
+      28
+     ],
+     "infrared": [
+      29
+     ],
+     "and": [
+      30,
+      33,
+      54,
+      64,
+      72,
+      85,
+      97,
+      113,
+      131,
+      141,
+      154,
+      159
+     ],
+     "visible-spectrum": [
+      31
+     ],
+     "imagery": [
+      32
+     ],
+     "targets": [
+      34
+     ],
+     "complex": [
+      35
+     ],
+     "outdoor": [
+      36
+     ],
+     "environments": [
+      37
+     ],
+     "where": [
+      38
+     ],
+     "multiple": [
+      39
+     ],
+     "objects": [
+      40,
+      80
+     ],
+     "coexist": [
+      41
+     ],
+     "under": [
+      42
+     ],
+     "dynamically": [
+      43
+     ],
+     "varying": [
+      44
+     ],
+     "conditions,": [
+      45
+     ],
+     "including": [
+      46,
+      152
+     ],
+     "changes": [
+      47
+     ],
+     "altitude,": [
+      49
+     ],
+     "scale,": [
+      51
+     ],
+     "spatial": [
+      52
+     ],
+     "density,": [
+      53
+     ],
+     "background": [
+      55
+     ],
+     "composition.": [
+      56
+     ],
+     "Each": [
+      57
+     ],
+     "image": [
+      58
+     ],
+     "annotated": [
+      60,
+      91
+     ],
+     "with": [
+      61
+     ],
+     "instance-level": [
+      62
+     ],
+     "segmentations": [
+      63
+     ],
+     "corresponding": [
+      65
+     ],
+     "semantic": [
+      66
+     ],
+     "labels,": [
+      67
+     ],
+     "enabling": [
+      68
+     ],
+     "precise": [
+      69
+     ],
+     "localization": [
+      71
+     ],
+     "comprehensive": [
+      73
+     ],
+     "parsing.": [
+      75
+     ],
+     "focuses": [
+      78
+     ],
+     "on": [
+      79
+     ],
+     "relevant": [
+      81
+     ],
+     "surveillance": [
+      84
+     ],
+     "monitoring": [
+      86
+     ],
+     "applications,": [
+      87,
+      151
+     ],
+     "comprising": [
+      88
+     ],
+     "2,079,446": [
+      89
+     ],
+     "finely": [
+      90
+     ],
+     "instances": [
+      92
+     ],
+     "captured": [
+      93
+     ],
+     "across": [
+      94
+     ],
+     "challenging": [
+      95
+     ],
+     "viewpoints": [
+      96
+     ],
+     "scales.": [
+      98
+     ],
+     "annotation": [
+      100
+     ],
+     "process": [
+      101
+     ],
+     "follows": [
+      102
+     ],
+     "carefully": [
+      104
+     ],
+     "designed": [
+      105
+     ],
+     "multi-stage": [
+      106
+     ],
+     "pipeline": [
+      107
+     ],
+     "incorporating": [
+      108
+     ],
+     "validation": [
+      109
+     ],
+     "rules,": [
+      110
+     ],
+     "consistency": [
+      111
+     ],
+     "constraints,": [
+      112
+     ],
+     "iterative": [
+      114
+     ],
+     "manual": [
+      115
+     ],
+     "refinement": [
+      116
+     ],
+     "ensure": [
+      118
+     ],
+     "high-quality": [
+      119
+     ],
+     "annotations.": [
+      121
+     ],
+     "provide": [
+      123
+     ],
+     "detailed": [
+      125
+     ],
+     "statistical": [
+      126
+     ],
+     "analysis": [
+      127
+     ],
+     "benchmark": [
+      132
+     ],
+     "it": [
+      133
+     ],
+     "against": [
+      134
+     ],
+     "existing": [
+      135
+     ],
+     "standards,": [
+      136
+     ],
+     "highlighting": [
+      137
+     ],
+     "its": [
+      138
+     ],
+     "unique": [
+      139
+     ],
+     "challenges": [
+      140
+     ],
+     "contributions.": [
+      142
+     ],
+     "intended": [
+      146
+     ],
+     "support": [
+      148
+     ],
+     "real-world": [
+      149
+     ],
+     "UAV": [
+      150
+     ],
+     "search": [
+      153
+     ],
+     "rescue,": [
+      155
+     ],
+     "surveillance,": [
+      156
+     ],
+     "traffic": [
+      157
+     ],
+     "monitoring,": [
+      158
+     ],
+     "disaster": [
+      160
+     ],
+     "response": [
+      161
+     ],
+     "diverse": [
+      163
+     ],
+     "environmental": [
+      164
+     ],
+     "conditions.": [
+      165
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204517529",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-16T07:09:27.436939",
+    "created_date": "2026-08-29T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4414025833",
+    "doi": "https://doi.org/10.32657/10356/201862",
+    "title": "Recognition in the dynamic world through panoptic scene graphs",
+    "display_name": "Recognition in the dynamic world through panoptic scene graphs",
+    "alternate_titles": [],
+    "relevance_score": 38.98987,
+    "publication_year": 2025,
+    "publication_date": "2025-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W4414025833",
+     "doi": "https://doi.org/10.32657/10356/201862"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.32657/10356/201862",
+     "doi": "https://doi.org/10.32657/10356/201862",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.32657/10356/201862",
+     "pdf_url": "https://dr.ntu.edu.sg/bitstreams/cd59c05a-8811-471e-b214-09541a3527b9/download",
+     "source": {
+      "id": "https://openalex.org/S4306402609",
+      "display_name": "DR-NTU (Nanyang Technological University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I172675005",
+      "host_organization_name": "Nanyang Technological University",
+      "host_organization_lineage": [
+       "https://openalex.org/I172675005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Nanyang Technological University",
+     "raw_type": "dissertation"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4414025833"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://dr.ntu.edu.sg/bitstreams/cd59c05a-8811-471e-b214-09541a3527b9/download",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5075948339",
+       "display_name": "Jingkang Yang",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9424-254X",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9424-254X"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Yang, Jingkang",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5075948339"
+    ],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 1,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": {
+     "min": 68,
+     "max": 78
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11714",
+     "display_name": "Multimodal Machine Learning Applications",
+     "score": 0.9218999743461609,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11714",
+      "display_name": "Multimodal Machine Learning Applications",
+      "score": 0.9218999743461609,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10036",
+      "display_name": "Advanced Neural Network Applications",
+      "score": 0.031199999153614044,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10627",
+      "display_name": "Advanced Image and Video Retrieval Techniques",
+      "score": 0.011300000362098217,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/relational-reasoning",
+      "display_name": "relational reasoning",
+      "score": 0.7900000214576721
+     },
+     {
+      "id": "https://openalex.org/keywords/scene-graph-generation",
+      "display_name": "scene graph generation",
+      "score": 0.8140000104904175
+     },
+     {
+      "id": "https://openalex.org/keywords/panoptic-segmentation",
+      "display_name": "panoptic segmentation",
+      "score": 0.9120000004768372
+     },
+     {
+      "id": "https://openalex.org/keywords/spatio-temporal-reasoning",
+      "display_name": "spatio-temporal reasoning",
+      "score": 0.8790000081062317
+     },
+     {
+      "id": "https://openalex.org/keywords/dynamic-scene-understanding",
+      "display_name": "dynamic scene analysis",
+      "score": 0.6549999713897705
+     },
+     {
+      "id": "https://openalex.org/keywords/object-interaction-modeling",
+      "display_name": "object interaction modeling",
+      "score": 0.5049999952316284
+     },
+     {
+      "id": "https://openalex.org/keywords/temporal-relations",
+      "display_name": "temporal relations",
+      "score": 0.39800000190734863
+     },
+     {
+      "id": "https://openalex.org/keywords/event-prediction",
+      "display_name": "event prediction",
+      "score": 0.4059999883174896
+     },
+     {
+      "id": "https://openalex.org/keywords/activity-understanding",
+      "display_name": "activity understanding",
+      "score": 0.6399999856948853
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C138569888",
+      "wikidata": "https://www.wikidata.org/wiki/Q828310",
+      "display_name": "Panopticon",
+      "level": 3,
+      "score": 0.8893191814422607
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.3674846291542053
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.3580402135848999
+     },
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.26208436489105225
+     },
+     {
+      "id": "https://openalex.org/C19165224",
+      "wikidata": "https://www.wikidata.org/wiki/Q23404",
+      "display_name": "Anthropology",
+      "level": 1,
+      "score": 0.08034554123878479
+     },
+     {
+      "id": "https://openalex.org/C2780430339",
+      "wikidata": "https://www.wikidata.org/wiki/Q10861465",
+      "display_name": "Brother",
+      "level": 2,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "doi:10.32657/10356/201862",
+      "doi": "https://doi.org/10.32657/10356/201862",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.32657/10356/201862",
+      "pdf_url": "https://dr.ntu.edu.sg/bitstreams/cd59c05a-8811-471e-b214-09541a3527b9/download",
+      "source": {
+       "id": "https://openalex.org/S4306402609",
+       "display_name": "DR-NTU (Nanyang Technological University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I172675005",
+       "host_organization_name": "Nanyang Technological University",
+       "host_organization_lineage": [
+        "https://openalex.org/I172675005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Nanyang Technological University",
+      "raw_type": "dissertation"
+     },
+     {
+      "id": "pmh:oai:dr.ntu.edu.sg:10356/201862",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://hdl.handle.net/10356/201862",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306402609",
+       "display_name": "DR-NTU (Nanyang Technological University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I172675005",
+       "host_organization_name": "Nanyang Technological University",
+       "host_organization_lineage": [
+        "https://openalex.org/I172675005"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by-nc",
+      "license_id": "https://openalex.org/licenses/cc-by-nc",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Thesis-Doctor of Philosophy"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.32657/10356/201862",
+     "doi": "https://doi.org/10.32657/10356/201862",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.32657/10356/201862",
+     "pdf_url": "https://dr.ntu.edu.sg/bitstreams/cd59c05a-8811-471e-b214-09541a3527b9/download",
+     "source": {
+      "id": "https://openalex.org/S4306402609",
+      "display_name": "DR-NTU (Nanyang Technological University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I172675005",
+      "host_organization_name": "Nanyang Technological University",
+      "host_organization_lineage": [
+       "https://openalex.org/I172675005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Nanyang Technological University",
+     "raw_type": "dissertation"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4414025833.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4414025833.grobid-xml"
+    },
+    "referenced_works_count": 125,
+    "referenced_works": [
+     "https://openalex.org/W1483870316",
+     "https://openalex.org/W1537098388",
+     "https://openalex.org/W1901129140",
+     "https://openalex.org/W1933349210",
+     "https://openalex.org/W2040153501",
+     "https://openalex.org/W2065745355",
+     "https://openalex.org/W2077069816",
+     "https://openalex.org/W2108598243",
+     "https://openalex.org/W2114216982",
+     "https://openalex.org/W2150066425",
+     "https://openalex.org/W2162375452",
+     "https://openalex.org/W2181903701",
+     "https://openalex.org/W2194775991",
+     "https://openalex.org/W2222512263",
+     "https://openalex.org/W2250378130",
+     "https://openalex.org/W2277195237",
+     "https://openalex.org/W2325939864",
+     "https://openalex.org/W2337252826",
+     "https://openalex.org/W2340897893",
+     "https://openalex.org/W2397481603",
+     "https://openalex.org/W2432481613",
+     "https://openalex.org/W2479423890",
+     "https://openalex.org/W2493916176",
+     "https://openalex.org/W2512971201",
+     "https://openalex.org/W2560609797",
+     "https://openalex.org/W2579549467",
+     "https://openalex.org/W2592929672",
+     "https://openalex.org/W2656999302",
+     "https://openalex.org/W2755343736",
+     "https://openalex.org/W2766126435",
+     "https://openalex.org/W2769277182",
+     "https://openalex.org/W2769297824",
+     "https://openalex.org/W2776212699",
+     "https://openalex.org/W2789158025",
+     "https://openalex.org/W2810685774",
+     "https://openalex.org/W2829302659",
+     "https://openalex.org/W2886970679",
+     "https://openalex.org/W2910628332",
+     "https://openalex.org/W2925148167",
+     "https://openalex.org/W2936649169",
+     "https://openalex.org/W2939201152",
+     "https://openalex.org/W2950096400",
+     "https://openalex.org/W2950141105",
+     "https://openalex.org/W2951323451",
+     "https://openalex.org/W2963097937",
+     "https://openalex.org/W2963541336",
+     "https://openalex.org/W2963938081",
+     "https://openalex.org/W2964138343",
+     "https://openalex.org/W2964225075",
+     "https://openalex.org/W2964242760",
+     "https://openalex.org/W2964339842",
+     "https://openalex.org/W2965182628",
+     "https://openalex.org/W2967353954",
+     "https://openalex.org/W2981385984",
+     "https://openalex.org/W2984933298",
+     "https://openalex.org/W2992049873",
+     "https://openalex.org/W3015373178",
+     "https://openalex.org/W3016121695",
+     "https://openalex.org/W3024031618",
+     "https://openalex.org/W3030520226",
+     "https://openalex.org/W3034679267",
+     "https://openalex.org/W3034739212",
+     "https://openalex.org/W3034934229",
+     "https://openalex.org/W3034984754",
+     "https://openalex.org/W3035017890",
+     "https://openalex.org/W3035172746",
+     "https://openalex.org/W3035503132",
+     "https://openalex.org/W3035549667",
+     "https://openalex.org/W3036118383",
+     "https://openalex.org/W3093028502",
+     "https://openalex.org/W3101476851",
+     "https://openalex.org/W3108601100",
+     "https://openalex.org/W3108864070",
+     "https://openalex.org/W3121529010",
+     "https://openalex.org/W3130522999",
+     "https://openalex.org/W3135563306",
+     "https://openalex.org/W3157108758",
+     "https://openalex.org/W3162604784",
+     "https://openalex.org/W3168827804",
+     "https://openalex.org/W3171169846",
+     "https://openalex.org/W3174164794",
+     "https://openalex.org/W3174480456",
+     "https://openalex.org/W3176027594",
+     "https://openalex.org/W3179565244",
+     "https://openalex.org/W3183042936",
+     "https://openalex.org/W3186621246",
+     "https://openalex.org/W3193902142",
+     "https://openalex.org/W3194718776",
+     "https://openalex.org/W3205786327",
+     "https://openalex.org/W3207758636",
+     "https://openalex.org/W3211671711",
+     "https://openalex.org/W4226054716",
+     "https://openalex.org/W4226069476",
+     "https://openalex.org/W4232963096",
+     "https://openalex.org/W4283792031",
+     "https://openalex.org/W4286982960",
+     "https://openalex.org/W4288083516",
+     "https://openalex.org/W4296195896",
+     "https://openalex.org/W4306704712",
+     "https://openalex.org/W4312317310",
+     "https://openalex.org/W4312446811",
+     "https://openalex.org/W4312492610",
+     "https://openalex.org/W4312563197",
+     "https://openalex.org/W4312598093",
+     "https://openalex.org/W4312635808",
+     "https://openalex.org/W4312682661",
+     "https://openalex.org/W4312723735",
+     "https://openalex.org/W4312868348",
+     "https://openalex.org/W4312936847",
+     "https://openalex.org/W4312949287",
+     "https://openalex.org/W4313031313",
+     "https://openalex.org/W4313166301",
+     "https://openalex.org/W4322704425",
+     "https://openalex.org/W4323572061",
+     "https://openalex.org/W4327810158",
+     "https://openalex.org/W4366352717",
+     "https://openalex.org/W4384268338",
+     "https://openalex.org/W4386066401",
+     "https://openalex.org/W4390872619",
+     "https://openalex.org/W4390874575",
+     "https://openalex.org/W4394593008",
+     "https://openalex.org/W4402951641",
+     "https://openalex.org/W7133193906",
+     "https://openalex.org/W7133242005",
+     "https://openalex.org/W7237397733"
+    ],
+    "related_works": [
+     "https://openalex.org/W7131392282",
+     "https://openalex.org/W7117564981",
+     "https://openalex.org/W4386066401",
+     "https://openalex.org/W6962215951",
+     "https://openalex.org/W7155056787",
+     "https://openalex.org/W6929427161",
+     "https://openalex.org/W4386075801",
+     "https://openalex.org/W4414900846",
+     "https://openalex.org/W7162630285",
+     "https://openalex.org/W4312936847"
+    ],
+    "abstract_inverted_index": {
+     "Traditional": [
+      0
+     ],
+     "recognition": [
+      1,
+      595
+     ],
+     "systems": [
+      2,
+      361,
+      568,
+      618
+     ],
+     "in": [
+      3,
+      64,
+      120,
+      176,
+      205,
+      312,
+      332,
+      417,
+      477,
+      516,
+      534,
+      575
+     ],
+     "computer": [
+      4,
+      418
+     ],
+     "vision": [
+      5,
+      419
+     ],
+     "primarily": [
+      6
+     ],
+     "identify": [
+      7
+     ],
+     "objects": [
+      8,
+      245
+     ],
+     "as": [
+      9,
+      582
+     ],
+     "discrete": [
+      10
+     ],
+     "entities,": [
+      11
+     ],
+     "overlooking": [
+      12
+     ],
+     "the": [
+      13,
+      39,
+      109,
+      129,
+      140,
+      151,
+      158,
+      164,
+      172,
+      241,
+      364,
+      398,
+      452,
+      461,
+      490,
+      495,
+      545,
+      553,
+      623,
+      629
+     ],
+     "intricate": [
+      14
+     ],
+     "relationships": [
+      15,
+      43,
+      272,
+      522
+     ],
+     "that": [
+      16,
+      231,
+      296,
+      330,
+      544
+     ],
+     "define": [
+      17
+     ],
+     "real-world": [
+      18,
+      371
+     ],
+     "complexities.": [
+      19
+     ],
+     "The": [
+      20,
+      211,
+      224,
+      322,
+      555
+     ],
+     "dynamic": [
+      21,
+      65,
+      177,
+      209,
+      266,
+      291,
+      387,
+      426,
+      539,
+      576,
+      626
+     ],
+     "and": [
+      22,
+      42,
+      56,
+      116,
+      122,
+      139,
+      197,
+      208,
+      235,
+      246,
+      278,
+      307,
+      344,
+      367,
+      395,
+      425,
+      447,
+      492,
+      523,
+      538,
+      572,
+      585,
+      596,
+      604,
+      625,
+      637
+     ],
+     "evolving": [
+      23,
+      310,
+      389,
+      521
+     ],
+     "nature": [
+      24
+     ],
+     "of": [
+      25,
+      128,
+      154,
+      188,
+      243,
+      370,
+      400,
+      445,
+      463,
+      494,
+      552,
+      628
+     ],
+     "our": [
+      26
+     ],
+     "world": [
+      27
+     ],
+     "necessitates": [
+      28
+     ],
+     "a": [
+      29,
+      167,
+      186,
+      195,
+      228,
+      326,
+      430,
+      442,
+      474,
+      549
+     ],
+     "fundamental": [
+      30
+     ],
+     "shift": [
+      31
+     ],
+     "toward": [
+      32
+     ],
+     "modeling": [
+      33,
+      428,
+      547
+     ],
+     "not": [
+      34,
+      147
+     ],
+     "just": [
+      35
+     ],
+     "objects,": [
+      36
+     ],
+     "but": [
+      37
+     ],
+     "also": [
+      38,
+      542
+     ],
+     "complex": [
+      40,
+      511
+     ],
+     "interactions": [
+      41,
+      92,
+      276,
+      311,
+      391
+     ],
+     "between": [
+      44
+     ],
+     "them.": [
+      45
+     ],
+     "While": [
+      46
+     ],
+     "relational": [
+      47,
+      124,
+      173,
+      203,
+      251,
+      305,
+      368,
+      415,
+      427,
+      464,
+      512,
+      624
+     ],
+     "reasoning": [
+      48,
+      204,
+      252,
+      416,
+      465
+     ],
+     "remains": [
+      49
+     ],
+     "critical": [
+      50
+     ],
+     "for": [
+      51,
+      136,
+      166,
+      253,
+      437,
+      600,
+      634
+     ],
+     "understanding": [
+      52,
+      242,
+      339,
+      440,
+      551
+     ],
+     "activities,": [
+      53
+     ],
+     "predicting": [
+      54
+     ],
+     "events,": [
+      55
+     ],
+     "interpreting": [
+      57
+     ],
+     "context,": [
+      58,
+      379
+     ],
+     "current": [
+      59
+     ],
+     "approaches": [
+      60,
+      71
+     ],
+     "fall": [
+      61
+     ],
+     "short,": [
+      62
+     ],
+     "particularly": [
+      63
+     ],
+     "environments.": [
+      66
+     ],
+     "Current": [
+      67
+     ],
+     "scene": [
+      68,
+      76,
+      89,
+      98,
+      131,
+      143,
+      236,
+      292,
+      410,
+      439,
+      478,
+      504
+     ],
+     "graph": [
+      69,
+      77,
+      99,
+      132,
+      144,
+      237,
+      479
+     ],
+     "generation": [
+      70
+     ],
+     "face": [
+      72
+     ],
+     "substantial": [
+      73
+     ],
+     "limitations.": [
+      74
+     ],
+     "Static": [
+      75
+     ],
+     "models": [
+      78,
+      100,
+      133,
+      145,
+      270,
+      533
+     ],
+     "concentrate": [
+      79
+     ],
+     "excessively": [
+      80
+     ],
+     "on": [
+      81,
+      103,
+      190,
+      502,
+      528
+     ],
+     "pairwise": [
+      82
+     ],
+     "object": [
+      83,
+      275,
+      346,
+      390,
+      422,
+      446
+     ],
+     "relationships,": [
+      84,
+      343
+     ],
+     "failing": [
+      85
+     ],
+     "to": [
+      86,
+      112,
+      149,
+      170,
+      201,
+      239,
+      265,
+      362,
+      382,
+      509,
+      619
+     ],
+     "incorporate": [
+      87
+     ],
+     "broader": [
+      88
+     ],
+     "context": [
+      90,
+      448
+     ],
+     "or": [
+      91
+     ],
+     "with": [
+      93,
+      290,
+      348,
+      404,
+      454,
+      569,
+      622
+     ],
+     "background": [
+      94,
+      117,
+      247
+     ],
+     "elements.": [
+      95
+     ],
+     "Also,": [
+      96
+     ],
+     "these": [
+      97,
+      181,
+      471,
+      608
+     ],
+     "rely": [
+      101
+     ],
+     "heavily": [
+      102
+     ],
+     "bounding": [
+      104
+     ],
+     "box": [
+      105
+     ],
+     "representations,": [
+      106
+     ],
+     "which": [
+      107
+     ],
+     "lack": [
+      108
+     ],
+     "necessary": [
+      110
+     ],
+     "granularity": [
+      111
+     ],
+     "capture": [
+      113,
+      150,
+      297,
+      363
+     ],
+     "temporal": [
+      114,
+      152,
+      271,
+      313,
+      349,
+      380,
+      405,
+      456,
+      524
+     ],
+     "continuity": [
+      115,
+      306
+     ],
+     "dynamics,": [
+      118,
+      366
+     ],
+     "resulting": [
+      119
+     ],
+     "fragmented": [
+      121
+     ],
+     "incomplete": [
+      123
+     ],
+     "understanding.": [
+      125,
+      411
+     ],
+     "Moreover,": [
+      126
+     ],
+     "most": [
+      127
+     ],
+     "existing": [
+      130,
+      141,
+      532
+     ],
+     "are": [
+      134,
+      146
+     ],
+     "designed": [
+      135,
+      200
+     ],
+     "static": [
+      137,
+      207,
+      254,
+      438,
+      503
+     ],
+     "scenes,": [
+      138,
+      155
+     ],
+     "video-based": [
+      142
+     ],
+     "able": [
+      148
+     ],
+     "dynamics": [
+      153,
+      350
+     ],
+     "let": [
+      156
+     ],
+     "alone": [
+      157
+     ],
+     "spatiotemporal": [
+      159,
+      328,
+      375,
+      409,
+      468,
+      529
+     ],
+     "dynamics.": [
+      160,
+      469
+     ],
+     "These": [
+      161
+     ],
+     "shortcomings": [
+      162
+     ],
+     "underscore": [
+      163
+     ],
+     "need": [
+      165
+     ],
+     "comprehensive": [
+      168,
+      408,
+      550
+     ],
+     "framework": [
+      169,
+      199,
+      230,
+      329
+     ],
+     "address": [
+      171,
+      180
+     ],
+     "complexities": [
+      174,
+      369,
+      627
+     ],
+     "inherent": [
+      175
+     ],
+     "settings.": [
+      178
+     ],
+     "To": [
+      179
+     ],
+     "challenges,": [
+      182
+     ],
+     "this": [
+      183,
+      378,
+      610
+     ],
+     "thesis": [
+      184
+     ],
+     "introduces": [
+      185,
+      227,
+      325
+     ],
+     "series": [
+      187
+     ],
+     "works": [
+      189
+     ],
+     "Panoptic": [
+      191,
+      219,
+      257,
+      317
+     ],
+     "Scene": [
+      192,
+      220,
+      259,
+      318
+     ],
+     "Graph": [
+      193,
+      221,
+      260,
+      319
+     ],
+     "(PSG),": [
+      194
+     ],
+     "unified": [
+      196
+     ],
+     "scalable": [
+      198
+     ],
+     "model": [
+      202,
+      510
+     ],
+     "both": [
+      206
+     ],
+     "scenarios.": [
+      210,
+      314
+     ],
+     "work": [
+      212,
+      226,
+      324
+     ],
+     "advances": [
+      213,
+      451,
+      612
+     ],
+     "through": [
+      214,
+      373,
+      441,
+      466
+     ],
+     "three": [
+      215
+     ],
+     "progressive": [
+      216
+     ],
+     "stages:": [
+      217
+     ],
+     "1.": [
+      218
+     ],
+     "Generation": [
+      222,
+      261,
+      320
+     ],
+     "(PSG):": [
+      223
+     ],
+     "first": [
+      225
+     ],
+     "pioneering": [
+      229
+     ],
+     "bridges": [
+      232
+     ],
+     "panoptic": [
+      233,
+      288
+     ],
+     "segmentation": [
+      234,
+      289
+     ],
+     "representation": [
+      238
+     ],
+     "unify": [
+      240
+     ],
+     "foreground": [
+      244
+     ],
+     "semantics,": [
+      248
+     ],
+     "delivering": [
+      249
+     ],
+     "holistic": [
+      250,
+      443
+     ],
+     "scenes.": [
+      255
+     ],
+     "2.": [
+      256
+     ],
+     "Video": [
+      258
+     ],
+     "(PVSG):": [
+      262
+     ],
+     "Extending": [
+      263
+     ],
+     "PSG": [
+      264,
+      433,
+      498,
+      546
+     ],
+     "video": [
+      267,
+      281,
+      301,
+      393,
+      517,
+      589
+     ],
+     "data,": [
+      268
+     ],
+     "PVSG": [
+      269,
+      303,
+      450,
+      514,
+      591
+     ],
+     "–": [
+      273,
+      335
+     ],
+     "how": [
+      274
+     ],
+     "evolve": [
+      277
+     ],
+     "change": [
+      279
+     ],
+     "across": [
+      280,
+      392,
+      484,
+      561
+     ],
+     "frames": [
+      282
+     ],
+     "over": [
+      283,
+      385
+     ],
+     "time.": [
+      284
+     ],
+     "By": [
+      285
+     ],
+     "integrating": [
+      286,
+      421
+     ],
+     "frame-level": [
+      287
+     ],
+     "graphs": [
+      293,
+      295
+     ],
+     "(scene": [
+      294
+     ],
+     "relationship": [
+      298,
+      356,
+      383
+     ],
+     "changes": [
+      299,
+      384
+     ],
+     "throughout": [
+      300
+     ],
+     "sequences),": [
+      302
+     ],
+     "ensures": [
+      304
+     ],
+     "accurately": [
+      308,
+      519
+     ],
+     "represents": [
+      309,
+      397
+     ],
+     "3.": [
+      315
+     ],
+     "4D": [
+      316,
+      333,
+      396
+     ],
+     "(PSG4D):": [
+      321
+     ],
+     "final": [
+      323
+     ],
+     "transformative": [
+      327
+     ],
+     "operates": [
+      331
+     ],
+     "space": [
+      334
+     ],
+     "combining": [
+      336
+     ],
+     "3D": [
+      337,
+      401
+     ],
+     "spatial": [
+      338,
+      402
+     ],
+     "(incorporating": [
+      340
+     ],
+     "depth,": [
+      341,
+      365
+     ],
+     "geometric": [
+      342
+     ],
+     "precise": [
+      345,
+      455
+     ],
+     "localization)": [
+      347
+     ],
+     "(the": [
+      351
+     ],
+     "fourth": [
+      352
+     ],
+     "dimension": [
+      353
+     ],
+     "representing": [
+      354
+     ],
+     "time-based": [
+      355
+     ],
+     "evolution).": [
+      357
+     ],
+     "PSG4D": [
+      358,
+      459,
+      566
+     ],
+     "enables": [
+      359,
+      548,
+      592
+     ],
+     "AI": [
+      360,
+      617
+     ],
+     "environments": [
+      372
+     ],
+     "integrated": [
+      374,
+      467
+     ],
+     "reasoning.": [
+      376,
+      540
+     ],
+     "In": [
+      377,
+      564,
+      588
+     ],
+     "refers": [
+      381
+     ],
+     "time,": [
+      386
+     ],
+     "describes": [
+      388
+     ],
+     "sequences,": [
+      394
+     ],
+     "integration": [
+      399
+     ],
+     "geometry": [
+      403
+     ],
+     "evolution,": [
+      406
+     ],
+     "enabling": [
+      407,
+      616
+     ],
+     "This": [
+      412
+     ],
+     "research": [
+      413,
+      611
+     ],
+     "transforms": [
+      414
+     ],
+     "by": [
+      420,
+      615
+     ],
+     "recognition,": [
+      423
+     ],
+     "segmentation,": [
+      424
+     ],
+     "into": [
+      429
+     ],
+     "cohesive": [
+      431
+     ],
+     "framework.": [
+      432
+     ],
+     "establishes": [
+      434
+     ],
+     "new": [
+      435,
+      475,
+      559
+     ],
+     "standards": [
+      436
+     ],
+     "combination": [
+      444
+     ],
+     "relationships.": [
+      449
+     ],
+     "field": [
+      453
+     ],
+     "modeling,": [
+      457
+     ],
+     "while": [
+      458
+     ],
+     "extends": [
+      460
+     ],
+     "boundaries": [
+      462
+     ],
+     "Together,": [
+      470
+     ],
+     "frameworks": [
+      472,
+      557
+     ],
+     "establish": [
+      473
+     ],
+     "paradigm": [
+      476
+     ],
+     "generation,": [
+      480
+     ],
+     "achieving": [
+      481
+     ],
+     "superior": [
+      482
+     ],
+     "performance": [
+      483
+     ],
+     "diverse": [
+      485
+     ],
+     "benchmarks.": [
+      486
+     ],
+     "Extensive": [
+      487
+     ],
+     "experiments": [
+      488
+     ],
+     "validate": [
+      489
+     ],
+     "effectiveness": [
+      491
+     ],
+     "robustness": [
+      493
+     ],
+     "proposed": [
+      496,
+      556
+     ],
+     "methodologies.": [
+      497
+     ],
+     "demonstrates": [
+      499
+     ],
+     "exceptional": [
+      500
+     ],
+     "results": [
+      501
+     ],
+     "datasets,": [
+      505,
+      518,
+      530
+     ],
+     "confirming": [
+      506
+     ],
+     "its": [
+      507
+     ],
+     "capability": [
+      508
+     ],
+     "semantics.": [
+      513
+     ],
+     "excels": [
+      515
+     ],
+     "capturing": [
+      520
+     ],
+     "continuity.": [
+      525
+     ],
+     "PSG4D,": [
+      526
+     ],
+     "evaluated": [
+      527
+     ],
+     "surpasses": [
+      531
+     ],
+     "tasks": [
+      535,
+      580
+     ],
+     "requiring": [
+      536
+     ],
+     "depth-aware": [
+      537
+     ],
+     "Experiments": [
+      541
+     ],
+     "show": [
+      543
+     ],
+     "scene.": [
+      554
+     ],
+     "create": [
+      558
+     ],
+     "opportunities": [
+      560
+     ],
+     "multiple": [
+      562
+     ],
+     "domains.": [
+      563
+     ],
+     "robotics,": [
+      565
+     ],
+     "equips": [
+      567
+     ],
+     "enhanced": [
+      570
+     ],
+     "perception": [
+      571
+     ],
+     "adaptation": [
+      573
+     ],
+     "capabilities": [
+      574
+     ],
+     "environments,": [
+      577
+     ],
+     "supporting": [
+      578
+     ],
+     "advanced": [
+      579
+     ],
+     "such": [
+      581
+     ],
+     "event": [
+      583
+     ],
+     "prediction": [
+      584
+     ],
+     "autonomous": [
+      586
+     ],
+     "decision-making.": [
+      587
+     ],
+     "analysis,": [
+      590
+     ],
+     "robust": [
+      593
+     ],
+     "activity": [
+      594
+     ],
+     "contextual": [
+      597
+     ],
+     "understanding,": [
+      598
+     ],
+     "essential": [
+      599
+     ],
+     "surveillance,": [
+      601
+     ],
+     "content": [
+      602
+     ],
+     "retrieval,": [
+      603
+     ],
+     "real-time": [
+      605
+     ],
+     "analytics.": [
+      606
+     ],
+     "Beyond": [
+      607
+     ],
+     "applications,": [
+      609
+     ],
+     "human-AI": [
+      613
+     ],
+     "collaboration": [
+      614
+     ],
+     "engage": [
+      620
+     ],
+     "meaningfully": [
+      621
+     ],
+     "real": [
+      630
+     ],
+     "world,": [
+      631
+     ],
+     "establishing": [
+      632
+     ],
+     "foundations": [
+      633
+     ],
+     "more": [
+      635
+     ],
+     "interactive": [
+      636
+     ],
+     "intelligent": [
+      638
+     ],
+     "systems.": [
+      639
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414025833",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-15T07:48:57.085620",
+    "created_date": "2025-09-06T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

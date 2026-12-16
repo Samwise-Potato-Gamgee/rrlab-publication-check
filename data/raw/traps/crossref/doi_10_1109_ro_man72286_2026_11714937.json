@@ -1,0 +1,591 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     13
+    ]
+   ],
+   "date-time": "2026-10-13T06:45:17Z",
+   "timestamp": 1791873917202,
+   "version": "4.3.4"
+  },
+  "reference-count": 40,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2026-08-01T00:00:00Z",
+     "timestamp": 1785542400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2026-08-01T00:00:00Z",
+     "timestamp": 1785542400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2026-08-01T00:00:00Z",
+     "timestamp": 1785542400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1109/ro-man72286.2026.11714937",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     8
+    ]
+   ],
+   "date-time": "2026-10-08T19:20:40Z",
+   "timestamp": 1791487240000
+  },
+  "page": "2370-2375",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Ashita",
+    "family": "Ashok",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "RPTU Kaiserslautern",
+      "place": [
+       "Kaiserslautern, Germany"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Franziska",
+    "family": "Babel",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Linköping University",
+      "place": [
+       "Linköping, Sweden"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrick",
+    "family": "Holthaus",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Robotics Research Group, University of Hertfordshire",
+      "place": [
+       "Hatfield, UK"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rucha",
+    "family": "Khot",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Eindhoven University of Technology",
+      "place": [
+       "Eindhoven, Netherlands"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karla",
+    "family": "Bransky",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Australian National University",
+      "place": [
+       "Canberra, Australia"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fethiye Irmak",
+    "family": "Dogan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Cambridge",
+      "place": [
+       "Cambridge, UK"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "RPTU Kaiserslautern",
+      "place": [
+       "Kaiserslautern, Germany"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Silvia",
+    "family": "Rossi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Naples Federico II",
+      "place": [
+       "Naples, Italy"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Minha",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Eindhoven University of Technology",
+      "place": [
+       "Eindhoven, Netherlands"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guy",
+    "family": "Laban",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Ben-Gurion University of the Negev",
+      "place": [
+       "Beer Sheva, Israel"
+      ],
+      "department": [
+       "Department of Industrial Engineering and Management"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TAFFC.2024.3470984"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11370-024-00550-5"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3571730"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/HRI61500.2025.10973958"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/0018720819853686"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/RO-MAN63969.2025.11217771"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3800645.3812962"
+   },
+   {
+    "key": "ref8",
+    "article-title": "Towards a framework for levels of anthropomorphic deception in robots and ai",
+    "volume-title": "CHI ’26 Workshop: Bridge Over Troubled Water - Aligning Commercial Incentives with Ethical Design Practice to Combat Deceptive Patterns",
+    "author": "Babel",
+    "year": "2026"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3721297"
+   },
+   {
+    "key": "ref10",
+    "author": "Atuhurra",
+    "year": "2024",
+    "journal-title": "Leveraging Large Language Models in Human-Robot Interaction: A Critical Analysis of Potential and Pitfalls"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3760500"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/RO-MAN57019.2023.10309653"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3434074.3444878"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/HRI53351.2022.9889649"
+   },
+   {
+    "key": "ref15",
+    "first-page": "1",
+    "article-title": "From identified to self-identifying: social identity theory for socially embodied artificial agents",
+    "volume-title": "Proceedings of the HRI 2022 Workshop on RoboIdentity",
+    "volume": "2",
+    "author": "Seaborn",
+    "year": "2022"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3610978.3638166"
+   },
+   {
+    "key": "ref17",
+    "first-page": "65",
+    "article-title": "Mind-body-identity: A scoping review of multi-embodiment",
+    "volume-title": "Proceedings of the 2024 ACM/ IEEE International Conference on Human-Robot Interaction",
+    "author": "Bransky",
+    "year": "2024"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3568162.3578631"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-031-24667-8_25"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IROS47612.2022.9981754"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/RO-MAN57019.2023.10309352"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1515/pjbr-2021-0011"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s12369-023-01076-z"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s12369-024-01207-0"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/RO-MAN63969.2025.11217573"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/RO-MAN60168.2024.10731172"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/HRI61500.2025.10974221"
+   },
+   {
+    "key": "ref28",
+    "article-title": "Voice, embodiment, and autonomy as identity affordances",
+    "author": "Torre",
+    "year": "2021",
+    "journal-title": "HRI 2021-Robo-Identity: Exploring Artificial Identity and Multi-Embodiment March 2021"
+   },
+   {
+    "key": "ref29",
+    "author": "Yadollahi",
+    "year": "2025",
+    "journal-title": "Expectations, explanations, and embodiment: Attempts at robot failure recovery"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3776734.3794453"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICRA55743.2025.11127826"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3568294.3580040"
+   },
+   {
+    "key": "ref33",
+    "first-page": "371",
+    "article-title": "Understanding large-language model (llm)-powered human-robot interaction",
+    "volume-title": "Proceedings of the 2024 ACM/ IEEE international conference on human-robot interaction",
+    "author": "Kim",
+    "year": "2024"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3610978.3640559"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3610978.3641112"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/s24247939"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/app15116377"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/frobt.2025.1585589"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CogSIMA64436.2025.11079485"
+   },
+   {
+    "key": "ref40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TAFFC.2026.3657604"
+   }
+  ],
+  "event": {
+   "name": "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)",
+   "location": "Kitakyushu, Japan",
+   "start": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      24
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      28
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/11714246/11714522/11714937.pdf?arnumber=11714937",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     13
+    ]
+   ],
+   "date-time": "2026-10-13T05:51:38Z",
+   "timestamp": 1791870698000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11714937/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "references-count": 40,
+  "URL": "https://doi.org/10.1109/ro-man72286.2026.11714937",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  }
+ }
+}

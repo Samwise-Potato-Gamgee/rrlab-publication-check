@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "count": 0,
+  "db_response_time_ms": 28,
+  "page": null,
+  "per_page": 100,
+  "next_cursor": null,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get (A5039177507)'s works where published in (2022 or 2023 or 2024 or 2025 or 2026)",
+   "x_new_oql": "get (A5039177507)'s works where published in (2022 or 2023 or 2024 or 2025 or 2026)",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "authorships.author.id",
+      "value": "A5039177507"
+     },
+     {
+      "join": "or",
+      "filters": [
+       {
+        "column_id": "publication_year",
+        "value": 2022
+       },
+       {
+        "column_id": "publication_year",
+        "value": 2023
+       },
+       {
+        "column_id": "publication_year",
+        "value": 2024
+       },
+       {
+        "column_id": "publication_year",
+        "value": 2025
+       },
+       {
+        "column_id": "publication_year",
+        "value": 2026
+       }
+      ]
+     }
+    ]
+   },
+   "url": "/works?filter=authorships.author.id:A5039177507,publication_year:2022|2023|2024|2025|2026&per_page=100&cursor=%2A",
+   "order": "most cited (age-adjusted) first",
+   "order_default": true
+  },
+  "cost_usd": 0.0001
+ },
+ "results": [],
+ "group_by": []
+}

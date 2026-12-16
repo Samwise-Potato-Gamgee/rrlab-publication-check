@@ -1,0 +1,436 @@
+{
+  "case_id": "case_1c3107537c",
+  "input": {
+    "problem": "missing",
+    "title": "Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss",
+    "first_author": "Muhammad Aasharib Nawshad",
+    "lab_year": "2022",
+    "openalex_year": "2022",
+    "venue": "International Multi-Topic Conference",
+    "doi": "10.1109/inmic56986.2022.9972912",
+    "openalex_url": "https://openalex.org/W4311327526",
+    "other_authors": "Muhammad Aasharib Nawshad; Zuhair Zafar; Muhammad Moazam Fraz",
+    "case_id": "case_1c3107537c"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"missing\", \"title\": \"Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss\", \"first_author\": \"Muhammad Aasharib Nawshad\", \"lab_year\": \"2022\", \"openalex_year\": \"2022\", \"venue\": \"International Multi-Topic Conference\", \"doi\": \"10.1109/inmic56986.2022.9972912\", \"openalex_url\": \"https://openalex.org/W4311327526\", \"other_authors\": \"Muhammad Aasharib Nawshad; Zuhair Zafar; Muhammad Moazam Fraz\", \"case_id\": \"case_1c3107537c\"}}\nFACTS:\n[C1] Crossref title: Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss\n[C2] Crossref author 1: M.A. Nawshad (National University of Sciences and Technology (NUST),Islamabad,Pakistan)\n[C3] Crossref author 2: Z. Zafar (National University of Sciences and Technology (NUST),Islamabad,Pakistan)\n[C4] Crossref author 3: M.M. Fraz (National University of Sciences and Technology (NUST),Islamabad,Pakistan)\n[C5] Nobody named Berns is among the Crossref authors (3 authors)\n[C6] Crossref issued year: 2022\n[C7] Crossref print year: 2022\n[C8] Crossref container: 2022 24th International Multitopic Conference (INMIC); type: proceedings-article\n[O1] OpenAlex title: Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss\n[O2] OpenAlex year: 2022; publication date: 2022-10-21\n[O3] OpenAlex author 1: Muhammad Aasharib Nawshad (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5075873383\n[O4] OpenAlex author 2: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250\n[O5] OpenAlex author 3: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474\n[O6] Nobody named Berns is among the OpenAlex authors (3 authors)\n[O7] OpenAlex location: International Multi-Topic Conference; version: publishedVersion; DOI: 10.1109/inmic56986.2022.9972912; landing page: https://doi.org/10.1109/inmic56986.2022.9972912; primary: False\n[S1] OpenAlex search result 1 (default): Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss; year: 2022; DOI: 10.1109/inmic56986.2022.9972912; authors: Muhammad Aasharib Nawshad, Zuhair Zafar, Muhammad Moazam Fraz (3 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Towards improved wireless communication and sensing with CSI augmentation; year: 2022; DOI: 10.32657/10356/164889; authors: Yanbo Zhang (1 authors); similarity: 0.346\n[S3] OpenAlex search result 3 (default): A survey on computer vision based human analysis in the COVID-19 era; year: 2022; DOI: 10.1016/j.imavis.2022.104610; authors: Fevziye İrem Eyiokur, Alperen Kantarcı, Mustafa Ekrem Erakın, Hazım Kemal Ekenel (11 authors); similarity: 0.312\n[S4] OpenAlex search result 4 (default): Deep learning techniques for detecting and recognizing face masks: A survey; year: 2022; DOI: 10.3389/fpubh.2022.955332; authors: Rahaf Alturki, Maali Alharbi, Ftoon AlAnzi, Saleh Albahli (4 authors); similarity: 0.25\n[S5] OpenAlex search result 5 (extended): Masked face identification using face recognition; year: 2022; DOI: none; authors: Hossen, Tareq, Uddin, Abbas, Barua, Niloy, Faik, Chowdhury Azmain (4 authors); similarity: 0.132\n[L1] Lab list match 1 (golden): Intuitive Motion. Acceleration-based Inverse Kinematics on Arbitrary Coordinates.; first author: Vonwirth; year: 2024; venue: Walking Robots into Real World; similarity: 0.406\n[L2] Lab list match 2 (neighbour): Autonomous Off-Road Navigation Using Near-Feature-Based World Knowledge Incorporation on the Example of Forest Path Detection.; first author: Wolf; year: 2022; venue: ; similarity: 0.403\n[L3] Lab list match 3 (golden): Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.; first author: Jan; year: 2024; venue: SN Computer Science; similarity: 0.389"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.1109/inmic56986.2022.9972912",
+        "title": "Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "M.A. Nawshad",
+            "given": "M.A.",
+            "family": "Nawshad",
+            "position": 1,
+            "affiliations": [
+              "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+            ]
+          },
+          {
+            "name": "Z. Zafar",
+            "given": "Z.",
+            "family": "Zafar",
+            "position": 2,
+            "affiliations": [
+              "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+            ]
+          },
+          {
+            "name": "M.M. Fraz",
+            "given": "M.M.",
+            "family": "Fraz",
+            "position": 3,
+            "affiliations": [
+              "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+            ]
+          }
+        ],
+        "years": {
+          "issued": 2022,
+          "print": 2022,
+          "online": null
+        },
+        "conference_name": "2022 24th International Multitopic Conference (INMIC)",
+        "conference_year": null,
+        "container_title": "2022 24th International Multitopic Conference (INMIC)",
+        "type": "proceedings-article"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W4311327526",
+        "title": "Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss",
+        "year": 2022,
+        "date": "2022-10-21",
+        "type": "conference-paper",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Muhammad Aasharib Nawshad",
+            "family": "Nawshad",
+            "position": 1,
+            "author_id": "A5075873383",
+            "affiliations": [
+              {
+                "name": "National University of Sciences and Technology",
+                "ror": "https://ror.org/03w2j5y17"
+              }
+            ]
+          },
+          {
+            "name": "Zuhair Zafar",
+            "family": "Zafar",
+            "position": 2,
+            "author_id": "A5057145250",
+            "affiliations": [
+              {
+                "name": "National University of Sciences and Technology",
+                "ror": "https://ror.org/03w2j5y17"
+              }
+            ]
+          },
+          {
+            "name": "Muhammad Moazam Fraz",
+            "family": "Fraz",
+            "position": 3,
+            "author_id": "A5017459474",
+            "affiliations": [
+              {
+                "name": "National University of Sciences and Technology",
+                "ror": "https://ror.org/03w2j5y17"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "International Multi-Topic Conference",
+            "landing_page_url": "https://doi.org/10.1109/inmic56986.2022.9972912",
+            "doi": "10.1109/inmic56986.2022.9972912",
+            "version": "publishedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W4311327526",
+          "title": "Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss",
+          "year": 2022,
+          "doi": "10.1109/inmic56986.2022.9972912",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 3,
+          "authors": [
+            "Muhammad Aasharib Nawshad",
+            "Zuhair Zafar",
+            "Muhammad Moazam Fraz"
+          ]
+        },
+        {
+          "openalex_id": "W4323270416",
+          "title": "Towards improved wireless communication and sensing with CSI augmentation",
+          "year": 2022,
+          "doi": "10.32657/10356/164889",
+          "source": "default",
+          "similarity": 0.346,
+          "author_count": 1,
+          "authors": [
+            "Yanbo Zhang"
+          ]
+        },
+        {
+          "openalex_id": "W4313479194",
+          "title": "A survey on computer vision based human analysis in the COVID-19 era",
+          "year": 2022,
+          "doi": "10.1016/j.imavis.2022.104610",
+          "source": "default",
+          "similarity": 0.312,
+          "author_count": 11,
+          "authors": [
+            "Fevziye İrem Eyiokur",
+            "Alperen Kantarcı",
+            "Mustafa Ekrem Erakın",
+            "Hazım Kemal Ekenel"
+          ]
+        },
+        {
+          "openalex_id": "W4297236656",
+          "title": "Deep learning techniques for detecting and recognizing face masks: A survey",
+          "year": 2022,
+          "doi": "10.3389/fpubh.2022.955332",
+          "source": "default",
+          "similarity": 0.25,
+          "author_count": 4,
+          "authors": [
+            "Rahaf Alturki",
+            "Maali Alharbi",
+            "Ftoon AlAnzi",
+            "Saleh Albahli"
+          ]
+        },
+        {
+          "openalex_id": "W7067703823",
+          "title": "Masked face identification using face recognition",
+          "year": 2022,
+          "doi": "",
+          "source": "extended",
+          "similarity": 0.132,
+          "author_count": 4,
+          "authors": [
+            "Hossen, Tareq",
+            "Uddin, Abbas",
+            "Barua, Niloy",
+            "Faik, Chowdhury Azmain"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "golden",
+          "title": "Intuitive Motion. Acceleration-based Inverse Kinematics on Arbitrary Coordinates.",
+          "first_author": "Vonwirth",
+          "year": "2024",
+          "venue": "Walking Robots into Real World",
+          "similarity": 0.406
+        },
+        {
+          "source": "neighbour",
+          "title": "Autonomous Off-Road Navigation Using Near-Feature-Based World Knowledge Incorporation on the Example of Forest Path Detection.",
+          "first_author": "Wolf",
+          "year": "2022",
+          "venue": "",
+          "similarity": 0.403
+        },
+        {
+          "source": "golden",
+          "title": "Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.",
+          "first_author": "Jan",
+          "year": "2024",
+          "venue": "SN Computer Science",
+          "similarity": 0.389
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: M.A. Nawshad (National University of Sciences and Technology (NUST),Islamabad,Pakistan)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Z. Zafar (National University of Sciences and Technology (NUST),Islamabad,Pakistan)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: M.M. Fraz (National University of Sciences and Technology (NUST),Islamabad,Pakistan)",
+      "names_karsten": false
+    },
+    {
+      "id": "C5",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Nobody named Berns is among the Crossref authors (3 authors)",
+      "absence": true
+    },
+    {
+      "id": "C6",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2022"
+    },
+    {
+      "id": "C7",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref print year: 2022"
+    },
+    {
+      "id": "C8",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: 2022 24th International Multitopic Conference (INMIC); type: proceedings-article"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2022; publication date: 2022-10-21"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Muhammad Aasharib Nawshad (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5075873383",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474",
+      "names_karsten": false
+    },
+    {
+      "id": "O6",
+      "kind": "author",
+      "source": "openalex",
+      "text": "Nobody named Berns is among the OpenAlex authors (3 authors)",
+      "absence": true
+    },
+    {
+      "id": "O7",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: International Multi-Topic Conference; version: publishedVersion; DOI: 10.1109/inmic56986.2022.9972912; landing page: https://doi.org/10.1109/inmic56986.2022.9972912; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss; year: 2022; DOI: 10.1109/inmic56986.2022.9972912; authors: Muhammad Aasharib Nawshad, Zuhair Zafar, Muhammad Moazam Fraz (3 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): Towards improved wireless communication and sensing with CSI augmentation; year: 2022; DOI: 10.32657/10356/164889; authors: Yanbo Zhang (1 authors); similarity: 0.346"
+    },
+    {
+      "id": "S3",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 3 (default): A survey on computer vision based human analysis in the COVID-19 era; year: 2022; DOI: 10.1016/j.imavis.2022.104610; authors: Fevziye İrem Eyiokur, Alperen Kantarcı, Mustafa Ekrem Erakın, Hazım Kemal Ekenel (11 authors); similarity: 0.312"
+    },
+    {
+      "id": "S4",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 4 (default): Deep learning techniques for detecting and recognizing face masks: A survey; year: 2022; DOI: 10.3389/fpubh.2022.955332; authors: Rahaf Alturki, Maali Alharbi, Ftoon AlAnzi, Saleh Albahli (4 authors); similarity: 0.25"
+    },
+    {
+      "id": "S5",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 5 (extended): Masked face identification using face recognition; year: 2022; DOI: none; authors: Hossen, Tareq, Uddin, Abbas, Barua, Niloy, Faik, Chowdhury Azmain (4 authors); similarity: 0.132"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (golden): Intuitive Motion. Acceleration-based Inverse Kinematics on Arbitrary Coordinates.; first author: Vonwirth; year: 2024; venue: Walking Robots into Real World; similarity: 0.406"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (neighbour): Autonomous Off-Road Navigation Using Near-Feature-Based World Knowledge Incorporation on the Example of Forest Path Detection.; first author: Wolf; year: 2022; venue: ; similarity: 0.403"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (golden): Detailed Analysis of Pedestrian Activity Recognition in Pedestrian Zones Using 3D Skeleton Joints Using LSTM.; first author: Jan; year: 2024; venue: SN Computer Science; similarity: 0.389"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\": \"not_his\", \"reason\": \"The Crossref author list contains three authors and none is named Berns, so Karsten Berns is not an author of this paper.\", \"evidence\": [\"C5\"]}"
+  ],
+  "answer": {
+    "verdict": "not_his",
+    "reason": "The Crossref author list contains three authors and none is named Berns, so Karsten Berns is not an author of this paper.",
+    "evidence": [
+      "C5"
+    ],
+    "note": ""
+  },
+  "model": "deepseek-flash",
+  "prompt_tokens": 2068,
+  "completion_tokens": 109,
+  "cost_usd": 0.0007512,
+  "elapsed_seconds": 1.117,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_15"
+}

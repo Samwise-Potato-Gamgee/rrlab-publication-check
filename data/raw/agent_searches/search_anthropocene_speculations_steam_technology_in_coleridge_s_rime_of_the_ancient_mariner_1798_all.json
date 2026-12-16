@@ -1,0 +1,5495 @@
+{
+ "query": "Anthropocene Speculations: Steam Technology in Coleridge’s “Rime of the Ancient Mariner” (1798)",
+ "corpus": "all",
+ "response": {
+  "meta": {
+   "count": 7,
+   "db_response_time_ms": 51,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works (all corpora) with (1798 AND Anthropocene Speculations: Steam Technology in Coleridge’s AND stemmed \"Rime of the Ancient Mariner\") in the title, abstract, or full text",
+    "x_new_oql": "get works (all corpora) with (1798 AND Anthropocene Speculations: Steam Technology in Coleridge’s AND stemmed \"Rime of the Ancient Mariner\") in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "corpus": "all",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "1798",
+       "operator": "has"
+      },
+      {
+       "column_id": "fulltext.search",
+       "value": "Anthropocene Speculations: Steam Technology in Coleridge’s",
+       "operator": "has"
+      },
+      {
+       "column_id": "fulltext.search",
+       "value": "\"Rime of the Ancient Mariner\"",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:1798,fulltext.search:Anthropocene Speculations: Steam Technology in Coleridge%E2%80%99s,fulltext.search:%22Rime of the Ancient Mariner%22&corpus=all&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4317790130",
+    "doi": "https://doi.org/10.1080/10509585.2022.2158458",
+    "title": "Anthropocene Speculations: Steam Technology in Coleridge’s “Rime of the Ancient Mariner” (1798)",
+    "display_name": "Anthropocene Speculations: Steam Technology in Coleridge’s “Rime of the Ancient Mariner” (1798)",
+    "alternate_titles": [],
+    "relevance_score": 91.06124,
+    "publication_year": 2023,
+    "publication_date": "2023-01-02",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4317790130",
+     "doi": "https://doi.org/10.1080/10509585.2022.2158458"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1080/10509585.2022.2158458",
+     "doi": "https://doi.org/10.1080/10509585.2022.2158458",
+     "is_oa": false,
+     "landing_page_url": "http://dx.doi.org/10.1080/10509585.2022.2158458",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S136064895",
+      "display_name": "European Romantic Review",
+      "issn_l": "1050-9585",
+      "issn": [
+       "1050-9585",
+       "1740-4657"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "erih-plus",
+       "jufo-2",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-2",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320547",
+      "host_organization_name": "Taylor & Francis",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320547",
+       "https://openalex.org/P4310320449"
+      ],
+      "host_organization_lineage_names": [
+       "Taylor & Francis",
+       "Informa"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "European Romantic Review",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4317790130"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5109242353",
+       "display_name": "Ute Berns",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I159176309",
+        "display_name": "Universität Hamburg",
+        "ror": "https://ror.org/00g30e956",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I159176309"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Ute Berns",
+      "raw_affiliation_strings": [
+       "Institute for English and American Studies, Universität Hamburg, Hamburg, Germany"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Institute for English and American Studies, Universität Hamburg, Hamburg, Germany",
+        "institution_ids": [
+         "https://openalex.org/I159176309"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5109242353"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I159176309"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 6.8328,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 5,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.96413168,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 75,
+     "max": 78
+    },
+    "biblio": {
+     "volume": "34",
+     "issue": "1",
+     "first_page": "19",
+     "last_page": "46"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12457",
+     "display_name": "Ecocriticism and Environmental Literature",
+     "score": 0.9829000234603882,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1208",
+      "display_name": "Literature and Literary Theory"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12457",
+      "display_name": "Ecocriticism and Environmental Literature",
+      "score": 0.9829000234603882,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12471",
+      "display_name": "History of Science and Natural History",
+      "score": 0.004699999932199717,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1207",
+       "display_name": "History and Philosophy of Science"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12398",
+      "display_name": "Poetry Analysis and Criticism",
+      "score": 0.0017999999690800905,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/samuel-taylor-coleridge",
+      "display_name": "Samuel Taylor Coleridge",
+      "score": 0.9789999723434448
+     },
+     {
+      "id": "https://openalex.org/keywords/the-rime-of-the-ancient-mariner",
+      "display_name": "The Rime of the Ancient Mariner",
+      "score": 0.9750000238418579
+     },
+     {
+      "id": "https://openalex.org/keywords/steam-engines",
+      "display_name": "steam engines",
+      "score": 0.7929999828338623
+     },
+     {
+      "id": "https://openalex.org/keywords/steamships",
+      "display_name": "steamships",
+      "score": 0.9649999737739563
+     },
+     {
+      "id": "https://openalex.org/keywords/anthropocene",
+      "display_name": "Anthropocene",
+      "score": 0.8920000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/mechanical-philosophy",
+      "display_name": "mechanical philosophy",
+      "score": 0.6380000114440918
+     },
+     {
+      "id": "https://openalex.org/keywords/thomas-burnet",
+      "display_name": "Thomas Burnet",
+      "score": 0.9710000157356262
+     },
+     {
+      "id": "https://openalex.org/keywords/james-watt",
+      "display_name": "James Watt",
+      "score": 0.9869999885559082
+     },
+     {
+      "id": "https://openalex.org/keywords/colonialism",
+      "display_name": "colonialism",
+      "score": 0.597000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/eco-marxism",
+      "display_name": "eco-Marxism",
+      "score": 0.7850000262260437
+     },
+     {
+      "id": "https://openalex.org/keywords/new-historicism",
+      "display_name": "New Historicism",
+      "score": 0.656000018119812
+     },
+     {
+      "id": "https://openalex.org/keywords/speculative-fiction",
+      "display_name": "speculative fiction",
+      "score": 0.7059999704360962
+     },
+     {
+      "id": "https://openalex.org/keywords/romantic-poetry",
+      "display_name": "Romantic poetry",
+      "score": 0.6700000166893005
+     },
+     {
+      "id": "https://openalex.org/keywords/history-of-technology",
+      "display_name": "history of technology",
+      "score": 0.6499999761581421
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C128370203",
+      "wikidata": "https://www.wikidata.org/wiki/Q26841",
+      "display_name": "Anthropocene",
+      "level": 2,
+      "score": 0.8638465404510498
+     },
+     {
+      "id": "https://openalex.org/C124952713",
+      "wikidata": "https://www.wikidata.org/wiki/Q8242",
+      "display_name": "Literature",
+      "level": 1,
+      "score": 0.5487053394317627
+     },
+     {
+      "id": "https://openalex.org/C2776377115",
+      "wikidata": "https://www.wikidata.org/wiki/Q12760",
+      "display_name": "Steam engine",
+      "level": 2,
+      "score": 0.5291869044303894
+     },
+     {
+      "id": "https://openalex.org/C36629368",
+      "wikidata": "https://www.wikidata.org/wiki/Q460501",
+      "display_name": "Historicism",
+      "level": 2,
+      "score": 0.5112316608428955
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.37257587909698486
+     },
+     {
+      "id": "https://openalex.org/C107038049",
+      "wikidata": "https://www.wikidata.org/wiki/Q35986",
+      "display_name": "Aesthetics",
+      "level": 1,
+      "score": 0.3233112692832947
+     },
+     {
+      "id": "https://openalex.org/C142362112",
+      "wikidata": "https://www.wikidata.org/wiki/Q735",
+      "display_name": "Art",
+      "level": 0,
+      "score": 0.18616804480552673
+     },
+     {
+      "id": "https://openalex.org/C95124753",
+      "wikidata": "https://www.wikidata.org/wiki/Q875686",
+      "display_name": "Environmental ethics",
+      "level": 1,
+      "score": 0.181321382522583
+     },
+     {
+      "id": "https://openalex.org/C121332964",
+      "wikidata": "https://www.wikidata.org/wiki/Q413",
+      "display_name": "Physics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C97355855",
+      "wikidata": "https://www.wikidata.org/wiki/Q11473",
+      "display_name": "Thermodynamics",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1080/10509585.2022.2158458",
+      "doi": "https://doi.org/10.1080/10509585.2022.2158458",
+      "is_oa": false,
+      "landing_page_url": "http://dx.doi.org/10.1080/10509585.2022.2158458",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S136064895",
+       "display_name": "European Romantic Review",
+       "issn_l": "1050-9585",
+       "issn": [
+        "1050-9585",
+        "1740-4657"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "erih-plus",
+        "jufo-2",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-2",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320547",
+       "host_organization_name": "Taylor & Francis",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320547",
+        "https://openalex.org/P4310320449"
+       ],
+       "host_organization_lineage_names": [
+        "Taylor & Francis",
+        "Informa"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "European Romantic Review",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G137199257",
+      "display_name": null,
+      "funder_award_id": "FOR 2767",
+      "funder_id": "https://openalex.org/F4320320879",
+      "funder_display_name": "Deutsche Forschungsgemeinschaft"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320320879",
+      "display_name": "Deutsche Forschungsgemeinschaft",
+      "ror": "https://ror.org/018mejw64"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 46,
+    "referenced_works": [
+     "https://openalex.org/W356853988",
+     "https://openalex.org/W636986582",
+     "https://openalex.org/W644148237",
+     "https://openalex.org/W1501831091",
+     "https://openalex.org/W1870492898",
+     "https://openalex.org/W1980561785",
+     "https://openalex.org/W1991011839",
+     "https://openalex.org/W2005307596",
+     "https://openalex.org/W2027690306",
+     "https://openalex.org/W2078601176",
+     "https://openalex.org/W2112269658",
+     "https://openalex.org/W2312611888",
+     "https://openalex.org/W2316451590",
+     "https://openalex.org/W2480504222",
+     "https://openalex.org/W2486980289",
+     "https://openalex.org/W2493513044",
+     "https://openalex.org/W2593901133",
+     "https://openalex.org/W2790570005",
+     "https://openalex.org/W2888403953",
+     "https://openalex.org/W2900621324",
+     "https://openalex.org/W2945192543",
+     "https://openalex.org/W2954159135",
+     "https://openalex.org/W2970885644",
+     "https://openalex.org/W3016717200",
+     "https://openalex.org/W3083888021",
+     "https://openalex.org/W3169881384",
+     "https://openalex.org/W4230154171",
+     "https://openalex.org/W4231852395",
+     "https://openalex.org/W4234628015",
+     "https://openalex.org/W4238766520",
+     "https://openalex.org/W4240943595",
+     "https://openalex.org/W4243036988",
+     "https://openalex.org/W4243754047",
+     "https://openalex.org/W4244455635",
+     "https://openalex.org/W4245853114",
+     "https://openalex.org/W4247317148",
+     "https://openalex.org/W4249334996",
+     "https://openalex.org/W4250161382",
+     "https://openalex.org/W4255824170",
+     "https://openalex.org/W4285683638",
+     "https://openalex.org/W4285683751",
+     "https://openalex.org/W4285683761",
+     "https://openalex.org/W4388372759",
+     "https://openalex.org/W7017867075",
+     "https://openalex.org/W7025189190",
+     "https://openalex.org/W7066657438"
+    ],
+    "related_works": [
+     "https://openalex.org/W3213457102",
+     "https://openalex.org/W4205327682",
+     "https://openalex.org/W867453807",
+     "https://openalex.org/W4387196400",
+     "https://openalex.org/W7165935942",
+     "https://openalex.org/W6960201834",
+     "https://openalex.org/W2068339174",
+     "https://openalex.org/W2887606591",
+     "https://openalex.org/W2021407427",
+     "https://openalex.org/W4297310033"
+    ],
+    "abstract_inverted_index": {
+     "This": [
+      0
+     ],
+     "article": [
+      1,
+      159
+     ],
+     "reads": [
+      2
+     ],
+     "Coleridge’s": [
+      3,
+      78,
+      167
+     ],
+     "“The": [
+      4
+     ],
+     "Rime": [
+      5
+     ],
+     "of": [
+      6,
+      10,
+      20,
+      34,
+      37,
+      93,
+      120,
+      129,
+      146,
+      156,
+      163,
+      184
+     ],
+     "the": [
+      7,
+      17,
+      31,
+      38,
+      58,
+      75,
+      82,
+      94,
+      105,
+      121,
+      135,
+      158,
+      161,
+      164,
+      176
+     ],
+     "Ancient": [
+      8
+     ],
+     "Mariner”": [
+      9
+     ],
+     "1798": [
+      11
+     ],
+     "as": [
+      12,
+      178
+     ],
+     "a": [
+      13,
+      35,
+      99,
+      140,
+      179
+     ],
+     "visionary": [
+      14
+     ],
+     "speculation": [
+      15
+     ],
+     "on": [
+      16,
+      44,
+      104
+     ],
+     "ground-breaking": [
+      18
+     ],
+     "technologies": [
+      19
+     ],
+     "its": [
+      21
+     ],
+     "time—the": [
+      22
+     ],
+     "steam": [
+      23,
+      113,
+      122
+     ],
+     "engine": [
+      24
+     ],
+     "and": [
+      25,
+      40,
+      50,
+      65,
+      86,
+      115,
+      142,
+      151,
+      169,
+      181
+     ],
+     "early": [
+      26,
+      185
+     ],
+     "experiments": [
+      27,
+      111
+     ],
+     "with": [
+      28,
+      81,
+      112
+     ],
+     "steamboats.": [
+      29
+     ],
+     "Within": [
+      30
+     ],
+     "larger": [
+      32
+     ],
+     "framework": [
+      33
+     ],
+     "history": [
+      36,
+      101,
+      131
+     ],
+     "Anthropocene": [
+      39
+     ],
+     "drawing,": [
+      41
+     ],
+     "more": [
+      42
+     ],
+     "specifically,": [
+      43
+     ],
+     "science": [
+      45
+     ],
+     "studies,": [
+      46
+     ],
+     "current": [
+      47
+     ],
+     "eco-Marxist": [
+      48
+     ],
+     "perspectives": [
+      49
+     ],
+     "earlier": [
+      51,
+      83
+     ],
+     "(new)": [
+      52
+     ],
+     "historicist": [
+      53
+     ],
+     "research,": [
+      54
+     ],
+     "I": [
+      55,
+      137,
+      174
+     ],
+     "show": [
+      56
+     ],
+     "how": [
+      57
+     ],
+     "poem": [
+      59,
+      177
+     ],
+     "blends": [
+      60
+     ],
+     "two": [
+      61
+     ],
+     "distinct": [
+      62
+     ],
+     "epistemic": [
+      63
+     ],
+     "frameworks": [
+      64
+     ],
+     "temporalities": [
+      66
+     ],
+     "that": [
+      67,
+      147
+     ],
+     "have": [
+      68
+     ],
+     "been": [
+      69
+     ],
+     "neglected": [
+      70
+     ],
+     "in": [
+      71,
+      124,
+      166,
+      170
+     ],
+     "critical": [
+      72
+     ],
+     "discussions.": [
+      73
+     ],
+     "On": [
+      74
+     ],
+     "one": [
+      76
+     ],
+     "hand,": [
+      77,
+      107
+     ],
+     "text": [
+      79
+     ],
+     "resonates": [
+      80
+     ],
+     "mechanical": [
+      84
+     ],
+     "philosophy": [
+      85
+     ],
+     "imagery": [
+      87
+     ],
+     "from": [
+      88
+     ],
+     "Thomas": [
+      89
+     ],
+     "Burnet’s": [
+      90
+     ],
+     "Sacred": [
+      91
+     ],
+     "Theory": [
+      92
+     ],
+     "Earth": [
+      95
+     ],
+     "(1684/90)": [
+      96
+     ],
+     "which": [
+      97
+     ],
+     "expounds": [
+      98
+     ],
+     "natural": [
+      100
+     ],
+     "featuring": [
+      102
+     ],
+     "engines;": [
+      103
+     ],
+     "other": [
+      106
+     ],
+     "it": [
+      108
+     ],
+     "negotiates": [
+      109
+     ],
+     "contemporary": [
+      110
+     ],
+     "transport": [
+      114
+     ],
+     "James": [
+      116
+     ],
+     "Watt’s": [
+      117
+     ],
+     "patented": [
+      118
+     ],
+     "improvement": [
+      119
+     ],
+     "engine,": [
+      123
+     ],
+     "particular.": [
+      125
+     ],
+     "Intimating": [
+      126
+     ],
+     "an": [
+      127
+     ],
+     "acceleration": [
+      128
+     ],
+     "(natural)": [
+      130
+     ],
+     "through": [
+      132
+     ],
+     "human": [
+      133
+     ],
+     "technology,": [
+      134
+     ],
+     "poem,": [
+      136
+     ],
+     "argue,": [
+      138
+     ],
+     "displays": [
+      139
+     ],
+     "powerful": [
+      141
+     ],
+     "highly": [
+      143
+     ],
+     "ambivalent": [
+      144
+     ],
+     "sense": [
+      145
+     ],
+     "acceleration’s": [
+      148
+     ],
+     "social,": [
+      149
+     ],
+     "colonial,": [
+      150
+     ],
+     "ecological": [
+      152
+     ],
+     "entanglements.": [
+      153
+     ],
+     "By": [
+      154
+     ],
+     "way": [
+      155
+     ],
+     "conclusion,": [
+      157
+     ],
+     "considers": [
+      160
+     ],
+     "afterlife": [
+      162
+     ],
+     "“Rime”": [
+      165
+     ],
+     "letters,": [
+      168
+     ],
+     "Victorian": [
+      171
+     ],
+     "engineering": [
+      172
+     ],
+     "discourse;": [
+      173
+     ],
+     "showcase": [
+      175
+     ],
+     "spectacular": [
+      180
+     ],
+     "self-reflexive": [
+      182
+     ],
+     "example": [
+      183
+     ],
+     "speculative": [
+      186
+     ],
+     "(or": [
+      187
+     ],
+     "science)": [
+      188
+     ],
+     "fiction.": [
+      189
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4317790130",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2023-01-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7125500452",
+    "doi": "https://doi.org/10.64753/jcasc.v11i1.4301",
+    "title": "“Water, Water, Everywhere”: Hydro-Coloniality, Oceanic Agency, and Environmental Justice in S. T. Coleridge’s “The Rime of the Ancient Mariner”",
+    "display_name": "“Water, Water, Everywhere”: Hydro-Coloniality, Oceanic Agency, and Environmental Justice in S. T. Coleridge’s “The Rime of the Ancient Mariner”",
+    "alternate_titles": [],
+    "relevance_score": 28.913485,
+    "publication_year": 2026,
+    "publication_date": "2026-01-21",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W7125500452",
+     "doi": "https://doi.org/10.64753/jcasc.v11i1.4301"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.64753/jcasc.v11i1.4301",
+     "doi": "https://doi.org/10.64753/jcasc.v11i1.4301",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.64753/jcasc.v11i1.4301",
+     "pdf_url": "https://jcasc.com/index.php/jcasc/article/download/4301/1779",
+     "source": {
+      "id": "https://openalex.org/S4210179557",
+      "display_name": "Journal of Cultural Analysis and Social Change",
+      "issn_l": "2589-1316",
+      "issn": [
+       "2589-1316"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320063",
+      "host_organization_name": "Lectito Journals",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320063"
+      ],
+      "host_organization_lineage_names": [
+       "Lectito Journals"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Cultural Analysis and Social Change",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7125500452"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "diamond",
+     "oa_url": "https://jcasc.com/index.php/jcasc/article/download/4301/1779",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5123710481",
+       "display_name": "Syeda Masnuna Rumi",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802576217",
+        "display_name": "Green University of Bangladesh",
+        "ror": "https://ror.org/04f7afq11",
+        "country_code": "BD",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ],
+      "countries": [
+       "BD"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Syeda Masnuna Rumi",
+      "raw_affiliation_strings": [
+       "Lecturer, Department of English, Green University of Bangladesh"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lecturer, Department of English, Green University of Bangladesh",
+        "institution_ids": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5102869146",
+       "display_name": "Md. Zohorul Islam",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-2133-7820",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2133-7820"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802576217",
+        "display_name": "Green University of Bangladesh",
+        "ror": "https://ror.org/04f7afq11",
+        "country_code": "BD",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ],
+      "countries": [
+       "BD"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Md. Zohorul Islam",
+      "raw_affiliation_strings": [
+       "Lecturer, Department of English, Green University of Bangladesh"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lecturer, Department of English, Green University of Bangladesh",
+        "institution_ids": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5030062551",
+       "display_name": "Sumaiya Afreen",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802576217",
+        "display_name": "Green University of Bangladesh",
+        "ror": "https://ror.org/04f7afq11",
+        "country_code": "BD",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ],
+      "countries": [
+       "BD"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Sumaiya Afreen",
+      "raw_affiliation_strings": [
+       "Assistant Professor, Department of English, Green University of Bangladesh"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Assistant Professor, Department of English, Green University of Bangladesh",
+        "institution_ids": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5084855245",
+       "display_name": "Samsad Sultana",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802576217",
+        "display_name": "Green University of Bangladesh",
+        "ror": "https://ror.org/04f7afq11",
+        "country_code": "BD",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ],
+      "countries": [
+       "BD"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Samsad Sultana",
+      "raw_affiliation_strings": [
+       "Lecturer, Department of English, Green University of Bangladesh"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lecturer, Department of English, Green University of Bangladesh",
+        "institution_ids": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5119646877",
+       "display_name": "Hazzaz Al Abtahee",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I2802576217",
+        "display_name": "Green University of Bangladesh",
+        "ror": "https://ror.org/04f7afq11",
+        "country_code": "BD",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ],
+      "countries": [
+       "BD"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Hazzaz Al Abtahee",
+      "raw_affiliation_strings": [
+       "Lecturer, Department of English, Green University of Bangladesh"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lecturer, Department of English, Green University of Bangladesh",
+        "institution_ids": [
+         "https://openalex.org/I2802576217"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5113255609",
+       "display_name": "Mst Ayesha Khatun",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4210135468",
+        "display_name": "East–West University",
+        "ror": "https://ror.org/03xe7w214",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4210135468"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I4396570552",
+        "display_name": "East-West University",
+        "ror": "https://ror.org/01597w461",
+        "country_code": "GE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I4396570552"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I885507782",
+        "display_name": "East West University",
+        "ror": "https://ror.org/05p0tzt32",
+        "country_code": "BD",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I885507782"
+        ]
+       }
+      ],
+      "countries": [
+       "BD",
+       "GE",
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mst. Ayesha Khatun",
+      "raw_affiliation_strings": [
+       "Graduate Teaching Assistant, Department of English, East West University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Graduate Teaching Assistant, Department of English, East West University",
+        "institution_ids": [
+         "https://openalex.org/I4210135468",
+         "https://openalex.org/I4396570552",
+         "https://openalex.org/I885507782"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 3,
+    "institutions_distinct_count": 4,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5123710481"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I2802576217"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 16.0721,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 1,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.96023243,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 90,
+     "max": 95
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "2314",
+     "last_page": "2320"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12457",
+     "display_name": "Ecocriticism and Environmental Literature",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1208",
+      "display_name": "Literature and Literary Theory"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12457",
+      "display_name": "Ecocriticism and Environmental Literature",
+      "score": 0.9994999766349792,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10011",
+      "display_name": "Literature: history, themes, analysis",
+      "score": 0.00019999999494757503,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11717",
+      "display_name": "Postcolonial and Cultural Literary Studies",
+      "score": 0.0,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/samuel-taylor-coleridge",
+      "display_name": "Samuel Taylor Coleridge",
+      "score": 0.9369999766349792
+     },
+     {
+      "id": "https://openalex.org/keywords/the-rime-of-the-ancient-mariner",
+      "display_name": "The Rime of the Ancient Mariner",
+      "score": 0.9980000257492065
+     },
+     {
+      "id": "https://openalex.org/keywords/environmental-justice",
+      "display_name": "environmental justice",
+      "score": 0.9919999837875366
+     },
+     {
+      "id": "https://openalex.org/keywords/blue-humanities",
+      "display_name": "blue humanities",
+      "score": 0.9480000138282776
+     },
+     {
+      "id": "https://openalex.org/keywords/colonial-violence",
+      "display_name": "colonial violence",
+      "score": 0.7799999713897705
+     },
+     {
+      "id": "https://openalex.org/keywords/water-resources",
+      "display_name": "water resources",
+      "score": 0.5289999842643738
+     },
+     {
+      "id": "https://openalex.org/keywords/colonial-exploitation",
+      "display_name": "colonial exploitation",
+      "score": 0.4699999988079071
+     },
+     {
+      "id": "https://openalex.org/keywords/more-than-human",
+      "display_name": "more-than-human",
+      "score": 0.8309999704360962
+     },
+     {
+      "id": "https://openalex.org/keywords/albatrosses",
+      "display_name": "albatrosses",
+      "score": 0.7979999780654907
+     },
+     {
+      "id": "https://openalex.org/keywords/ecological-justice",
+      "display_name": "ecological justice",
+      "score": 0.7670000195503235
+     },
+     {
+      "id": "https://openalex.org/keywords/anthropocentrism",
+      "display_name": "anthropocentrism",
+      "score": 0.8230000138282776
+     },
+     {
+      "id": "https://openalex.org/keywords/environmental-degradation",
+      "display_name": "environmental degradation",
+      "score": 0.6190000176429749
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C531593650",
+      "wikidata": "https://www.wikidata.org/wiki/Q7167",
+      "display_name": "Colonialism",
+      "level": 2,
+      "score": 0.7616999745368958
+     },
+     {
+      "id": "https://openalex.org/C7807463",
+      "wikidata": "https://www.wikidata.org/wiki/Q191624",
+      "display_name": "Anthropocentrism",
+      "level": 2,
+      "score": 0.613099992275238
+     },
+     {
+      "id": "https://openalex.org/C139621336",
+      "wikidata": "https://www.wikidata.org/wiki/Q3190382",
+      "display_name": "Economic Justice",
+      "level": 2,
+      "score": 0.5454000234603882
+     },
+     {
+      "id": "https://openalex.org/C95124753",
+      "wikidata": "https://www.wikidata.org/wiki/Q875686",
+      "display_name": "Environmental ethics",
+      "level": 1,
+      "score": 0.5401999950408936
+     },
+     {
+      "id": "https://openalex.org/C10180917",
+      "wikidata": "https://www.wikidata.org/wiki/Q193526",
+      "display_name": "Conscience",
+      "level": 2,
+      "score": 0.5040000081062317
+     },
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.47049999237060547
+     },
+     {
+      "id": "https://openalex.org/C163258240",
+      "wikidata": "https://www.wikidata.org/wiki/Q25342",
+      "display_name": "Power (physics)",
+      "level": 2,
+      "score": 0.46149998903274536
+     },
+     {
+      "id": "https://openalex.org/C2778560467",
+      "wikidata": "https://www.wikidata.org/wiki/Q1479527",
+      "display_name": "Environmental justice",
+      "level": 2,
+      "score": 0.4569000005722046
+     },
+     {
+      "id": "https://openalex.org/C2780791683",
+      "wikidata": "https://www.wikidata.org/wiki/Q846785",
+      "display_name": "Action (physics)",
+      "level": 2,
+      "score": 0.4300999939441681
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.37470000982284546
+     },
+     {
+      "id": "https://openalex.org/C91802169",
+      "wikidata": "https://www.wikidata.org/wiki/Q603739",
+      "display_name": "Ecocriticism",
+      "level": 2,
+      "score": 0.37279999256134033
+     },
+     {
+      "id": "https://openalex.org/C203404855",
+      "wikidata": "https://www.wikidata.org/wiki/Q2855609",
+      "display_name": "Environmentalism",
+      "level": 3,
+      "score": 0.33180001378059387
+     },
+     {
+      "id": "https://openalex.org/C95457728",
+      "wikidata": "https://www.wikidata.org/wiki/Q309",
+      "display_name": "History",
+      "level": 0,
+      "score": 0.3260999917984009
+     },
+     {
+      "id": "https://openalex.org/C2679804",
+      "wikidata": "https://www.wikidata.org/wiki/Q58434",
+      "display_name": "Paternalism",
+      "level": 2,
+      "score": 0.31709998846054077
+     },
+     {
+      "id": "https://openalex.org/C12713177",
+      "wikidata": "https://www.wikidata.org/wiki/Q1900281",
+      "display_name": "Perspective (graphical)",
+      "level": 2,
+      "score": 0.31709998846054077
+     },
+     {
+      "id": "https://openalex.org/C2778137410",
+      "wikidata": "https://www.wikidata.org/wiki/Q2732820",
+      "display_name": "Government (linguistics)",
+      "level": 2,
+      "score": 0.31540000438690186
+     },
+     {
+      "id": "https://openalex.org/C84254168",
+      "wikidata": "https://www.wikidata.org/wiki/Q131099",
+      "display_name": "Hard rime",
+      "level": 2,
+      "score": 0.3131999969482422
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.3052000105381012
+     },
+     {
+      "id": "https://openalex.org/C198428699",
+      "wikidata": "https://www.wikidata.org/wiki/Q1334780",
+      "display_name": "Environmental degradation",
+      "level": 2,
+      "score": 0.29589998722076416
+     },
+     {
+      "id": "https://openalex.org/C2549261",
+      "wikidata": "https://www.wikidata.org/wiki/Q43455",
+      "display_name": "Ethnology",
+      "level": 1,
+      "score": 0.27480000257492065
+     },
+     {
+      "id": "https://openalex.org/C138921699",
+      "wikidata": "https://www.wikidata.org/wiki/Q47555",
+      "display_name": "Political economy",
+      "level": 1,
+      "score": 0.2669999897480011
+     },
+     {
+      "id": "https://openalex.org/C108170787",
+      "wikidata": "https://www.wikidata.org/wiki/Q3951828",
+      "display_name": "Agency (philosophy)",
+      "level": 2,
+      "score": 0.2632000148296356
+     },
+     {
+      "id": "https://openalex.org/C200113983",
+      "wikidata": "https://www.wikidata.org/wiki/Q48324",
+      "display_name": "Morality",
+      "level": 2,
+      "score": 0.26260000467300415
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.64753/jcasc.v11i1.4301",
+      "doi": "https://doi.org/10.64753/jcasc.v11i1.4301",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.64753/jcasc.v11i1.4301",
+      "pdf_url": "https://jcasc.com/index.php/jcasc/article/download/4301/1779",
+      "source": {
+       "id": "https://openalex.org/S4210179557",
+       "display_name": "Journal of Cultural Analysis and Social Change",
+       "issn_l": "2589-1316",
+       "issn": [
+        "2589-1316"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320063",
+       "host_organization_name": "Lectito Journals",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320063"
+       ],
+       "host_organization_lineage_names": [
+        "Lectito Journals"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of Cultural Analysis and Social Change",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.64753/jcasc.v11i1.4301",
+     "doi": "https://doi.org/10.64753/jcasc.v11i1.4301",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.64753/jcasc.v11i1.4301",
+     "pdf_url": "https://jcasc.com/index.php/jcasc/article/download/4301/1779",
+     "source": {
+      "id": "https://openalex.org/S4210179557",
+      "display_name": "Journal of Cultural Analysis and Social Change",
+      "issn_l": "2589-1316",
+      "issn": [
+       "2589-1316"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-scientific",
+       "cwts-core",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320063",
+      "host_organization_name": "Lectito Journals",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320063"
+      ],
+      "host_organization_lineage_names": [
+       "Lectito Journals"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Cultural Analysis and Social Change",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7125500452.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7125500452.grobid-xml"
+    },
+    "referenced_works_count": 11,
+    "referenced_works": [
+     "https://openalex.org/W1602775671",
+     "https://openalex.org/W1967690822",
+     "https://openalex.org/W2061223037",
+     "https://openalex.org/W2061242854",
+     "https://openalex.org/W2803759311",
+     "https://openalex.org/W2910628748",
+     "https://openalex.org/W2951247631",
+     "https://openalex.org/W3213457102",
+     "https://openalex.org/W4230721993",
+     "https://openalex.org/W4317790130",
+     "https://openalex.org/W7073800903"
+    ],
+    "related_works": [
+     "https://openalex.org/W7220299790",
+     "https://openalex.org/W3046677174",
+     "https://openalex.org/W2336996410",
+     "https://openalex.org/W2887606591",
+     "https://openalex.org/W4297310033",
+     "https://openalex.org/W3174143585",
+     "https://openalex.org/W2385789229",
+     "https://openalex.org/W4413461330",
+     "https://openalex.org/W3213457102",
+     "https://openalex.org/W4415090919"
+    ],
+    "abstract_inverted_index": {
+     "This": [
+      0,
+      19,
+      165
+     ],
+     "paper": [
+      1,
+      20,
+      74,
+      142,
+      166
+     ],
+     "aims": [
+      2
+     ],
+     "to": [
+      3,
+      85,
+      134,
+      157,
+      162
+     ],
+     "investigate": [
+      4
+     ],
+     "Samuel": [
+      5
+     ],
+     "Taylor": [
+      6
+     ],
+     "Coleridge's": [
+      7
+     ],
+     "\"The": [
+      8
+     ],
+     "Rime": [
+      9
+     ],
+     "of": [
+      10,
+      17,
+      46,
+      56,
+      65,
+      69,
+      107,
+      117,
+      127,
+      149
+     ],
+     "the": [
+      11,
+      15,
+      43,
+      53,
+      66,
+      70,
+      77,
+      104,
+      108,
+      115,
+      121,
+      124,
+      128,
+      145,
+      150
+     ],
+     "Ancient": [
+      12
+     ],
+     "Mariner\"": [
+      13
+     ],
+     "from": [
+      14
+     ],
+     "perspective": [
+      16
+     ],
+     "hydro-colonialism.": [
+      18
+     ],
+     "argues": [
+      21,
+      143
+     ],
+     "that": [
+      22,
+      76,
+      94,
+      144,
+      170
+     ],
+     "Colridge": [
+      23
+     ],
+     "brings": [
+      24
+     ],
+     "colonial": [
+      25,
+      54,
+      86,
+      129
+     ],
+     "violence": [
+      26
+     ],
+     "and": [
+      27,
+      37,
+      59,
+      79,
+      100,
+      136,
+      147,
+      178,
+      187
+     ],
+     "ecological": [
+      28,
+      172
+     ],
+     "justice": [
+      29
+     ],
+     "through": [
+      30,
+      97
+     ],
+     "his": [
+      31,
+      155
+     ],
+     "compelling": [
+      32
+     ],
+     "narrative.": [
+      33
+     ],
+     "Hydro-colonialism,": [
+      34
+     ],
+     "Blue": [
+      35
+     ],
+     "Humanities,": [
+      36
+     ],
+     "Environmental": [
+      38
+     ],
+     "Justice": [
+      39
+     ],
+     "will": [
+      40
+     ],
+     "serve": [
+      41
+     ],
+     "as": [
+      42,
+      152,
+      154
+     ],
+     "theoretical": [
+      44
+     ],
+     "framework": [
+      45
+     ],
+     "this": [
+      47,
+      73,
+      141
+     ],
+     "study.": [
+      48
+     ],
+     "The": [
+      49,
+      88,
+      110
+     ],
+     "extensive": [
+      50
+     ],
+     "emphasis": [
+      51
+     ],
+     "on": [
+      52
+     ],
+     "exploitation": [
+      55
+     ],
+     "water": [
+      57,
+      102
+     ],
+     "resources": [
+      58
+     ],
+     "their": [
+      60
+     ],
+     "anthropocentric": [
+      61
+     ],
+     "attitude": [
+      62
+     ],
+     "is": [
+      63,
+      90
+     ],
+     "one": [
+      64
+     ],
+     "central": [
+      67
+     ],
+     "arguments": [
+      68
+     ],
+     "paper.": [
+      71
+     ],
+     "Moreover,": [
+      72
+     ],
+     "shows": [
+      75
+     ],
+     "ocean": [
+      78,
+      89
+     ],
+     "oceanic": [
+      80
+     ],
+     "entities": [
+      81
+     ],
+     "are": [
+      82
+     ],
+     "not": [
+      83
+     ],
+     "subordinate": [
+      84
+     ],
+     "hubris.": [
+      87
+     ],
+     "an": [
+      91
+     ],
+     "agentive": [
+      92
+     ],
+     "force": [
+      93
+     ],
+     "takes": [
+      95
+     ],
+     "revenge": [
+      96
+     ],
+     "stagnation,": [
+      98
+     ],
+     "storms,": [
+      99
+     ],
+     "denying": [
+      101
+     ],
+     "after": [
+      103
+     ],
+     "destructive": [
+      105
+     ],
+     "act": [
+      106
+     ],
+     "Mariner.": [
+      109
+     ],
+     "more-than-human": [
+      111
+     ],
+     "figure": [
+      112
+     ],
+     "Albatross": [
+      113
+     ],
+     "becomes": [
+      114
+     ],
+     "victim": [
+      116
+     ],
+     "vicious": [
+      118
+     ],
+     "killing": [
+      119
+     ],
+     "by": [
+      120,
+      168
+     ],
+     "Mariner,": [
+      122,
+      151
+     ],
+     "suggesting": [
+      123
+     ],
+     "apparent": [
+      125
+     ],
+     "indifference": [
+      126
+     ],
+     "power": [
+      130
+     ],
+     "in": [
+      131
+     ],
+     "destroying": [
+      132
+     ],
+     "nature": [
+      133
+     ],
+     "extract": [
+      135
+     ],
+     "expand": [
+      137
+     ],
+     "material": [
+      138
+     ],
+     "gain.": [
+      139
+     ],
+     "Additionally,": [
+      140
+     ],
+     "pain": [
+      146
+     ],
+     "suffering": [
+      148
+     ],
+     "well": [
+      153
+     ],
+     "attention": [
+      156
+     ],
+     "it,": [
+      158
+     ],
+     "suggest": [
+      159
+     ],
+     "a": [
+      160
+     ],
+     "connection": [
+      161
+     ],
+     "environmental": [
+      163,
+      176
+     ],
+     "justice.": [
+      164
+     ],
+     "concludes": [
+      167
+     ],
+     "arguing": [
+      169
+     ],
+     "Colridge's": [
+      171
+     ],
+     "conscience": [
+      173
+     ],
+     "predicted": [
+      174
+     ],
+     "contemporary": [
+      175
+     ],
+     "degradation": [
+      177
+     ],
+     "called": [
+      179
+     ],
+     "for": [
+      180,
+      185
+     ],
+     "action": [
+      181
+     ],
+     "toward": [
+      182
+     ],
+     "equitable": [
+      183
+     ],
+     "coexistence": [
+      184
+     ],
+     "humans": [
+      186
+     ],
+     "nonhumans.": [
+      188
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7125500452",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-11-25T09:40:18.809321",
+    "created_date": "2026-01-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4404086442",
+    "doi": "https://doi.org/10.1017/s1060150323000888",
+    "title": "“The Stepping Stones of Empire”: Conrad, Coal, and Oceanic Infrastructure",
+    "display_name": "“The Stepping Stones of Empire”: Conrad, Coal, and Oceanic Infrastructure",
+    "alternate_titles": [],
+    "relevance_score": 5.495759,
+    "publication_year": 2024,
+    "publication_date": "2024-11-05",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4404086442",
+     "doi": "https://doi.org/10.1017/s1060150323000888"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1017/s1060150323000888",
+     "doi": "https://doi.org/10.1017/s1060150323000888",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1017/s1060150323000888",
+     "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/10075420316C8D377D41CA90B7A25F9D/S1060150323000888a.pdf/div-class-title-the-stepping-stones-of-empire-conrad-coal-and-oceanic-infrastructure-div.pdf",
+     "source": {
+      "id": "https://openalex.org/S8048008",
+      "display_name": "Victorian Literature and Culture",
+      "issn_l": "1060-1503",
+      "issn": [
+       "1060-1503",
+       "1470-1553"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "erih-plus",
+       "jufo-2",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310311721",
+      "host_organization_name": "Cambridge University Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311721",
+       "https://openalex.org/P4310311702"
+      ],
+      "host_organization_lineage_names": [
+       "Cambridge University Press",
+       "University of Cambridge"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Victorian Literature and Culture",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4404086442"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/10075420316C8D377D41CA90B7A25F9D/S1060150323000888a.pdf/div-class-title-the-stepping-stones-of-empire-conrad-coal-and-oceanic-infrastructure-div.pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5079933957",
+       "display_name": "Elizabeth Carolyn Miller",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7509-2665",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7509-2665"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I84218800",
+        "display_name": "University of California, Davis",
+        "ror": "https://ror.org/05rrcem69",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I84218800"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Elizabeth Carolyn Miller",
+      "raw_affiliation_strings": [
+       "University of California, Davis, United States"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-7509-2665",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of California, Davis, United States",
+        "institution_ids": [
+         "https://openalex.org/I84218800"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5114533687",
+       "display_name": "George Hegarty",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I84218800",
+        "display_name": "University of California, Davis",
+        "ror": "https://ror.org/05rrcem69",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I84218800"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "George Hegarty",
+      "raw_affiliation_strings": [
+       "University of California, Davis, United States"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of California, Davis, United States",
+        "institution_ids": [
+         "https://openalex.org/I84218800"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I84218800"
+    ],
+    "apc_list": {
+     "value": 3450,
+     "currency": "USD",
+     "value_usd": 3450
+    },
+    "apc_paid": {
+     "value": 3450,
+     "currency": "USD",
+     "value_usd": 3450
+    },
+    "fwci": 5.8638,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 3,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.94958766,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 70,
+     "max": 75
+    },
+    "biblio": {
+     "volume": "52",
+     "issue": "2",
+     "first_page": "333",
+     "last_page": "354"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T13329",
+     "display_name": "Joseph Conrad and Literature",
+     "score": 0.9750999808311462,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1208",
+      "display_name": "Literature and Literary Theory"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T13329",
+      "display_name": "Joseph Conrad and Literature",
+      "score": 0.9750999808311462,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12457",
+      "display_name": "Ecocriticism and Environmental Literature",
+      "score": 0.023800000548362732,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10011",
+      "display_name": "Literature: history, themes, analysis",
+      "score": 9.999999747378752e-05,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/joseph-conrad",
+      "display_name": "Joseph Conrad",
+      "score": 1.0
+     },
+     {
+      "id": "https://openalex.org/keywords/steamships",
+      "display_name": "steamships",
+      "score": 0.828000009059906
+     },
+     {
+      "id": "https://openalex.org/keywords/british-empire",
+      "display_name": "British Empire",
+      "score": 0.8619999885559082
+     },
+     {
+      "id": "https://openalex.org/keywords/steam-power",
+      "display_name": "steam power",
+      "score": 0.6069999933242798
+     },
+     {
+      "id": "https://openalex.org/keywords/fossil-fuels",
+      "display_name": "fossil fuels",
+      "score": 0.5849999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/anthropocene",
+      "display_name": "Anthropocene",
+      "score": 0.6499999761581421
+     },
+     {
+      "id": "https://openalex.org/keywords/energy-humanities",
+      "display_name": "energy humanities",
+      "score": 0.5860000252723694
+     },
+     {
+      "id": "https://openalex.org/keywords/infrastructure-studies",
+      "display_name": "infrastructure studies",
+      "score": 0.597000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/environmental-change",
+      "display_name": "environmental change",
+      "score": 0.47099998593330383
+     },
+     {
+      "id": "https://openalex.org/keywords/victorian-literature",
+      "display_name": "Victorian literature",
+      "score": 0.550000011920929
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C2778495208",
+      "wikidata": "https://www.wikidata.org/wiki/Q48349",
+      "display_name": "Empire",
+      "level": 2,
+      "score": 0.8557971715927124
+     },
+     {
+      "id": "https://openalex.org/C518851703",
+      "wikidata": "https://www.wikidata.org/wiki/Q24489",
+      "display_name": "Coal",
+      "level": 2,
+      "score": 0.4898657500743866
+     },
+     {
+      "id": "https://openalex.org/C127313418",
+      "wikidata": "https://www.wikidata.org/wiki/Q1069",
+      "display_name": "Geology",
+      "level": 0,
+      "score": 0.4224259853363037
+     },
+     {
+      "id": "https://openalex.org/C95457728",
+      "wikidata": "https://www.wikidata.org/wiki/Q309",
+      "display_name": "History",
+      "level": 0,
+      "score": 0.4120488166809082
+     },
+     {
+      "id": "https://openalex.org/C195244886",
+      "wikidata": "https://www.wikidata.org/wiki/Q41493",
+      "display_name": "Ancient history",
+      "level": 1,
+      "score": 0.297021746635437
+     },
+     {
+      "id": "https://openalex.org/C166957645",
+      "wikidata": "https://www.wikidata.org/wiki/Q23498",
+      "display_name": "Archaeology",
+      "level": 1,
+      "score": 0.2792143225669861
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1017/s1060150323000888",
+      "doi": "https://doi.org/10.1017/s1060150323000888",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1017/s1060150323000888",
+      "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/10075420316C8D377D41CA90B7A25F9D/S1060150323000888a.pdf/div-class-title-the-stepping-stones-of-empire-conrad-coal-and-oceanic-infrastructure-div.pdf",
+      "source": {
+       "id": "https://openalex.org/S8048008",
+       "display_name": "Victorian Literature and Culture",
+       "issn_l": "1060-1503",
+       "issn": [
+        "1060-1503",
+        "1470-1553"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "erih-plus",
+        "jufo-2",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310311721",
+       "host_organization_name": "Cambridge University Press",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310311721",
+        "https://openalex.org/P4310311702"
+       ],
+       "host_organization_lineage_names": [
+        "Cambridge University Press",
+        "University of Cambridge"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Victorian Literature and Culture",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1017/s1060150323000888",
+     "doi": "https://doi.org/10.1017/s1060150323000888",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1017/s1060150323000888",
+     "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/10075420316C8D377D41CA90B7A25F9D/S1060150323000888a.pdf/div-class-title-the-stepping-stones-of-empire-conrad-coal-and-oceanic-infrastructure-div.pdf",
+     "source": {
+      "id": "https://openalex.org/S8048008",
+      "display_name": "Victorian Literature and Culture",
+      "issn_l": "1060-1503",
+      "issn": [
+       "1060-1503",
+       "1470-1553"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "erih-plus",
+       "jufo-2",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310311721",
+      "host_organization_name": "Cambridge University Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311721",
+       "https://openalex.org/P4310311702"
+      ],
+      "host_organization_lineage_names": [
+       "Cambridge University Press",
+       "University of Cambridge"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Victorian Literature and Culture",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "display_name": "Industry, innovation and infrastructure",
+      "score": 0.7207000255584717,
+      "id": "https://metadata.un.org/sdg/9"
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4404086442.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4404086442.grobid-xml"
+    },
+    "referenced_works_count": 20,
+    "referenced_works": [
+     "https://openalex.org/W1550014802",
+     "https://openalex.org/W1985338329",
+     "https://openalex.org/W1990341300",
+     "https://openalex.org/W2014831132",
+     "https://openalex.org/W2048456315",
+     "https://openalex.org/W2111689629",
+     "https://openalex.org/W2126644472",
+     "https://openalex.org/W2293901324",
+     "https://openalex.org/W2460863982",
+     "https://openalex.org/W2500325979",
+     "https://openalex.org/W2593430563",
+     "https://openalex.org/W2606250770",
+     "https://openalex.org/W3008997723",
+     "https://openalex.org/W3206814374",
+     "https://openalex.org/W3211858477",
+     "https://openalex.org/W4210370181",
+     "https://openalex.org/W4241035445",
+     "https://openalex.org/W4253209857",
+     "https://openalex.org/W4393011277",
+     "https://openalex.org/W6980731648"
+    ],
+    "related_works": [
+     "https://openalex.org/W1558501774",
+     "https://openalex.org/W3008997723",
+     "https://openalex.org/W2760502514",
+     "https://openalex.org/W2989656223",
+     "https://openalex.org/W4388305562",
+     "https://openalex.org/W4364365110",
+     "https://openalex.org/W2953637851",
+     "https://openalex.org/W4364359179"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0,
+      112
+     ],
+     "political": [
+      1
+     ],
+     "geography": [
+      2
+     ],
+     "of": [
+      3,
+      10,
+      21,
+      27,
+      38,
+      60,
+      67,
+      100,
+      114,
+      141,
+      145,
+      159,
+      163
+     ],
+     "empire": [
+      4,
+      146
+     ],
+     "transformed": [
+      5
+     ],
+     "with": [
+      6,
+      17,
+      90
+     ],
+     "the": [
+      7,
+      18,
+      24,
+      39,
+      44,
+      57,
+      65,
+      115,
+      126,
+      148,
+      160,
+      167
+     ],
+     "Victorian": [
+      8
+     ],
+     "rise": [
+      9
+     ],
+     "steam": [
+      11,
+      22
+     ],
+     "power": [
+      12
+     ],
+     "and": [
+      13,
+      30,
+      55,
+      62,
+      88,
+      107,
+      111,
+      125,
+      177
+     ],
+     "its": [
+      14
+     ],
+     "infrastructure,": [
+      15
+     ],
+     "especially": [
+      16,
+      42
+     ],
+     "emerging": [
+      19
+     ],
+     "dominance": [
+      20
+     ],
+     "as": [
+      23,
+      93,
+      139,
+      157,
+      174
+     ],
+     "primary": [
+      25
+     ],
+     "means": [
+      26
+     ],
+     "transoceanic": [
+      28
+     ],
+     "travel": [
+      29
+     ],
+     "shipping.": [
+      31
+     ],
+     "Oceanic": [
+      32
+     ],
+     "infrastructure": [
+      33,
+      120
+     ],
+     "was": [
+      34
+     ],
+     "a": [
+      35,
+      131,
+      142,
+      153
+     ],
+     "new": [
+      36
+     ],
+     "feature": [
+      37,
+      104
+     ],
+     "British": [
+      40
+     ],
+     "Empire": [
+      41
+     ],
+     "in": [
+      43,
+      86,
+      147,
+      166
+     ],
+     "period": [
+      45
+     ],
+     "after": [
+      46
+     ],
+     "1860,": [
+      47
+     ],
+     "when": [
+      48,
+      56
+     ],
+     "steamships": [
+      49
+     ],
+     "were": [
+      50
+     ],
+     "increasingly": [
+      51
+     ],
+     "replacing": [
+      52
+     ],
+     "sailing": [
+      53
+     ],
+     "ships": [
+      54
+     ],
+     "material": [
+      58
+     ],
+     "exigencies": [
+      59
+     ],
+     "fueling": [
+      61
+     ],
+     "refueling": [
+      63
+     ],
+     "required": [
+      64
+     ],
+     "installation": [
+      66
+     ],
+     "coaling": [
+      68,
+      105
+     ],
+     "stations": [
+      69,
+      106
+     ],
+     "to": [
+      70,
+      136
+     ],
+     "support": [
+      71
+     ],
+     "long-haul": [
+      72
+     ],
+     "transport": [
+      73
+     ],
+     "for": [
+      74,
+      133,
+      155
+     ],
+     "steam-powered": [
+      75
+     ],
+     "ships.": [
+      76
+     ],
+     "In": [
+      77
+     ],
+     "this": [
+      78
+     ],
+     "essay": [
+      79
+     ],
+     "we": [
+      80,
+      129
+     ],
+     "explore": [
+      81
+     ],
+     "how": [
+      82
+     ],
+     "these": [
+      83
+     ],
+     "changes": [
+      84
+     ],
+     "registered": [
+      85
+     ],
+     "literature": [
+      87
+     ],
+     "discourse,": [
+      89
+     ],
+     "Joseph": [
+      91
+     ],
+     "Conrad": [
+      92,
+      156
+     ],
+     "our": [
+      94
+     ],
+     "prime": [
+      95
+     ],
+     "example.": [
+      96
+     ],
+     "We": [
+      97,
+      150
+     ],
+     "analyze": [
+      98
+     ],
+     "two": [
+      99
+     ],
+     "Conrad's": [
+      101
+     ],
+     "works": [
+      102
+     ],
+     "that": [
+      103
+     ],
+     "steam-carrying,": [
+      108
+     ],
+     "Victory": [
+      109
+     ],
+     "(1915)": [
+      110
+     ],
+     "Mirror": [
+      113
+     ],
+     "Sea": [
+      116
+     ],
+     "(1906).": [
+      117
+     ],
+     "Drawing": [
+      118
+     ],
+     "on": [
+      119
+     ],
+     "studies,": [
+      121,
+      124
+     ],
+     "critical": [
+      122
+     ],
+     "ocean": [
+      123
+     ],
+     "energy": [
+      127
+     ],
+     "humanities,": [
+      128
+     ],
+     "make": [
+      130,
+      152
+     ],
+     "case": [
+      132,
+      154
+     ],
+     "more": [
+      134
+     ],
+     "attention": [
+      135
+     ],
+     "oceangoing": [
+      137
+     ],
+     "coal": [
+      138
+     ],
+     "part": [
+      140
+     ],
+     "broader": [
+      143
+     ],
+     "reconsideration": [
+      144
+     ],
+     "Anthropocene.": [
+      149
+     ],
+     "also": [
+      151
+     ],
+     "one": [
+      158
+     ],
+     "great": [
+      161
+     ],
+     "observers": [
+      162
+     ],
+     "environmental-infrastructural": [
+      164
+     ],
+     "change": [
+      165
+     ],
+     "early": [
+      168
+     ],
+     "fossil-fuel": [
+      169
+     ],
+     "era,": [
+      170
+     ],
+     "worth": [
+      171
+     ],
+     "revisiting": [
+      172
+     ],
+     "now": [
+      173
+     ],
+     "both": [
+      175
+     ],
+     "witness": [
+      176
+     ],
+     "interpreter.": [
+      178
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4404086442",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 2
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 1
+     }
+    ],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2024-11-06T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W6963672378",
+    "doi": "https://doi.org/10.24382/5037",
+    "title": "The Postnatural Animal in Contemporary Art",
+    "display_name": "The Postnatural Animal in Contemporary Art",
+    "alternate_titles": [],
+    "relevance_score": 5.211931,
+    "publication_year": 2023,
+    "publication_date": "2023-01-01",
+    "publication_date_precision": "year",
+    "ids": {
+     "openalex": "https://openalex.org/W6963672378",
+     "doi": "https://doi.org/10.24382/5037"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "pmh:oai:pearl.plymouth.ac.uk:ada-theses-1049",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://pearl.plymouth.ac.uk/ada-theses/50",
+     "pdf_url": "https://pearl.plymouth.ac.uk/cgi/viewcontent.cgi?article=1049&context=ada-theses",
+     "source": {
+      "id": "https://openalex.org/S4306402507",
+      "display_name": "PEARL (University of Plymouth)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I897542642",
+      "host_organization_name": "University of Plymouth",
+      "host_organization_lineage": [
+       "https://openalex.org/I897542642"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "School of Art, Design and Architecture Theses",
+     "raw_type": "thesis"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W6963672378"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "dissertation",
+    "is_traditional": true,
+    "indexed_in": [
+     "datacite"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "green",
+     "oa_url": "https://pearl.plymouth.ac.uk/cgi/viewcontent.cgi?article=1049&context=ada-theses",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": null,
+       "display_name": "Finnegan, Paul",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I897542642",
+        "display_name": "University of Plymouth",
+        "ror": "https://ror.org/008n7pv89",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I897542642"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Finnegan, Paul",
+      "raw_affiliation_strings": [
+       "School of Art, Design and Architecture, University of Plymouth"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Art, Design and Architecture, University of Plymouth",
+        "institution_ids": [
+         "https://openalex.org/I897542642"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I897542642"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": null,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": null,
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": true,
+    "primary_topic": {
+     "id": "https://openalex.org/T10738",
+     "display_name": "Posthumanist Ethics and Activism",
+     "score": 0.6890000104904175,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3316",
+      "display_name": "Cultural Studies"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10738",
+      "display_name": "Posthumanist Ethics and Activism",
+      "score": 0.6890000104904175,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3316",
+       "display_name": "Cultural Studies"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11420",
+      "display_name": "Geographies of human-animal interactions",
+      "score": 0.18369999527931213,
+      "subfield": {
+       "id": "https://openalex.org/subfields/3305",
+       "display_name": "Geography, Planning and Development"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/33",
+       "display_name": "Social Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12444",
+      "display_name": "Art, Politics, and Modernism",
+      "score": 0.053700000047683716,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1213",
+       "display_name": "Visual Arts and Performing Arts"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/animal-studies",
+      "display_name": "animal studies",
+      "score": 0.6579999923706055
+     },
+     {
+      "id": "https://openalex.org/keywords/new-materialism",
+      "display_name": "new materialism",
+      "score": 0.7200000286102295
+     },
+     {
+      "id": "https://openalex.org/keywords/posthumanism",
+      "display_name": "posthumanism",
+      "score": 0.9929999709129333
+     },
+     {
+      "id": "https://openalex.org/keywords/pierre-huyghe",
+      "display_name": "Pierre Huyghe",
+      "score": 0.8059999942779541
+     },
+     {
+      "id": "https://openalex.org/keywords/anthropocene",
+      "display_name": "Anthropocene",
+      "score": 0.843999981880188
+     },
+     {
+      "id": "https://openalex.org/keywords/nature-culture-distinction",
+      "display_name": "nature-culture distinction",
+      "score": 0.6389999985694885
+     },
+     {
+      "id": "https://openalex.org/keywords/organicism",
+      "display_name": "organicism",
+      "score": 0.6370000243186951
+     },
+     {
+      "id": "https://openalex.org/keywords/bioart",
+      "display_name": "bioart",
+      "score": 0.6010000109672546
+     },
+     {
+      "id": "https://openalex.org/keywords/animal-agency",
+      "display_name": "animal agency",
+      "score": 0.6650000214576721
+     },
+     {
+      "id": "https://openalex.org/keywords/modernity",
+      "display_name": "modernity",
+      "score": 0.5289999842643738
+     },
+     {
+      "id": "https://openalex.org/keywords/visuality",
+      "display_name": "visuality",
+      "score": 0.5759999752044678
+     },
+     {
+      "id": "https://openalex.org/keywords/artistic-research",
+      "display_name": "artistic research",
+      "score": 0.5350000262260437
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C25343380",
+      "wikidata": "https://www.wikidata.org/wiki/Q277521",
+      "display_name": "Relation (database)",
+      "level": 2,
+      "score": 0.6237000226974487
+     },
+     {
+      "id": "https://openalex.org/C107038049",
+      "wikidata": "https://www.wikidata.org/wiki/Q35986",
+      "display_name": "Aesthetics",
+      "level": 1,
+      "score": 0.6144000291824341
+     },
+     {
+      "id": "https://openalex.org/C2778061430",
+      "wikidata": "https://www.wikidata.org/wiki/Q188823",
+      "display_name": "Scholarship",
+      "level": 2,
+      "score": 0.5637999773025513
+     },
+     {
+      "id": "https://openalex.org/C98184364",
+      "wikidata": "https://www.wikidata.org/wiki/Q1780131",
+      "display_name": "Argument (complex analysis)",
+      "level": 2,
+      "score": 0.5612999796867371
+     },
+     {
+      "id": "https://openalex.org/C85363599",
+      "wikidata": "https://www.wikidata.org/wiki/Q186030",
+      "display_name": "Contemporary art",
+      "level": 3,
+      "score": 0.5608000159263611
+     },
+     {
+      "id": "https://openalex.org/C144218379",
+      "wikidata": "https://www.wikidata.org/wiki/Q7081",
+      "display_name": "Materialism",
+      "level": 2,
+      "score": 0.541700005531311
+     },
+     {
+      "id": "https://openalex.org/C111472728",
+      "wikidata": "https://www.wikidata.org/wiki/Q9471",
+      "display_name": "Epistemology",
+      "level": 1,
+      "score": 0.5331000089645386
+     },
+     {
+      "id": "https://openalex.org/C128370203",
+      "wikidata": "https://www.wikidata.org/wiki/Q26841",
+      "display_name": "Anthropocene",
+      "level": 2,
+      "score": 0.5101000070571899
+     },
+     {
+      "id": "https://openalex.org/C202889954",
+      "wikidata": "https://www.wikidata.org/wiki/Q1139554",
+      "display_name": "Subjectivity",
+      "level": 2,
+      "score": 0.49729999899864197
+     },
+     {
+      "id": "https://openalex.org/C2777855551",
+      "wikidata": "https://www.wikidata.org/wiki/Q12310021",
+      "display_name": "Subject (documents)",
+      "level": 2,
+      "score": 0.49000000953674316
+     },
+     {
+      "id": "https://openalex.org/C2776291640",
+      "wikidata": "https://www.wikidata.org/wiki/Q2912517",
+      "display_name": "Value (mathematics)",
+      "level": 2,
+      "score": 0.46549999713897705
+     },
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.45579999685287476
+     },
+     {
+      "id": "https://openalex.org/C527412718",
+      "wikidata": "https://www.wikidata.org/wiki/Q855395",
+      "display_name": "Interpretation (philosophy)",
+      "level": 2,
+      "score": 0.4496000111103058
+     },
+     {
+      "id": "https://openalex.org/C7807463",
+      "wikidata": "https://www.wikidata.org/wiki/Q191624",
+      "display_name": "Anthropocentrism",
+      "level": 2,
+      "score": 0.4196000099182129
+     },
+     {
+      "id": "https://openalex.org/C2776608160",
+      "wikidata": "https://www.wikidata.org/wiki/Q4785462",
+      "display_name": "Natural (archaeology)",
+      "level": 2,
+      "score": 0.3716000020503998
+     },
+     {
+      "id": "https://openalex.org/C2777102381",
+      "wikidata": "https://www.wikidata.org/wiki/Q455118",
+      "display_name": "Animal ethics",
+      "level": 2,
+      "score": 0.3702999949455261
+     },
+     {
+      "id": "https://openalex.org/C148592440",
+      "wikidata": "https://www.wikidata.org/wiki/Q5165035",
+      "display_name": "Contemporary society",
+      "level": 2,
+      "score": 0.36329999566078186
+     },
+     {
+      "id": "https://openalex.org/C95124753",
+      "wikidata": "https://www.wikidata.org/wiki/Q875686",
+      "display_name": "Environmental ethics",
+      "level": 1,
+      "score": 0.3555000126361847
+     },
+     {
+      "id": "https://openalex.org/C2780500402",
+      "wikidata": "https://www.wikidata.org/wiki/Q13023682",
+      "display_name": "Non-human",
+      "level": 2,
+      "score": 0.3513999879360199
+     },
+     {
+      "id": "https://openalex.org/C131419983",
+      "wikidata": "https://www.wikidata.org/wiki/Q1909845",
+      "display_name": "Deep time",
+      "level": 2,
+      "score": 0.34950000047683716
+     },
+     {
+      "id": "https://openalex.org/C204457725",
+      "wikidata": "https://www.wikidata.org/wiki/Q50641",
+      "display_name": "History of art",
+      "level": 3,
+      "score": 0.3314000070095062
+     },
+     {
+      "id": "https://openalex.org/C108170787",
+      "wikidata": "https://www.wikidata.org/wiki/Q3951828",
+      "display_name": "Agency (philosophy)",
+      "level": 2,
+      "score": 0.32679998874664307
+     },
+     {
+      "id": "https://openalex.org/C77368203",
+      "wikidata": "https://www.wikidata.org/wiki/Q2835914",
+      "display_name": "Anthropology of art",
+      "level": 4,
+      "score": 0.3228999972343445
+     },
+     {
+      "id": "https://openalex.org/C64626740",
+      "wikidata": "https://www.wikidata.org/wiki/Q386302",
+      "display_name": "African art",
+      "level": 2,
+      "score": 0.3116999864578247
+     },
+     {
+      "id": "https://openalex.org/C2776409293",
+      "wikidata": "https://www.wikidata.org/wiki/Q1124515",
+      "display_name": "Human condition",
+      "level": 2,
+      "score": 0.3093000054359436
+     },
+     {
+      "id": "https://openalex.org/C57481673",
+      "wikidata": "https://www.wikidata.org/wiki/Q1780322",
+      "display_name": "Commodification",
+      "level": 2,
+      "score": 0.29789999127388
+     },
+     {
+      "id": "https://openalex.org/C26760741",
+      "wikidata": "https://www.wikidata.org/wiki/Q160402",
+      "display_name": "Perception",
+      "level": 2,
+      "score": 0.2953999936580658
+     },
+     {
+      "id": "https://openalex.org/C97508593",
+      "wikidata": "https://www.wikidata.org/wiki/Q1359069",
+      "display_name": "Contingency",
+      "level": 2,
+      "score": 0.29280000925064087
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.2921999990940094
+     },
+     {
+      "id": "https://openalex.org/C2992561905",
+      "wikidata": "https://www.wikidata.org/wiki/Q729",
+      "display_name": "Animal life",
+      "level": 2,
+      "score": 0.288100004196167
+     },
+     {
+      "id": "https://openalex.org/C542647869",
+      "wikidata": "https://www.wikidata.org/wiki/Q473743",
+      "display_name": "Environmental art",
+      "level": 4,
+      "score": 0.28790000081062317
+     },
+     {
+      "id": "https://openalex.org/C39489675",
+      "wikidata": "https://www.wikidata.org/wiki/Q1791882",
+      "display_name": "Culture theory",
+      "level": 2,
+      "score": 0.27970001101493835
+     },
+     {
+      "id": "https://openalex.org/C2780865100",
+      "wikidata": "https://www.wikidata.org/wiki/Q2488994",
+      "display_name": "Sentience",
+      "level": 2,
+      "score": 0.27709999680519104
+     },
+     {
+      "id": "https://openalex.org/C142362112",
+      "wikidata": "https://www.wikidata.org/wiki/Q735",
+      "display_name": "Art",
+      "level": 0,
+      "score": 0.2732999920845032
+     },
+     {
+      "id": "https://openalex.org/C19165224",
+      "wikidata": "https://www.wikidata.org/wiki/Q23404",
+      "display_name": "Anthropology",
+      "level": 1,
+      "score": 0.2660999894142151
+     },
+     {
+      "id": "https://openalex.org/C2777200700",
+      "wikidata": "https://www.wikidata.org/wiki/Q654390",
+      "display_name": "Intentionality",
+      "level": 2,
+      "score": 0.26100000739097595
+     },
+     {
+      "id": "https://openalex.org/C136968873",
+      "wikidata": "https://www.wikidata.org/wiki/Q3181883",
+      "display_name": "Historicity (philosophy)",
+      "level": 3,
+      "score": 0.2581999897956848
+     },
+     {
+      "id": "https://openalex.org/C123307717",
+      "wikidata": "https://www.wikidata.org/wiki/Q1003682",
+      "display_name": "Materiality (auditing)",
+      "level": 2,
+      "score": 0.25029999017715454
+     }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+     {
+      "id": "pmh:oai:pearl.plymouth.ac.uk:ada-theses-1049",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://pearl.plymouth.ac.uk/ada-theses/50",
+      "pdf_url": "https://pearl.plymouth.ac.uk/cgi/viewcontent.cgi?article=1049&context=ada-theses",
+      "source": {
+       "id": "https://openalex.org/S4306402507",
+       "display_name": "PEARL (University of Plymouth)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I897542642",
+       "host_organization_name": "University of Plymouth",
+       "host_organization_lineage": [
+        "https://openalex.org/I897542642"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "School of Art, Design and Architecture Theses",
+      "raw_type": "thesis"
+     },
+     {
+      "id": "doi:10.24382/5037",
+      "doi": "https://doi.org/10.24382/5037",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.24382/5037",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S7407050782",
+       "display_name": "Plymouth University",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "public-domain",
+      "license_id": "https://openalex.org/licenses/public-domain",
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": null
+     }
+    ],
+    "best_oa_location": {
+     "id": "pmh:oai:pearl.plymouth.ac.uk:ada-theses-1049",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://pearl.plymouth.ac.uk/ada-theses/50",
+     "pdf_url": "https://pearl.plymouth.ac.uk/cgi/viewcontent.cgi?article=1049&context=ada-theses",
+     "source": {
+      "id": "https://openalex.org/S4306402507",
+      "display_name": "PEARL (University of Plymouth)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I897542642",
+      "host_organization_name": "University of Plymouth",
+      "host_organization_lineage": [
+       "https://openalex.org/I897542642"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "School of Art, Design and Architecture Theses",
+     "raw_type": "thesis"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W6963672378.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W6963672378.grobid-xml"
+    },
+    "referenced_works_count": 36,
+    "referenced_works": [
+     "https://openalex.org/W227021411",
+     "https://openalex.org/W398238687",
+     "https://openalex.org/W565875940",
+     "https://openalex.org/W616680061",
+     "https://openalex.org/W648654553",
+     "https://openalex.org/W1514172731",
+     "https://openalex.org/W1933665111",
+     "https://openalex.org/W1969153009",
+     "https://openalex.org/W1972722670",
+     "https://openalex.org/W1976285556",
+     "https://openalex.org/W1989042521",
+     "https://openalex.org/W2026572241",
+     "https://openalex.org/W2032379339",
+     "https://openalex.org/W2043801517",
+     "https://openalex.org/W2078170778",
+     "https://openalex.org/W2079484619",
+     "https://openalex.org/W2258132943",
+     "https://openalex.org/W2325256363",
+     "https://openalex.org/W2335132343",
+     "https://openalex.org/W2475647886",
+     "https://openalex.org/W2745985485",
+     "https://openalex.org/W2802076461",
+     "https://openalex.org/W2899459350",
+     "https://openalex.org/W2977898048",
+     "https://openalex.org/W3082624007",
+     "https://openalex.org/W3118607595",
+     "https://openalex.org/W4206463323",
+     "https://openalex.org/W4211117558",
+     "https://openalex.org/W4235281224",
+     "https://openalex.org/W4238549793",
+     "https://openalex.org/W4240943595",
+     "https://openalex.org/W4251678559",
+     "https://openalex.org/W4253307116",
+     "https://openalex.org/W4390009007",
+     "https://openalex.org/W4393292628",
+     "https://openalex.org/W7014157737"
+    ],
+    "related_works": [
+     "https://openalex.org/W6940391809",
+     "https://openalex.org/W1554966998",
+     "https://openalex.org/W7151310474",
+     "https://openalex.org/W6990453245",
+     "https://openalex.org/W7084499473",
+     "https://openalex.org/W3037915521",
+     "https://openalex.org/W3109144662",
+     "https://openalex.org/W2887053902",
+     "https://openalex.org/W2751811841",
+     "https://openalex.org/W7034638338"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0,
+      27,
+      115,
+      167,
+      224,
+      279
+     ],
+     "thesis": [
+      1,
+      28,
+      116,
+      156,
+      168,
+      225,
+      280
+     ],
+     "uses": [
+      2
+     ],
+     "art": [
+      3,
+      108,
+      229,
+      257
+     ],
+     "practice": [
+      4,
+      230,
+      258
+     ],
+     "as": [
+      5,
+      34,
+      48,
+      60,
+      140,
+      235,
+      263,
+      271
+     ],
+     "a": [
+      6,
+      64,
+      141,
+      252,
+      264,
+      272
+     ],
+     "research": [
+      7,
+      82
+     ],
+     "method": [
+      8
+     ],
+     "to": [
+      9,
+      19,
+      36,
+      49,
+      57,
+      70,
+      100,
+      170,
+      192,
+      217,
+      222,
+      250
+     ],
+     "propose": [
+      10,
+      214
+     ],
+     "novel": [
+      11,
+      215
+     ],
+     "characterisations": [
+      12,
+      17
+     ],
+     "of": [
+      13,
+      24,
+      66,
+      76,
+      86,
+      91,
+      172,
+      195,
+      204,
+      236,
+      247
+     ],
+     "animal": [
+      14,
+      30,
+      92,
+      125,
+      173,
+      188,
+      268,
+      285
+     ],
+     "life.": [
+      15
+     ],
+     "These": [
+      16
+     ],
+     "aim": [
+      18
+     ],
+     "challenge": [
+      20,
+      251
+     ],
+     "an": [
+      21,
+      184
+     ],
+     "organicist": [
+      22
+     ],
+     "image": [
+      23
+     ],
+     "non-human": [
+      25
+     ],
+     "animals.": [
+      26
+     ],
+     "considers": [
+      29
+     ],
+     "bodies": [
+      31
+     ],
+     "and": [
+      32,
+      45,
+      53,
+      79,
+      89,
+      96,
+      106,
+      110,
+      123,
+      127,
+      150,
+      163,
+      175,
+      186,
+      197,
+      201,
+      210
+     ],
+     "behaviours": [
+      33
+     ],
+     "subject": [
+      35
+     ],
+     "aesthetic": [
+      37
+     ],
+     "judgments": [
+      38
+     ],
+     "that": [
+      39,
+      190,
+      231
+     ],
+     "are": [
+      40
+     ],
+     "underpinned": [
+      41
+     ],
+     "by": [
+      42
+     ],
+     "deeper": [
+      43
+     ],
+     "ontological": [
+      44
+     ],
+     "epistemological": [
+      46
+     ],
+     "commitments": [
+      47
+     ],
+     "relations": [
+      50
+     ],
+     "between": [
+      51,
+      147
+     ],
+     "nature": [
+      52,
+      196
+     ],
+     "society,": [
+      54
+     ],
+     "in": [
+      55,
+      68,
+      143,
+      220,
+      239
+     ],
+     "which": [
+      56,
+      144
+     ],
+     "be": [
+      58
+     ],
+     "categorised": [
+      59
+     ],
+     "the": [
+      61,
+      71,
+      74,
+      84,
+      87,
+      103,
+      112,
+      131,
+      138,
+      145,
+      155,
+      160,
+      164,
+      193,
+      199,
+      207,
+      211,
+      245,
+      283
+     ],
+     "former": [
+      62
+     ],
+     "entails": [
+      63
+     ],
+     "series": [
+      65
+     ],
+     "privations": [
+      67
+     ],
+     "relation": [
+      69,
+      221
+     ],
+     "latter": [
+      72
+     ],
+     "–": [
+      73
+     ],
+     "absence": [
+      75
+     ],
+     "freedom,": [
+      77
+     ],
+     "subjectivity": [
+      78
+     ],
+     "creativity.": [
+      80
+     ],
+     "Scholarly": [
+      81
+     ],
+     "on": [
+      83,
+      128
+     ],
+     "history": [
+      85,
+      149,
+      152
+     ],
+     "perception": [
+      88
+     ],
+     "conception": [
+      90
+     ],
+     "life": [
+      93,
+      189
+     ],
+     "within": [
+      94,
+      102,
+      290
+     ],
+     "modernity,": [
+      95
+     ],
+     "subsequent": [
+      97
+     ],
+     "challenges": [
+      98
+     ],
+     "made": [
+      99
+     ],
+     "these": [
+      101
+     ],
+     "contemporary": [
+      104,
+      107,
+      132
+     ],
+     "humanities": [
+      105
+     ],
+     "support": [
+      109
+     ],
+     "inform": [
+      111
+     ],
+     "practical": [
+      113
+     ],
+     "enquiry.": [
+      114
+     ],
+     "draws": [
+      117
+     ],
+     "primarily": [
+      118
+     ],
+     "here": [
+      119
+     ],
+     "upon": [
+      120
+     ],
+     "new": [
+      121
+     ],
+     "materialist": [
+      122
+     ],
+     "post-humanist-oriented": [
+      124
+     ],
+     "studies,": [
+      126
+     ],
+     "scholarship": [
+      129
+     ],
+     "surrounding": [
+      130
+     ],
+     "French": [
+      133
+     ],
+     "artist,": [
+      134
+     ],
+     "Pierre": [
+      135
+     ],
+     "Huyghe.": [
+      136
+     ],
+     "Positing": [
+      137
+     ],
+     "Anthropocene": [
+      139
+     ],
+     "condition": [
+      142,
+      273
+     ],
+     "distinction": [
+      146
+     ],
+     "human": [
+      148
+     ],
+     "natural": [
+      151
+     ],
+     "has": [
+      153
+     ],
+     "collapsed,": [
+      154
+     ],
+     "argues": [
+      157
+     ],
+     "for": [
+      158,
+      266,
+      274
+     ],
+     "disassociating": [
+      159
+     ],
+     "concept": [
+      161,
+      165
+     ],
+     "‘animal’": [
+      162
+     ],
+     "‘nature’.": [
+      166
+     ],
+     "attends": [
+      169
+     ],
+     "entanglements": [
+      171
+     ],
+     "worlds": [
+      174
+     ],
+     "cultural": [
+      176
+     ],
+     "tropes": [
+      177
+     ],
+     "where": [
+      178,
+      242
+     ],
+     "this": [
+      179,
+      240
+     ],
+     "equation": [
+      180
+     ],
+     "fails.": [
+      181
+     ],
+     "It": [
+      182
+     ],
+     "proposes": [
+      183
+     ],
+     "an-organic": [
+      185
+     ],
+     "dis-harmonious": [
+      187
+     ],
+     "attest": [
+      191
+     ],
+     "end": [
+      194
+     ],
+     "witnesses": [
+      198
+     ],
+     "dissonant": [
+      200
+     ],
+     "incomplete": [
+      202
+     ],
+     "conditions": [
+      203
+     ],
+     "modernity.": [
+      205
+     ],
+     "Both": [
+      206
+     ],
+     "written": [
+      208
+     ],
+     "argument": [
+      209
+     ],
+     "artistic": [
+      212
+     ],
+     "outcomes": [
+      213
+     ],
+     "ways": [
+      216
+     ],
+     "consider": [
+      218
+     ],
+     "animals": [
+      219,
+      248,
+      276
+     ],
+     "visuality.": [
+      223
+     ],
+     "takes": [
+      226
+     ],
+     "bio-art": [
+      227
+     ],
+     "(i.e.,": [
+      228
+     ],
+     "incorporates": [
+      232
+     ],
+     "living": [
+      233
+     ],
+     "organisms)": [
+      234
+     ],
+     "methodological": [
+      237
+     ],
+     "value": [
+      238
+     ],
+     "project": [
+      241
+     ],
+     "it": [
+      243
+     ],
+     "engages": [
+      244
+     ],
+     "potentiality": [
+      246
+     ],
+     "themselves": [
+      249
+     ],
+     "received": [
+      253
+     ],
+     "historical": [
+      254
+     ],
+     "status.": [
+      255
+     ],
+     "Furthermore,": [
+      256
+     ],
+     "is": [
+      259
+     ],
+     "not": [
+      260
+     ],
+     "just": [
+      261
+     ],
+     "seen": [
+      262
+     ],
+     "vehicle": [
+      265
+     ],
+     "depicting": [
+      267
+     ],
+     "futures,": [
+      269
+     ],
+     "but": [
+      270
+     ],
+     "liberating": [
+      275
+     ],
+     "from": [
+      277
+     ],
+     "nature.": [
+      278
+     ],
+     "thus": [
+      281
+     ],
+     "equates": [
+      282
+     ],
+     "postnatural": [
+      284
+     ],
+     "with": [
+      286
+     ],
+     "their": [
+      287
+     ],
+     "becoming": [
+      288
+     ],
+     "agents": [
+      289
+     ],
+     "artworks.": [
+      291
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W6963672378",
+    "counts_by_year": [],
+    "updated_date": "2026-11-26T09:34:50.682384",
+    "created_date": "2025-10-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W7131615946",
+    "doi": "https://doi.org/10.1017/pli.2025.10001",
+    "title": "Speculative Histories and the More-Than-Human: Weirding Colonialism and Climate Change in Contemporary Australian Fiction",
+    "display_name": "Speculative Histories and the More-Than-Human: Weirding Colonialism and Climate Change in Contemporary Australian Fiction",
+    "alternate_titles": [],
+    "relevance_score": 3.6329093,
+    "publication_year": 2025,
+    "publication_date": "2025-01-01",
+    "publication_date_precision": "month",
+    "ids": {
+     "openalex": "https://openalex.org/W7131615946",
+     "doi": "https://doi.org/10.1017/pli.2025.10001"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1017/pli.2025.10001",
+     "doi": "https://doi.org/10.1017/pli.2025.10001",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1017/pli.2025.10001",
+     "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CF101C7960B5FEACB27AF252D3E116AA/S2052261425100019a.pdf/div-class-title-speculative-histories-and-the-more-than-human-weirding-colonialism-and-climate-change-in-contemporary-australian-fiction-div.pdf",
+     "source": {
+      "id": "https://openalex.org/S2765039025",
+      "display_name": "The Cambridge Journal of Postcolonial Literary Inquiry",
+      "issn_l": "2052-2614",
+      "issn": [
+       "2052-2614",
+       "2052-2622"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "jufo-1",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310311721",
+      "host_organization_name": "Cambridge University Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311721",
+       "https://openalex.org/P4310311702"
+      ],
+      "host_organization_lineage_names": [
+       "Cambridge University Press",
+       "University of Cambridge"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Cambridge Journal of Postcolonial Literary Inquiry",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W7131615946"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "hybrid",
+     "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CF101C7960B5FEACB27AF252D3E116AA/S2052261425100019a.pdf/div-class-title-speculative-histories-and-the-more-than-human-weirding-colonialism-and-climate-change-in-contemporary-australian-fiction-div.pdf",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5002701385",
+       "display_name": "Isabelle Hesse",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7874-1114",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7874-1114"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I129604602",
+        "display_name": "The University of Sydney",
+        "ror": "https://ror.org/0384j8v12",
+        "country_code": "AU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I129604602"
+        ]
+       }
+      ],
+      "countries": [
+       "AU"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Isabelle Hesse",
+      "raw_affiliation_strings": [
+       "The University of Sydney"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-7874-1114",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "The University of Sydney",
+        "institution_ids": [
+         "https://openalex.org/I129604602"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5002701385"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I129604602"
+    ],
+    "apc_list": {
+     "value": 3550,
+     "currency": "USD",
+     "value_usd": 3550
+    },
+    "apc_paid": {
+     "value": 3550,
+     "currency": "USD",
+     "value_usd": 3550
+    },
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.0,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+     "volume": "12",
+     "issue": "1-2",
+     "first_page": "1",
+     "last_page": "16"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T12457",
+     "display_name": "Ecocriticism and Environmental Literature",
+     "score": 0.9570000171661377,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1208",
+      "display_name": "Literature and Literary Theory"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T12457",
+      "display_name": "Ecocriticism and Environmental Literature",
+      "score": 0.9570000171661377,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T12507",
+      "display_name": "Utopian, Dystopian, and Speculative Fiction",
+      "score": 0.02419999986886978,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11717",
+      "display_name": "Postcolonial and Cultural Literary Studies",
+      "score": 0.006300000008195639,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1208",
+       "display_name": "Literature and Literary Theory"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/12",
+       "display_name": "Arts and Humanities"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/2",
+       "display_name": "Social Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/speculative-history",
+      "display_name": "speculative history",
+      "score": 0.6140000224113464
+     },
+     {
+      "id": "https://openalex.org/keywords/more-than-human",
+      "display_name": "more-than-human",
+      "score": 0.8370000123977661
+     },
+     {
+      "id": "https://openalex.org/keywords/new-weird",
+      "display_name": "New Weird",
+      "score": 0.9070000052452087
+     },
+     {
+      "id": "https://openalex.org/keywords/settler-colonialism",
+      "display_name": "settler colonialism",
+      "score": 0.9599999785423279
+     },
+     {
+      "id": "https://openalex.org/keywords/colonial-south-australia",
+      "display_name": "colonial South Australia",
+      "score": 0.7250000238418579
+     },
+     {
+      "id": "https://openalex.org/keywords/climate-change",
+      "display_name": "climate change",
+      "score": 0.7879999876022339
+     },
+     {
+      "id": "https://openalex.org/keywords/environmental-degradation",
+      "display_name": "environmental degradation",
+      "score": 0.9290000200271606
+     },
+     {
+      "id": "https://openalex.org/keywords/human-nonhuman-entanglement",
+      "display_name": "human-nonhuman entanglement",
+      "score": 0.625
+     },
+     {
+      "id": "https://openalex.org/keywords/reciprocity",
+      "display_name": "reciprocity",
+      "score": 0.5659999847412109
+     },
+     {
+      "id": "https://openalex.org/keywords/australian-fiction",
+      "display_name": "Australian fiction",
+      "score": 0.47200000286102295
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C531593650",
+      "wikidata": "https://www.wikidata.org/wiki/Q7167",
+      "display_name": "Colonialism",
+      "level": 2,
+      "score": 0.8529999852180481
+     },
+     {
+      "id": "https://openalex.org/C169903001",
+      "wikidata": "https://www.wikidata.org/wiki/Q3264987",
+      "display_name": "Reciprocity (cultural anthropology)",
+      "level": 2,
+      "score": 0.5644999742507935
+     },
+     {
+      "id": "https://openalex.org/C95457728",
+      "wikidata": "https://www.wikidata.org/wiki/Q309",
+      "display_name": "History",
+      "level": 0,
+      "score": 0.5616000294685364
+     },
+     {
+      "id": "https://openalex.org/C2778355321",
+      "wikidata": "https://www.wikidata.org/wiki/Q17079427",
+      "display_name": "Identity (music)",
+      "level": 2,
+      "score": 0.5196999907493591
+     },
+     {
+      "id": "https://openalex.org/C100609095",
+      "wikidata": "https://www.wikidata.org/wiki/Q1335050",
+      "display_name": "Embodied cognition",
+      "level": 2,
+      "score": 0.4903999865055084
+     },
+     {
+      "id": "https://openalex.org/C2777742833",
+      "wikidata": "https://www.wikidata.org/wiki/Q1964083",
+      "display_name": "Reciprocal",
+      "level": 2,
+      "score": 0.4442000091075897
+     },
+     {
+      "id": "https://openalex.org/C132651083",
+      "wikidata": "https://www.wikidata.org/wiki/Q7942",
+      "display_name": "Climate change",
+      "level": 2,
+      "score": 0.41040000319480896
+     },
+     {
+      "id": "https://openalex.org/C2549261",
+      "wikidata": "https://www.wikidata.org/wiki/Q43455",
+      "display_name": "Ethnology",
+      "level": 1,
+      "score": 0.3928999900817871
+     },
+     {
+      "id": "https://openalex.org/C2780861071",
+      "wikidata": "https://www.wikidata.org/wiki/Q1062934",
+      "display_name": "Character (mathematics)",
+      "level": 2,
+      "score": 0.3758000135421753
+     },
+     {
+      "id": "https://openalex.org/C95124753",
+      "wikidata": "https://www.wikidata.org/wiki/Q875686",
+      "display_name": "Environmental ethics",
+      "level": 1,
+      "score": 0.3594000041484833
+     },
+     {
+      "id": "https://openalex.org/C53553401",
+      "wikidata": "https://www.wikidata.org/wiki/Q47307",
+      "display_name": "Genealogy",
+      "level": 1,
+      "score": 0.3043999969959259
+     },
+     {
+      "id": "https://openalex.org/C2779726722",
+      "wikidata": "https://www.wikidata.org/wiki/Q2119946",
+      "display_name": "Posthumanism",
+      "level": 2,
+      "score": 0.29249998927116394
+     },
+     {
+      "id": "https://openalex.org/C144024400",
+      "wikidata": "https://www.wikidata.org/wiki/Q21201",
+      "display_name": "Sociology",
+      "level": 0,
+      "score": 0.29120001196861267
+     },
+     {
+      "id": "https://openalex.org/C19165224",
+      "wikidata": "https://www.wikidata.org/wiki/Q23404",
+      "display_name": "Anthropology",
+      "level": 1,
+      "score": 0.2840000092983246
+     },
+     {
+      "id": "https://openalex.org/C107038049",
+      "wikidata": "https://www.wikidata.org/wiki/Q35986",
+      "display_name": "Aesthetics",
+      "level": 1,
+      "score": 0.28369998931884766
+     },
+     {
+      "id": "https://openalex.org/C197099058",
+      "wikidata": "https://www.wikidata.org/wiki/Q1561862",
+      "display_name": "Environmental history",
+      "level": 2,
+      "score": 0.2678999900817871
+     },
+     {
+      "id": "https://openalex.org/C67101536",
+      "wikidata": "https://www.wikidata.org/wiki/Q5535910",
+      "display_name": "George (robot)",
+      "level": 2,
+      "score": 0.2621999979019165
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1017/pli.2025.10001",
+      "doi": "https://doi.org/10.1017/pli.2025.10001",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1017/pli.2025.10001",
+      "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CF101C7960B5FEACB27AF252D3E116AA/S2052261425100019a.pdf/div-class-title-speculative-histories-and-the-more-than-human-weirding-colonialism-and-climate-change-in-contemporary-australian-fiction-div.pdf",
+      "source": {
+       "id": "https://openalex.org/S2765039025",
+       "display_name": "The Cambridge Journal of Postcolonial Literary Inquiry",
+       "issn_l": "2052-2614",
+       "issn": [
+        "2052-2614",
+        "2052-2622"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "jufo-1",
+        "poland-200",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310311721",
+       "host_organization_name": "Cambridge University Press",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310311721",
+        "https://openalex.org/P4310311702"
+       ],
+       "host_organization_lineage_names": [
+        "Cambridge University Press",
+        "University of Cambridge"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "The Cambridge Journal of Postcolonial Literary Inquiry",
+      "raw_type": "journal-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.1017/pli.2025.10001",
+     "doi": "https://doi.org/10.1017/pli.2025.10001",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1017/pli.2025.10001",
+     "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CF101C7960B5FEACB27AF252D3E116AA/S2052261425100019a.pdf/div-class-title-speculative-histories-and-the-more-than-human-weirding-colonialism-and-climate-change-in-contemporary-australian-fiction-div.pdf",
+     "source": {
+      "id": "https://openalex.org/S2765039025",
+      "display_name": "The Cambridge Journal of Postcolonial Literary Inquiry",
+      "issn_l": "2052-2614",
+      "issn": [
+       "2052-2614",
+       "2052-2622"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "jufo-1",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310311721",
+      "host_organization_name": "Cambridge University Press",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310311721",
+       "https://openalex.org/P4310311702"
+      ],
+      "host_organization_lineage_names": [
+       "Cambridge University Press",
+       "University of Cambridge"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The Cambridge Journal of Postcolonial Literary Inquiry",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320320966",
+      "display_name": "University of Sydney",
+      "ror": "https://ror.org/0384j8v12"
+     },
+     {
+      "id": "https://openalex.org/F4320323551",
+      "display_name": "Linnéuniversitetet",
+      "ror": "https://ror.org/00j9qag85"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W7131615946.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W7131615946.grobid-xml"
+    },
+    "referenced_works_count": 1,
+    "referenced_works": [
+     "https://openalex.org/W2110541937"
+    ],
+    "related_works": [
+     "https://openalex.org/W4322764456",
+     "https://openalex.org/W4393104742",
+     "https://openalex.org/W7112591061",
+     "https://openalex.org/W3209475906",
+     "https://openalex.org/W4416236930",
+     "https://openalex.org/W2052472630",
+     "https://openalex.org/W4210734649",
+     "https://openalex.org/W7155547093",
+     "https://openalex.org/W1572493677",
+     "https://openalex.org/W6927142995"
+    ],
+    "abstract_inverted_index": {
+     "In": [
+      0,
+      48,
+      127
+     ],
+     "From": [
+      1
+     ],
+     "the": [
+      2,
+      19,
+      22,
+      25,
+      54,
+      61,
+      73,
+      93,
+      113,
+      119,
+      122,
+      125,
+      133,
+      152,
+      158,
+      161
+     ],
+     "Wreck": [
+      3
+     ],
+     "(2017),": [
+      4
+     ],
+     "Australian": [
+      5
+     ],
+     "author": [
+      6
+     ],
+     "and": [
+      7,
+      64,
+      115,
+      124,
+      146,
+      154,
+      160,
+      168
+     ],
+     "environmentalist": [
+      8
+     ],
+     "Jane": [
+      9
+     ],
+     "Rawson": [
+      10
+     ],
+     "imagines": [
+      11
+     ],
+     "that": [
+      12,
+      84,
+      107,
+      117
+     ],
+     "her": [
+      13
+     ],
+     "great-great-grandfather": [
+      14
+     ],
+     "George": [
+      15
+     ],
+     "Hills,": [
+      16
+     ],
+     "one": [
+      17,
+      116
+     ],
+     "of": [
+      18,
+      21,
+      24,
+      56,
+      112,
+      165
+     ],
+     "survivors": [
+      20
+     ],
+     "shipwreck": [
+      23
+     ],
+     "SS": [
+      26
+     ],
+     "Admella,": [
+      27
+     ],
+     "is": [
+      28,
+      108
+     ],
+     "rescued": [
+      29
+     ],
+     "by": [
+      30
+     ],
+     "a": [
+      31,
+      41,
+      77,
+      105,
+      138,
+      147
+     ],
+     "more-than-human": [
+      32,
+      74,
+      162
+     ],
+     "shapeshifting": [
+      33
+     ],
+     "being,": [
+      34
+     ],
+     "who": [
+      35
+     ],
+     "subsequently": [
+      36
+     ],
+     "destabilizes": [
+      37
+     ],
+     "his": [
+      38
+     ],
+     "identity": [
+      39
+     ],
+     "as": [
+      40,
+      76,
+      110,
+      137
+     ],
+     "settler": [
+      42,
+      99,
+      166
+     ],
+     "living": [
+      43
+     ],
+     "in": [
+      44,
+      72,
+      79,
+      95,
+      102
+     ],
+     "colonial": [
+      45,
+      100
+     ],
+     "South": [
+      46
+     ],
+     "Australia.": [
+      47
+     ],
+     "this": [
+      49,
+      85,
+      128
+     ],
+     "essay,": [
+      50
+     ],
+     "I": [
+      51,
+      82,
+      130
+     ],
+     "argue": [
+      52
+     ],
+     "for": [
+      53,
+      91
+     ],
+     "importance": [
+      55
+     ],
+     "bringing": [
+      57
+     ],
+     "together": [
+      58
+     ],
+     "speculative": [
+      59
+     ],
+     "histories,": [
+      60
+     ],
+     "New": [
+      62,
+      134
+     ],
+     "Weird,": [
+      63
+     ],
+     "critical": [
+      65,
+      89
+     ],
+     "ocean": [
+      66
+     ],
+     "studies,": [
+      67
+     ],
+     "whose": [
+      68
+     ],
+     "intersections": [
+      69
+     ],
+     "are": [
+      70
+     ],
+     "embodied": [
+      71
+     ],
+     "being": [
+      75
+     ],
+     "character": [
+      78
+     ],
+     "Rawson’s": [
+      80
+     ],
+     "novel.": [
+      81
+     ],
+     "suggest": [
+      83
+     ],
+     "constitutes": [
+      86
+     ],
+     "an": [
+      87,
+      144
+     ],
+     "important": [
+      88
+     ],
+     "tool": [
+      90
+     ],
+     "interrogating": [
+      92
+     ],
+     "ways": [
+      94
+     ],
+     "which": [
+      96
+     ],
+     "we": [
+      97
+     ],
+     "remember": [
+      98
+     ],
+     "history": [
+      101,
+      106
+     ],
+     "Australia,": [
+      103
+     ],
+     "especially": [
+      104
+     ],
+     "depicted": [
+      109
+     ],
+     "independent": [
+      111
+     ],
+     "environment": [
+      114
+     ],
+     "marginalizes": [
+      118
+     ],
+     "relationship": [
+      120
+     ],
+     "between": [
+      121,
+      157
+     ],
+     "human": [
+      123,
+      159
+     ],
+     "more-than-human.": [
+      126
+     ],
+     "way,": [
+      129
+     ],
+     "demonstrate": [
+      131
+     ],
+     "how": [
+      132
+     ],
+     "Oceanic": [
+      135
+     ],
+     "Weird": [
+      136
+     ],
+     "genre": [
+      139
+     ],
+     "can": [
+      140
+     ],
+     "highlight": [
+      141
+     ],
+     "reciprocity": [
+      142
+     ],
+     "on": [
+      143
+     ],
+     "individual": [
+      145
+     ],
+     "collective": [
+      148
+     ],
+     "level": [
+      149
+     ],
+     "to": [
+      150
+     ],
+     "emphasize": [
+      151
+     ],
+     "entangled": [
+      153
+     ],
+     "reciprocal": [
+      155
+     ],
+     "histories": [
+      156
+     ],
+     "alongside": [
+      163
+     ],
+     "those": [
+      164
+     ],
+     "colonialism": [
+      167
+     ],
+     "environmental": [
+      169
+     ],
+     "destruction.": [
+      170
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7131615946",
+    "counts_by_year": [],
+    "updated_date": "2026-12-11T08:11:17.765722",
+    "created_date": "2026-02-27T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}

@@ -1,0 +1,564 @@
+{
+  "case_id": "case_7311a8e572",
+  "input": {
+    "problem": "extra",
+    "title": "Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI",
+    "first_author": "Ashita Ashok",
+    "lab_year": "",
+    "openalex_year": "2026",
+    "venue": "IEEE RO-MAN",
+    "doi": "10.1109/ro-man72286.2026.11714937",
+    "openalex_url": "https://openalex.org/W7204573020",
+    "other_authors": "Ashita Ashok; Franziska Babel; Patrick Holthaus; Rucha Khot; Karla Bransky; Fethiye Irmak Doğan; Silvia Rossi; Minha Lee; Guy Laban",
+    "case_id": "case_7311a8e572"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI\", \"first_author\": \"Ashita Ashok\", \"lab_year\": \"\", \"openalex_year\": \"2026\", \"venue\": \"IEEE RO-MAN\", \"doi\": \"10.1109/ro-man72286.2026.11714937\", \"openalex_url\": \"https://openalex.org/W7204573020\", \"other_authors\": \"Ashita Ashok; Franziska Babel; Patrick Holthaus; Rucha Khot; Karla Bransky; Fethiye Irmak Doğan; Silvia Rossi; Minha Lee; Guy Laban\", \"case_id\": \"case_7311a8e572\"}}\nFACTS:\n[C1] Crossref title: Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI\n[C2] Crossref author 1: Ashita Ashok (RPTU Kaiserslautern)\n[C3] Crossref author 2: Franziska Babel (Linköping University)\n[C4] Crossref author 3: Patrick Holthaus (Robotics Research Group, University of Hertfordshire)\n[C5] Crossref author 7: Karsten Berns (RPTU Kaiserslautern)\n[C6] Crossref author 10: Guy Laban (Ben-Gurion University of the Negev)\n[C7] Crossref issued year: 2026\n[C8] Crossref print year: 2026\n[C9] Crossref container: 2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN); type: proceedings-article\n[O1] OpenAlex title: Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI\n[O2] OpenAlex year: 2026; publication date: 2026-08-01\n[O3] OpenAlex author 1: Ashita Ashok (University of Kaiserslautern (https://ror.org/04zrf7b53), Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5029298396\n[O4] OpenAlex author 2: Franziska Babel (Linköping University (https://ror.org/05ynxx418)); author ID: A5047370036\n[O5] OpenAlex author 3: Patrick Holthaus (University of Hertfordshire (https://ror.org/0267vjk41)); author ID: A5041716094\n[O6] OpenAlex author 7: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53), Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O7] OpenAlex author 10: Guy Laban (Ben-Gurion University of the Negev (https://ror.org/05tkyf982)); author ID: A5027666533\n[O8] OpenAlex location: IEEE RO-MAN; version: publishedVersion; DOI: 10.1109/ro-man72286.2026.11714937; landing page: https://doi.org/10.1109/ro-man72286.2026.11714937; primary: False\n[O9] OpenAlex location: ANU Open Research (Australian National University); version: acceptedVersion; DOI: none; landing page: https://hdl.handle.net/1885/733815211; primary: False\n[O10] OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.2608.26182; landing page: https://arxiv.org/abs/2608.26182; primary: False\n[O11] OpenAlex location: University of Hertfordshire Research Archive (University of Hertfordshire); version: submittedVersion; DOI: none; landing page: https://uhra.herts.ac.uk/id/eprint/27486/; primary: False\n[O12] OpenAlex location: DiVA (Linkoping University); version: submittedVersion; DOI: none; landing page: http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-229633; primary: False\n[S1] OpenAlex search result 1 (default): Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI; year: 2026; DOI: 10.1109/ro-man72286.2026.11714937; authors: Ashita Ashok, Franziska Babel, Patrick Holthaus, Karsten Berns, Guy Laban (10 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): Human-Robot Interaction Conversational User Enjoyment Scale (HRI CUES); year: 2025; DOI: 10.1109/taffc.2025.3590359; authors: Bahar Irfan, Jūra Miniota, Sofia Thunberg, André Pereira (7 authors); similarity: 0.389\n[S3] OpenAlex search result 3 (default): Concerns and Values in Human-Robot Interactions: A Focus on Social Robotics; year: 2026; DOI: 10.1007/s12369-025-01351-1; authors: Giulio Antonio Abbo, Tony Belpaeme, Micol Spitale (3 authors); similarity: 0.32\n[S4] OpenAlex search result 4 (default): Recommendations for designing conversational companion robots with older adults through foundation models; year: 2024; DOI: 10.3389/frobt.2024.1363713; authors: Bahar Irfan, Sanna Kuoppamäki, Gabriel Skantze (3 authors); similarity: 0.311\n[S5] OpenAlex search result 5 (default): Designing Telepresence Robots to Support Place Attachment; year: 2025; DOI: 10.1109/hri61500.2025.10974101; authors: Yaxin Hu, Anjun Zhu, Catalina L. Toma, Bilge Mutlu (4 authors); similarity: 0.195\n[L1] Lab list match 1 (golden): Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.; first author: Paplu; year: 2023; venue: Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids); similarity: 0.408\n[L2] Lab list match 2 (golden): Deep Driving with Additional Guided Inputs for Crossings in Pedestrian Zones.; first author: Jan; year: 2023; venue: Proceedings of the 9th International Conference on Vehicle Technology and Intelligent Transport Systems; similarity: 0.393\n[L3] Lab list match 3 (golden): Reverse-Engineering of Behavior-Based Robot Components.; first author: Meckel; year: 2023; venue: 18th International Conference on Intelligent Autonomous Systems (IAS 2023); similarity: 0.385"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.1109/ro-man72286.2026.11714937",
+        "title": "Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI",
+        "author_count": 10,
+        "authors": [
+          {
+            "name": "Ashita Ashok",
+            "given": "Ashita",
+            "family": "Ashok",
+            "position": 1,
+            "affiliations": [
+              "RPTU Kaiserslautern"
+            ]
+          },
+          {
+            "name": "Franziska Babel",
+            "given": "Franziska",
+            "family": "Babel",
+            "position": 2,
+            "affiliations": [
+              "Linköping University"
+            ]
+          },
+          {
+            "name": "Patrick Holthaus",
+            "given": "Patrick",
+            "family": "Holthaus",
+            "position": 3,
+            "affiliations": [
+              "Robotics Research Group, University of Hertfordshire"
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "given": "Karsten",
+            "family": "Berns",
+            "position": 7,
+            "affiliations": [
+              "RPTU Kaiserslautern"
+            ]
+          },
+          {
+            "name": "Guy Laban",
+            "given": "Guy",
+            "family": "Laban",
+            "position": 10,
+            "affiliations": [
+              "Ben-Gurion University of the Negev"
+            ]
+          }
+        ],
+        "years": {
+          "issued": 2026,
+          "print": 2026,
+          "online": null
+        },
+        "conference_name": "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)",
+        "conference_year": null,
+        "container_title": "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)",
+        "type": "proceedings-article"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W7204573020",
+        "title": "Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI",
+        "year": 2026,
+        "date": "2026-08-01",
+        "type": "conference-paper",
+        "author_count": 10,
+        "authors": [
+          {
+            "name": "Ashita Ashok",
+            "family": "Ashok",
+            "position": 1,
+            "author_id": "A5029298396",
+            "affiliations": [
+              {
+                "name": "University of Kaiserslautern",
+                "ror": "https://ror.org/04zrf7b53"
+              },
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Franziska Babel",
+            "family": "Babel",
+            "position": 2,
+            "author_id": "A5047370036",
+            "affiliations": [
+              {
+                "name": "Linköping University",
+                "ror": "https://ror.org/05ynxx418"
+              }
+            ]
+          },
+          {
+            "name": "Patrick Holthaus",
+            "family": "Holthaus",
+            "position": 3,
+            "author_id": "A5041716094",
+            "affiliations": [
+              {
+                "name": "University of Hertfordshire",
+                "ror": "https://ror.org/0267vjk41"
+              }
+            ]
+          },
+          {
+            "name": "Karsten Berns",
+            "family": "Berns",
+            "position": 7,
+            "author_id": "A5027711778",
+            "affiliations": [
+              {
+                "name": "University of Kaiserslautern",
+                "ror": "https://ror.org/04zrf7b53"
+              },
+              {
+                "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+                "ror": "https://ror.org/01qrts582"
+              }
+            ]
+          },
+          {
+            "name": "Guy Laban",
+            "family": "Laban",
+            "position": 10,
+            "author_id": "A5027666533",
+            "affiliations": [
+              {
+                "name": "Ben-Gurion University of the Negev",
+                "ror": "https://ror.org/05tkyf982"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "IEEE RO-MAN",
+            "landing_page_url": "https://doi.org/10.1109/ro-man72286.2026.11714937",
+            "doi": "10.1109/ro-man72286.2026.11714937",
+            "version": "publishedVersion",
+            "is_primary": false
+          },
+          {
+            "source": "ANU Open Research (Australian National University)",
+            "landing_page_url": "https://hdl.handle.net/1885/733815211",
+            "doi": "",
+            "version": "acceptedVersion",
+            "is_primary": false
+          },
+          {
+            "source": "arXiv",
+            "landing_page_url": "https://arxiv.org/abs/2608.26182",
+            "doi": "10.48550/arxiv.2608.26182",
+            "version": "submittedVersion",
+            "is_primary": false
+          },
+          {
+            "source": "University of Hertfordshire Research Archive (University of Hertfordshire)",
+            "landing_page_url": "https://uhra.herts.ac.uk/id/eprint/27486/",
+            "doi": "",
+            "version": "submittedVersion",
+            "is_primary": false
+          },
+          {
+            "source": "DiVA (Linkoping University)",
+            "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-229633",
+            "doi": "",
+            "version": "submittedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8",
+        "O9",
+        "O10",
+        "O11",
+        "O12"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W7204573020",
+          "title": "Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI",
+          "year": 2026,
+          "doi": "10.1109/ro-man72286.2026.11714937",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 10,
+          "authors": [
+            "Ashita Ashok",
+            "Franziska Babel",
+            "Patrick Holthaus",
+            "Karsten Berns",
+            "Guy Laban"
+          ]
+        },
+        {
+          "openalex_id": "W4396645785",
+          "title": "Human-Robot Interaction Conversational User Enjoyment Scale (HRI CUES)",
+          "year": 2025,
+          "doi": "10.1109/taffc.2025.3590359",
+          "source": "default",
+          "similarity": 0.389,
+          "author_count": 7,
+          "authors": [
+            "Bahar Irfan",
+            "Jūra Miniota",
+            "Sofia Thunberg",
+            "André Pereira"
+          ]
+        },
+        {
+          "openalex_id": "W4406316914",
+          "title": "Concerns and Values in Human-Robot Interactions: A Focus on Social Robotics",
+          "year": 2026,
+          "doi": "10.1007/s12369-025-01351-1",
+          "source": "default",
+          "similarity": 0.32,
+          "author_count": 3,
+          "authors": [
+            "Giulio Antonio Abbo",
+            "Tony Belpaeme",
+            "Micol Spitale"
+          ]
+        },
+        {
+          "openalex_id": "W4399053129",
+          "title": "Recommendations for designing conversational companion robots with older adults through foundation models",
+          "year": 2024,
+          "doi": "10.3389/frobt.2024.1363713",
+          "source": "default",
+          "similarity": 0.311,
+          "author_count": 3,
+          "authors": [
+            "Bahar Irfan",
+            "Sanna Kuoppamäki",
+            "Gabriel Skantze"
+          ]
+        },
+        {
+          "openalex_id": "W4410297014",
+          "title": "Designing Telepresence Robots to Support Place Attachment",
+          "year": 2025,
+          "doi": "10.1109/hri61500.2025.10974101",
+          "source": "default",
+          "similarity": 0.195,
+          "author_count": 4,
+          "authors": [
+            "Yaxin Hu",
+            "Anjun Zhu",
+            "Catalina L. Toma",
+            "Bilge Mutlu"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "golden",
+          "title": "Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.",
+          "first_author": "Paplu",
+          "year": "2023",
+          "venue": "Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids)",
+          "similarity": 0.408
+        },
+        {
+          "source": "golden",
+          "title": "Deep Driving with Additional Guided Inputs for Crossings in Pedestrian Zones.",
+          "first_author": "Jan",
+          "year": "2023",
+          "venue": "Proceedings of the 9th International Conference on Vehicle Technology and Intelligent Transport Systems",
+          "similarity": 0.393
+        },
+        {
+          "source": "golden",
+          "title": "Reverse-Engineering of Behavior-Based Robot Components.",
+          "first_author": "Meckel",
+          "year": "2023",
+          "venue": "18th International Conference on Intelligent Autonomous Systems (IAS 2023)",
+          "similarity": 0.385
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Ashita Ashok (RPTU Kaiserslautern)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Franziska Babel (Linköping University)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: Patrick Holthaus (Robotics Research Group, University of Hertfordshire)",
+      "names_karsten": false
+    },
+    {
+      "id": "C5",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 7: Karsten Berns (RPTU Kaiserslautern)",
+      "names_karsten": true
+    },
+    {
+      "id": "C6",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 10: Guy Laban (Ben-Gurion University of the Negev)",
+      "names_karsten": false
+    },
+    {
+      "id": "C7",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2026"
+    },
+    {
+      "id": "C8",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref print year: 2026"
+    },
+    {
+      "id": "C9",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: 2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN); type: proceedings-article"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2026; publication date: 2026-08-01"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Ashita Ashok (University of Kaiserslautern (https://ror.org/04zrf7b53), Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5029298396",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Franziska Babel (Linköping University (https://ror.org/05ynxx418)); author ID: A5047370036",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Patrick Holthaus (University of Hertfordshire (https://ror.org/0267vjk41)); author ID: A5041716094",
+      "names_karsten": false
+    },
+    {
+      "id": "O6",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 7: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53), Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+      "names_karsten": true
+    },
+    {
+      "id": "O7",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 10: Guy Laban (Ben-Gurion University of the Negev (https://ror.org/05tkyf982)); author ID: A5027666533",
+      "names_karsten": false
+    },
+    {
+      "id": "O8",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: IEEE RO-MAN; version: publishedVersion; DOI: 10.1109/ro-man72286.2026.11714937; landing page: https://doi.org/10.1109/ro-man72286.2026.11714937; primary: False"
+    },
+    {
+      "id": "O9",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: ANU Open Research (Australian National University); version: acceptedVersion; DOI: none; landing page: https://hdl.handle.net/1885/733815211; primary: False"
+    },
+    {
+      "id": "O10",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.2608.26182; landing page: https://arxiv.org/abs/2608.26182; primary: False"
+    },
+    {
+      "id": "O11",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: University of Hertfordshire Research Archive (University of Hertfordshire); version: submittedVersion; DOI: none; landing page: https://uhra.herts.ac.uk/id/eprint/27486/; primary: False"
+    },
+    {
+      "id": "O12",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: DiVA (Linkoping University); version: submittedVersion; DOI: none; landing page: http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-229633; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): Why Did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI; year: 2026; DOI: 10.1109/ro-man72286.2026.11714937; authors: Ashita Ashok, Franziska Babel, Patrick Holthaus, Karsten Berns, Guy Laban (10 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): Human-Robot Interaction Conversational User Enjoyment Scale (HRI CUES); year: 2025; DOI: 10.1109/taffc.2025.3590359; authors: Bahar Irfan, Jūra Miniota, Sofia Thunberg, André Pereira (7 authors); similarity: 0.389"
+    },
+    {
+      "id": "S3",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 3 (default): Concerns and Values in Human-Robot Interactions: A Focus on Social Robotics; year: 2026; DOI: 10.1007/s12369-025-01351-1; authors: Giulio Antonio Abbo, Tony Belpaeme, Micol Spitale (3 authors); similarity: 0.32"
+    },
+    {
+      "id": "S4",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 4 (default): Recommendations for designing conversational companion robots with older adults through foundation models; year: 2024; DOI: 10.3389/frobt.2024.1363713; authors: Bahar Irfan, Sanna Kuoppamäki, Gabriel Skantze (3 authors); similarity: 0.311"
+    },
+    {
+      "id": "S5",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 5 (default): Designing Telepresence Robots to Support Place Attachment; year: 2025; DOI: 10.1109/hri61500.2025.10974101; authors: Yaxin Hu, Anjun Zhu, Catalina L. Toma, Bilge Mutlu (4 authors); similarity: 0.195"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (golden): Multimodal Episodic Analysis of Human Personality Traits for Personalized Behavior in Social Robots.; first author: Paplu; year: 2023; venue: Proceedings of the 22nd IEEE-RAS International Conference on Humanoid Robots (Humanoids); similarity: 0.408"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (golden): Deep Driving with Additional Guided Inputs for Crossings in Pedestrian Zones.; first author: Jan; year: 2023; venue: Proceedings of the 9th International Conference on Vehicle Technology and Intelligent Transport Systems; similarity: 0.393"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (golden): Reverse-Engineering of Behavior-Based Robot Components.; first author: Meckel; year: 2023; venue: 18th International Conference on Intelligent Autonomous Systems (IAS 2023); similarity: 0.385"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\": \"real\", \"reason\": \"Karsten Berns is listed as an author in both Crossref and OpenAlex, and the lab list does not include this paper.\", \"evidence\": [\"C5\", \"O6\", \"L1\", \"L2\"]}"
+  ],
+  "answer": {
+    "verdict": "real",
+    "reason": "Karsten Berns is listed as an author in both Crossref and OpenAlex, and the lab list does not include this paper.",
+    "evidence": [
+      "C5",
+      "O6",
+      "L1",
+      "L2"
+    ],
+    "note": ""
+  },
+  "model": "qwen3:8b",
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "cost_usd": 0.0,
+  "elapsed_seconds": 11.485,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_10"
+}

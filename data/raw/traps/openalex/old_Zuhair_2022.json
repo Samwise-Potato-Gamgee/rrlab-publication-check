@@ -1,0 +1,4843 @@
+{
+ "meta": {
+  "count": 4,
+  "db_response_time_ms": 30,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get (A5057145250)'s works from 2022",
+   "x_new_oql": "get (A5057145250)'s works from 2022",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "authorships.author.id",
+      "value": "A5057145250"
+     },
+     {
+      "column_id": "publication_year",
+      "value": 2022
+     }
+    ]
+   },
+   "url": "/works?filter=authorships.author.id:A5057145250,publication_year:2022&per_page=50",
+   "order": "most cited (age-adjusted) first",
+   "order_default": true
+  },
+  "cost_usd": 0.0001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W4313013622",
+   "doi": "https://doi.org/10.1109/biorob52689.2022.9925505",
+   "title": "Paralinguistic Cues in Speech to Adapt Robot Behavior in Human-Robot Interaction",
+   "display_name": "Paralinguistic Cues in Speech to Adapt Robot Behavior in Human-Robot Interaction",
+   "alternate_titles": [],
+   "publication_year": 2022,
+   "publication_date": "2022-08-21",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W4313013622",
+    "doi": "https://doi.org/10.1109/biorob52689.2022.9925505"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1109/biorob52689.2022.9925505",
+    "doi": "https://doi.org/10.1109/biorob52689.2022.9925505",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/biorob52689.2022.9925505",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363608367",
+     "display_name": "IEEE/RAS-EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob)",
+     "issn_l": "2155-1774",
+     "issn": [
+      "2155-1774",
+      "2155-1782"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2022 9th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob)",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4312531887",
+     "display_name": "2022 9th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob)",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W4313013622",
+    "https://openalex.org/W4312531887"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5029298396",
+      "display_name": "Ashita Ashok",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0000-1346-0629",
+      "observed_orcids": [
+       "https://orcid.org/0009-0000-1346-0629"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ashita Ashok",
+     "raw_affiliation_strings": [
+      "Technical University of Kaiser-slautern,Department of Computer Science,Kaiserslautern,Germany,67663"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technical University of Kaiser-slautern,Department of Computer Science,Kaiserslautern,Germany,67663",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5058172960",
+      "display_name": "Jakub Pawlak",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jakub Pawlak",
+     "raw_affiliation_strings": [
+      "Technical University of Kaiser-slautern,Department of Computer Science,Kaiserslautern,Germany,67663"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technical University of Kaiser-slautern,Department of Computer Science,Kaiserslautern,Germany,67663",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5084036802",
+      "display_name": "Sarwar Hussain Paplu",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Sarwar Paplu",
+     "raw_affiliation_strings": [
+      "Technical University of Kaiser-slautern,Department of Computer Science,Kaiserslautern,Germany,67663"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technical University of Kaiser-slautern,Department of Computer Science,Kaiserslautern,Germany,67663",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "School of Electrical Engineering and Computer Science, National University of Science & Technology,Islamabad,Pakistan,44000"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science, National University of Science & Technology,Islamabad,Pakistan,44000",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Technical University of Kaiser-slautern,Department of Computer Science,Kaiserslautern,Germany,67663"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technical University of Kaiser-slautern,Department of Computer Science,Kaiserslautern,Germany,67663",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 2,
+   "institutions_distinct_count": 2,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.6275,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 14,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.72806872,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 85,
+    "max": 86
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "01",
+    "last_page": "06"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10667",
+    "display_name": "Emotion and Mood Recognition",
+    "score": 0.9951000213623047,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1702",
+     "display_name": "Artificial Intelligence"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10667",
+     "display_name": "Emotion and Mood Recognition",
+     "score": 0.9951000213623047,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10709",
+     "display_name": "Social Robot Interaction and HRI",
+     "score": 0.003800000064074993,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12031",
+     "display_name": "Speech and dialogue systems",
+     "score": 0.00019999999494757503,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/paralinguistic-cues",
+     "display_name": "paralinguistic cues",
+     "score": 0.972000002861023
+    },
+    {
+     "id": "https://openalex.org/keywords/speech-emotion-recognition",
+     "display_name": "speech emotion recognition",
+     "score": 0.996999979019165
+    },
+    {
+     "id": "https://openalex.org/keywords/human-robot-interaction",
+     "display_name": "human-robot interaction",
+     "score": 0.9150000214576721
+    },
+    {
+     "id": "https://openalex.org/keywords/social-robots",
+     "display_name": "social robots",
+     "score": 0.8299999833106995
+    },
+    {
+     "id": "https://openalex.org/keywords/robot-behavior-adaptation",
+     "display_name": "robot behavior adaptation",
+     "score": 0.7450000047683716
+    },
+    {
+     "id": "https://openalex.org/keywords/vocalizations",
+     "display_name": "vocalizations",
+     "score": 0.5870000123977661
+    },
+    {
+     "id": "https://openalex.org/keywords/emotion-cards",
+     "display_name": "emotion cards",
+     "score": 0.7059999704360962
+    },
+    {
+     "id": "https://openalex.org/keywords/emotional-storytelling",
+     "display_name": "emotional storytelling",
+     "score": 0.9869999885559082
+    },
+    {
+     "id": "https://openalex.org/keywords/ravdess",
+     "display_name": "RAVDESS",
+     "score": 0.6480000019073486
+    },
+    {
+     "id": "https://openalex.org/keywords/tess",
+     "display_name": "TESS",
+     "score": 0.9629999995231628
+    },
+    {
+     "id": "https://openalex.org/keywords/opensmile",
+     "display_name": "openSMILE",
+     "score": 0.699999988079071
+    },
+    {
+     "id": "https://openalex.org/keywords/relieff-feature-selection",
+     "display_name": "ReliefF feature selection",
+     "score": 0.9509999752044678
+    },
+    {
+     "id": "https://openalex.org/keywords/perceived-empathy",
+     "display_name": "perceived empathy",
+     "score": 0.3840000033378601
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C133378560",
+     "wikidata": "https://www.wikidata.org/wiki/Q1753225",
+     "display_name": "Paralanguage",
+     "level": 2,
+     "score": 0.9818655848503113
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.5765368342399597
+    },
+    {
+     "id": "https://openalex.org/C28490314",
+     "wikidata": "https://www.wikidata.org/wiki/Q189436",
+     "display_name": "Speech recognition",
+     "level": 1,
+     "score": 0.5020391941070557
+    },
+    {
+     "id": "https://openalex.org/C2780451532",
+     "wikidata": "https://www.wikidata.org/wiki/Q759676",
+     "display_name": "Task (project management)",
+     "level": 2,
+     "score": 0.4955834150314331
+    },
+    {
+     "id": "https://openalex.org/C151989614",
+     "wikidata": "https://www.wikidata.org/wiki/Q440370",
+     "display_name": "Mel-frequency cepstrum",
+     "level": 3,
+     "score": 0.49275949597358704
+    },
+    {
+     "id": "https://openalex.org/C145460709",
+     "wikidata": "https://www.wikidata.org/wiki/Q859951",
+     "display_name": "Human–robot interaction",
+     "level": 3,
+     "score": 0.4778197109699249
+    },
+    {
+     "id": "https://openalex.org/C90509273",
+     "wikidata": "https://www.wikidata.org/wiki/Q11012",
+     "display_name": "Robot",
+     "level": 2,
+     "score": 0.47543978691101074
+    },
+    {
+     "id": "https://openalex.org/C2777375102",
+     "wikidata": "https://www.wikidata.org/wiki/Q208351",
+     "display_name": "Disgust",
+     "level": 3,
+     "score": 0.4310220777988434
+    },
+    {
+     "id": "https://openalex.org/C2779885105",
+     "wikidata": "https://www.wikidata.org/wiki/Q182263",
+     "display_name": "Empathy",
+     "level": 2,
+     "score": 0.4113916754722595
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.37382739782333374
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.3683009743690491
+    },
+    {
+     "id": "https://openalex.org/C52622490",
+     "wikidata": "https://www.wikidata.org/wiki/Q1026626",
+     "display_name": "Feature extraction",
+     "level": 2,
+     "score": 0.36398616433143616
+    },
+    {
+     "id": "https://openalex.org/C46312422",
+     "wikidata": "https://www.wikidata.org/wiki/Q11024",
+     "display_name": "Communication",
+     "level": 1,
+     "score": 0.26089024543762207
+    },
+    {
+     "id": "https://openalex.org/C77805123",
+     "wikidata": "https://www.wikidata.org/wiki/Q161272",
+     "display_name": "Social psychology",
+     "level": 1,
+     "score": 0.10601264238357544
+    },
+    {
+     "id": "https://openalex.org/C187736073",
+     "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+     "display_name": "Management",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C162324750",
+     "wikidata": "https://www.wikidata.org/wiki/Q8134",
+     "display_name": "Economics",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C2779302386",
+     "wikidata": "https://www.wikidata.org/wiki/Q79871",
+     "display_name": "Anger",
+     "level": 2,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1109/biorob52689.2022.9925505",
+     "doi": "https://doi.org/10.1109/biorob52689.2022.9925505",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/biorob52689.2022.9925505",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363608367",
+      "display_name": "IEEE/RAS-EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob)",
+      "issn_l": "2155-1774",
+      "issn": [
+       "2155-1774",
+       "2155-1782"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2022 9th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob)",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 23,
+   "referenced_works": [
+    "https://openalex.org/W1566376227",
+    "https://openalex.org/W1599408271",
+    "https://openalex.org/W1992755030",
+    "https://openalex.org/W2015463594",
+    "https://openalex.org/W2022964551",
+    "https://openalex.org/W2053861733",
+    "https://openalex.org/W2085662862",
+    "https://openalex.org/W2110683152",
+    "https://openalex.org/W2136930004",
+    "https://openalex.org/W2143556032",
+    "https://openalex.org/W2339343773",
+    "https://openalex.org/W2399624915",
+    "https://openalex.org/W2505427064",
+    "https://openalex.org/W2594087318",
+    "https://openalex.org/W2738384715",
+    "https://openalex.org/W2803193013",
+    "https://openalex.org/W2887606570",
+    "https://openalex.org/W2928872376",
+    "https://openalex.org/W3033989996",
+    "https://openalex.org/W3041524847",
+    "https://openalex.org/W3109943296",
+    "https://openalex.org/W3131958508",
+    "https://openalex.org/W4235952773"
+   ],
+   "related_works": [
+    "https://openalex.org/W2943067657",
+    "https://openalex.org/W2899785433",
+    "https://openalex.org/W2126969072",
+    "https://openalex.org/W2026133271",
+    "https://openalex.org/W2041967596",
+    "https://openalex.org/W2104955263",
+    "https://openalex.org/W1967824118",
+    "https://openalex.org/W2349084955",
+    "https://openalex.org/W1995094670",
+    "https://openalex.org/W4409641694"
+   ],
+   "abstract_inverted_index": {
+    "In": [
+     0
+    ],
+    "human-human": [
+     1
+    ],
+    "interactions,": [
+     2
+    ],
+    "speakers": [
+     3
+    ],
+    "communicate": [
+     4
+    ],
+    "their": [
+     5
+    ],
+    "emotional": [
+     6,
+     57
+    ],
+    "state": [
+     7
+    ],
+    "to": [
+     8,
+     65,
+     95
+    ],
+    "the": [
+     9,
+     108,
+     117,
+     162,
+     169,
+     182
+    ],
+    "listeners": [
+     10
+    ],
+    "using": [
+     11,
+     107,
+     119
+    ],
+    "a": [
+     12,
+     25,
+     37,
+     43,
+     78,
+     141
+    ],
+    "combination": [
+     13
+    ],
+    "of": [
+     14,
+     21,
+     145,
+     151,
+     187
+    ],
+    "linguistic": [
+     15
+    ],
+    "and": [
+     16,
+     56,
+     92,
+     101,
+     111,
+     135,
+     147
+    ],
+    "paralinguistic": [
+     17,
+     22,
+     50
+    ],
+    "cues.": [
+     18
+    ],
+    "Although": [
+     19
+    ],
+    "comprehension": [
+     20
+    ],
+    "cues": [
+     23,
+     51
+    ],
+    "plays": [
+     24
+    ],
+    "substantial": [
+     26
+    ],
+    "role": [
+     27
+    ],
+    "in": [
+     28,
+     77
+    ],
+    "improved": [
+     29
+    ],
+    "interaction,": [
+     30
+    ],
+    "limited": [
+     31
+    ],
+    "works": [
+     32
+    ],
+    "have": [
+     33
+    ],
+    "explored": [
+     34
+    ],
+    "this": [
+     35
+    ],
+    "concerning": [
+     36
+    ],
+    "social": [
+     38
+    ],
+    "robot.": [
+     39
+    ],
+    "This": [
+     40
+    ],
+    "work": [
+     41
+    ],
+    "presents": [
+     42
+    ],
+    "speech": [
+     44,
+     80,
+     87,
+     122,
+     152,
+     172
+    ],
+    "emotion": [
+     45,
+     54,
+     88,
+     123
+    ],
+    "recognition": [
+     46
+    ],
+    "system": [
+     47,
+     118
+    ],
+    "based": [
+     48,
+     82
+    ],
+    "on": [
+     49,
+     83,
+     176
+    ],
+    "evaluated": [
+     52
+    ],
+    "by": [
+     53
+    ],
+    "cards": [
+     55
+    ],
+    "storytelling.": [
+     58
+    ],
+    "An": [
+     59
+    ],
+    "SVM": [
+     60
+    ],
+    "classification": [
+     61
+    ],
+    "model": [
+     62
+    ],
+    "was": [
+     63,
+     159
+    ],
+    "trained": [
+     64
+    ],
+    "recognize": [
+     66
+    ],
+    "8": [
+     67
+    ],
+    "emotions": [
+     68
+    ],
+    "(Neutral,": [
+     69
+    ],
+    "Calm,": [
+     70
+    ],
+    "Happy,": [
+     71
+    ],
+    "Sad,": [
+     72
+    ],
+    "Angry,": [
+     73
+    ],
+    "Fearful,": [
+     74
+    ],
+    "Disgust,": [
+     75
+    ],
+    "Surprise)": [
+     76
+    ],
+    "robot-directed": [
+     79
+    ],
+    "exclusively": [
+     81
+    ],
+    "vocalizations.": [
+     84
+    ],
+    "Three": [
+     85
+    ],
+    "simulated": [
+     86
+    ],
+    "datasets,": [
+     89
+    ],
+    "RAVDESS,": [
+     90
+    ],
+    "TESS,": [
+     91
+    ],
+    "RRLabSED": [
+     93
+    ],
+    "contributed": [
+     94
+    ],
+    "5972": [
+     96
+    ],
+    "training": [
+     97
+    ],
+    "samples.": [
+     98
+    ],
+    "Feature": [
+     99
+    ],
+    "extraction": [
+     100
+    ],
+    "feature": [
+     102
+    ],
+    "selection": [
+     103
+    ],
+    "were": [
+     104,
+     128
+    ],
+    "carried": [
+     105
+    ],
+    "out": [
+     106
+    ],
+    "openSMILE": [
+     109
+    ],
+    "toolkit": [
+     110
+    ],
+    "reliefF": [
+     112
+    ],
+    "algorithm,": [
+     113
+    ],
+    "respectively.": [
+     114,
+     154
+    ],
+    "To": [
+     115
+    ],
+    "validate": [
+     116
+    ],
+    "real-time": [
+     120
+    ],
+    "data,": [
+     121
+    ],
+    "samples": [
+     124
+    ],
+    "from": [
+     125
+    ],
+    "15": [
+     126
+    ],
+    "participants": [
+     127
+    ],
+    "gathered": [
+     129
+    ],
+    "through": [
+     130
+    ],
+    "two": [
+     131
+    ],
+    "tasks": [
+     132
+    ],
+    "(Task": [
+     133
+    ],
+    "1": [
+     134
+    ],
+    "Task": [
+     136
+    ],
+    "2).": [
+     137
+    ],
+    "Experimental": [
+     138
+    ],
+    "results": [
+     139
+    ],
+    "report": [
+     140
+    ],
+    "balanced": [
+     142
+    ],
+    "accuracy": [
+     143
+    ],
+    "score": [
+     144
+    ],
+    "66.43%": [
+     146
+    ],
+    "69.63%": [
+     148
+    ],
+    "for": [
+     149
+    ],
+    "prediction": [
+     150
+    ],
+    "emotion,": [
+     153
+    ],
+    "Finally,": [
+     155
+    ],
+    "an": [
+     156
+    ],
+    "HRI": [
+     157
+    ],
+    "scenario": [
+     158
+    ],
+    "realized": [
+     160
+    ],
+    "where": [
+     161
+    ],
+    "robot": [
+     163,
+     183
+    ],
+    "adapted": [
+     164
+    ],
+    "its": [
+     165
+    ],
+    "behavior": [
+     166
+    ],
+    "as": [
+     167,
+     185
+    ],
+    "per": [
+     168
+    ],
+    "recognized": [
+     170
+    ],
+    "human": [
+     171
+    ],
+    "emotion.": [
+     173
+    ],
+    "The": [
+     174
+    ],
+    "ratings": [
+     175
+    ],
+    "Robot's": [
+     177
+    ],
+    "Perceived": [
+     178
+    ],
+    "Empathy": [
+     179
+    ],
+    "scale,": [
+     180
+    ],
+    "support": [
+     181
+    ],
+    "depicted": [
+     184
+    ],
+    "capable": [
+     186
+    ],
+    "empathy.": [
+     188
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4313013622",
+   "counts_by_year": [
+    {
+     "year": 2026,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2025,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 5
+    }
+   ],
+   "updated_date": "2026-12-15T07:48:57.085620",
+   "created_date": "2023-01-05T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4315783373",
+   "doi": "https://doi.org/10.1109/icet56601.2022.10004662",
+   "title": "Analysis of Vegetation Indices in the Cotton Crop in South Asia region using UAV Imagery",
+   "display_name": "Analysis of Vegetation Indices in the Cotton Crop in South Asia region using UAV Imagery",
+   "alternate_titles": [],
+   "publication_year": 2022,
+   "publication_date": "2022-11-29",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W4315783373",
+    "doi": "https://doi.org/10.1109/icet56601.2022.10004662"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1109/icet56601.2022.10004662",
+    "doi": "https://doi.org/10.1109/icet56601.2022.10004662",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/icet56601.2022.10004662",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306419428",
+     "display_name": "International Conference on Emerging Technologies",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2022 17th International Conference on Emerging Technologies (ICET)",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4315837223",
+     "display_name": "2022 17th International Conference on Emerging Technologies (ICET)",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W4315783373",
+    "https://openalex.org/W4315837223"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Noor us Sabah",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Noor us Sabah",
+     "raw_affiliation_strings": [
+      "School of Electrical Engineering and Computer Science, National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science, National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5022104523",
+      "display_name": "Muhammad Usama",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0690-8645",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0690-8645"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Muhammad Usama",
+     "raw_affiliation_strings": [
+      "School of Electrical Engineering and Computer Science, National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science, National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zuhair Zafar",
+     "raw_affiliation_strings": [
+      "School of Electrical Engineering and Computer Science, National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science, National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5035787368",
+      "display_name": "Muhammad Shahzad",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8278-9118",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8278-9118"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I62916508",
+       "display_name": "Technical University of Munich",
+       "ror": "https://ror.org/02kkvpp62",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I62916508"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Muhammad Shahzad",
+     "raw_affiliation_strings": [
+      "Technical University of Munich (TUM),Department of Aerospace and Geodesy,Munich,Germany",
+      "Department of Aerospace and Geodesy, Technical University of Munich (TUM), Munich, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technical University of Munich (TUM),Department of Aerospace and Geodesy,Munich,Germany",
+       "institution_ids": [
+        "https://openalex.org/I62916508"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Aerospace and Geodesy, Technical University of Munich (TUM), Munich, Germany",
+       "institution_ids": [
+        "https://openalex.org/I62916508"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5017459474",
+      "display_name": "Muhammad Moazam Fraz",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0495-463X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0495-463X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Muhammad Moazam Fraz",
+     "raw_affiliation_strings": [
+      "School of Electrical Engineering and Computer Science, National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science, National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5027711778",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9080-1404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9080-1404"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karsten Berns",
+     "raw_affiliation_strings": [
+      "Technische Universität Kaiserslautern (TUK),Robotics Research Lab,Department of Computer Science,Kaiserslautern,Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technische Universität Kaiserslautern (TUK),Robotics Research Lab,Department of Computer Science,Kaiserslautern,Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 2,
+   "institutions_distinct_count": 3,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 7.0887,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 9,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.97074148,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+   },
+   "cited_by_percentile_year": {
+    "min": 80,
+    "max": 81
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "70",
+    "last_page": "75"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10111",
+    "display_name": "Remote Sensing in Agriculture",
+    "score": 0.9984999895095825,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2303",
+     "display_name": "Ecology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/23",
+     "display_name": "Environmental Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10111",
+     "display_name": "Remote Sensing in Agriculture",
+     "score": 0.9984999895095825,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2303",
+      "display_name": "Ecology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10616",
+     "display_name": "Smart Agriculture and AI",
+     "score": 0.0012000000569969416,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1110",
+      "display_name": "Plant Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T14365",
+     "display_name": "Leaf Properties and Growth Measurement",
+     "score": 0.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1110",
+      "display_name": "Plant Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/cotton",
+     "display_name": "cotton",
+     "score": 0.7929999828338623
+    },
+    {
+     "id": "https://openalex.org/keywords/vegetation-index",
+     "display_name": "vegetation indices",
+     "score": 0.9990000128746033
+    },
+    {
+     "id": "https://openalex.org/keywords/normalized-difference-vegetation-index",
+     "display_name": "NDVI",
+     "score": 0.7649999856948853
+    },
+    {
+     "id": "https://openalex.org/keywords/uav-multispectral-imagery",
+     "display_name": "UAV multispectral imagery",
+     "score": 0.9340000152587891
+    },
+    {
+     "id": "https://openalex.org/keywords/crop-phenology",
+     "display_name": "crop phenology",
+     "score": 0.9900000095367432
+    },
+    {
+     "id": "https://openalex.org/keywords/crop-growth-stages",
+     "display_name": "crop growth stages",
+     "score": 0.7089999914169312
+    },
+    {
+     "id": "https://openalex.org/keywords/sowing-date",
+     "display_name": "sowing date",
+     "score": 0.7649999856948853
+    },
+    {
+     "id": "https://openalex.org/keywords/k-means-clustering",
+     "display_name": "K-means clustering",
+     "score": 0.9980000257492065
+    },
+    {
+     "id": "https://openalex.org/keywords/precision-agriculture",
+     "display_name": "precision agriculture",
+     "score": 0.6710000038146973
+    },
+    {
+     "id": "https://openalex.org/keywords/south-asia",
+     "display_name": "South Asia",
+     "score": 0.781000018119812
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C173163844",
+     "wikidata": "https://www.wikidata.org/wiki/Q1761440",
+     "display_name": "Multispectral image",
+     "level": 2,
+     "score": 0.8389532566070557
+    },
+    {
+     "id": "https://openalex.org/C2776133958",
+     "wikidata": "https://www.wikidata.org/wiki/Q7918366",
+     "display_name": "Vegetation (pathology)",
+     "level": 2,
+     "score": 0.7843492031097412
+    },
+    {
+     "id": "https://openalex.org/C1549246",
+     "wikidata": "https://www.wikidata.org/wiki/Q718775",
+     "display_name": "Normalized Difference Vegetation Index",
+     "level": 3,
+     "score": 0.71461421251297
+    },
+    {
+     "id": "https://openalex.org/C62649853",
+     "wikidata": "https://www.wikidata.org/wiki/Q199687",
+     "display_name": "Remote sensing",
+     "level": 1,
+     "score": 0.6038960218429565
+    },
+    {
+     "id": "https://openalex.org/C78869512",
+     "wikidata": "https://www.wikidata.org/wiki/Q5378810",
+     "display_name": "Enhanced vegetation index",
+     "level": 5,
+     "score": 0.5874665975570679
+    },
+    {
+     "id": "https://openalex.org/C2780376076",
+     "wikidata": "https://www.wikidata.org/wiki/Q1499458",
+     "display_name": "Vegetation Index",
+     "level": 4,
+     "score": 0.5859160423278809
+    },
+    {
+     "id": "https://openalex.org/C104541649",
+     "wikidata": "https://www.wikidata.org/wiki/Q6935090",
+     "display_name": "Multispectral pattern recognition",
+     "level": 3,
+     "score": 0.5764744281768799
+    },
+    {
+     "id": "https://openalex.org/C51417038",
+     "wikidata": "https://www.wikidata.org/wiki/Q272737",
+     "display_name": "Phenology",
+     "level": 2,
+     "score": 0.5339252948760986
+    },
+    {
+     "id": "https://openalex.org/C191178318",
+     "wikidata": "https://www.wikidata.org/wiki/Q2256906",
+     "display_name": "Thresholding",
+     "level": 3,
+     "score": 0.5118895769119263
+    },
+    {
+     "id": "https://openalex.org/C39432304",
+     "wikidata": "https://www.wikidata.org/wiki/Q188847",
+     "display_name": "Environmental science",
+     "level": 0,
+     "score": 0.45351898670196533
+    },
+    {
+     "id": "https://openalex.org/C2778102629",
+     "wikidata": "https://www.wikidata.org/wiki/Q725252",
+     "display_name": "Satellite imagery",
+     "level": 2,
+     "score": 0.4183710813522339
+    },
+    {
+     "id": "https://openalex.org/C25989453",
+     "wikidata": "https://www.wikidata.org/wiki/Q446746",
+     "display_name": "Leaf area index",
+     "level": 2,
+     "score": 0.3998771011829376
+    },
+    {
+     "id": "https://openalex.org/C100970517",
+     "wikidata": "https://www.wikidata.org/wiki/Q52107",
+     "display_name": "Physical geography",
+     "level": 1,
+     "score": 0.34971100091934204
+    },
+    {
+     "id": "https://openalex.org/C205649164",
+     "wikidata": "https://www.wikidata.org/wiki/Q1071",
+     "display_name": "Geography",
+     "level": 0,
+     "score": 0.29922398924827576
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.25474119186401367
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.11849051713943481
+    },
+    {
+     "id": "https://openalex.org/C6557445",
+     "wikidata": "https://www.wikidata.org/wiki/Q173113",
+     "display_name": "Agronomy",
+     "level": 1,
+     "score": 0.10114717483520508
+    },
+    {
+     "id": "https://openalex.org/C115961682",
+     "wikidata": "https://www.wikidata.org/wiki/Q860623",
+     "display_name": "Image (mathematics)",
+     "level": 2,
+     "score": 0.07530394196510315
+    },
+    {
+     "id": "https://openalex.org/C142724271",
+     "wikidata": "https://www.wikidata.org/wiki/Q7208",
+     "display_name": "Pathology",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C71924100",
+     "wikidata": "https://www.wikidata.org/wiki/Q11190",
+     "display_name": "Medicine",
+     "level": 0,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1109/icet56601.2022.10004662",
+     "doi": "https://doi.org/10.1109/icet56601.2022.10004662",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/icet56601.2022.10004662",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306419428",
+      "display_name": "International Conference on Emerging Technologies",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2022 17th International Conference on Emerging Technologies (ICET)",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [
+    {
+     "score": 0.958299994468689,
+     "id": "https://metadata.un.org/sdg/2",
+     "display_name": "Zero hunger"
+    }
+   ],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 13,
+   "referenced_works": [
+    "https://openalex.org/W145093253",
+    "https://openalex.org/W1964217023",
+    "https://openalex.org/W1972793421",
+    "https://openalex.org/W2012686349",
+    "https://openalex.org/W2063623478",
+    "https://openalex.org/W2069209512",
+    "https://openalex.org/W2977400665",
+    "https://openalex.org/W3087806907",
+    "https://openalex.org/W3115483683",
+    "https://openalex.org/W3140819613",
+    "https://openalex.org/W3151116267",
+    "https://openalex.org/W4285184021",
+    "https://openalex.org/W4293715046"
+   ],
+   "related_works": [
+    "https://openalex.org/W4416728717",
+    "https://openalex.org/W4408411543",
+    "https://openalex.org/W4405081929",
+    "https://openalex.org/W4321600072",
+    "https://openalex.org/W2984814557",
+    "https://openalex.org/W3011464803",
+    "https://openalex.org/W4285184021",
+    "https://openalex.org/W4311401320",
+    "https://openalex.org/W4410589278",
+    "https://openalex.org/W2917035942"
+   ],
+   "abstract_inverted_index": {
+    "Cotton": [
+     0
+    ],
+    "is": [
+     1,
+     24,
+     105,
+     127,
+     151
+    ],
+    "one": [
+     2
+    ],
+    "of": [
+     3,
+     63,
+     143,
+     156,
+     169,
+     189
+    ],
+    "the": [
+     4,
+     10,
+     15,
+     64,
+     77,
+     122,
+     167,
+     187
+    ],
+    "most": [
+     5
+    ],
+    "economically": [
+     6
+    ],
+    "significant": [
+     7
+    ],
+    "crops": [
+     8
+    ],
+    "in": [
+     9,
+     17,
+     20,
+     51,
+     68,
+     121
+    ],
+    "South": [
+     11
+    ],
+    "Asia": [
+     12
+    ],
+    "region.": [
+     13
+    ],
+    "Following": [
+     14
+    ],
+    "decline": [
+     16
+    ],
+    "cotton": [
+     18,
+     30
+    ],
+    "production": [
+     19
+    ],
+    "recent": [
+     21
+    ],
+    "years,": [
+     22
+    ],
+    "it": [
+     23
+    ],
+    "necessary": [
+     25
+    ],
+    "to": [
+     26,
+     39
+    ],
+    "study": [
+     27
+    ],
+    "and": [
+     28,
+     43,
+     72,
+     133,
+     165,
+     192
+    ],
+    "analyse": [
+     29
+    ],
+    "growth": [
+     31,
+     193
+    ],
+    "patterns": [
+     32
+    ],
+    "by": [
+     33,
+     55,
+     129
+    ],
+    "using": [
+     34,
+     91,
+     114,
+     137,
+     179
+    ],
+    "modern": [
+     35
+    ],
+    "precision": [
+     36
+    ],
+    "agriculture": [
+     37
+    ],
+    "techniques": [
+     38
+    ],
+    "enhance": [
+     40
+    ],
+    "crop": [
+     41,
+     53,
+     190
+    ],
+    "yield": [
+     42,
+     75
+    ],
+    "quality.": [
+     44
+    ],
+    "Multispectral": [
+     45
+    ],
+    "imagery": [
+     46,
+     94,
+     182
+    ],
+    "plays": [
+     47
+    ],
+    "a": [
+     48,
+     161
+    ],
+    "vital": [
+     49,
+     184
+    ],
+    "role": [
+     50
+    ],
+    "estimating": [
+     52,
+     69
+    ],
+    "quantification": [
+     54
+    ],
+    "computing": [
+     56
+    ],
+    "vegetation": [
+     57,
+     86,
+     123,
+     130,
+     145,
+     158,
+     176
+    ],
+    "indices": [
+     58,
+     87,
+     124,
+     177
+    ],
+    "at": [
+     59
+    ],
+    "different": [
+     60,
+     85,
+     111
+    ],
+    "phenological": [
+     61,
+     149
+    ],
+    "stages": [
+     62
+    ],
+    "crop.": [
+     65
+    ],
+    "It": [
+     66
+    ],
+    "facilitates": [
+     67
+    ],
+    "plant": [
+     70
+    ],
+    "health": [
+     71
+    ],
+    "impact": [
+     73
+    ],
+    "on": [
+     74
+    ],
+    "before": [
+     76
+    ],
+    "visible": [
+     78
+    ],
+    "symptoms": [
+     79
+    ],
+    "appear.": [
+     80
+    ],
+    "In": [
+     81,
+     174
+    ],
+    "this": [
+     82
+    ],
+    "study,": [
+     83
+    ],
+    "four": [
+     84
+    ],
+    "maps": [
+     88
+    ],
+    "are": [
+     89
+    ],
+    "computed": [
+     90,
+     172,
+     178
+    ],
+    "two-band": [
+     92
+    ],
+    "multispectral": [
+     93,
+     103,
+     180
+    ],
+    "acquired": [
+     95
+    ],
+    "through": [
+     96
+    ],
+    "Unmanned": [
+     97
+    ],
+    "Aerial": [
+     98
+    ],
+    "Vehicle": [
+     99
+    ],
+    "(UAV).": [
+     100
+    ],
+    "The": [
+     101,
+     119,
+     153
+    ],
+    "UAV": [
+     102,
+     170,
+     181
+    ],
+    "data": [
+     104,
+     171
+    ],
+    "collected": [
+     106
+    ],
+    "from": [
+     107
+    ],
+    "two": [
+     108
+    ],
+    "fields": [
+     109
+    ],
+    "with": [
+     110
+    ],
+    "sowing": [
+     112
+    ],
+    "dates": [
+     113
+    ],
+    "Sentera": [
+     115
+    ],
+    "NDVI": [
+     116
+    ],
+    "single": [
+     117
+    ],
+    "sensor.": [
+     118
+    ],
+    "variation": [
+     120
+    ],
+    "map": [
+     125
+    ],
+    "generated": [
+     126
+    ],
+    "analysed": [
+     128
+    ],
+    "index": [
+     131,
+     146,
+     159
+    ],
+    "thresholding": [
+     132
+    ],
+    "k-means": [
+     134
+    ],
+    "clustering.": [
+     135
+    ],
+    "By": [
+     136
+    ],
+    "Sentinel-2A": [
+     138
+    ],
+    "imagery,": [
+     139
+    ],
+    "an": [
+     140
+    ],
+    "average": [
+     141
+    ],
+    "value": [
+     142
+    ],
+    "each": [
+     144,
+     157
+    ],
+    "for": [
+     147
+    ],
+    "every": [
+     148
+    ],
+    "stage": [
+     150
+    ],
+    "validated.": [
+     152
+    ],
+    "correlation": [
+     154
+    ],
+    "coefficient": [
+     155
+    ],
+    "conveys": [
+     160,
+     183
+    ],
+    "positive": [
+     162
+    ],
+    "progression": [
+     163,
+     188
+    ],
+    "trend": [
+     164
+    ],
+    "validates": [
+     166
+    ],
+    "accuracy": [
+     168
+    ],
+    "results.": [
+     173
+    ],
+    "conclusion,": [
+     175
+    ],
+    "information": [
+     185
+    ],
+    "regarding": [
+     186
+    ],
+    "phenology": [
+     191
+    ],
+    "pattern.": [
+     194
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4315783373",
+   "counts_by_year": [
+    {
+     "year": 2025,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 3
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 3
+    }
+   ],
+   "updated_date": "2026-12-07T08:38:52.554165",
+   "created_date": "2023-01-13T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4363621005",
+   "doi": "https://doi.org/10.1109/sitis57111.2022.00039",
+   "title": "Extraction of Rice Phenological Metrics Using Temporally Correlated Multispectral Drone Imagery",
+   "display_name": "Extraction of Rice Phenological Metrics Using Temporally Correlated Multispectral Drone Imagery",
+   "alternate_titles": [],
+   "publication_year": 2022,
+   "publication_date": "2022-10-01",
+   "publication_date_precision": "month",
+   "ids": {
+    "openalex": "https://openalex.org/W4363621005",
+    "doi": "https://doi.org/10.1109/sitis57111.2022.00039"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1109/sitis57111.2022.00039",
+    "doi": "https://doi.org/10.1109/sitis57111.2022.00039",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/sitis57111.2022.00039",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407086320",
+     "display_name": "International Conference on Signal-Image Technology & Internet-Based Systems (SITIS)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2022 16th International Conference on Signal-Image Technology &amp; Internet-Based Systems (SITIS)",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4364297140",
+     "display_name": "2022 16th International Conference on Signal-Image Technology & Internet-Based Systems (SITIS)",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W4363621005",
+    "https://openalex.org/W4364297140"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5059869945",
+      "display_name": "Dawood Wasif",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0513-5890",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0513-5890"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "D. Wasif",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+      "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5031812032",
+      "display_name": "Manaal Khan",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-9979-5859",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9979-5859"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "M.Q. Khan",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+      "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5024410826",
+      "display_name": "Rafia Muhammad Murtaza",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "R. Murtaza",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+      "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "M.Z. Ahmad",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "M.Z. Ahmad",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+      "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Z. Zafar",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+      "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "M. Shahzad",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I62916508",
+       "display_name": "Technical University of Munich",
+       "ror": "https://ror.org/02kkvpp62",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I62916508"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "DE",
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "M. Shahzad",
+     "raw_affiliation_strings": [
+      "Department of Aerospace and Geodesy, Data Science in Earth Observation, Technical University of Munich (TUM), Munich, Germany",
+      "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+      "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Aerospace and Geodesy, Data Science in Earth Observation, Technical University of Munich (TUM), Munich, Germany",
+       "institution_ids": [
+        "https://openalex.org/I62916508"
+       ]
+      },
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5004109889",
+      "display_name": "Karsten Berns",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I153267046",
+       "display_name": "University of Kaiserslautern",
+       "ror": "https://ror.org/04zrf7b53",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I153267046",
+        "https://openalex.org/I4387152675"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "K. Berns",
+     "raw_affiliation_strings": [
+      "Technical University of Kaiserslautern,Robotics Research Lab,Germany",
+      "Robotics Research Lab, Technical University of Kaiserslautern, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technical University of Kaiserslautern,Robotics Research Lab,Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Robotics Research Lab, Technical University of Kaiserslautern, Germany",
+       "institution_ids": [
+        "https://openalex.org/I153267046"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5017459474",
+      "display_name": "Muhammad Moazam Fraz",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0495-463X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0495-463X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "M.M. Fraz",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+      "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST),School of Electrical Engineering and Computer Science (SEECS),Islamabad,Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 2,
+   "institutions_distinct_count": 3,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 5.5134,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 7,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.95230461,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+   },
+   "cited_by_percentile_year": {
+    "min": 76,
+    "max": 78
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "163",
+    "last_page": "169"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10111",
+    "display_name": "Remote Sensing in Agriculture",
+    "score": 0.9994999766349792,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2303",
+     "display_name": "Ecology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/23",
+     "display_name": "Environmental Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10111",
+     "display_name": "Remote Sensing in Agriculture",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2303",
+      "display_name": "Ecology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10616",
+     "display_name": "Smart Agriculture and AI",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1110",
+      "display_name": "Plant Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12045",
+     "display_name": "Rice Cultivation and Yield Improvement",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1110",
+      "display_name": "Plant Science"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/rice-phenology",
+     "display_name": "rice phenology",
+     "score": 0.9829999804496765
+    },
+    {
+     "id": "https://openalex.org/keywords/ndvi-time-series",
+     "display_name": "NDVI time series",
+     "score": 0.777999997138977
+    },
+    {
+     "id": "https://openalex.org/keywords/uav-multispectral-imagery",
+     "display_name": "UAV multispectral imagery",
+     "score": 0.8420000076293945
+    },
+    {
+     "id": "https://openalex.org/keywords/uav-imagery",
+     "display_name": "UAV imagery",
+     "score": 0.6380000114440918
+    },
+    {
+     "id": "https://openalex.org/keywords/change-detection",
+     "display_name": "change detection",
+     "score": 0.8460000157356262
+    },
+    {
+     "id": "https://openalex.org/keywords/phenological-metrics",
+     "display_name": "phenological metrics",
+     "score": 0.7350000143051147
+    },
+    {
+     "id": "https://openalex.org/keywords/rice-cultivars",
+     "display_name": "rice varieties",
+     "score": 0.7770000100135803
+    },
+    {
+     "id": "https://openalex.org/keywords/hybrid-rice",
+     "display_name": "hybrid rice",
+     "score": 0.7440000176429749
+    },
+    {
+     "id": "https://openalex.org/keywords/crop-growth-stages",
+     "display_name": "crop growth stages",
+     "score": 0.781000018119812
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C173163844",
+     "wikidata": "https://www.wikidata.org/wiki/Q1761440",
+     "display_name": "Multispectral image",
+     "level": 2,
+     "score": 0.7706092596054077
+    },
+    {
+     "id": "https://openalex.org/C51417038",
+     "wikidata": "https://www.wikidata.org/wiki/Q272737",
+     "display_name": "Phenology",
+     "level": 2,
+     "score": 0.7417596578598022
+    },
+    {
+     "id": "https://openalex.org/C1549246",
+     "wikidata": "https://www.wikidata.org/wiki/Q718775",
+     "display_name": "Normalized Difference Vegetation Index",
+     "level": 3,
+     "score": 0.7379469871520996
+    },
+    {
+     "id": "https://openalex.org/C59519942",
+     "wikidata": "https://www.wikidata.org/wiki/Q650665",
+     "display_name": "Drone",
+     "level": 2,
+     "score": 0.6308208703994751
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.4973497688770294
+    },
+    {
+     "id": "https://openalex.org/C62649853",
+     "wikidata": "https://www.wikidata.org/wiki/Q199687",
+     "display_name": "Remote sensing",
+     "level": 1,
+     "score": 0.46084049344062805
+    },
+    {
+     "id": "https://openalex.org/C132651083",
+     "wikidata": "https://www.wikidata.org/wiki/Q7942",
+     "display_name": "Climate change",
+     "level": 2,
+     "score": 0.4526233673095703
+    },
+    {
+     "id": "https://openalex.org/C98045186",
+     "wikidata": "https://www.wikidata.org/wiki/Q205663",
+     "display_name": "Process (computing)",
+     "level": 2,
+     "score": 0.4399021863937378
+    },
+    {
+     "id": "https://openalex.org/C39432304",
+     "wikidata": "https://www.wikidata.org/wiki/Q188847",
+     "display_name": "Environmental science",
+     "level": 0,
+     "score": 0.3812488317489624
+    },
+    {
+     "id": "https://openalex.org/C88463610",
+     "wikidata": "https://www.wikidata.org/wiki/Q194118",
+     "display_name": "Agricultural engineering",
+     "level": 1,
+     "score": 0.33536744117736816
+    },
+    {
+     "id": "https://openalex.org/C205649164",
+     "wikidata": "https://www.wikidata.org/wiki/Q1071",
+     "display_name": "Geography",
+     "level": 0,
+     "score": 0.2621987462043762
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.24297907948493958
+    },
+    {
+     "id": "https://openalex.org/C18903297",
+     "wikidata": "https://www.wikidata.org/wiki/Q7150",
+     "display_name": "Ecology",
+     "level": 1,
+     "score": 0.16231167316436768
+    },
+    {
+     "id": "https://openalex.org/C127413603",
+     "wikidata": "https://www.wikidata.org/wiki/Q11023",
+     "display_name": "Engineering",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C111919701",
+     "wikidata": "https://www.wikidata.org/wiki/Q9135",
+     "display_name": "Operating system",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C86803240",
+     "wikidata": "https://www.wikidata.org/wiki/Q420",
+     "display_name": "Biology",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C54355233",
+     "wikidata": "https://www.wikidata.org/wiki/Q7162",
+     "display_name": "Genetics",
+     "level": 1,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1109/sitis57111.2022.00039",
+     "doi": "https://doi.org/10.1109/sitis57111.2022.00039",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/sitis57111.2022.00039",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S7407086320",
+      "display_name": "International Conference on Signal-Image Technology & Internet-Based Systems (SITIS)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2022 16th International Conference on Signal-Image Technology &amp; Internet-Based Systems (SITIS)",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [
+    {
+     "score": 0.991100013256073,
+     "id": "https://metadata.un.org/sdg/2",
+     "display_name": "Zero hunger"
+    }
+   ],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 29,
+   "referenced_works": [
+    "https://openalex.org/W39960298",
+    "https://openalex.org/W248389711",
+    "https://openalex.org/W1502546861",
+    "https://openalex.org/W1927514357",
+    "https://openalex.org/W1980140622",
+    "https://openalex.org/W2010626596",
+    "https://openalex.org/W2017746108",
+    "https://openalex.org/W2034394311",
+    "https://openalex.org/W2071110539",
+    "https://openalex.org/W2071540364",
+    "https://openalex.org/W2072093516",
+    "https://openalex.org/W2081048660",
+    "https://openalex.org/W2154789478",
+    "https://openalex.org/W2155490712",
+    "https://openalex.org/W2163410149",
+    "https://openalex.org/W2248095142",
+    "https://openalex.org/W2329604940",
+    "https://openalex.org/W2330680983",
+    "https://openalex.org/W2585309444",
+    "https://openalex.org/W2767512561",
+    "https://openalex.org/W2788091003",
+    "https://openalex.org/W2896871709",
+    "https://openalex.org/W2898918373",
+    "https://openalex.org/W2990259822",
+    "https://openalex.org/W2995803192",
+    "https://openalex.org/W3198696756",
+    "https://openalex.org/W4200444167",
+    "https://openalex.org/W4224265662",
+    "https://openalex.org/W4233280801"
+   ],
+   "related_works": [
+    "https://openalex.org/W4404240089",
+    "https://openalex.org/W7214388961",
+    "https://openalex.org/W3007054076",
+    "https://openalex.org/W7117997852",
+    "https://openalex.org/W7125679501",
+    "https://openalex.org/W4318054884",
+    "https://openalex.org/W1981561767",
+    "https://openalex.org/W7160334448",
+    "https://openalex.org/W4379233262",
+    "https://openalex.org/W2520082337"
+   ],
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     87,
+     131,
+     168
+    ],
+    "rice": [
+     1,
+     80,
+     112,
+     211,
+     221
+    ],
+    "crop": [
+     2
+    ],
+    "holds": [
+     3
+    ],
+    "great": [
+     4
+    ],
+    "potential": [
+     5
+    ],
+    "to": [
+     6,
+     8,
+     19,
+     33,
+     50,
+     53,
+     58,
+     135,
+     139,
+     156
+    ],
+    "contribute": [
+     7
+    ],
+    "the": [
+     9,
+     36,
+     43,
+     75,
+     94,
+     152,
+     162,
+     178,
+     214,
+     231
+    ],
+    "economy": [
+     10
+    ],
+    "of": [
+     11,
+     38,
+     46,
+     78,
+     96,
+     111,
+     118,
+     144,
+     164,
+     166,
+     170,
+     210,
+     216,
+     220,
+     230,
+     234
+    ],
+    "most": [
+     12
+    ],
+    "South": [
+     13
+    ],
+    "Asian": [
+     14
+    ],
+    "agricultural": [
+     15
+    ],
+    "countries.": [
+     16
+    ],
+    "However,": [
+     17
+    ],
+    "due": [
+     18
+    ],
+    "global": [
+     20
+    ],
+    "warming,": [
+     21
+    ],
+    "changes": [
+     22
+    ],
+    "in": [
+     23,
+     42,
+     90,
+     103,
+     127
+    ],
+    "weather": [
+     24
+    ],
+    "and": [
+     25,
+     56,
+     73,
+     124,
+     150,
+     222
+    ],
+    "climate": [
+     26
+    ],
+    "have": [
+     27
+    ],
+    "made": [
+     28
+    ],
+    "it": [
+     29,
+     188
+    ],
+    "difficult": [
+     30
+    ],
+    "for": [
+     31,
+     84
+    ],
+    "farmers": [
+     32,
+     224
+    ],
+    "accurately": [
+     34
+    ],
+    "predict": [
+     35
+    ],
+    "timing": [
+     37
+    ],
+    "various": [
+     39,
+     235
+    ],
+    "growth": [
+     40,
+     76,
+     232
+    ],
+    "stages": [
+     41,
+     233
+    ],
+    "life": [
+     44
+    ],
+    "cycle": [
+     45
+    ],
+    "rice.": [
+     47
+    ],
+    "Deciding": [
+     48
+    ],
+    "when": [
+     49
+    ],
+    "apply": [
+     51
+    ],
+    "fertilizers": [
+     52
+    ],
+    "maximize": [
+     54
+    ],
+    "yield": [
+     55
+    ],
+    "pesticides": [
+     57
+    ],
+    "avoid": [
+     59
+    ],
+    "diseases": [
+     60
+    ],
+    "becomes": [
+     61
+    ],
+    "a": [
+     62,
+     107,
+     141
+    ],
+    "challenge": [
+     63
+    ],
+    "with": [
+     64,
+     225
+    ],
+    "conventional": [
+     65
+    ],
+    "farming": [
+     66
+    ],
+    "techniques.": [
+     67
+    ],
+    "Hence,": [
+     68
+    ],
+    "extracting": [
+     69
+    ],
+    "key": [
+     70,
+     158
+    ],
+    "phenological": [
+     71,
+     159,
+     174,
+     218
+    ],
+    "metrics": [
+     72,
+     175,
+     219
+    ],
+    "analyzing": [
+     74
+    ],
+    "dynamics": [
+     77
+    ],
+    "different": [
+     79,
+     120
+    ],
+    "varieties": [
+     81
+    ],
+    "are": [
+     82
+    ],
+    "essential": [
+     83
+    ],
+    "this": [
+     85,
+     91,
+     137
+    ],
+    "purpose.": [
+     86
+    ],
+    "foremost": [
+     88
+    ],
+    "issue": [
+     89
+    ],
+    "process": [
+     92,
+     215
+    ],
+    "is": [
+     93,
+     114,
+     134,
+     182
+    ],
+    "lack": [
+     95
+    ],
+    "available": [
+     97,
+     171
+    ],
+    "multispectral": [
+     98,
+     109
+    ],
+    "drone": [
+     99
+    ],
+    "imagery": [
+     100,
+     209
+    ],
+    "datasets,": [
+     101
+    ],
+    "especially": [
+     102
+    ],
+    "South-East": [
+     104
+    ],
+    "Asia.": [
+     105
+    ],
+    "Therefore,": [
+     106
+    ],
+    "novel": [
+     108
+    ],
+    "dataset": [
+     110,
+     138
+    ],
+    "crops": [
+     113
+    ],
+    "presented": [
+     115
+    ],
+    "that": [
+     116,
+     177,
+     202
+    ],
+    "consists": [
+     117
+    ],
+    "three": [
+     119
+    ],
+    "varieties:": [
+     121
+    ],
+    "Kainat,": [
+     122
+    ],
+    "Hybrid,": [
+     123
+    ],
+    "Super": [
+     125
+    ],
+    "Kernel": [
+     126
+    ],
+    "East": [
+     128
+    ],
+    "Punjab,": [
+     129
+    ],
+    "Pakistan.": [
+     130
+    ],
+    "study’s": [
+     132
+    ],
+    "objective": [
+     133
+    ],
+    "use": [
+     136,
+     151
+    ],
+    "model": [
+     140,
+     229
+    ],
+    "time": [
+     142
+    ],
+    "series": [
+     143
+    ],
+    "Normalized": [
+     145
+    ],
+    "Difference": [
+     146
+    ],
+    "Vegetation": [
+     147
+    ],
+    "Index": [
+     148
+    ],
+    "(NDVI)": [
+     149
+    ],
+    "change": [
+     153,
+     165
+    ],
+    "detection": [
+     154
+    ],
+    "method": [
+     155
+    ],
+    "map": [
+     157
+    ],
+    "variables": [
+     160
+    ],
+    "using": [
+     161,
+     173
+    ],
+    "rate": [
+     163
+    ],
+    "NDVI.": [
+     167
+    ],
+    "analysis": [
+     169
+    ],
+    "data": [
+     172
+    ],
+    "represents": [
+     176
+    ],
+    "Kainat": [
+     179
+    ],
+    "Basmati": [
+     180
+    ],
+    "variant": [
+     181
+    ],
+    "growing": [
+     183
+    ],
+    "faster": [
+     184
+    ],
+    "than": [
+     185,
+     196
+    ],
+    "Hybrid": [
+     186
+    ],
+    "as": [
+     187
+    ],
+    "reaches": [
+     189
+    ],
+    "its": [
+     190
+    ],
+    "peak": [
+     191
+    ],
+    "about": [
+     192
+    ],
+    "ten": [
+     193
+    ],
+    "days": [
+     194
+    ],
+    "earlier": [
+     195
+    ],
+    "Hybrid.": [
+     197
+    ],
+    "Overall,": [
+     198
+    ],
+    "our": [
+     199
+    ],
+    "study": [
+     200
+    ],
+    "demonstrates": [
+     201
+    ],
+    "remotely": [
+     203
+    ],
+    "captured": [
+     204
+    ],
+    "unmanned": [
+     205
+    ],
+    "aerial": [
+     206
+    ],
+    "vehicle": [
+     207
+    ],
+    "(UAV)": [
+     208
+    ],
+    "can": [
+     212
+    ],
+    "streamline": [
+     213
+    ],
+    "predicting": [
+     217
+    ],
+    "provide": [
+     223
+    ],
+    "an": [
+     226
+    ],
+    "automated": [
+     227
+    ],
+    "statistical": [
+     228
+    ],
+    "crops.": [
+     236
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4363621005",
+   "counts_by_year": [
+    {
+     "year": 2025,
+     "cited_by_count": 4
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 2
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 1
+    }
+   ],
+   "updated_date": "2026-12-10T08:27:13.731797",
+   "created_date": "2023-04-11T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W4311327526",
+   "doi": "https://doi.org/10.1109/inmic56986.2022.9972912",
+   "title": "Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss",
+   "display_name": "Recognition of Faces Wearing Masks Using Skip Connection Based Dense Units Augmented With Self Restrained Triplet Loss",
+   "alternate_titles": [],
+   "publication_year": 2022,
+   "publication_date": "2022-10-21",
+   "publication_date_precision": "day",
+   "ids": {
+    "openalex": "https://openalex.org/W4311327526",
+    "doi": "https://doi.org/10.1109/inmic56986.2022.9972912"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.1109/inmic56986.2022.9972912",
+    "doi": "https://doi.org/10.1109/inmic56986.2022.9972912",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/inmic56986.2022.9972912",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306420028",
+     "display_name": "International Multi-Topic Conference",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2022 24th International Multitopic Conference (INMIC)",
+    "raw_type": "proceedings-article"
+   },
+   "parent_works": [
+    {
+     "id": "https://openalex.org/W4312524202",
+     "display_name": "2022 24th International Multitopic Conference (INMIC)",
+     "link_type": "subwork"
+    }
+   ],
+   "lineage": [
+    "https://openalex.org/W4311327526",
+    "https://openalex.org/W4312524202"
+   ],
+   "child_works_count": 0,
+   "pull_notice_works": [],
+   "type": "conference-paper",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5075873383",
+      "display_name": "Muhammad Aasharib Nawshad",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "M.A. Nawshad",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057145250",
+      "display_name": "Zuhair Zafar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2330-4384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2330-4384"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Z. Zafar",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5017459474",
+      "display_name": "Muhammad Moazam Fraz",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0495-463X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0495-463X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I929597975",
+       "display_name": "National University of Sciences and Technology",
+       "ror": "https://ror.org/03w2j5y17",
+       "country_code": "PK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ],
+     "countries": [
+      "PK"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "M.M. Fraz",
+     "raw_affiliation_strings": [
+      "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National University of Sciences and Technology (NUST), Islamabad, Pakistan",
+       "institution_ids": [
+        "https://openalex.org/I929597975"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I929597975"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": 0.219,
+   "is_authors_truncated": false,
+   "has_fulltext": false,
+   "cited_by_count": 4,
+   "reviewed_by_count": 0,
+   "citation_normalized_percentile": {
+    "value": 0.5734554,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": false
+   },
+   "cited_by_percentile_year": {
+    "min": 68,
+    "max": 71
+   },
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": "1",
+    "last_page": "7"
+   },
+   "is_retracted": false,
+   "is_pulled": false,
+   "has_ai_disclosure": false,
+   "ai_disclosure": null,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T11448",
+    "display_name": "Face recognition and analysis",
+    "score": 0.9945999979972839,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1707",
+     "display_name": "Computer Vision and Pattern Recognition"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T11448",
+     "display_name": "Face recognition and analysis",
+     "score": 0.9945999979972839,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10057",
+     "display_name": "Face and Expression Recognition",
+     "score": 0.003100000089034438,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10828",
+     "display_name": "Biometric Identification and Security",
+     "score": 0.0015999999595806003,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1711",
+      "display_name": "Signal Processing"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/face-recognition",
+     "display_name": "face recognition",
+     "score": 0.6980000138282776
+    },
+    {
+     "id": "https://openalex.org/keywords/face-masks",
+     "display_name": "face masks",
+     "score": 0.8360000252723694
+    },
+    {
+     "id": "https://openalex.org/keywords/masked-face-recognition",
+     "display_name": "masked face recognition",
+     "score": 0.753000020980835
+    },
+    {
+     "id": "https://openalex.org/keywords/face-embeddings",
+     "display_name": "face embeddings",
+     "score": 0.7570000290870667
+    },
+    {
+     "id": "https://openalex.org/keywords/covid-19",
+     "display_name": "COVID-19 pandemic",
+     "score": 0.8100000023841858
+    },
+    {
+     "id": "https://openalex.org/keywords/biometric-authentication",
+     "display_name": "biometric authentication",
+     "score": 0.7480000257492065
+    },
+    {
+     "id": "https://openalex.org/keywords/identity-verification",
+     "display_name": "identity verification",
+     "score": 0.421999990940094
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C31510193",
+     "wikidata": "https://www.wikidata.org/wiki/Q1192553",
+     "display_name": "Facial recognition system",
+     "level": 3,
+     "score": 0.7959879636764526
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.7888230085372925
+    },
+    {
+     "id": "https://openalex.org/C184297639",
+     "wikidata": "https://www.wikidata.org/wiki/Q177765",
+     "display_name": "Biometrics",
+     "level": 2,
+     "score": 0.7151901721954346
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.6642513275146484
+    },
+    {
+     "id": "https://openalex.org/C40969351",
+     "wikidata": "https://www.wikidata.org/wiki/Q3516228",
+     "display_name": "Word error rate",
+     "level": 2,
+     "score": 0.6082534790039062
+    },
+    {
+     "id": "https://openalex.org/C2779304628",
+     "wikidata": "https://www.wikidata.org/wiki/Q3503480",
+     "display_name": "Face (sociological concept)",
+     "level": 2,
+     "score": 0.6014977693557739
+    },
+    {
+     "id": "https://openalex.org/C88799230",
+     "wikidata": "https://www.wikidata.org/wiki/Q3398329",
+     "display_name": "Three-dimensional face recognition",
+     "level": 5,
+     "score": 0.5989853739738464
+    },
+    {
+     "id": "https://openalex.org/C153180895",
+     "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+     "display_name": "Pattern recognition (psychology)",
+     "level": 2,
+     "score": 0.5778717994689941
+    },
+    {
+     "id": "https://openalex.org/C2909791563",
+     "wikidata": "https://www.wikidata.org/wiki/Q5428367",
+     "display_name": "Face masks",
+     "level": 5,
+     "score": 0.5441684126853943
+    },
+    {
+     "id": "https://openalex.org/C69738355",
+     "wikidata": "https://www.wikidata.org/wiki/Q1228929",
+     "display_name": "Linear discriminant analysis",
+     "level": 2,
+     "score": 0.47494080662727356
+    },
+    {
+     "id": "https://openalex.org/C78397625",
+     "wikidata": "https://www.wikidata.org/wiki/Q192487",
+     "display_name": "Discriminant",
+     "level": 2,
+     "score": 0.45673632621765137
+    },
+    {
+     "id": "https://openalex.org/C2778355321",
+     "wikidata": "https://www.wikidata.org/wiki/Q17079427",
+     "display_name": "Identity (music)",
+     "level": 2,
+     "score": 0.44247934222221375
+    },
+    {
+     "id": "https://openalex.org/C28490314",
+     "wikidata": "https://www.wikidata.org/wiki/Q189436",
+     "display_name": "Speech recognition",
+     "level": 1,
+     "score": 0.4237230122089386
+    },
+    {
+     "id": "https://openalex.org/C31972630",
+     "wikidata": "https://www.wikidata.org/wiki/Q844240",
+     "display_name": "Computer vision",
+     "level": 1,
+     "score": 0.4228770136833191
+    },
+    {
+     "id": "https://openalex.org/C4641261",
+     "wikidata": "https://www.wikidata.org/wiki/Q11681085",
+     "display_name": "Face detection",
+     "level": 4,
+     "score": 0.2955465316772461
+    },
+    {
+     "id": "https://openalex.org/C3008058167",
+     "wikidata": "https://www.wikidata.org/wiki/Q84263196",
+     "display_name": "Coronavirus disease 2019 (COVID-19)",
+     "level": 4,
+     "score": 0.21430110931396484
+    },
+    {
+     "id": "https://openalex.org/C121332964",
+     "wikidata": "https://www.wikidata.org/wiki/Q413",
+     "display_name": "Physics",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C36289849",
+     "wikidata": "https://www.wikidata.org/wiki/Q34749",
+     "display_name": "Social science",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C144024400",
+     "wikidata": "https://www.wikidata.org/wiki/Q21201",
+     "display_name": "Sociology",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C2779134260",
+     "wikidata": "https://www.wikidata.org/wiki/Q12136",
+     "display_name": "Disease",
+     "level": 2,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C24890656",
+     "wikidata": "https://www.wikidata.org/wiki/Q82811",
+     "display_name": "Acoustics",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C71924100",
+     "wikidata": "https://www.wikidata.org/wiki/Q11190",
+     "display_name": "Medicine",
+     "level": 0,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C142724271",
+     "wikidata": "https://www.wikidata.org/wiki/Q7208",
+     "display_name": "Pathology",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C524204448",
+     "wikidata": "https://www.wikidata.org/wiki/Q788926",
+     "display_name": "Infectious disease (medical specialty)",
+     "level": 3,
+     "score": 0.0
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.1109/inmic56986.2022.9972912",
+     "doi": "https://doi.org/10.1109/inmic56986.2022.9972912",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/inmic56986.2022.9972912",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306420028",
+      "display_name": "International Multi-Topic Conference",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2022 24th International Multitopic Conference (INMIC)",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "grobid_xml": false,
+    "pdf": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 24,
+   "referenced_works": [
+    "https://openalex.org/W1509966554",
+    "https://openalex.org/W1782590233",
+    "https://openalex.org/W2115252128",
+    "https://openalex.org/W2194775991",
+    "https://openalex.org/W2341528187",
+    "https://openalex.org/W2515770085",
+    "https://openalex.org/W2784874046",
+    "https://openalex.org/W2797558164",
+    "https://openalex.org/W2962933129",
+    "https://openalex.org/W2963976704",
+    "https://openalex.org/W3010052540",
+    "https://openalex.org/W3045015561",
+    "https://openalex.org/W3080142342",
+    "https://openalex.org/W3112696837",
+    "https://openalex.org/W3128406261",
+    "https://openalex.org/W3154704192",
+    "https://openalex.org/W3157752056",
+    "https://openalex.org/W3167977579",
+    "https://openalex.org/W3168936498",
+    "https://openalex.org/W3217228024",
+    "https://openalex.org/W4285793880",
+    "https://openalex.org/W4287704907",
+    "https://openalex.org/W4287825176",
+    "https://openalex.org/W4376272248"
+   ],
+   "related_works": [
+    "https://openalex.org/W4319068761",
+    "https://openalex.org/W4386886052",
+    "https://openalex.org/W3217228024",
+    "https://openalex.org/W3192208094",
+    "https://openalex.org/W4312818602",
+    "https://openalex.org/W4286681599",
+    "https://openalex.org/W4238907588",
+    "https://openalex.org/W4293093600",
+    "https://openalex.org/W3198630344",
+    "https://openalex.org/W3191841357"
+   ],
+   "abstract_inverted_index": {
+    "Facial": [
+     0
+    ],
+    "recognition-based": [
+     1
+    ],
+    "systems": [
+     2,
+     15,
+     28,
+     54
+    ],
+    "are": [
+     3
+    ],
+    "the": [
+     4,
+     11,
+     19,
+     22,
+     35,
+     46,
+     49,
+     66,
+     94,
+     119,
+     142,
+     151
+    ],
+    "most": [
+     5
+    ],
+    "efficient": [
+     6
+    ],
+    "and": [
+     7,
+     115,
+     129,
+     159,
+     177
+    ],
+    "cost-effective": [
+     8
+    ],
+    "of": [
+     9,
+     24,
+     37,
+     48,
+     51,
+     68,
+     118,
+     132,
+     167
+    ],
+    "all": [
+     10
+    ],
+    "contactless": [
+     12
+    ],
+    "biometric": [
+     13
+    ],
+    "verification": [
+     14,
+     163
+    ],
+    "available.": [
+     16
+    ],
+    "But,": [
+     17
+    ],
+    "in": [
+     18,
+     65,
+     162,
+     165
+    ],
+    "COVID-19": [
+     20
+    ],
+    "scenario,": [
+     21
+    ],
+    "performance": [
+     23,
+     50,
+     67,
+     164
+    ],
+    "available": [
+     25,
+     70
+    ],
+    "facial": [
+     26,
+     52,
+     71,
+     99,
+     111
+    ],
+    "recognition": [
+     27,
+     53,
+     72,
+     100,
+     155
+    ],
+    "has": [
+     29
+    ],
+    "been": [
+     30
+    ],
+    "affected": [
+     31
+    ],
+    "badly": [
+     32
+    ],
+    "due": [
+     33,
+     55
+    ],
+    "to": [
+     34,
+     56,
+     92,
+     109
+    ],
+    "presence": [
+     36
+    ],
+    "masks": [
+     38,
+     147
+    ],
+    "on": [
+     39,
+     141
+    ],
+    "people's": [
+     40
+    ],
+    "faces.": [
+     41
+    ],
+    "Various": [
+     42
+    ],
+    "studies": [
+     43
+    ],
+    "have": [
+     44,
+     137
+    ],
+    "reported": [
+     45
+    ],
+    "degradation": [
+     47
+    ],
+    "masks.": [
+     57
+    ],
+    "Therefore,": [
+     58
+    ],
+    "there": [
+     59
+    ],
+    "is": [
+     60,
+     107
+    ],
+    "a": [
+     61
+    ],
+    "need": [
+     62
+    ],
+    "for": [
+     63,
+     102,
+     113,
+     127
+    ],
+    "improvement": [
+     64,
+     161
+    ],
+    "currently": [
+     69
+    ],
+    "algorithms.": [
+     73
+    ],
+    "In": [
+     74
+    ],
+    "this": [
+     75
+    ],
+    "research,": [
+     76
+    ],
+    "we": [
+     77
+    ],
+    "propose": [
+     78
+    ],
+    "using": [
+     79
+    ],
+    "Skip": [
+     80
+    ],
+    "Connection": [
+     81
+    ],
+    "based": [
+     82
+    ],
+    "Dense": [
+     83
+    ],
+    "Unit": [
+     84
+    ],
+    "(SCDU)": [
+     85
+    ],
+    "trained": [
+     86,
+     108
+    ],
+    "with": [
+     87,
+     145
+    ],
+    "Self": [
+     88
+    ],
+    "Restrained": [
+     89
+    ],
+    "Triplet": [
+     90
+    ],
+    "Loss,": [
+     91
+    ],
+    "handle": [
+     93
+    ],
+    "embeddings": [
+     95,
+     112,
+     126
+    ],
+    "produced": [
+     96
+    ],
+    "by": [
+     97
+    ],
+    "existing": [
+     98
+    ],
+    "algorithms": [
+     101
+    ],
+    "masked": [
+     103,
+     116,
+     130,
+     153
+    ],
+    "images.": [
+     104
+    ],
+    "The": [
+     105
+    ],
+    "SCDU": [
+     106
+    ],
+    "make": [
+     110
+    ],
+    "unmasked": [
+     114,
+     128
+    ],
+    "images": [
+     117,
+     131
+    ],
+    "same": [
+     120
+    ],
+    "identity": [
+     121
+    ],
+    "similar,": [
+     122
+    ],
+    "as": [
+     123,
+     148,
+     150
+    ],
+    "well": [
+     124,
+     149
+    ],
+    "as,": [
+     125
+    ],
+    "different": [
+     133
+    ],
+    "identities": [
+     134
+    ],
+    "dissimilar.": [
+     135
+    ],
+    "We": [
+     136
+    ],
+    "evaluated": [
+     138
+    ],
+    "our": [
+     139
+    ],
+    "results": [
+     140
+    ],
+    "LFW": [
+     143
+    ],
+    "dataset": [
+     144
+    ],
+    "synthetic": [
+     146
+    ],
+    "real-world": [
+     152
+    ],
+    "face": [
+     154
+    ],
+    "dataset,": [
+     156
+    ],
+    "i.e.,": [
+     157
+    ],
+    "MFR2": [
+     158
+    ],
+    "achieved": [
+     160
+    ],
+    "terms": [
+     166
+    ],
+    "Equal": [
+     168
+    ],
+    "Error": [
+     169
+    ],
+    "Rate,": [
+     170,
+     173,
+     176
+    ],
+    "False": [
+     171,
+     174
+    ],
+    "Match": [
+     172
+    ],
+    "Non-Match": [
+     175
+    ],
+    "Fisher": [
+     178
+    ],
+    "discriminant": [
+     179
+    ],
+    "ratio.": [
+     180
+    ]
+   },
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4311327526",
+   "counts_by_year": [
+    {
+     "year": 2025,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "year": 2023,
+     "cited_by_count": 2
+    }
+   ],
+   "updated_date": "2026-12-07T08:38:52.554165",
+   "created_date": "2022-12-25T00:00:00"
+  }
+ ],
+ "group_by": []
+}

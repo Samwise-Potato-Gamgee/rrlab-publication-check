@@ -1,0 +1,429 @@
+{
+ "case_id": "case_f1c048674b",
+ "input": {
+  "problem": "wrong_year",
+  "title": "Pose Estimation of an Autonomous Drilling Excavator.",
+  "first_author": "Suiker",
+  "lab_year": "2024",
+  "openalex_year": "2025",
+  "venue": "Mechanisms and machine science",
+  "doi": "10.1007/978-3-031-87537-3_20",
+  "openalex_url": "https://openalex.org/W6940471582",
+  "other_authors": "Marcel Suiker; Jörg Husemann",
+  "case_id": "case_f1c048674b"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"wrong_year\", \"title\": \"Pose Estimation of an Autonomous Drilling Excavator.\", \"first_author\": \"Suiker\", \"lab_year\": \"2024\", \"openalex_year\": \"2025\", \"venue\": \"Mechanisms and machine science\", \"doi\": \"10.1007/978-3-031-87537-3_20\", \"openalex_url\": \"https://openalex.org/W6940471582\", \"other_authors\": \"Marcel Suiker; Jörg Husemann\", \"case_id\": \"case_f1c048674b\"}}\nFACTS:\n[C1] Crossref title: Pose Estimation of an Autonomous Drilling Excavator\n[C2] Crossref author 1: Marcel Suiker (no affiliation)\n[C3] Crossref author 2: Jörg Husemann (no affiliation)\n[C4] Crossref author 3: Karsten Berns (no affiliation)\n[C5] Crossref issued year: 2025\n[C6] Crossref print year: 2025\n[C7] Crossref online year: 2025\n[C8] Crossref conference year: 2024 (Joint International Conference of the International Conference on Mechanisms and Mechanical Transmissions and the International Conference on Robotics)\n[C9] Crossref container: Mechanisms and Machine Science; type: book-chapter\n[O1] OpenAlex title: Pose Estimation of an Autonomous Drilling Excavator\n[O2] OpenAlex year: 2025; publication date: 2025-04-01\n[O3] OpenAlex author 1: Marcel Suiker (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5119091067\n[O4] OpenAlex author 2: Jörg Husemann (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5062998165\n[O5] OpenAlex author 3: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778\n[O6] OpenAlex location: Mechanisms and machine science; version: publishedVersion; DOI: 10.1007/978-3-031-87537-3_20; landing page: https://doi.org/10.1007/978-3-031-87537-3_20; primary: False\n[S1] OpenAlex search result 1 (local): Pose Estimation of an Autonomous Drilling Excavator; year: 2025; DOI: 10.1007/978-3-031-87537-3_20; authors: Marcel Suiker, Jörg Husemann, Karsten Berns (3 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (local): Progress Estimation of an Excavation Pit; year: 2022; DOI: 10.22260/isarc2022/0049; authors: Axel Vierling, Tobias Groll, Dennis Meckel, Karsten Berns (8 authors); similarity: 0.637\n[S3] OpenAlex search result 3 (local): End-Effector Pose Estimation and Control for 3D Printing with Articulated Excavators; year: 2023; DOI: 10.1109/icar58858.2023.10406417; authors: Grzegorz Malczyk, Marco Hutter (2 authors); similarity: 0.593\n[S4] OpenAlex search result 4 (local): Teleoperation of autonomous vehicle; year: 2016; DOI: none; authors: Oscar Bodell, Erik Gulliksson (2 authors); similarity: 0.581\n[S5] OpenAlex search result 5 (local): Open InfraBIM for remote and autonomous excavation; year: 2023; DOI: 10.1016/j.autcon.2023.105148; authors: Mikko Hiltunen, Rauno Heikkilä, Ilpo Niskanen, Matti Immonen (4 authors); similarity: 0.574\n[L1] Lab list match 1 (golden): Pose Estimation of an Autonomous Drilling Excavator.; first author: Suiker; year: 2024; venue: MTM & Robotics; similarity: 1.0\n[L2] Lab list match 2 (neighbour): Progress Estimation of an Excavation Pit.; first author: Vierling; year: 2022; venue: ; similarity: 0.637\n[L3] Lab list match 3 (neighbour): Task Planning for Autonomous Drilling Excavators Under Terrain Constraints.; first author: Suiker; year: 2026; venue: ; similarity: 0.528"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1007/978-3-031-87537-3_20",
+    "title": "Pose Estimation of an Autonomous Drilling Excavator",
+    "author_count": 3,
+    "authors": [
+     {
+      "name": "Marcel Suiker",
+      "given": "Marcel",
+      "family": "Suiker",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Jörg Husemann",
+      "given": "Jörg",
+      "family": "Husemann",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 3,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2025,
+     "print": 2025,
+     "online": 2025
+    },
+    "conference_name": "Joint International Conference of the International Conference on Mechanisms and Mechanical Transmissions and the International Conference on Robotics",
+    "conference_year": 2024,
+    "container_title": "Mechanisms and Machine Science",
+    "type": "book-chapter"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W6940471582",
+    "title": "Pose Estimation of an Autonomous Drilling Excavator",
+    "year": 2025,
+    "date": "2025-04-01",
+    "type": "conference-paper",
+    "author_count": 3,
+    "authors": [
+     {
+      "name": "Marcel Suiker",
+      "family": "Suiker",
+      "position": 1,
+      "author_id": "A5119091067",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     },
+     {
+      "name": "Jörg Husemann",
+      "family": "Husemann",
+      "position": 2,
+      "author_id": "A5062998165",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 3,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+        "ror": "https://ror.org/01qrts582"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Mechanisms and machine science",
+      "landing_page_url": "https://doi.org/10.1007/978-3-031-87537-3_20",
+      "doi": "10.1007/978-3-031-87537-3_20",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W6940471582",
+     "title": "Pose Estimation of an Autonomous Drilling Excavator",
+     "year": 2025,
+     "doi": "10.1007/978-3-031-87537-3_20",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 3,
+     "authors": [
+      "Marcel Suiker",
+      "Jörg Husemann",
+      "Karsten Berns"
+     ]
+    },
+    {
+     "openalex_id": "W4289755816",
+     "title": "Progress Estimation of an Excavation Pit",
+     "year": 2022,
+     "doi": "10.22260/isarc2022/0049",
+     "source": "local",
+     "similarity": 0.637,
+     "author_count": 8,
+     "authors": [
+      "Axel Vierling",
+      "Tobias Groll",
+      "Dennis Meckel",
+      "Karsten Berns"
+     ]
+    },
+    {
+     "openalex_id": "W4391423037",
+     "title": "End-Effector Pose Estimation and Control for 3D Printing with Articulated Excavators",
+     "year": 2023,
+     "doi": "10.1109/icar58858.2023.10406417",
+     "source": "local",
+     "similarity": 0.593,
+     "author_count": 2,
+     "authors": [
+      "Grzegorz Malczyk",
+      "Marco Hutter"
+     ]
+    },
+    {
+     "openalex_id": "W2553276997",
+     "title": "Teleoperation of autonomous vehicle",
+     "year": 2016,
+     "doi": "",
+     "source": "local",
+     "similarity": 0.581,
+     "author_count": 2,
+     "authors": [
+      "Oscar Bodell",
+      "Erik Gulliksson"
+     ]
+    },
+    {
+     "openalex_id": "W4388132019",
+     "title": "Open InfraBIM for remote and autonomous excavation",
+     "year": 2023,
+     "doi": "10.1016/j.autcon.2023.105148",
+     "source": "local",
+     "similarity": 0.574,
+     "author_count": 4,
+     "authors": [
+      "Mikko Hiltunen",
+      "Rauno Heikkilä",
+      "Ilpo Niskanen",
+      "Matti Immonen"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Pose Estimation of an Autonomous Drilling Excavator.",
+     "first_author": "Suiker",
+     "year": "2024",
+     "venue": "MTM & Robotics",
+     "similarity": 1.0
+    },
+    {
+     "source": "neighbour",
+     "title": "Progress Estimation of an Excavation Pit.",
+     "first_author": "Vierling",
+     "year": "2022",
+     "venue": "",
+     "similarity": 0.637
+    },
+    {
+     "source": "neighbour",
+     "title": "Task Planning for Autonomous Drilling Excavators Under Terrain Constraints.",
+     "first_author": "Suiker",
+     "year": "2026",
+     "venue": "",
+     "similarity": 0.528
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Pose Estimation of an Autonomous Drilling Excavator"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Marcel Suiker (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Jörg Husemann (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Karsten Berns (no affiliation)",
+   "names_karsten": true
+  },
+  {
+   "id": "C5",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2025"
+  },
+  {
+   "id": "C6",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2025"
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref online year: 2025"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref conference year: 2024 (Joint International Conference of the International Conference on Mechanisms and Mechanical Transmissions and the International Conference on Robotics)"
+  },
+  {
+   "id": "C9",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Mechanisms and Machine Science; type: book-chapter"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Pose Estimation of an Autonomous Drilling Excavator"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2025; publication date: 2025-04-01"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Marcel Suiker (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5119091067",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Jörg Husemann (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5062998165",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Karsten Berns (Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau (https://ror.org/01qrts582)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O6",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Mechanisms and machine science; version: publishedVersion; DOI: 10.1007/978-3-031-87537-3_20; landing page: https://doi.org/10.1007/978-3-031-87537-3_20; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Pose Estimation of an Autonomous Drilling Excavator; year: 2025; DOI: 10.1007/978-3-031-87537-3_20; authors: Marcel Suiker, Jörg Husemann, Karsten Berns (3 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (local): Progress Estimation of an Excavation Pit; year: 2022; DOI: 10.22260/isarc2022/0049; authors: Axel Vierling, Tobias Groll, Dennis Meckel, Karsten Berns (8 authors); similarity: 0.637"
+  },
+  {
+   "id": "S3",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 3 (local): End-Effector Pose Estimation and Control for 3D Printing with Articulated Excavators; year: 2023; DOI: 10.1109/icar58858.2023.10406417; authors: Grzegorz Malczyk, Marco Hutter (2 authors); similarity: 0.593"
+  },
+  {
+   "id": "S4",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 4 (local): Teleoperation of autonomous vehicle; year: 2016; DOI: none; authors: Oscar Bodell, Erik Gulliksson (2 authors); similarity: 0.581"
+  },
+  {
+   "id": "S5",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 5 (local): Open InfraBIM for remote and autonomous excavation; year: 2023; DOI: 10.1016/j.autcon.2023.105148; authors: Mikko Hiltunen, Rauno Heikkilä, Ilpo Niskanen, Matti Immonen (4 authors); similarity: 0.574"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Pose Estimation of an Autonomous Drilling Excavator.; first author: Suiker; year: 2024; venue: MTM & Robotics; similarity: 1.0"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (neighbour): Progress Estimation of an Excavation Pit.; first author: Vierling; year: 2022; venue: ; similarity: 0.637"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (neighbour): Task Planning for Autonomous Drilling Excavators Under Terrain Constraints.; first author: Suiker; year: 2026; venue: ; similarity: 0.528"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\":\"both_ok\",\"reason\":\"The Crossref conference year 2024 supports the lab year, while Crossref issued/online/print and OpenAlex publication dates support 2025.\",\"evidence\":[\"C8\",\"C5\",\"O2\"]}"
+ ],
+ "answer": {
+  "verdict": "both_ok",
+  "reason": "The Crossref conference year 2024 supports the lab year, while Crossref issued/online/print and OpenAlex publication dates support 2025.",
+  "evidence": [
+   "C8",
+   "C5",
+   "O2"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1927,
+ "completion_tokens": 320,
+ "cost_usd": 0.0009620999999999999,
+ "elapsed_seconds": 1.7,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "26"
+}

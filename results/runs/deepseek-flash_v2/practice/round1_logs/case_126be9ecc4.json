@@ -1,0 +1,456 @@
+{
+  "case_id": "case_126be9ecc4",
+  "input": {
+    "problem": "missing",
+    "title": "Numerical solution of Lyapunov equations related to Markov jump linear systems",
+    "first_author": "Tobias Damm",
+    "lab_year": "2017",
+    "openalex_year": "2017",
+    "venue": "Numerical Linear Algebra with Applications",
+    "doi": "10.1002/nla.2113",
+    "openalex_url": "https://openalex.org/W2616183784",
+    "other_authors": "Tobias Damm; Kazuhiro Sato; Axel Vierling",
+    "case_id": "case_126be9ecc4"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+    },
+    {
+      "role": "user",
+      "content": "{\"case\": {\"problem\": \"missing\", \"title\": \"Numerical solution of Lyapunov equations related to Markov jump linear systems\", \"first_author\": \"Tobias Damm\", \"lab_year\": \"2017\", \"openalex_year\": \"2017\", \"venue\": \"Numerical Linear Algebra with Applications\", \"doi\": \"10.1002/nla.2113\", \"openalex_url\": \"https://openalex.org/W2616183784\", \"other_authors\": \"Tobias Damm; Kazuhiro Sato; Axel Vierling\", \"case_id\": \"case_126be9ecc4\"}}\nFACTS:\n[C1] Crossref title: Numerical solution of Lyapunov equations related to Markov jump linear systems\n[C2] Crossref author 1: Tobias Damm (Department of Mathematics University of Kaiserslautern  Kaiserslautern Germany)\n[C3] Crossref author 2: Kazuhiro Sato (School of Regional Innovation and Social Design Engineering Kitami Institute of Technology  Kitami Japan)\n[C4] Crossref author 3: Axel Vierling (Department of Computer Science University of Kaiserslautern  Kaiserslautern Germany)\n[C5] Nobody named Berns is among the Crossref authors (3 authors)\n[C6] Crossref issued year: 2017\n[C7] Crossref print year: 2018\n[C8] Crossref online year: 2017\n[C9] Crossref container: Numerical Linear Algebra with Applications; type: journal-article\n[O1] OpenAlex title: Numerical solution of Lyapunov equations related to Markov jump linear systems\n[O2] OpenAlex year: 2017; publication date: 2017-08-09\n[O3] OpenAlex author 1: Tobias Damm (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5084460858\n[O4] OpenAlex author 2: Kazuhiro Sato (Kitami Institute of Technology (https://ror.org/05wks2t16)); author ID: A5091598191\n[O5] OpenAlex author 3: Axel Vierling (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5087588602\n[O6] Nobody named Berns is among the OpenAlex authors (3 authors)\n[O7] OpenAlex location: Numerical Linear Algebra with Applications; version: publishedVersion; DOI: 10.1002/nla.2113; landing page: https://doi.org/10.1002/nla.2113; primary: False\n[O8] OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.1703.04459; landing page: https://arxiv.org/abs/1703.04459; primary: False\n[S1] OpenAlex search result 1 (default): Numerical solution of Lyapunov equations related to Markov jump linear systems; year: 2017; DOI: 10.1002/nla.2113; authors: Tobias Damm, Kazuhiro Sato, Axel Vierling (3 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): A gradient-based iterative algorithm for solving coupled Lyapunov equations of continuous-time Markovian jump systems; year: 2019; DOI: 10.1080/00051144.2019.1652406; authors: Kun Wang, Yaqiu Liu, Huaqi Zhao (3 authors); similarity: 0.554\n[S3] OpenAlex search result 3 (default): Realization theory of stochastic jump-Markov linear systems; year: 2007; DOI: 10.1109/cdc.2007.4434509; authors: Mihály Petreczky, René Vidal (2 authors); similarity: 0.54\n[S4] OpenAlex search result 4 (default): Convergence of gradient-based iterative solution of coupled Markovian jump Lyapunov equations; year: 2008; DOI: 10.1016/j.camwa.2008.07.037; authors: Bin Zhou, James Lam, Guang‐Ren Duan (3 authors); similarity: 0.421\n[S5] OpenAlex search result 5 (default): Stability and Stabilization of Semi-Markov Jump Linear Systems With Exponentially Modulated Periodic Distributions of Sojourn Time; year: 2016; DOI: 10.1109/tac.2016.2618844; authors: Lixian Zhang, Ting Yang, Patrizio Colaneri (3 authors); similarity: 0.394\n[L1] Lab list match 1 (golden): Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.; first author: Deoli; year: 2024; venue: Proceedings of 23rd International Conference on Machine Learning and Applications (ICMLA 2024) (To appear); similarity: 0.4\n[L2] Lab list match 2 (golden): Pose Estimation of an Autonomous Drilling Excavator.; first author: Suiker; year: 2024; venue: MTM & Robotics; similarity: 0.388\n[L3] Lab list match 3 (golden): Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.; first author: Keen; year: 2023; venue: Advances in Service and Industrial Robotics; similarity: 0.375"
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_crossref",
+      "result": {
+        "found": true,
+        "doi": "10.1002/nla.2113",
+        "title": "Numerical solution of Lyapunov equations related to Markov jump linear systems",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Tobias Damm",
+            "given": "Tobias",
+            "family": "Damm",
+            "position": 1,
+            "affiliations": [
+              "Department of Mathematics University of Kaiserslautern  Kaiserslautern Germany"
+            ]
+          },
+          {
+            "name": "Kazuhiro Sato",
+            "given": "Kazuhiro",
+            "family": "Sato",
+            "position": 2,
+            "affiliations": [
+              "School of Regional Innovation and Social Design Engineering Kitami Institute of Technology  Kitami Japan"
+            ]
+          },
+          {
+            "name": "Axel Vierling",
+            "given": "Axel",
+            "family": "Vierling",
+            "position": 3,
+            "affiliations": [
+              "Department of Computer Science University of Kaiserslautern  Kaiserslautern Germany"
+            ]
+          }
+        ],
+        "years": {
+          "issued": 2017,
+          "print": 2018,
+          "online": 2017
+        },
+        "conference_name": "",
+        "conference_year": null,
+        "container_title": "Numerical Linear Algebra with Applications",
+        "type": "journal-article"
+      },
+      "fact_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+      ]
+    },
+    {
+      "tool": "get_openalex",
+      "result": {
+        "found": true,
+        "work_id": "W2616183784",
+        "title": "Numerical solution of Lyapunov equations related to Markov jump linear systems",
+        "year": 2017,
+        "date": "2017-08-09",
+        "type": "article",
+        "author_count": 3,
+        "authors": [
+          {
+            "name": "Tobias Damm",
+            "family": "Damm",
+            "position": 1,
+            "author_id": "A5084460858",
+            "affiliations": [
+              {
+                "name": "University of Kaiserslautern",
+                "ror": "https://ror.org/04zrf7b53"
+              }
+            ]
+          },
+          {
+            "name": "Kazuhiro Sato",
+            "family": "Sato",
+            "position": 2,
+            "author_id": "A5091598191",
+            "affiliations": [
+              {
+                "name": "Kitami Institute of Technology",
+                "ror": "https://ror.org/05wks2t16"
+              }
+            ]
+          },
+          {
+            "name": "Axel Vierling",
+            "family": "Vierling",
+            "position": 3,
+            "author_id": "A5087588602",
+            "affiliations": [
+              {
+                "name": "University of Kaiserslautern",
+                "ror": "https://ror.org/04zrf7b53"
+              }
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "source": "Numerical Linear Algebra with Applications",
+            "landing_page_url": "https://doi.org/10.1002/nla.2113",
+            "doi": "10.1002/nla.2113",
+            "version": "publishedVersion",
+            "is_primary": false
+          },
+          {
+            "source": "arXiv",
+            "landing_page_url": "https://arxiv.org/abs/1703.04459",
+            "doi": "10.48550/arxiv.1703.04459",
+            "version": "submittedVersion",
+            "is_primary": false
+          }
+        ]
+      },
+      "fact_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8"
+      ]
+    },
+    {
+      "tool": "search_openalex",
+      "result": [
+        {
+          "openalex_id": "W2616183784",
+          "title": "Numerical solution of Lyapunov equations related to Markov jump linear systems",
+          "year": 2017,
+          "doi": "10.1002/nla.2113",
+          "source": "default",
+          "similarity": 1.0,
+          "author_count": 3,
+          "authors": [
+            "Tobias Damm",
+            "Kazuhiro Sato",
+            "Axel Vierling"
+          ]
+        },
+        {
+          "openalex_id": "W2971473364",
+          "title": "A gradient-based iterative algorithm for solving coupled Lyapunov equations of continuous-time Markovian jump systems",
+          "year": 2019,
+          "doi": "10.1080/00051144.2019.1652406",
+          "source": "default",
+          "similarity": 0.554,
+          "author_count": 3,
+          "authors": [
+            "Kun Wang",
+            "Yaqiu Liu",
+            "Huaqi Zhao"
+          ]
+        },
+        {
+          "openalex_id": "W2150607130",
+          "title": "Realization theory of stochastic jump-Markov linear systems",
+          "year": 2007,
+          "doi": "10.1109/cdc.2007.4434509",
+          "source": "default",
+          "similarity": 0.54,
+          "author_count": 2,
+          "authors": [
+            "Mihály Petreczky",
+            "René Vidal"
+          ]
+        },
+        {
+          "openalex_id": "W2072204339",
+          "title": "Convergence of gradient-based iterative solution of coupled Markovian jump Lyapunov equations",
+          "year": 2008,
+          "doi": "10.1016/j.camwa.2008.07.037",
+          "source": "default",
+          "similarity": 0.421,
+          "author_count": 3,
+          "authors": [
+            "Bin Zhou",
+            "James Lam",
+            "Guang‐Ren Duan"
+          ]
+        },
+        {
+          "openalex_id": "W2536730668",
+          "title": "Stability and Stabilization of Semi-Markov Jump Linear Systems With Exponentially Modulated Periodic Distributions of Sojourn Time",
+          "year": 2016,
+          "doi": "10.1109/tac.2016.2618844",
+          "source": "default",
+          "similarity": 0.394,
+          "author_count": 3,
+          "authors": [
+            "Lixian Zhang",
+            "Ting Yang",
+            "Patrizio Colaneri"
+          ]
+        }
+      ],
+      "fact_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "tool": "search_lab_list",
+      "result": [
+        {
+          "source": "golden",
+          "title": "Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.",
+          "first_author": "Deoli",
+          "year": "2024",
+          "venue": "Proceedings of 23rd International Conference on Machine Learning and Applications (ICMLA 2024) (To appear)",
+          "similarity": 0.4
+        },
+        {
+          "source": "golden",
+          "title": "Pose Estimation of an Autonomous Drilling Excavator.",
+          "first_author": "Suiker",
+          "year": "2024",
+          "venue": "MTM & Robotics",
+          "similarity": 0.388
+        },
+        {
+          "source": "golden",
+          "title": "Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.",
+          "first_author": "Keen",
+          "year": "2023",
+          "venue": "Advances in Service and Industrial Robotics",
+          "similarity": 0.375
+        }
+      ],
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "C1",
+      "kind": "title",
+      "source": "crossref",
+      "text": "Crossref title: Numerical solution of Lyapunov equations related to Markov jump linear systems"
+    },
+    {
+      "id": "C2",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 1: Tobias Damm (Department of Mathematics University of Kaiserslautern  Kaiserslautern Germany)",
+      "names_karsten": false
+    },
+    {
+      "id": "C3",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 2: Kazuhiro Sato (School of Regional Innovation and Social Design Engineering Kitami Institute of Technology  Kitami Japan)",
+      "names_karsten": false
+    },
+    {
+      "id": "C4",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Crossref author 3: Axel Vierling (Department of Computer Science University of Kaiserslautern  Kaiserslautern Germany)",
+      "names_karsten": false
+    },
+    {
+      "id": "C5",
+      "kind": "author",
+      "source": "crossref",
+      "text": "Nobody named Berns is among the Crossref authors (3 authors)",
+      "absence": true
+    },
+    {
+      "id": "C6",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref issued year: 2017"
+    },
+    {
+      "id": "C7",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref print year: 2018"
+    },
+    {
+      "id": "C8",
+      "kind": "date",
+      "source": "crossref",
+      "text": "Crossref online year: 2017"
+    },
+    {
+      "id": "C9",
+      "kind": "venue",
+      "source": "crossref",
+      "text": "Crossref container: Numerical Linear Algebra with Applications; type: journal-article"
+    },
+    {
+      "id": "O1",
+      "kind": "title",
+      "source": "openalex",
+      "text": "OpenAlex title: Numerical solution of Lyapunov equations related to Markov jump linear systems"
+    },
+    {
+      "id": "O2",
+      "kind": "date",
+      "source": "openalex",
+      "text": "OpenAlex year: 2017; publication date: 2017-08-09"
+    },
+    {
+      "id": "O3",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 1: Tobias Damm (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5084460858",
+      "names_karsten": false
+    },
+    {
+      "id": "O4",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 2: Kazuhiro Sato (Kitami Institute of Technology (https://ror.org/05wks2t16)); author ID: A5091598191",
+      "names_karsten": false
+    },
+    {
+      "id": "O5",
+      "kind": "author",
+      "source": "openalex",
+      "text": "OpenAlex author 3: Axel Vierling (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5087588602",
+      "names_karsten": false
+    },
+    {
+      "id": "O6",
+      "kind": "author",
+      "source": "openalex",
+      "text": "Nobody named Berns is among the OpenAlex authors (3 authors)",
+      "absence": true
+    },
+    {
+      "id": "O7",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: Numerical Linear Algebra with Applications; version: publishedVersion; DOI: 10.1002/nla.2113; landing page: https://doi.org/10.1002/nla.2113; primary: False"
+    },
+    {
+      "id": "O8",
+      "kind": "location",
+      "source": "openalex",
+      "text": "OpenAlex location: arXiv; version: submittedVersion; DOI: 10.48550/arxiv.1703.04459; landing page: https://arxiv.org/abs/1703.04459; primary: False"
+    },
+    {
+      "id": "S1",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 1 (default): Numerical solution of Lyapunov equations related to Markov jump linear systems; year: 2017; DOI: 10.1002/nla.2113; authors: Tobias Damm, Kazuhiro Sato, Axel Vierling (3 authors); similarity: 1.0"
+    },
+    {
+      "id": "S2",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 2 (default): A gradient-based iterative algorithm for solving coupled Lyapunov equations of continuous-time Markovian jump systems; year: 2019; DOI: 10.1080/00051144.2019.1652406; authors: Kun Wang, Yaqiu Liu, Huaqi Zhao (3 authors); similarity: 0.554"
+    },
+    {
+      "id": "S3",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 3 (default): Realization theory of stochastic jump-Markov linear systems; year: 2007; DOI: 10.1109/cdc.2007.4434509; authors: Mihály Petreczky, René Vidal (2 authors); similarity: 0.54"
+    },
+    {
+      "id": "S4",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 4 (default): Convergence of gradient-based iterative solution of coupled Markovian jump Lyapunov equations; year: 2008; DOI: 10.1016/j.camwa.2008.07.037; authors: Bin Zhou, James Lam, Guang‐Ren Duan (3 authors); similarity: 0.421"
+    },
+    {
+      "id": "S5",
+      "kind": "search",
+      "source": "search_openalex",
+      "text": "OpenAlex search result 5 (default): Stability and Stabilization of Semi-Markov Jump Linear Systems With Exponentially Modulated Periodic Distributions of Sojourn Time; year: 2016; DOI: 10.1109/tac.2016.2618844; authors: Lixian Zhang, Ting Yang, Patrizio Colaneri (3 authors); similarity: 0.394"
+    },
+    {
+      "id": "L1",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 1 (golden): Implementation of Off-Road Panoptic-Segmentation under dynamic lighting conditions.; first author: Deoli; year: 2024; venue: Proceedings of 23rd International Conference on Machine Learning and Applications (ICMLA 2024) (To appear); similarity: 0.4"
+    },
+    {
+      "id": "L2",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 2 (golden): Pose Estimation of an Autonomous Drilling Excavator.; first author: Suiker; year: 2024; venue: MTM & Robotics; similarity: 0.388"
+    },
+    {
+      "id": "L3",
+      "kind": "lab",
+      "source": "lab_list",
+      "text": "Lab list match 3 (golden): Probabilistic Fusion of Surface and Underwater Maps in a Shallow Water Environment.; first author: Keen; year: 2023; venue: Advances in Service and Industrial Robotics; similarity: 0.375"
+    }
+  ],
+  "raw_answers": [
+    "{\"verdict\":\"not_his\",\"reason\":\"The Crossref and OpenAlex author lists contain no Karsten Berns; the listed authors are Tobias Damm, Kazuhiro Sato, and Axel Vierling. Therefore this paper is not his.\",\"evidence\":[\"C5\",\"O6\"]}"
+  ],
+  "answer": {
+    "verdict": "not_his",
+    "reason": "The Crossref and OpenAlex author lists contain no Karsten Berns; the listed authors are Tobias Damm, Kazuhiro Sato, and Axel Vierling. Therefore this paper is not his.",
+    "evidence": [
+      "C5",
+      "O6"
+    ],
+    "note": ""
+  },
+  "model": "deepseek-flash",
+  "prompt_tokens": 2045,
+  "completion_tokens": 131,
+  "cost_usd": 0.0007707,
+  "elapsed_seconds": 1.234,
+  "completed": true,
+  "source": "practice",
+  "source_case_id": "practice_16"
+}

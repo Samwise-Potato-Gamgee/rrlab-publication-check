@@ -1,0 +1,420 @@
+{
+ "case_id": "case_1f294f54bc",
+ "input": {
+  "problem": "extra",
+  "title": "Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach",
+  "first_author": "Asim Hameed Khan",
+  "lab_year": "",
+  "openalex_year": "2023",
+  "venue": "International Conference on Robotics and Automation in Industry (ICRAI)",
+  "doi": "10.1109/icrai57502.2023.10089586",
+  "openalex_url": "https://openalex.org/W4362659283",
+  "other_authors": "Asim Hameed Khan; Zuhair Zafar; Muhammad Shahzad; Muhammad Moazam Fraz",
+  "case_id": "case_1f294f54bc"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach\", \"first_author\": \"Asim Hameed Khan\", \"lab_year\": \"\", \"openalex_year\": \"2023\", \"venue\": \"International Conference on Robotics and Automation in Industry (ICRAI)\", \"doi\": \"10.1109/icrai57502.2023.10089586\", \"openalex_url\": \"https://openalex.org/W4362659283\", \"other_authors\": \"Asim Hameed Khan; Zuhair Zafar; Muhammad Shahzad; Muhammad Moazam Fraz\", \"case_id\": \"case_1f294f54bc\"}}\nFACTS:\n[C1] Crossref title: Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach\n[C2] Crossref author 1: Asim Hameed Khan (National University of Sciences and Technology (NUST),Islamabad,Pakistan)\n[C3] Crossref author 2: Zuhair Zafar (National University of Sciences and Technology (NUST),Islamabad,Pakistan)\n[C4] Crossref author 3: Muhammad Shahzad (National University of Sciences and Technology (NUST),Islamabad,Pakistan)\n[C5] Crossref author 4: Karsten Berns (Technical University of Kaiserslautern,Robotics Research Lab,Germany)\n[C6] Crossref author 5: Muhammad Moazam Fraz (National University of Sciences and Technology (NUST),Islamabad,Pakistan)\n[C7] Crossref issued year: 2023\n[C8] Crossref print year: 2023\n[C9] Crossref container: 2023 International Conference on Robotics and Automation in Industry (ICRAI); type: proceedings-article\n[O1] OpenAlex title: Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach\n[O2] OpenAlex year: 2023; publication date: 2023-03-03\n[O3] OpenAlex author 1: Asim Hameed Khan (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5104111277\n[O4] OpenAlex author 2: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250\n[O5] OpenAlex author 3: Muhammad Shahzad (Technical University of Munich (https://ror.org/02kkvpp62), University of Reading (https://ror.org/05v62cm79), National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5101736104\n[O6] OpenAlex author 4: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778\n[O7] OpenAlex author 5: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474\n[O8] OpenAlex location: International Conference on Robotics and Automation in Industry (ICRAI); version: publishedVersion; DOI: 10.1109/icrai57502.2023.10089586; landing page: https://doi.org/10.1109/icrai57502.2023.10089586; primary: False\n[S1] OpenAlex search result 1 (local): Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach; year: 2023; DOI: 10.1109/icrai57502.2023.10089586; authors: Asim Hameed Khan, Zuhair Zafar, Muhammad Shahzad, Karsten Berns, Muhammad Moazam Fraz (5 authors); similarity: 1.0\n[L1] Lab list match 1 (golden): Intuitive Motion. Acceleration-based Inverse Kinematics on Arbitrary Coordinates.; first author: Vonwirth; year: 2024; venue: Walking Robots into Real World; similarity: 0.356\n[L2] Lab list match 2 (golden): FPGA-Based Emulation of a Muscle Stretch Reﬂex on an Electric Series Elastic Actuator.; first author: Sivak; year: 2024; venue: Synergetic Cooperation between Robots and Humans; similarity: 0.354\n[L3] Lab list match 3 (golden): From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.; first author: Husemann; year: 2025; venue: Proceedings of the 42th International Symposium on Automation and Robotics in Construction (ISARC); similarity: 0.35"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1109/icrai57502.2023.10089586",
+    "title": "Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach",
+    "author_count": 5,
+    "authors": [
+     {
+      "name": "Asim Hameed Khan",
+      "given": "Asim Hameed",
+      "family": "Khan",
+      "position": 1,
+      "affiliations": [
+       "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+      ]
+     },
+     {
+      "name": "Zuhair Zafar",
+      "given": "Zuhair",
+      "family": "Zafar",
+      "position": 2,
+      "affiliations": [
+       "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+      ]
+     },
+     {
+      "name": "Muhammad Shahzad",
+      "given": "Muhammad",
+      "family": "Shahzad",
+      "position": 3,
+      "affiliations": [
+       "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "given": "Karsten",
+      "family": "Berns",
+      "position": 4,
+      "affiliations": [
+       "Technical University of Kaiserslautern,Robotics Research Lab,Germany"
+      ]
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "given": "Muhammad Moazam",
+      "family": "Fraz",
+      "position": 5,
+      "affiliations": [
+       "National University of Sciences and Technology (NUST),Islamabad,Pakistan"
+      ]
+     }
+    ],
+    "years": {
+     "issued": 2023,
+     "print": 2023,
+     "online": null
+    },
+    "conference_name": "2023 International Conference on Robotics and Automation in Industry (ICRAI)",
+    "conference_year": null,
+    "container_title": "2023 International Conference on Robotics and Automation in Industry (ICRAI)",
+    "type": "proceedings-article"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4362659283",
+    "title": "Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach",
+    "year": 2023,
+    "date": "2023-03-03",
+    "type": "conference-paper",
+    "author_count": 5,
+    "authors": [
+     {
+      "name": "Asim Hameed Khan",
+      "family": "Khan",
+      "position": 1,
+      "author_id": "A5104111277",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Zuhair Zafar",
+      "family": "Zafar",
+      "position": 2,
+      "author_id": "A5057145250",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Muhammad Shahzad",
+      "family": "Shahzad",
+      "position": 3,
+      "author_id": "A5101736104",
+      "affiliations": [
+       {
+        "name": "Technical University of Munich",
+        "ror": "https://ror.org/02kkvpp62"
+       },
+       {
+        "name": "University of Reading",
+        "ror": "https://ror.org/05v62cm79"
+       },
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Karsten Berns",
+      "family": "Berns",
+      "position": 4,
+      "author_id": "A5027711778",
+      "affiliations": [
+       {
+        "name": "University of Kaiserslautern",
+        "ror": "https://ror.org/04zrf7b53"
+       }
+      ]
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "family": "Fraz",
+      "position": 5,
+      "author_id": "A5017459474",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "International Conference on Robotics and Automation in Industry (ICRAI)",
+      "landing_page_url": "https://doi.org/10.1109/icrai57502.2023.10089586",
+      "doi": "10.1109/icrai57502.2023.10089586",
+      "version": "publishedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4362659283",
+     "title": "Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach",
+     "year": 2023,
+     "doi": "10.1109/icrai57502.2023.10089586",
+     "source": "local",
+     "similarity": 1.0,
+     "author_count": 5,
+     "authors": [
+      "Asim Hameed Khan",
+      "Zuhair Zafar",
+      "Muhammad Shahzad",
+      "Karsten Berns",
+      "Muhammad Moazam Fraz"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "Intuitive Motion. Acceleration-based Inverse Kinematics on Arbitrary Coordinates.",
+     "first_author": "Vonwirth",
+     "year": "2024",
+     "venue": "Walking Robots into Real World",
+     "similarity": 0.356
+    },
+    {
+     "source": "golden",
+     "title": "FPGA-Based Emulation of a Muscle Stretch Reﬂex on an Electric Series Elastic Actuator.",
+     "first_author": "Sivak",
+     "year": "2024",
+     "venue": "Synergetic Cooperation between Robots and Humans",
+     "similarity": 0.354
+    },
+    {
+     "source": "golden",
+     "title": "From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.",
+     "first_author": "Husemann",
+     "year": "2025",
+     "venue": "Proceedings of the 42th International Symposium on Automation and Robotics in Construction (ISARC)",
+     "similarity": 0.35
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Asim Hameed Khan (National University of Sciences and Technology (NUST),Islamabad,Pakistan)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Zuhair Zafar (National University of Sciences and Technology (NUST),Islamabad,Pakistan)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Muhammad Shahzad (National University of Sciences and Technology (NUST),Islamabad,Pakistan)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 4: Karsten Berns (Technical University of Kaiserslautern,Robotics Research Lab,Germany)",
+   "names_karsten": true
+  },
+  {
+   "id": "C6",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 5: Muhammad Moazam Fraz (National University of Sciences and Technology (NUST),Islamabad,Pakistan)",
+   "names_karsten": false
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2023"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2023"
+  },
+  {
+   "id": "C9",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: 2023 International Conference on Robotics and Automation in Industry (ICRAI); type: proceedings-article"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2023; publication date: 2023-03-03"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Asim Hameed Khan (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5104111277",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Muhammad Shahzad (Technical University of Munich (https://ror.org/02kkvpp62), University of Reading (https://ror.org/05v62cm79), National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5101736104",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 4: Karsten Berns (University of Kaiserslautern (https://ror.org/04zrf7b53)); author ID: A5027711778",
+   "names_karsten": true
+  },
+  {
+   "id": "O7",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 5: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474",
+   "names_karsten": false
+  },
+  {
+   "id": "O8",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: International Conference on Robotics and Automation in Industry (ICRAI); version: publishedVersion; DOI: 10.1109/icrai57502.2023.10089586; landing page: https://doi.org/10.1109/icrai57502.2023.10089586; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (local): Crop Type Classification using Multi-temporal Sentinel-2 Satellite Imagery: A Deep Semantic Segmentation Approach; year: 2023; DOI: 10.1109/icrai57502.2023.10089586; authors: Asim Hameed Khan, Zuhair Zafar, Muhammad Shahzad, Karsten Berns, Muhammad Moazam Fraz (5 authors); similarity: 1.0"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): Intuitive Motion. Acceleration-based Inverse Kinematics on Arbitrary Coordinates.; first author: Vonwirth; year: 2024; venue: Walking Robots into Real World; similarity: 0.356"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (golden): FPGA-Based Emulation of a Muscle Stretch Reﬂex on an Electric Series Elastic Actuator.; first author: Sivak; year: 2024; venue: Synergetic Cooperation between Robots and Humans; similarity: 0.354"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.; first author: Husemann; year: 2025; venue: Proceedings of the 42th International Symposium on Automation and Robotics in Construction (ISARC); similarity: 0.35"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"real\", \"reason\": \"Karsten Berns is listed as an author at the Robotics Research Lab, Technical University of Kaiserslautern. None of the lab list matches is a version of this paper; they are unrelated works with low similarity.\", \"evidence\": [\"C5\", \"L1\"]}"
+ ],
+ "answer": {
+  "verdict": "real",
+  "reason": "Karsten Berns is listed as an author at the Robotics Research Lab, Technical University of Kaiserslautern. None of the lab list matches is a version of this paper; they are unrelated works with low similarity.",
+  "evidence": [
+   "C5",
+   "L1"
+  ],
+  "note": ""
+ },
+ "model": "deepseek-flash",
+ "prompt_tokens": 1923,
+ "completion_tokens": 175,
+ "cost_usd": 0.0007869,
+ "elapsed_seconds": 1.326,
+ "completed": true,
+ "source": "real",
+ "source_case_id": "5"
+}

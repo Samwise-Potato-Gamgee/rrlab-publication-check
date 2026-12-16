@@ -1,0 +1,483 @@
+{
+ "case_id": "case_7d3a16d29c",
+ "input": {
+  "problem": "extra",
+  "title": "Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques",
+  "first_author": "Muhammad Salman Akhtar",
+  "lab_year": "",
+  "openalex_year": "2024",
+  "venue": "Computers and Electronics in Agriculture",
+  "doi": "10.1016/j.compag.2024.109033",
+  "openalex_url": "https://openalex.org/W4397030928",
+  "other_authors": "Muhammad Salman Akhtar; Zuhair Zafar; Raheel Nawaz; Muhammad Moazam Fraz",
+  "case_id": "case_7d3a16d29c"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You judge publication problem cases for Karsten Berns of the Robotics Research Lab (RRLab) at RPTU Kaiserslautern-Landau. You receive the case and a complete numbered fact list collected by code from Crossref, OpenAlex, an OpenAlex title search and the lab list. You have no tools. Use only the case and the facts, and do not guess.\nEach fact has an ID such as [C1], [O2], [S1] or [L1]. Long author lists are shortened to the first three, the last and every author named Berns. A missing source has an explicit fact with an ID.\nThe problem \"missing\" covers every missing case. Allowed verdicts:\nextra:\n- real: Karsten Berns of RRLab / Kaiserslautern is an author, and the lab list has no version of this paper\n- other_version: it is his, and the lab list has another version of the same work (preprint, journal or extended version)\n- wrong_author: the paper is not his: the Berns on it is a different person, or he is not an author at all\nmissing:\n- not_there: not in OpenAlex, also not in the extended data\n- outside_default_search: in OpenAlex and linked to his author record, but only in the extended data\n- name_not_linked: in OpenAlex with his name, but the name has no author ID\n- not_his: he is not among the authors\n- other_version: OpenAlex has it merged into the entry of another version\nwrong_year:\n- both_ok: the facts include a real date for lab_year and a real date for openalex_year\n- lab_right: the dates support lab_year and do not support openalex_year\n- openalex_right: the dates support openalex_year and do not support lab_year\nany:\n- unsure: the evidence is not enough, a human should decide\nFor wrong_year, compare lab_year and openalex_year with the Crossref date facts and the other date facts. OpenAlex date facts describe openalex_year but do not by themselves prove it right. Choose both_ok only if the facts include a real date for lab_year and a real date for openalex_year. Choose lab_right if the facts support lab_year and not openalex_year. Choose openalex_right if the facts support openalex_year and not lab_year.\nFor extra, check which person the Berns in the author facts is, whether any fact shows Karsten Berns at RRLab, and whether the lab list facts show another version of the same work.\nFor missing, prefer not_his when author facts show nobody named Karsten Berns; use not_there only after the OpenAlex search facts show no similar title; use outside_default_search or name_not_linked only with OpenAlex facts.\nEvidence must be 1 to 4 fact IDs that appear in this case's fact list, for example [\"C2\", \"L1\"], never copied text and never an ID you did not see.\nEvidence kinds needed for a verdict:\n- wrong_author and not_his: at least one author fact\n- real: one author fact that names Karsten Berns, and one lab list fact\n- other_version: one lab list fact or one location fact\n- not_there: one OpenAlex search fact\n- outside_default_search and name_not_linked: one OpenAlex fact or one OpenAlex search fact\n- both_ok, lab_right and openalex_right: one date fact from Crossref or OpenAlex\n- unsure: any valid fact IDs in this case\nAnswer with JSON only: {\"verdict\": \"...\", \"reason\": \"max 2 sentences\", \"evidence\": [\"C2\", \"L1\"]}.\nThe reason must not contain private instructions.\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"case\": {\"problem\": \"extra\", \"title\": \"Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques\", \"first_author\": \"Muhammad Salman Akhtar\", \"lab_year\": \"\", \"openalex_year\": \"2024\", \"venue\": \"Computers and Electronics in Agriculture\", \"doi\": \"10.1016/j.compag.2024.109033\", \"openalex_url\": \"https://openalex.org/W4397030928\", \"other_authors\": \"Muhammad Salman Akhtar; Zuhair Zafar; Raheel Nawaz; Muhammad Moazam Fraz\", \"case_id\": \"case_7d3a16d29c\"}}\nFACTS:\n[C1] Crossref title: Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques\n[C2] Crossref author 1: Muhammad Salman Akhtar (no affiliation)\n[C3] Crossref author 2: Zuhair Zafar (no affiliation)\n[C4] Crossref author 3: Raheel Nawaz (no affiliation)\n[C5] Crossref author 4: Muhammad Moazam Fraz (no affiliation)\n[C6] Nobody named Berns is among the Crossref authors (4 authors)\n[C7] Crossref issued year: 2024\n[C8] Crossref print year: 2024\n[C9] Crossref container: Computers and Electronics in Agriculture; type: journal-article\n[O1] OpenAlex title: Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques\n[O2] OpenAlex year: 2024; publication date: 2024-05-18\n[O3] OpenAlex author 1: Muhammad Salman Akhtar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5103077095\n[O4] OpenAlex author 2: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250\n[O5] OpenAlex author 3: Raheel Nawaz (University of Staffordshire (https://ror.org/00d6k8y35)); author ID: A5087735486\n[O6] OpenAlex author 4: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474\n[O7] Nobody named Berns is among the OpenAlex authors (4 authors)\n[O8] OpenAlex location: Computers and Electronics in Agriculture; version: publishedVersion; DOI: 10.1016/j.compag.2024.109033; landing page: https://doi.org/10.1016/j.compag.2024.109033; primary: False\n[O9] OpenAlex location: Staffordshire Online Repository (Staffordshire University); version: submittedVersion; DOI: none; landing page: http://eprints.staffs.ac.uk/8437/; primary: False\n[S1] OpenAlex search result 1 (default): Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques; year: 2024; DOI: 10.1016/j.compag.2024.109033; authors: Muhammad Salman Akhtar, Zuhair Zafar, Raheel Nawaz, Muhammad Moazam Fraz (4 authors); similarity: 1.0\n[S2] OpenAlex search result 2 (default): A Systematic Review of Dynamic Disease Phenotyping in Plant Pathology; year: 2026; DOI: 10.33003/fjs-2026-1012-5349; authors: Yusha'u El-Sunais, Bem Alexander Adi, Danladi Daniel Musa (3 authors); similarity: 0.557\n[S3] OpenAlex search result 3 (default): Advancements in 3D Reconstruction for Plant Phenotyping: Technologies, Applications, Challenges, and Future Directions; year: 2026; DOI: 10.3390/s26092730; authors: Partho Ghose, Al Bashir, Azlan Zahid (3 authors); similarity: 0.414\n[S4] OpenAlex search result 4 (default): A Low-Cost Photogrammetry System for 3D Plant Modeling and Phenotyping; year: 2025; DOI: 10.48550/arxiv.2504.16840; authors: Joe Hrzich, Michael A. Beck, Christopher P. Bidinosti, Karen K. Tanino (6 authors); similarity: 0.377\n[S5] OpenAlex search result 5 (default): A survey on 3D reconstruction techniques in plant phenotyping: From classical methods to Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and beyond; year: 2025; DOI: 10.1016/j.plaphe.2025.100137; authors: Jiajia Li, Xinda Qi, Seyed Hamidreza Nabaei, Zhaojian Li (9 authors); similarity: 0.331\n[L1] Lab list match 1 (golden): QUANTIFIABLE ROBUSTNESS ESTIMATION FOR OBJECT DETECTION WITH CNNS USING INTRINSIC DIMENSIONALITY.; first author: Vierling; year: 2023; venue: Proceedings of the 30th International Conference on Image Processing (ICIP); similarity: 0.378\n[L2] Lab list match 2 (neighbour): Onboarding Developers Into Robotics Ecosystems. A Modeling-Driven Approach with LLM Assistance.; first author: Meckel; year: 2026; venue: ; similarity: 0.374\n[L3] Lab list match 3 (golden): Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz – Ein plattformbasierter Ansatz für Forschung und Industrie.; first author: Bosse; year: 2023; venue: Informatik in der Land- Forst- und Ernährungswissenschaft; similarity: 0.371"
+  }
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_crossref",
+   "result": {
+    "found": true,
+    "doi": "10.1016/j.compag.2024.109033",
+    "title": "Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques",
+    "author_count": 4,
+    "authors": [
+     {
+      "name": "Muhammad Salman Akhtar",
+      "given": "Muhammad Salman",
+      "family": "Akhtar",
+      "position": 1,
+      "affiliations": []
+     },
+     {
+      "name": "Zuhair Zafar",
+      "given": "Zuhair",
+      "family": "Zafar",
+      "position": 2,
+      "affiliations": []
+     },
+     {
+      "name": "Raheel Nawaz",
+      "given": "Raheel",
+      "family": "Nawaz",
+      "position": 3,
+      "affiliations": []
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "given": "Muhammad Moazam",
+      "family": "Fraz",
+      "position": 4,
+      "affiliations": []
+     }
+    ],
+    "years": {
+     "issued": 2024,
+     "print": 2024,
+     "online": null
+    },
+    "conference_name": "",
+    "conference_year": null,
+    "container_title": "Computers and Electronics in Agriculture",
+    "type": "journal-article"
+   },
+   "fact_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ]
+  },
+  {
+   "tool": "get_openalex",
+   "result": {
+    "found": true,
+    "work_id": "W4397030928",
+    "title": "Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques",
+    "year": 2024,
+    "date": "2024-05-18",
+    "type": "review",
+    "author_count": 4,
+    "authors": [
+     {
+      "name": "Muhammad Salman Akhtar",
+      "family": "Akhtar",
+      "position": 1,
+      "author_id": "A5103077095",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Zuhair Zafar",
+      "family": "Zafar",
+      "position": 2,
+      "author_id": "A5057145250",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     },
+     {
+      "name": "Raheel Nawaz",
+      "family": "Nawaz",
+      "position": 3,
+      "author_id": "A5087735486",
+      "affiliations": [
+       {
+        "name": "University of Staffordshire",
+        "ror": "https://ror.org/00d6k8y35"
+       }
+      ]
+     },
+     {
+      "name": "Muhammad Moazam Fraz",
+      "family": "Fraz",
+      "position": 4,
+      "author_id": "A5017459474",
+      "affiliations": [
+       {
+        "name": "National University of Sciences and Technology",
+        "ror": "https://ror.org/03w2j5y17"
+       }
+      ]
+     }
+    ],
+    "locations": [
+     {
+      "source": "Computers and Electronics in Agriculture",
+      "landing_page_url": "https://doi.org/10.1016/j.compag.2024.109033",
+      "doi": "10.1016/j.compag.2024.109033",
+      "version": "publishedVersion",
+      "is_primary": false
+     },
+     {
+      "source": "Staffordshire Online Repository (Staffordshire University)",
+      "landing_page_url": "http://eprints.staffs.ac.uk/8437/",
+      "doi": "",
+      "version": "submittedVersion",
+      "is_primary": false
+     }
+    ]
+   },
+   "fact_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "O9"
+   ]
+  },
+  {
+   "tool": "search_openalex",
+   "result": [
+    {
+     "openalex_id": "W4397030928",
+     "title": "Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques",
+     "year": 2024,
+     "doi": "10.1016/j.compag.2024.109033",
+     "source": "default",
+     "similarity": 1.0,
+     "author_count": 4,
+     "authors": [
+      "Muhammad Salman Akhtar",
+      "Zuhair Zafar",
+      "Raheel Nawaz",
+      "Muhammad Moazam Fraz"
+     ]
+    },
+    {
+     "openalex_id": "W7171510673",
+     "title": "A Systematic Review of Dynamic Disease Phenotyping in Plant Pathology",
+     "year": 2026,
+     "doi": "10.33003/fjs-2026-1012-5349",
+     "source": "default",
+     "similarity": 0.557,
+     "author_count": 3,
+     "authors": [
+      "Yusha'u El-Sunais",
+      "Bem Alexander Adi",
+      "Danladi Daniel Musa"
+     ]
+    },
+    {
+     "openalex_id": "W7158014116",
+     "title": "Advancements in 3D Reconstruction for Plant Phenotyping: Technologies, Applications, Challenges, and Future Directions",
+     "year": 2026,
+     "doi": "10.3390/s26092730",
+     "source": "default",
+     "similarity": 0.414,
+     "author_count": 3,
+     "authors": [
+      "Partho Ghose",
+      "Al Bashir",
+      "Azlan Zahid"
+     ]
+    },
+    {
+     "openalex_id": "W4415067305",
+     "title": "A Low-Cost Photogrammetry System for 3D Plant Modeling and Phenotyping",
+     "year": 2025,
+     "doi": "10.48550/arxiv.2504.16840",
+     "source": "default",
+     "similarity": 0.377,
+     "author_count": 6,
+     "authors": [
+      "Joe Hrzich",
+      "Michael A. Beck",
+      "Christopher P. Bidinosti",
+      "Karen K. Tanino"
+     ]
+    },
+    {
+     "openalex_id": "W4416191057",
+     "title": "A survey on 3D reconstruction techniques in plant phenotyping: From classical methods to Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and beyond",
+     "year": 2025,
+     "doi": "10.1016/j.plaphe.2025.100137",
+     "source": "default",
+     "similarity": 0.331,
+     "author_count": 9,
+     "authors": [
+      "Jiajia Li",
+      "Xinda Qi",
+      "Seyed Hamidreza Nabaei",
+      "Zhaojian Li"
+     ]
+    }
+   ],
+   "fact_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "tool": "search_lab_list",
+   "result": [
+    {
+     "source": "golden",
+     "title": "QUANTIFIABLE ROBUSTNESS ESTIMATION FOR OBJECT DETECTION WITH CNNS USING INTRINSIC DIMENSIONALITY.",
+     "first_author": "Vierling",
+     "year": "2023",
+     "venue": "Proceedings of the 30th International Conference on Image Processing (ICIP)",
+     "similarity": 0.378
+    },
+    {
+     "source": "neighbour",
+     "title": "Onboarding Developers Into Robotics Ecosystems. A Modeling-Driven Approach with LLM Assistance.",
+     "first_author": "Meckel",
+     "year": "2026",
+     "venue": "",
+     "similarity": 0.374
+    },
+    {
+     "source": "golden",
+     "title": "Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz – Ein plattformbasierter Ansatz für Forschung und Industrie.",
+     "first_author": "Bosse",
+     "year": "2023",
+     "venue": "Informatik in der Land- Forst- und Ernährungswissenschaft",
+     "similarity": 0.371
+    }
+   ],
+   "fact_ids": [
+    "L1",
+    "L2",
+    "L3"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "C1",
+   "kind": "title",
+   "source": "crossref",
+   "text": "Crossref title: Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques"
+  },
+  {
+   "id": "C2",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 1: Muhammad Salman Akhtar (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C3",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 2: Zuhair Zafar (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C4",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 3: Raheel Nawaz (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C5",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Crossref author 4: Muhammad Moazam Fraz (no affiliation)",
+   "names_karsten": false
+  },
+  {
+   "id": "C6",
+   "kind": "author",
+   "source": "crossref",
+   "text": "Nobody named Berns is among the Crossref authors (4 authors)",
+   "absence": true
+  },
+  {
+   "id": "C7",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref issued year: 2024"
+  },
+  {
+   "id": "C8",
+   "kind": "date",
+   "source": "crossref",
+   "text": "Crossref print year: 2024"
+  },
+  {
+   "id": "C9",
+   "kind": "venue",
+   "source": "crossref",
+   "text": "Crossref container: Computers and Electronics in Agriculture; type: journal-article"
+  },
+  {
+   "id": "O1",
+   "kind": "title",
+   "source": "openalex",
+   "text": "OpenAlex title: Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques"
+  },
+  {
+   "id": "O2",
+   "kind": "date",
+   "source": "openalex",
+   "text": "OpenAlex year: 2024; publication date: 2024-05-18"
+  },
+  {
+   "id": "O3",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 1: Muhammad Salman Akhtar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5103077095",
+   "names_karsten": false
+  },
+  {
+   "id": "O4",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 2: Zuhair Zafar (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5057145250",
+   "names_karsten": false
+  },
+  {
+   "id": "O5",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 3: Raheel Nawaz (University of Staffordshire (https://ror.org/00d6k8y35)); author ID: A5087735486",
+   "names_karsten": false
+  },
+  {
+   "id": "O6",
+   "kind": "author",
+   "source": "openalex",
+   "text": "OpenAlex author 4: Muhammad Moazam Fraz (National University of Sciences and Technology (https://ror.org/03w2j5y17)); author ID: A5017459474",
+   "names_karsten": false
+  },
+  {
+   "id": "O7",
+   "kind": "author",
+   "source": "openalex",
+   "text": "Nobody named Berns is among the OpenAlex authors (4 authors)",
+   "absence": true
+  },
+  {
+   "id": "O8",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Computers and Electronics in Agriculture; version: publishedVersion; DOI: 10.1016/j.compag.2024.109033; landing page: https://doi.org/10.1016/j.compag.2024.109033; primary: False"
+  },
+  {
+   "id": "O9",
+   "kind": "location",
+   "source": "openalex",
+   "text": "OpenAlex location: Staffordshire Online Repository (Staffordshire University); version: submittedVersion; DOI: none; landing page: http://eprints.staffs.ac.uk/8437/; primary: False"
+  },
+  {
+   "id": "S1",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 1 (default): Unlocking plant secrets: A systematic review of 3D imaging in plant phenotyping techniques; year: 2024; DOI: 10.1016/j.compag.2024.109033; authors: Muhammad Salman Akhtar, Zuhair Zafar, Raheel Nawaz, Muhammad Moazam Fraz (4 authors); similarity: 1.0"
+  },
+  {
+   "id": "S2",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 2 (default): A Systematic Review of Dynamic Disease Phenotyping in Plant Pathology; year: 2026; DOI: 10.33003/fjs-2026-1012-5349; authors: Yusha'u El-Sunais, Bem Alexander Adi, Danladi Daniel Musa (3 authors); similarity: 0.557"
+  },
+  {
+   "id": "S3",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 3 (default): Advancements in 3D Reconstruction for Plant Phenotyping: Technologies, Applications, Challenges, and Future Directions; year: 2026; DOI: 10.3390/s26092730; authors: Partho Ghose, Al Bashir, Azlan Zahid (3 authors); similarity: 0.414"
+  },
+  {
+   "id": "S4",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 4 (default): A Low-Cost Photogrammetry System for 3D Plant Modeling and Phenotyping; year: 2025; DOI: 10.48550/arxiv.2504.16840; authors: Joe Hrzich, Michael A. Beck, Christopher P. Bidinosti, Karen K. Tanino (6 authors); similarity: 0.377"
+  },
+  {
+   "id": "S5",
+   "kind": "search",
+   "source": "search_openalex",
+   "text": "OpenAlex search result 5 (default): A survey on 3D reconstruction techniques in plant phenotyping: From classical methods to Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and beyond; year: 2025; DOI: 10.1016/j.plaphe.2025.100137; authors: Jiajia Li, Xinda Qi, Seyed Hamidreza Nabaei, Zhaojian Li (9 authors); similarity: 0.331"
+  },
+  {
+   "id": "L1",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 1 (golden): QUANTIFIABLE ROBUSTNESS ESTIMATION FOR OBJECT DETECTION WITH CNNS USING INTRINSIC DIMENSIONALITY.; first author: Vierling; year: 2023; venue: Proceedings of the 30th International Conference on Image Processing (ICIP); similarity: 0.378"
+  },
+  {
+   "id": "L2",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 2 (neighbour): Onboarding Developers Into Robotics Ecosystems. A Modeling-Driven Approach with LLM Assistance.; first author: Meckel; year: 2026; venue: ; similarity: 0.374"
+  },
+  {
+   "id": "L3",
+   "kind": "lab",
+   "source": "lab_list",
+   "text": "Lab list match 3 (golden): Nachhaltige Landwirtschaft mittels Künstlicher Intelligenz – Ein plattformbasierter Ansatz für Forschung und Industrie.; first author: Bosse; year: 2023; venue: Informatik in der Land- Forst- und Ernährungswissenschaft; similarity: 0.371"
+  }
+ ],
+ "raw_answers": [
+  "{\"verdict\": \"wrong_author\", \"reason\": \"No author named Karsten Berns appears in Crossref or OpenAlex records for this paper.\", \"evidence\": [\"C6\", \"O7\", \"L1\"]}"
+ ],
+ "answer": {
+  "verdict": "wrong_author",
+  "reason": "No author named Karsten Berns appears in Crossref or OpenAlex records for this paper.",
+  "evidence": [
+   "C6",
+   "O7",
+   "L1"
+  ],
+  "note": ""
+ },
+ "model": "qwen3:8b",
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "cost_usd": 0.0,
+ "elapsed_seconds": 10.309,
+ "completed": true,
+ "source": "trap",
+ "source_case_id": "trap_05"
+}

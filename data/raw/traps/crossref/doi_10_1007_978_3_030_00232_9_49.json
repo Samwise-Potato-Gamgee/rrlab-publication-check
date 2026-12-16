@@ -1,0 +1,385 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     13
+    ]
+   ],
+   "date-time": "2026-11-13T13:34:47Z",
+   "timestamp": 1794576887199,
+   "version": "4.9.1"
+  },
+  "publisher-location": "Cham",
+  "reference-count": 12,
+  "publisher": "Springer International Publishing",
+  "isbn-type": [
+   {
+    "value": "9783030002312",
+    "type": "print"
+   },
+   {
+    "value": "9783030002329",
+    "type": "electronic"
+   }
+  ],
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       29
+      ]
+     ],
+     "date-time": "2018-09-29T00:00:00Z",
+     "timestamp": 1538179200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "http://www.springer.com/tdm"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-030-00232-9_49",
+  "type": "book-chapter",
+  "created": {
+   "date-parts": [
+    [
+     2018,
+     9,
+     28
+    ]
+   ],
+   "date-time": "2018-09-28T06:59:05Z",
+   "timestamp": 1538117945000
+  },
+  "page": "466-474",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Behavior-Based Local Path-Planning by Exploiting Inverse Kinematics on FPGA"
+  ],
+  "prefix": "10.1007",
+  "author": [
+   {
+    "given": "Alexander",
+    "family": "Köpper",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karsten",
+    "family": "Berns",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2018,
+     9,
+     29
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "49_CR1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Boroumand, S., Saboury, A., Ravari, A., Masouleh, M.T., Fakharian, A.: Path tracking and obstacle avoidance of a FPGA- based mobile robot (MRTQ) via fuzzy algorithm. In: 2013 13th Iranian Conference on Fuzzy Systems (IFSC). IEEE, Qazvin (2013)",
+    "DOI": "10.1109/IFSC.2013.6675628"
+   },
+   {
+    "key": "49_CR2",
+    "first-page": "438",
+    "volume-title": "Readings in Computer Vision",
+    "author": "Rodney A. Brooks",
+    "year": "1987",
+    "unstructured": "Brooks, R.A.: Visual map making for a mobile robot. In: Readings in Computer Vision: Issues. Problems, Principles, and Paradigms, pp. 438–443. Morgan Kaufmann Publishers Inc., San Francisco (1987)"
+   },
+   {
+    "issue": "16-18",
+    "key": "49_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "2829",
+    "DOI": "10.1016/j.neucom.2010.03.026",
+    "volume": "73",
+    "author": "Ernesto Burattini",
+    "year": "2010",
+    "unstructured": "Burattini, E., Gregoriob, M.D., Rossi, S.: An adaptive oscillatory neural architecture for controlling behavior based robotic systems. In: Vellasco, M., Souto, M.C., de Carvalho A.C. (eds.) 10th Brazilian Symposium on Neural Networks, vol. 73, pp. 2829–2836 (2010)",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "49_CR4",
+    "first-page": "55",
+    "volume-title": "Advances in Service and Industrial Robotics",
+    "author": "Alexander Köpper",
+    "year": "2017",
+    "unstructured": "Köpper, A., Berns, K.: Behaviour-based inverse kinematics solver on FPGA. In: Ferraresi, C., Quaglia, G. (eds.) Proceedings of the 26th International Conference on Robotics in Alpe-Adria-Danube Region (RAAD). Mechanisms and Machine Science, vol. 49, pp. 55–62. Springer, Cham (2017)"
+   },
+   {
+    "key": "49_CR5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nicolescu, M.N., Matarić, M.J.: A hierarchical architecture for behavior-based robots. In: Proceedings of the First International Joint Conference on Autonomous Agents and Multi-Agent Systems, Bologna, Italy, pp. 227–233 (2002)",
+    "DOI": "10.1145/544796.544798"
+   },
+   {
+    "key": "49_CR6",
+    "unstructured": "Pluzhnikov, S., Schmidt, D., Hirth, J., Berns, K.: Behavior-based arm control for an autonomous bucket excavator. In: Berns, K., Schindler, C., Dreßler, K., Jörg, B., Kalmar, R., Zolynski, G. (eds.) Proceedings of the 2nd Commercial Vehicle Technology Symposium (CVT 2012), pp. 251–261. Shaker, Kaiserslautern (2012)"
+   },
+   {
+    "issue": "2–3",
+    "key": "49_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "339",
+    "DOI": "10.1080/095281397147167",
+    "volume": "9",
+    "author": "JK Rosenblatt",
+    "year": "1997",
+    "unstructured": "Rosenblatt, J.K.: DAMN: a distributed architecture for mobile navigation. J. Exp. Theor. Artif. Intell. 9(2–3), 339–360 (1997)",
+    "journal-title": "J. Exp. Theor. Artif. Intell."
+   },
+   {
+    "key": "49_CR8",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sánchez, D.F., noz, D.M.M., Llanos, C.H., Motta, J.M.: A reconfigurable system approach to the direct kinematics of a 5 D.o.f robotic manipulator. Int. J. Reconfigurable Comput. 2010 (2010). Article ID 727909",
+    "DOI": "10.1155/2010/727909"
+   },
+   {
+    "key": "49_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Scicluna, N., Gatt, E., Casha, O., Grech, I., Micallef, J.: FPGA-based autonomous parking of a car-like robot using fuzzy logic control. In: 2012 19th IEEE International Conference on Electronics, Circuits and Systems (ICECS). IEEE, Seville (2012)",
+    "DOI": "10.1109/ICECS.2012.6463759"
+   },
+   {
+    "key": "49_CR10",
+    "unstructured": "Spenneberg, D., Bosse, S., Hilljegerdes, J., Kirchner, F., Strack, A., Zschenker, H.: Control of a bio-inspired four-legged robot for exploration of uneven terrain. In: Proceedings of the 9th ESA Workshop on Advanced Space Technologies for Robotics and Automation ‘ASTRA 2006’ ESTEC. ESA, Noordwijk (2006)"
+   },
+   {
+    "issue": "10",
+    "key": "49_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "4813",
+    "DOI": "10.1109/TIE.2011.2109332",
+    "volume": "58",
+    "author": "CC Tsai",
+    "year": "2011",
+    "unstructured": "Tsai, C.C., Huang, H.C., Chan, C.K.: Parallel elite genetic algorithm and its application to global path planning for autonomous robot navigation. IEEE Trans. Ind. Electron. 58(10), 4813–4821 (2011)",
+    "journal-title": "IEEE Trans. Ind. Electron."
+   },
+   {
+    "key": "49_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Yili, Z., Hanxu, S., Qingxuan, J., Guozhen, S.: Kinematics control for a 6-Dof space manipulator based on arm processor and FPGA co-processor. In: Proceedings of the IEEE International Conference on Industrial informatics (IDIN2008). IEEE, Daejeon (2008)",
+    "DOI": "10.1109/INDIN.2008.4618080"
+   }
+  ],
+  "container-title": [
+   "Mechanisms and Machine Science",
+   "Advances in Service and Industrial Robotics"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/978-3-030-00232-9_49",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     24
+    ]
+   ],
+   "date-time": "2019-10-24T21:45:49Z",
+   "timestamp": 1571953549000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://link.springer.com/10.1007/978-3-030-00232-9_49"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     9,
+     29
+    ]
+   ]
+  },
+  "ISBN": [
+   "9783030002312",
+   "9783030002329"
+  ],
+  "references-count": 12,
+  "URL": "https://doi.org/10.1007/978-3-030-00232-9_49",
+  "relation": {
+   "is-part-of": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1007/978-3-030-00232-9",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "2211-0984",
+   "2211-0992"
+  ],
+  "issn-type": [
+   {
+    "value": "2211-0984",
+    "type": "print"
+   },
+   {
+    "value": "2211-0992",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     9,
+     29
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "RAAD",
+    "order": 1,
+    "name": "conference_acronym",
+    "label": "Conference Acronym",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "International Conference on Robotics in Alpe-Adria Danube Region",
+    "order": 2,
+    "name": "conference_name",
+    "label": "Conference Name",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Patras",
+    "order": 3,
+    "name": "conference_city",
+    "label": "Conference City",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Greece",
+    "order": 4,
+    "name": "conference_country",
+    "label": "Conference Country",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "2018",
+    "order": 5,
+    "name": "conference_year",
+    "label": "Conference Year",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "6 June 2018",
+    "order": 7,
+    "name": "conference_start_date",
+    "label": "Conference Start Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "8 June 2018",
+    "order": 8,
+    "name": "conference_end_date",
+    "label": "Conference End Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "raad2018",
+    "order": 10,
+    "name": "conference_id",
+    "label": "Conference ID",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "https://raad2018.events.upatras.gr/",
+    "order": 11,
+    "name": "conference_url",
+    "label": "Conference URL",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   }
+  ]
+ }
+}

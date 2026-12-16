@@ -1,0 +1,6251 @@
+{
+ "query": "From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.",
+ "corpus": "default",
+ "response": {
+  "meta": {
+   "count": 1826,
+   "db_response_time_ms": 156,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation \"and\" Localization in Construction Environments.) in the title, abstract, or full text",
+    "x_new_oql": "get works with (From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation \"and\" Localization in Construction Environments.) in the title, abstract, or full text",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "fulltext.search",
+       "value": "From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=fulltext.search:From BIM to Autonomous Navigation. Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments.&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W4412691256",
+    "doi": "https://doi.org/10.22260/isarc2025/0020",
+    "title": "From BIM to Autonomous Navigation: Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments",
+    "display_name": "From BIM to Autonomous Navigation: Using BIM Models to Enable Autonomous Navigation and Localization in Construction Environments",
+    "alternate_titles": [],
+    "relevance_score": 511.47144,
+    "publication_year": 2025,
+    "publication_date": "2025-07-27",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4412691256",
+     "doi": "https://doi.org/10.22260/isarc2025/0020"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.22260/isarc2025/0020",
+     "doi": "https://doi.org/10.22260/isarc2025/0020",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.22260/isarc2025/0020",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4220651438",
+      "display_name": "International Symposium on Automation and Robotics in Construction (ISARC)",
+      "issn_l": "2413-5844",
+      "issn": [
+       "2413-5844"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core"
+      ],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the International Symposium on Automation and Robotics in Construction (IAARC)",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4412691149",
+      "display_name": "Proceedings of the 42nd International Symposium on Automation and Robotics in Construction",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W4412691256",
+     "https://openalex.org/W4412691149"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5062998165",
+       "display_name": "Jörg Husemann",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7262-6497",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7262-6497"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Jörg Husemann",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5086584951",
+       "display_name": "Maximilian Kunz",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Maximilian Kunz",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5119091067",
+       "display_name": "Marcel Suiker",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Marcel Suiker",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5027711778",
+       "display_name": "Karsten Berns",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9080-1404",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9080-1404"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Karsten Berns",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 5.2457,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 3,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.94073463,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 83,
+     "max": 87
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11006",
+     "display_name": "BIM and Construction Integration",
+     "score": 0.9639000296592712,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2215",
+      "display_name": "Building and Construction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11006",
+      "display_name": "BIM and Construction Integration",
+      "score": 0.9639000296592712,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2215",
+       "display_name": "Building and Construction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10191",
+      "display_name": "Robotics and Sensor-Based Localization",
+      "score": 0.01979999989271164,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10586",
+      "display_name": "Robotic Path Planning Algorithms",
+      "score": 0.004399999976158142,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/building-information-modeling",
+      "display_name": "building information modeling",
+      "score": 0.9929999709129333
+     },
+     {
+      "id": "https://openalex.org/keywords/autonomous-navigation",
+      "display_name": "autonomous navigation",
+      "score": 0.8820000290870667
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-localization",
+      "display_name": "robot localization",
+      "score": 0.6819999814033508
+     },
+     {
+      "id": "https://openalex.org/keywords/construction-automation",
+      "display_name": "construction automation",
+      "score": 0.6669999957084656
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-manipulators",
+      "display_name": "robot manipulators",
+      "score": 0.6159999966621399
+     },
+     {
+      "id": "https://openalex.org/keywords/lidar",
+      "display_name": "LiDAR",
+      "score": 0.7820000052452087
+     },
+     {
+      "id": "https://openalex.org/keywords/path-planning",
+      "display_name": "path planning",
+      "score": 0.9139999747276306
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C66862320",
+      "wikidata": "https://www.wikidata.org/wiki/Q842017",
+      "display_name": "Building information modeling",
+      "level": 3,
+      "score": 0.6523973941802979
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5373097658157349
+     },
+     {
+      "id": "https://openalex.org/C201995342",
+      "wikidata": "https://www.wikidata.org/wiki/Q682496",
+      "display_name": "Systems engineering",
+      "level": 1,
+      "score": 0.4997122287750244
+     },
+     {
+      "id": "https://openalex.org/C107053488",
+      "wikidata": "https://www.wikidata.org/wiki/Q2674423",
+      "display_name": "Construction engineering",
+      "level": 1,
+      "score": 0.3323226571083069
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.3320903778076172
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.2890043556690216
+     },
+     {
+      "id": "https://openalex.org/C42360764",
+      "wikidata": "https://www.wikidata.org/wiki/Q83588",
+      "display_name": "Chemical engineering",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C2778648169",
+      "wikidata": "https://www.wikidata.org/wiki/Q967768",
+      "display_name": "Compatibility (geochemistry)",
+      "level": 2,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.22260/isarc2025/0020",
+      "doi": "https://doi.org/10.22260/isarc2025/0020",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.22260/isarc2025/0020",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4220651438",
+       "display_name": "International Symposium on Automation and Robotics in Construction (ISARC)",
+       "issn_l": "2413-5844",
+       "issn": [
+        "2413-5844"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core"
+       ],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Proceedings of the International Symposium on Automation and Robotics in Construction (IAARC)",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/9",
+      "display_name": "Industry, innovation and infrastructure",
+      "score": 0.8970999717712402
+     },
+     {
+      "id": "https://metadata.un.org/sdg/11",
+      "display_name": "Sustainable cities and communities",
+      "score": 0.5142999887466431
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 0,
+    "referenced_works": [],
+    "related_works": [
+     "https://openalex.org/W4400771554",
+     "https://openalex.org/W4413193031",
+     "https://openalex.org/W4296079452",
+     "https://openalex.org/W4234576807",
+     "https://openalex.org/W2335505421",
+     "https://openalex.org/W4362638802",
+     "https://openalex.org/W7017695083",
+     "https://openalex.org/W7202097022",
+     "https://openalex.org/W4411143418",
+     "https://openalex.org/W7019806292"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0,
+      93,
+      119,
+      134
+     ],
+     "automation": [
+      1
+     ],
+     "of": [
+      2,
+      15,
+      24,
+      109,
+      170,
+      176
+     ],
+     "construction": [
+      3,
+      86
+     ],
+     "vehicles": [
+      4
+     ],
+     "and": [
+      5,
+      46,
+      70,
+      152,
+      166,
+      173
+     ],
+     "digitization": [
+      6
+     ],
+     "using": [
+      7,
+      142,
+      162
+     ],
+     "building": [
+      8,
+      50,
+      97,
+      168
+     ],
+     "information": [
+      9,
+      35
+     ],
+     "modeling": [
+      10
+     ],
+     "(BIM)": [
+      11
+     ],
+     "are": [
+      12,
+      104
+     ],
+     "currently": [
+      13
+     ],
+     "two": [
+      14,
+      30
+     ],
+     "the": [
+      16,
+      22,
+      29,
+      34,
+      75,
+      96,
+      107,
+      110,
+      123,
+      131,
+      143,
+      149,
+      158
+     ],
+     "most": [
+      17
+     ],
+     "popular": [
+      18
+     ],
+     "research": [
+      19
+     ],
+     "topics": [
+      20
+     ],
+     "in": [
+      21,
+      139
+     ],
+     "area": [
+      23,
+      175
+     ],
+     "construction.": [
+      25
+     ],
+     "This": [
+      26
+     ],
+     "work": [
+      27
+     ],
+     "combines": [
+      28
+     ],
+     "areas": [
+      31
+     ],
+     "by": [
+      32
+     ],
+     "utilizing": [
+      33
+     ],
+     "from": [
+      36,
+      115
+     ],
+     "a": [
+      37,
+      42,
+      49,
+      65,
+      85,
+      116,
+      128,
+      140,
+      163,
+      167
+     ],
+     "BIM": [
+      38,
+      117,
+      124,
+      150
+     ],
+     "model": [
+      39,
+      125,
+      151
+     ],
+     "to": [
+      40,
+      44,
+      67,
+      69,
+      72,
+      106,
+      126,
+      130
+     ],
+     "enable": [
+      41
+     ],
+     "vehicle": [
+      43
+     ],
+     "localize": [
+      45
+     ],
+     "navigate": [
+      47,
+      68
+     ],
+     "through": [
+      48
+     ],
+     "autonomously.": [
+      51
+     ],
+     "A": [
+      52
+     ],
+     "robot": [
+      53,
+      165
+     ],
+     "equipped": [
+      54
+     ],
+     "with": [
+      55,
+      74
+     ],
+     "an": [
+      56,
+      174
+     ],
+     "industry": [
+      57
+     ],
+     "arm": [
+      58
+     ],
+     "should": [
+      59,
+      80
+     ],
+     "receive": [
+      60
+     ],
+     "marking": [
+      61
+     ],
+     "tasks,": [
+      62
+     ],
+     "which": [
+      63,
+      103,
+      112,
+      147
+     ],
+     "specify": [
+      64
+     ],
+     "position": [
+      66
+     ],
+     "positions": [
+      71
+     ],
+     "mark": [
+      73
+     ],
+     "robotic": [
+      76
+     ],
+     "arm.": [
+      77
+     ],
+     "These": [
+      78
+     ],
+     "tasks": [
+      79,
+      83
+     ],
+     "mimic": [
+      81
+     ],
+     "typical": [
+      82
+     ],
+     "on": [
+      84,
+      100
+     ],
+     "site,": [
+      87
+     ],
+     "like": [
+      88
+     ],
+     "drilling": [
+      89
+     ],
+     "or": [
+      90
+     ],
+     "cutting": [
+      91
+     ],
+     "holes.": [
+      92
+     ],
+     "localization": [
+      94
+     ],
+     "within": [
+      95
+     ],
+     "is": [
+      98,
+      136,
+      160
+     ],
+     "based": [
+      99
+     ],
+     "LiDAR": [
+      101,
+      155
+     ],
+     "data,": [
+      102
+     ],
+     "compared": [
+      105
+     ],
+     "structure": [
+      108
+     ],
+     "building,": [
+      111
+     ],
+     "was": [
+      113
+     ],
+     "received": [
+      114
+     ],
+     "model.": [
+      118
+     ],
+     "path": [
+      120,
+      129
+     ],
+     "planning": [
+      121
+     ],
+     "uses": [
+      122,
+      153
+     ],
+     "find": [
+      127
+     ],
+     "target": [
+      132
+     ],
+     "area.": [
+      133
+     ],
+     "concept": [
+      135,
+      159
+     ],
+     "first": [
+      137
+     ],
+     "tested": [
+      138
+     ],
+     "simulation": [
+      141
+     ],
+     "Unreal": [
+      144
+     ],
+     "Engine": [
+      145
+     ],
+     "5,": [
+      146
+     ],
+     "imports": [
+      148
+     ],
+     "simulated": [
+      154
+     ],
+     "scanners.": [
+      156
+     ],
+     "Furthermore,": [
+      157
+     ],
+     "evaluated": [
+      161
+     ],
+     "real": [
+      164
+     ],
+     "consisting": [
+      169
+     ],
+     "three": [
+      171
+     ],
+     "rooms": [
+      172
+     ],
+     "roughly": [
+      177
+     ],
+     "100": [
+      178
+     ],
+     "square": [
+      179
+     ],
+     "meters.": [
+      180
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412691256",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 3
+     }
+    ],
+    "updated_date": "2026-12-07T08:38:52.554165",
+    "created_date": "2025-10-10T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W3161560700",
+    "doi": "https://doi.org/10.1109/icarsc52212.2021.9429779",
+    "title": "BIM-based Localization and Mapping for Mobile Robots in Construction",
+    "display_name": "BIM-based Localization and Mapping for Mobile Robots in Construction",
+    "alternate_titles": [],
+    "relevance_score": 120.2916,
+    "publication_year": 2021,
+    "publication_date": "2021-04-28",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W3161560700",
+     "doi": "https://doi.org/10.1109/icarsc52212.2021.9429779",
+     "mag": "3161560700"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.1109/icarsc52212.2021.9429779",
+     "doi": "https://doi.org/10.1109/icarsc52212.2021.9429779",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/icarsc52212.2021.9429779",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306422597",
+      "display_name": "IEEE International Conference on Autonomous Robot Systems and Competitions",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2021 IEEE International Conference on Autonomous Robot Systems and Competitions (ICARSC)",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W4285546305",
+      "display_name": "2021 IEEE International Conference on Autonomous Robot Systems and Competitions (ICARSC)",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W3161560700",
+     "https://openalex.org/W4285546305"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": false,
+     "oa_status": "closed",
+     "oa_url": null,
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5042702148",
+       "display_name": "Mateus Sanches Moura",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7268-4876",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7268-4876"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4405254681",
+        "display_name": "EURECAT Centre Tecnològic de Catalunya",
+        "ror": "https://ror.org/023yvt917",
+        "country_code": "ES",
+        "type": "company",
+        "lineage": [
+         "https://openalex.org/I4405254681"
+        ]
+       }
+      ],
+      "countries": [
+       "ES"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mateus Sanches Moura",
+      "raw_affiliation_strings": [
+       "Centre Tecnològic de Catalunya, Robotics and Automation Unit, Barcelona, Spain"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre Tecnològic de Catalunya, Robotics and Automation Unit, Barcelona, Spain",
+        "institution_ids": [
+         "https://openalex.org/I4405254681"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5029241133",
+       "display_name": "Carlos Rizzo",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-8986-1269",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-8986-1269"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4405254681",
+        "display_name": "EURECAT Centre Tecnològic de Catalunya",
+        "ror": "https://ror.org/023yvt917",
+        "country_code": "ES",
+        "type": "company",
+        "lineage": [
+         "https://openalex.org/I4405254681"
+        ]
+       }
+      ],
+      "countries": [
+       "ES"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Carlos Rizzo",
+      "raw_affiliation_strings": [
+       "Centre Tecnològic de Catalunya, Robotics and Automation Unit, Barcelona, Spain"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre Tecnològic de Catalunya, Robotics and Automation Unit, Barcelona, Spain",
+        "institution_ids": [
+         "https://openalex.org/I4405254681"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5020811714",
+       "display_name": "Daniel Serrano",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1411-3255",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1411-3255",
+        "https://orcid.org/0009-0000-3177-2845"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I4405254681",
+        "display_name": "EURECAT Centre Tecnològic de Catalunya",
+        "ror": "https://ror.org/023yvt917",
+        "country_code": "ES",
+        "type": "company",
+        "lineage": [
+         "https://openalex.org/I4405254681"
+        ]
+       }
+      ],
+      "countries": [
+       "ES"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Daniel Serrano",
+      "raw_affiliation_strings": [
+       "Centre Tecnològic de Catalunya, Robotics and Automation Unit, Barcelona, Spain"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Centre Tecnològic de Catalunya, Robotics and Automation Unit, Barcelona, Spain",
+        "institution_ids": [
+         "https://openalex.org/I4405254681"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I4405254681"
+    ],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 1.7228,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 56,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.90632181,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 96,
+     "max": 97
+    },
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "12",
+     "last_page": "18"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T10191",
+     "display_name": "Robotics and Sensor-Based Localization",
+     "score": 0.9818999767303467,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T10191",
+      "display_name": "Robotics and Sensor-Based Localization",
+      "score": 0.9818999767303467,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11006",
+      "display_name": "BIM and Construction Integration",
+      "score": 0.014399999752640724,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2215",
+       "display_name": "Building and Construction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11211",
+      "display_name": "3D Surveying and Cultural Heritage",
+      "score": 0.002099999925121665,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1907",
+       "display_name": "Geology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/19",
+       "display_name": "Earth and Planetary Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/building-information-modeling",
+      "display_name": "building information modeling",
+      "score": 0.996999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/mobile-robots",
+      "display_name": "mobile robots",
+      "score": 0.9330000281333923
+     },
+     {
+      "id": "https://openalex.org/keywords/construction-automation",
+      "display_name": "construction automation",
+      "score": 0.8270000219345093
+     },
+     {
+      "id": "https://openalex.org/keywords/simultaneous-localization-and-mapping",
+      "display_name": "SLAM",
+      "score": 0.9639999866485596
+     },
+     {
+      "id": "https://openalex.org/keywords/pose-graph",
+      "display_name": "pose graph",
+      "score": 0.8100000023841858
+     },
+     {
+      "id": "https://openalex.org/keywords/3d-building-model",
+      "display_name": "3D building model",
+      "score": 0.746999979019165
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-localization",
+      "display_name": "robot localization",
+      "score": 0.6940000057220459
+     },
+     {
+      "id": "https://openalex.org/keywords/autonomous-navigation",
+      "display_name": "autonomous navigation",
+      "score": 0.9440000057220459
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C66862320",
+      "wikidata": "https://www.wikidata.org/wiki/Q842017",
+      "display_name": "Building information modeling",
+      "level": 3,
+      "score": 0.6951183676719666
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.6916810274124146
+     },
+     {
+      "id": "https://openalex.org/C19966478",
+      "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+      "display_name": "Mobile robot",
+      "level": 3,
+      "score": 0.6461508274078369
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.6453851461410522
+     },
+     {
+      "id": "https://openalex.org/C86369673",
+      "wikidata": "https://www.wikidata.org/wiki/Q1203659",
+      "display_name": "Simultaneous localization and mapping",
+      "level": 4,
+      "score": 0.5218954682350159
+     },
+     {
+      "id": "https://openalex.org/C115901376",
+      "wikidata": "https://www.wikidata.org/wiki/Q184199",
+      "display_name": "Automation",
+      "level": 2,
+      "score": 0.4946231544017792
+     },
+     {
+      "id": "https://openalex.org/C165696696",
+      "wikidata": "https://www.wikidata.org/wiki/Q11287",
+      "display_name": "Exploit",
+      "level": 2,
+      "score": 0.49026086926460266
+     },
+     {
+      "id": "https://openalex.org/C2779343474",
+      "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+      "display_name": "Context (archaeology)",
+      "level": 2,
+      "score": 0.47612863779067993
+     },
+     {
+      "id": "https://openalex.org/C132525143",
+      "wikidata": "https://www.wikidata.org/wiki/Q141488",
+      "display_name": "Graph",
+      "level": 2,
+      "score": 0.44328832626342773
+     },
+     {
+      "id": "https://openalex.org/C2775955345",
+      "wikidata": "https://www.wikidata.org/wiki/Q7449071",
+      "display_name": "Semantic mapping",
+      "level": 2,
+      "score": 0.43850716948509216
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.4384869635105133
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.38440921902656555
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.19433826208114624
+     },
+     {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.08978945016860962
+     },
+     {
+      "id": "https://openalex.org/C80444323",
+      "wikidata": "https://www.wikidata.org/wiki/Q2878974",
+      "display_name": "Theoretical computer science",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C78519656",
+      "wikidata": "https://www.wikidata.org/wiki/Q101333",
+      "display_name": "Mechanical engineering",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C42360764",
+      "wikidata": "https://www.wikidata.org/wiki/Q83588",
+      "display_name": "Chemical engineering",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C2778648169",
+      "wikidata": "https://www.wikidata.org/wiki/Q967768",
+      "display_name": "Compatibility (geochemistry)",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C151730666",
+      "wikidata": "https://www.wikidata.org/wiki/Q7205",
+      "display_name": "Paleontology",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.1109/icarsc52212.2021.9429779",
+      "doi": "https://doi.org/10.1109/icarsc52212.2021.9429779",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/icarsc52212.2021.9429779",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306422597",
+       "display_name": "IEEE International Conference on Autonomous Robot Systems and Competitions",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319808",
+       "host_organization_name": "Institute of Electrical and Electronics Engineers",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+       ],
+       "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+       ],
+       "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2021 IEEE International Conference on Autonomous Robot Systems and Competitions (ICARSC)",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/9",
+      "display_name": "Industry, innovation and infrastructure",
+      "score": 0.7207000255584717
+     },
+     {
+      "id": "https://metadata.un.org/sdg/11",
+      "display_name": "Sustainable cities and communities",
+      "score": 0.5142999887466431
+     }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": false,
+     "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 14,
+    "referenced_works": [
+     "https://openalex.org/W25167923",
+     "https://openalex.org/W140238390",
+     "https://openalex.org/W2017585657",
+     "https://openalex.org/W2052531283",
+     "https://openalex.org/W2102271310",
+     "https://openalex.org/W2122676594",
+     "https://openalex.org/W2133844819",
+     "https://openalex.org/W2411093439",
+     "https://openalex.org/W2506082365",
+     "https://openalex.org/W2755517527",
+     "https://openalex.org/W2761311588",
+     "https://openalex.org/W2795723858",
+     "https://openalex.org/W2949822482",
+     "https://openalex.org/W2955525955"
+    ],
+    "related_works": [
+     "https://openalex.org/W7124176704",
+     "https://openalex.org/W7110630492",
+     "https://openalex.org/W4410706272",
+     "https://openalex.org/W4289755766",
+     "https://openalex.org/W4414315119",
+     "https://openalex.org/W4367145968",
+     "https://openalex.org/W7165898677",
+     "https://openalex.org/W4417229632",
+     "https://openalex.org/W6996350394",
+     "https://openalex.org/W4414974471"
+    ],
+    "abstract_inverted_index": {
+     "Building": [
+      0
+     ],
+     "information": [
+      1,
+      51
+     ],
+     "modeling": [
+      2
+     ],
+     "(BIM)": [
+      3
+     ],
+     "has": [
+      4
+     ],
+     "been": [
+      5
+     ],
+     "increasingly": [
+      6
+     ],
+     "adopted": [
+      7
+     ],
+     "by": [
+      8,
+      53,
+      95
+     ],
+     "construction": [
+      9,
+      41,
+      120,
+      143,
+      159
+     ],
+     "project": [
+      10
+     ],
+     "managers,": [
+      11
+     ],
+     "as": [
+      12,
+      152
+     ],
+     "it": [
+      13
+     ],
+     "covers": [
+      14
+     ],
+     "the": [
+      15,
+      30,
+      35,
+      47,
+      64,
+      67,
+      84,
+      101,
+      109,
+      119,
+      134,
+      137,
+      142,
+      149,
+      158
+     ],
+     "entire": [
+      16
+     ],
+     "building": [
+      17,
+      78
+     ],
+     "life": [
+      18
+     ],
+     "cycle": [
+      19
+     ],
+     "and": [
+      20,
+      43,
+      49,
+      90,
+      112,
+      124,
+      145,
+      168,
+      179
+     ],
+     "allows": [
+      21
+     ],
+     "better": [
+      22
+     ],
+     "coordination": [
+      23
+     ],
+     "among": [
+      24
+     ],
+     "different": [
+      25
+     ],
+     "specialities.": [
+      26
+     ],
+     "Mobile": [
+      27
+     ],
+     "robots,": [
+      28
+     ],
+     "on": [
+      29,
+      38
+     ],
+     "other": [
+      31
+     ],
+     "hand,": [
+      32
+     ],
+     "are": [
+      33
+     ],
+     "becoming": [
+      34
+     ],
+     "next": [
+      36
+     ],
+     "frontier": [
+      37
+     ],
+     "automation": [
+      39
+     ],
+     "of": [
+      40,
+      58,
+      66,
+      86,
+      108
+     ],
+     "processes,": [
+      42
+     ],
+     "can": [
+      44
+     ],
+     "largely": [
+      45
+     ],
+     "exploit": [
+      46
+     ],
+     "geometric": [
+      48
+     ],
+     "semantic": [
+      50
+     ],
+     "provided": [
+      52
+     ],
+     "BIM": [
+      54
+     ],
+     "models": [
+      55,
+      167
+     ],
+     "for": [
+      56,
+      157
+     ],
+     "many": [
+      57
+     ],
+     "their": [
+      59
+     ],
+     "tasks.": [
+      60
+     ],
+     "This": [
+      61,
+      99
+     ],
+     "work,": [
+      62
+     ],
+     "in": [
+      63,
+      118
+     ],
+     "context": [
+      65
+     ],
+     "COBOLLEAGUE": [
+      68
+     ],
+     "European": [
+      69
+     ],
+     "project,": [
+      70
+     ],
+     "presents": [
+      71
+     ],
+     "a": [
+      72,
+      87,
+      96,
+      105,
+      154,
+      176
+     ],
+     "BIM-based": [
+      73
+     ],
+     "interface": [
+      74
+     ],
+     "that": [
+      75
+     ],
+     "processes": [
+      76
+     ],
+     "3D": [
+      77,
+      106
+     ],
+     "information,": [
+      79
+     ],
+     "appending": [
+      80
+     ],
+     "structural": [
+      81
+     ],
+     "data": [
+      82
+     ],
+     "to": [
+      83,
+      103,
+      113,
+      127,
+      148
+     ],
+     "pose-graph": [
+      85
+     ],
+     "simultaneous": [
+      88
+     ],
+     "localization": [
+      89,
+      182
+     ],
+     "mapping": [
+      91,
+      178
+     ],
+     "(SLAM)": [
+      92
+     ],
+     "system": [
+      93
+     ],
+     "used": [
+      94
+     ],
+     "mobile": [
+      97
+     ],
+     "robot.": [
+      98
+     ],
+     "enables": [
+      100,
+      140
+     ],
+     "robot": [
+      102,
+      181
+     ],
+     "access": [
+      104
+     ],
+     "map": [
+      107
+     ],
+     "reference": [
+      110,
+      150
+     ],
+     "model": [
+      111,
+      151
+     ],
+     "determine": [
+      114
+     ],
+     "its": [
+      115
+     ],
+     "own": [
+      116
+     ],
+     "pose": [
+      117
+     ],
+     "environment,": [
+      121
+     ],
+     "saving": [
+      122
+     ],
+     "time": [
+      123
+     ],
+     "being": [
+      125
+     ],
+     "able": [
+      126
+     ],
+     "perform": [
+      128
+     ],
+     "autonomous": [
+      129
+     ],
+     "navigation": [
+      130
+     ],
+     "without": [
+      131
+     ],
+     "previously": [
+      132
+     ],
+     "exploring": [
+      133
+     ],
+     "map.": [
+      135
+     ],
+     "Also,": [
+      136
+     ],
+     "methodology": [
+      138
+     ],
+     "presented": [
+      139
+     ],
+     "tracking": [
+      141
+     ],
+     "state": [
+      144
+     ],
+     "flagging": [
+      146
+     ],
+     "updates": [
+      147
+     ],
+     "well,": [
+      153
+     ],
+     "relevant": [
+      155
+     ],
+     "feature": [
+      156
+     ],
+     "industry.": [
+      160
+     ],
+     "Results": [
+      161
+     ],
+     "from": [
+      162
+     ],
+     "simulations": [
+      163
+     ],
+     "with": [
+      164
+     ],
+     "publicly": [
+      165
+     ],
+     "available": [
+      166
+     ],
+     "real": [
+      169
+     ],
+     "tests": [
+      170
+     ],
+     "at": [
+      171
+     ],
+     "an": [
+      172
+     ],
+     "industrial": [
+      173
+     ],
+     "site": [
+      174
+     ],
+     "indicate": [
+      175
+     ],
+     "coherent": [
+      177
+     ],
+     "consistent": [
+      180
+     ],
+     "over": [
+      183
+     ],
+     "time.": [
+      184
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3161560700",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 12
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 12
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 11
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 17
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 4
+     }
+    ],
+    "updated_date": "2026-12-13T07:27:06.082647",
+    "created_date": "2021-05-24T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W2963153230",
+    "doi": "https://doi.org/10.35490/ec3.2019.195",
+    "title": "BIM-driven mission planning and navigation for automatic indoor construction progress detection using robotic ground platform",
+    "display_name": "BIM-driven mission planning and navigation for automatic indoor construction progress detection using robotic ground platform",
+    "alternate_titles": [],
+    "relevance_score": 92.302864,
+    "publication_year": 2019,
+    "publication_date": "2019-07-10",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W2963153230",
+     "doi": "https://doi.org/10.35490/ec3.2019.195",
+     "mag": "2963153230"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.35490/ec3.2019.195",
+     "doi": "https://doi.org/10.35490/ec3.2019.195",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.35490/ec3.2019.195",
+     "pdf_url": "http://ec-3.org/conf2019/contribution_195_final/",
+     "source": {
+      "id": "https://openalex.org/S4220651242",
+      "display_name": "Computing in construction",
+      "issn_l": "2684-1150",
+      "issn": [
+       "2684-1150"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310315388",
+      "host_organization_name": "University College Dublin",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310315388",
+       "https://openalex.org/P4310315389"
+      ],
+      "host_organization_lineage_names": [
+       "University College Dublin",
+       "National University of Ireland"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Computing in Construction",
+     "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+     {
+      "id": "https://openalex.org/W3184989232",
+      "display_name": "Proceedings of the 2019 European Conference on Computing in Construction",
+      "link_type": "subwork"
+     }
+    ],
+    "lineage": [
+     "https://openalex.org/W2963153230",
+     "https://openalex.org/W3184989232"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "bronze",
+     "oa_url": "http://ec-3.org/conf2019/contribution_195_final/",
+     "any_repository_has_fulltext": false
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5070723512",
+       "display_name": "Amir Sabry Ibrahim",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5053-8349",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5053-8349",
+        "https://orcid.org/0000-0002-6139-3413"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I157725225",
+        "display_name": "University of Illinois Urbana-Champaign",
+        "ror": "https://ror.org/047426m28",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I157725225"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Amir Ibrahim",
+      "raw_affiliation_strings": [
+       "University of Illinois at Urbana Champaign, United States of America"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Illinois at Urbana Champaign, United States of America",
+        "institution_ids": [
+         "https://openalex.org/I157725225"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": null,
+       "display_name": "Ali Sabet",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I151746483",
+        "display_name": "University of Waterloo",
+        "ror": "https://ror.org/01aff2v68",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I151746483"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Ali Sabet",
+      "raw_affiliation_strings": [
+       "University of Waterloo, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Waterloo, Canada",
+        "institution_ids": [
+         "https://openalex.org/I151746483"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5081955215",
+       "display_name": "Mani Golparvar‐Fard",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9432-9370",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9432-9370"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I157725225",
+        "display_name": "University of Illinois Urbana-Champaign",
+        "ror": "https://ror.org/047426m28",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I157725225"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mani Golparvar-Fard",
+      "raw_affiliation_strings": [
+       "University of Illinois at Urbana Champaign, United States of America"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Illinois at Urbana Champaign, United States of America",
+        "institution_ids": [
+         "https://openalex.org/I157725225"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 2,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 8.8219,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 51,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.98668217,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 94,
+     "max": 95
+    },
+    "biblio": {
+     "volume": "1",
+     "issue": null,
+     "first_page": "182",
+     "last_page": "189"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11006",
+     "display_name": "BIM and Construction Integration",
+     "score": 0.7705000042915344,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2215",
+      "display_name": "Building and Construction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11006",
+      "display_name": "BIM and Construction Integration",
+      "score": 0.7705000042915344,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2215",
+       "display_name": "Building and Construction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T11211",
+      "display_name": "3D Surveying and Cultural Heritage",
+      "score": 0.14309999346733093,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1907",
+       "display_name": "Geology"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/19",
+       "display_name": "Earth and Planetary Sciences"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10191",
+      "display_name": "Robotics and Sensor-Based Localization",
+      "score": 0.05869999900460243,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/building-information-modeling",
+      "display_name": "building information modeling",
+      "score": 0.7990000247955322
+     },
+     {
+      "id": "https://openalex.org/keywords/unmanned-ground-vehicles",
+      "display_name": "unmanned ground vehicles",
+      "score": 0.7490000128746033
+     },
+     {
+      "id": "https://openalex.org/keywords/mission-planning",
+      "display_name": "mission planning",
+      "score": 0.6029999852180481
+     },
+     {
+      "id": "https://openalex.org/keywords/autonomous-navigation",
+      "display_name": "autonomous navigation",
+      "score": 0.8190000057220459
+     },
+     {
+      "id": "https://openalex.org/keywords/lidar-mapping",
+      "display_name": "LiDAR mapping",
+      "score": 0.7519999742507935
+     },
+     {
+      "id": "https://openalex.org/keywords/obstacle-avoidance",
+      "display_name": "obstacle avoidance",
+      "score": 0.6830000281333923
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.6682331562042236
+     },
+     {
+      "id": "https://openalex.org/C51399673",
+      "wikidata": "https://www.wikidata.org/wiki/Q504027",
+      "display_name": "Lidar",
+      "level": 2,
+      "score": 0.6564563512802124
+     },
+     {
+      "id": "https://openalex.org/C2776548393",
+      "wikidata": "https://www.wikidata.org/wiki/Q2031473",
+      "display_name": "Unmanned ground vehicle",
+      "level": 2,
+      "score": 0.6000780463218689
+     },
+     {
+      "id": "https://openalex.org/C43521106",
+      "wikidata": "https://www.wikidata.org/wiki/Q2165493",
+      "display_name": "Pipeline (software)",
+      "level": 2,
+      "score": 0.5482743382453918
+     },
+     {
+      "id": "https://openalex.org/C79403827",
+      "wikidata": "https://www.wikidata.org/wiki/Q3988",
+      "display_name": "Real-time computing",
+      "level": 1,
+      "score": 0.5167328715324402
+     },
+     {
+      "id": "https://openalex.org/C2776650193",
+      "wikidata": "https://www.wikidata.org/wiki/Q264661",
+      "display_name": "Obstacle",
+      "level": 2,
+      "score": 0.5134161710739136
+     },
+     {
+      "id": "https://openalex.org/C6683253",
+      "wikidata": "https://www.wikidata.org/wiki/Q7075535",
+      "display_name": "Obstacle avoidance",
+      "level": 4,
+      "score": 0.5095751285552979
+     },
+     {
+      "id": "https://openalex.org/C2776654903",
+      "wikidata": "https://www.wikidata.org/wiki/Q2601463",
+      "display_name": "SAFER",
+      "level": 2,
+      "score": 0.5040237307548523
+     },
+     {
+      "id": "https://openalex.org/C59519942",
+      "wikidata": "https://www.wikidata.org/wiki/Q650665",
+      "display_name": "Drone",
+      "level": 2,
+      "score": 0.4710253179073334
+     },
+     {
+      "id": "https://openalex.org/C133462117",
+      "wikidata": "https://www.wikidata.org/wiki/Q4929239",
+      "display_name": "Data collection",
+      "level": 2,
+      "score": 0.46853628754615784
+     },
+     {
+      "id": "https://openalex.org/C2780864053",
+      "wikidata": "https://www.wikidata.org/wiki/Q5147495",
+      "display_name": "Collision avoidance",
+      "level": 3,
+      "score": 0.4659721851348877
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.3932098150253296
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.34253910183906555
+     },
+     {
+      "id": "https://openalex.org/C62649853",
+      "wikidata": "https://www.wikidata.org/wiki/Q199687",
+      "display_name": "Remote sensing",
+      "level": 1,
+      "score": 0.2736383080482483
+     },
+     {
+      "id": "https://openalex.org/C19966478",
+      "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+      "display_name": "Mobile robot",
+      "level": 3,
+      "score": 0.24260881543159485
+     },
+     {
+      "id": "https://openalex.org/C54355233",
+      "wikidata": "https://www.wikidata.org/wiki/Q7162",
+      "display_name": "Genetics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C105795698",
+      "wikidata": "https://www.wikidata.org/wiki/Q12483",
+      "display_name": "Statistics",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C17744445",
+      "wikidata": "https://www.wikidata.org/wiki/Q36442",
+      "display_name": "Political science",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C86803240",
+      "wikidata": "https://www.wikidata.org/wiki/Q420",
+      "display_name": "Biology",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C121704057",
+      "wikidata": "https://www.wikidata.org/wiki/Q352070",
+      "display_name": "Collision",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C199539241",
+      "wikidata": "https://www.wikidata.org/wiki/Q7748",
+      "display_name": "Law",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C127313418",
+      "wikidata": "https://www.wikidata.org/wiki/Q1069",
+      "display_name": "Geology",
+      "level": 0,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+     {
+      "id": "doi:10.35490/ec3.2019.195",
+      "doi": "https://doi.org/10.35490/ec3.2019.195",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.35490/ec3.2019.195",
+      "pdf_url": "http://ec-3.org/conf2019/contribution_195_final/",
+      "source": {
+       "id": "https://openalex.org/S4220651242",
+       "display_name": "Computing in construction",
+       "issn_l": "2684-1150",
+       "issn": [
+        "2684-1150"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "norway-1"
+       ],
+       "host_organization": "https://openalex.org/P4310315388",
+       "host_organization_name": "University College Dublin",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310315388",
+        "https://openalex.org/P4310315389"
+       ],
+       "host_organization_lineage_names": [
+        "University College Dublin",
+        "National University of Ireland"
+       ],
+       "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Computing in Construction",
+      "raw_type": "proceedings-article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.35490/ec3.2019.195",
+     "doi": "https://doi.org/10.35490/ec3.2019.195",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.35490/ec3.2019.195",
+     "pdf_url": "http://ec-3.org/conf2019/contribution_195_final/",
+     "source": {
+      "id": "https://openalex.org/S4220651242",
+      "display_name": "Computing in construction",
+      "issn_l": "2684-1150",
+      "issn": [
+       "2684-1150"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310315388",
+      "host_organization_name": "University College Dublin",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310315388",
+       "https://openalex.org/P4310315389"
+      ],
+      "host_organization_lineage_names": [
+       "University College Dublin",
+       "National University of Ireland"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Computing in Construction",
+     "raw_type": "proceedings-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/9",
+      "display_name": "Industry, innovation and infrastructure",
+      "score": 0.7207000255584717
+     },
+     {
+      "id": "https://metadata.un.org/sdg/11",
+      "display_name": "Sustainable cities and communities",
+      "score": 0.5142999887466431
+     }
+    ],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G3213887361",
+      "display_name": null,
+      "funder_award_id": "1446765",
+      "funder_id": "https://openalex.org/F4320337391",
+      "funder_display_name": "Division of Civil, Mechanical and Manufacturing Innovation"
+     },
+     {
+      "id": "https://openalex.org/G5909013923",
+      "display_name": "CPS: Synergy: Autonomous Vision-based Construction Progress Monitoring and Activity Analysis for Building and Infrastructure Projects",
+      "funder_award_id": "1446765",
+      "funder_id": "https://openalex.org/F4320306076",
+      "funder_display_name": "National Science Foundation"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320306076",
+      "display_name": "National Science Foundation",
+      "ror": "https://ror.org/021nxhr62"
+     },
+     {
+      "id": "https://openalex.org/F4320337391",
+      "display_name": "Division of Civil, Mechanical and Manufacturing Innovation",
+      "ror": "https://ror.org/028yd4c30"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W2963153230.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W2963153230.grobid-xml"
+    },
+    "referenced_works_count": 20,
+    "referenced_works": [
+     "https://openalex.org/W393689543",
+     "https://openalex.org/W1612997784",
+     "https://openalex.org/W1882751422",
+     "https://openalex.org/W1967740178",
+     "https://openalex.org/W1969483458",
+     "https://openalex.org/W1989502406",
+     "https://openalex.org/W2102242218",
+     "https://openalex.org/W2119033078",
+     "https://openalex.org/W2154021308",
+     "https://openalex.org/W2171792626",
+     "https://openalex.org/W2333091233",
+     "https://openalex.org/W2473496532",
+     "https://openalex.org/W2594218710",
+     "https://openalex.org/W2625370440",
+     "https://openalex.org/W2626830077",
+     "https://openalex.org/W2775263241",
+     "https://openalex.org/W2803119246",
+     "https://openalex.org/W2898093003",
+     "https://openalex.org/W2898244770",
+     "https://openalex.org/W6926378124"
+    ],
+    "related_works": [
+     "https://openalex.org/W2980445785",
+     "https://openalex.org/W4417209612",
+     "https://openalex.org/W2953049586",
+     "https://openalex.org/W4293774951",
+     "https://openalex.org/W4414974471",
+     "https://openalex.org/W2963517460",
+     "https://openalex.org/W7124176704",
+     "https://openalex.org/W3134434054",
+     "https://openalex.org/W2886950744",
+     "https://openalex.org/W7169808905"
+    ],
+    "abstract_inverted_index": {
+     "Reconstructing": [
+      0
+     ],
+     "a": [
+      1,
+      71
+     ],
+     "complete": [
+      2
+     ],
+     "and": [
+      3,
+      40,
+      55,
+      90,
+      119,
+      134
+     ],
+     "accurate": [
+      4
+     ],
+     "3D": [
+      5
+     ],
+     "representation": [
+      6
+     ],
+     "of": [
+      7,
+      19,
+      78,
+      83,
+      105,
+      128,
+      138
+     ],
+     "indoor": [
+      8,
+      63,
+      84
+     ],
+     "construction": [
+      9,
+      20,
+      30,
+      85
+     ],
+     "scenes": [
+      10
+     ],
+     "is": [
+      11
+     ],
+     "an": [
+      12,
+      96
+     ],
+     "important": [
+      13
+     ],
+     "step": [
+      14
+     ],
+     "towards": [
+      15
+     ],
+     "automated": [
+      16
+     ],
+     "visual": [
+      17,
+      28
+     ],
+     "monitoring": [
+      18
+     ],
+     "projects.": [
+      21
+     ],
+     "For": [
+      22
+     ],
+     "fast": [
+      23
+     ],
+     "access": [
+      24
+     ],
+     "to": [
+      25,
+      34,
+      46
+     ],
+     "construction’s": [
+      26
+     ],
+     "as-built": [
+      27
+     ],
+     "data,": [
+      29
+     ],
+     "drones": [
+      31
+     ],
+     "are": [
+      32
+     ],
+     "programmed": [
+      33
+     ],
+     "autonomously": [
+      35
+     ],
+     "navigate": [
+      36
+     ],
+     "the": [
+      37,
+      42,
+      61,
+      79,
+      126,
+      129,
+      135
+     ],
+     "outdoor": [
+      38
+     ],
+     "space": [
+      39
+     ],
+     "collect": [
+      41
+     ],
+     "data.": [
+      43
+     ],
+     "However,": [
+      44
+     ],
+     "due": [
+      45
+     ],
+     "limited": [
+      47
+     ],
+     "satellite": [
+      48
+     ],
+     "signal": [
+      49
+     ],
+     "indoors,": [
+      50
+     ],
+     "ground": [
+      51
+     ],
+     "rovers": [
+      52
+     ],
+     "provide": [
+      53
+     ],
+     "safer": [
+      54
+     ],
+     "more": [
+      56
+     ],
+     "reliable": [
+      57
+     ],
+     "autonomous": [
+      58
+     ],
+     "navigation": [
+      59
+     ],
+     "inside": [
+      60
+     ],
+     "narrow": [
+      62
+     ],
+     "navigable": [
+      64
+     ],
+     "space.": [
+      65
+     ],
+     "In": [
+      66
+     ],
+     "this": [
+      67
+     ],
+     "paper": [
+      68
+     ],
+     "we": [
+      69
+     ],
+     "present": [
+      70
+     ],
+     "novel": [
+      72
+     ],
+     "pipeline": [
+      73
+     ],
+     "for": [
+      74
+     ],
+     "4D": [
+      75
+     ],
+     "BIM-driven": [
+      76,
+      107
+     ],
+     "mapping": [
+      77
+     ],
+     "as-": [
+      80
+     ],
+     "built": [
+      81
+     ],
+     "state": [
+      82
+     ],
+     "using": [
+      86,
+      142
+     ],
+     "2D": [
+      87
+     ],
+     "Light": [
+      88
+     ],
+     "Detection": [
+      89
+     ],
+     "Ranging": [
+      91
+     ],
+     "(LiDAR)": [
+      92
+     ],
+     "sensors": [
+      93
+     ],
+     "mounted": [
+      94
+     ],
+     "on": [
+      95
+     ],
+     "Unmanned": [
+      97
+     ],
+     "Ground": [
+      98
+     ],
+     "Vehicle": [
+      99
+     ],
+     "(UGV).": [
+      100
+     ],
+     "The": [
+      101
+     ],
+     "developed": [
+      102,
+      130
+     ],
+     "method": [
+      103
+     ],
+     "consists": [
+      104
+     ],
+     "(1)": [
+      106
+     ],
+     "data": [
+      108,
+      117,
+      131
+     ],
+     "collection": [
+      109,
+      118,
+      132
+     ],
+     "planning;": [
+      110
+     ],
+     "(2)": [
+      111
+     ],
+     "automatic": [
+      112,
+      139
+     ],
+     "mission": [
+      113,
+      140
+     ],
+     "navigation;": [
+      114
+     ],
+     "(3)": [
+      115
+     ],
+     "LiDAR": [
+      116
+     ],
+     "(4)": [
+      120
+     ],
+     "dynamic": [
+      121
+     ],
+     "obstacle": [
+      122
+     ],
+     "avoidance.": [
+      123
+     ],
+     "Experiments": [
+      124
+     ],
+     "show": [
+      125
+     ],
+     "applicability": [
+      127
+     ],
+     "strategy": [
+      133
+     ],
+     "improved": [
+      136
+     ],
+     "safety": [
+      137
+     ],
+     "execution": [
+      141
+     ],
+     "UGV.": [
+      143
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2963153230",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 5
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 8
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 8
+     },
+     {
+      "year": 2023,
+      "cited_by_count": 12
+     },
+     {
+      "year": 2022,
+      "cited_by_count": 8
+     },
+     {
+      "year": 2021,
+      "cited_by_count": 7
+     },
+     {
+      "year": 2020,
+      "cited_by_count": 3
+     }
+    ],
+    "updated_date": "2026-12-07T08:38:52.554165",
+    "created_date": "2019-07-30T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4400951398",
+    "doi": "https://doi.org/10.3390/buildings14082274",
+    "title": "Ontology for BIM-Based Robotic Navigation and Inspection Tasks",
+    "display_name": "Ontology for BIM-Based Robotic Navigation and Inspection Tasks",
+    "alternate_titles": [],
+    "relevance_score": 88.65213,
+    "publication_year": 2024,
+    "publication_date": "2024-07-23",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4400951398",
+     "doi": "https://doi.org/10.3390/buildings14082274"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.3390/buildings14082274",
+     "doi": "https://doi.org/10.3390/buildings14082274",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3390/buildings14082274",
+     "pdf_url": "https://www.mdpi.com/2075-5309/14/8/2274/pdf?version=1721812488",
+     "source": {
+      "id": "https://openalex.org/S4210191137",
+      "display_name": "Buildings",
+      "issn_l": "2075-5309",
+      "issn": [
+       "2075-5309"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Buildings",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4400951398"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://www.mdpi.com/2075-5309/14/8/2274/pdf?version=1721812488",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5022615083",
+       "display_name": "Fardin Bahreini",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-6832-2597",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-6832-2597"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I60158472",
+        "display_name": "Concordia University",
+        "ror": "https://ror.org/0420zvk78",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I60158472"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/data-curation",
+        "display_name": "Data curation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/software",
+        "display_name": "Software"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Fardin Bahreini",
+      "raw_affiliation_strings": [
+       "Concordia Institute for Information Systems Engineering, Concordia University, Montréal, QC H3G 1M8, Canada"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-6832-2597",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Concordia Institute for Information Systems Engineering, Concordia University, Montréal, QC H3G 1M8, Canada",
+        "institution_ids": [
+         "https://openalex.org/I60158472"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5065024826",
+       "display_name": "Majid Nasrollahi",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       }
+      ],
+      "raw_author_name": "Majid Nasrollahi",
+      "raw_affiliation_strings": [
+       "AIRM Consulting Co., Winnipeg, MB R3C 4G1, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "AIRM Consulting Co., Winnipeg, MB R3C 4G1, Canada",
+        "institution_ids": []
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5002802246",
+       "display_name": "Alhusain Taher",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       }
+      ],
+      "raw_author_name": "Alhusain Taher",
+      "raw_affiliation_strings": [
+       "eStruxture Data Centers, Montréal, QC H4Z 1A1, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "eStruxture Data Centers, Montréal, QC H4Z 1A1, Canada",
+        "institution_ids": []
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5078919569",
+       "display_name": "Amin Hammad",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-2507-4976",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2507-4976"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I60158472",
+        "display_name": "Concordia University",
+        "ror": "https://ror.org/0420zvk78",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I60158472"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/funding-acquisition",
+        "display_name": "Funding acquisition"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/project-administration",
+        "display_name": "Project administration"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Amin Hammad",
+      "raw_affiliation_strings": [
+       "Concordia Institute for Information Systems Engineering, Concordia University, Montréal, QC H3G 1M8, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Concordia Institute for Information Systems Engineering, Concordia University, Montréal, QC H3G 1M8, Canada",
+        "institution_ids": [
+         "https://openalex.org/I60158472"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5078919569"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I60158472"
+    ],
+    "apc_list": {
+     "value": 2600,
+     "currency": "CHF",
+     "value_usd": 2956
+    },
+    "apc_paid": {
+     "value": 2600,
+     "currency": "CHF",
+     "value_usd": 2956
+    },
+    "fwci": 2.7831,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 20,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.8920062,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+     "min": 94,
+     "max": 95
+    },
+    "biblio": {
+     "volume": "14",
+     "issue": "8",
+     "first_page": "2274",
+     "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11006",
+     "display_name": "BIM and Construction Integration",
+     "score": 0.9735999703407288,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2215",
+      "display_name": "Building and Construction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11006",
+      "display_name": "BIM and Construction Integration",
+      "score": 0.9735999703407288,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2215",
+       "display_name": "Building and Construction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10215",
+      "display_name": "Semantic Web and Ontologies",
+      "score": 0.013100000098347664,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1702",
+       "display_name": "Artificial Intelligence"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T13382",
+      "display_name": "Robotics and Automated Systems",
+      "score": 0.0020000000949949026,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/ontology-information-science",
+      "display_name": "ontology (information science)",
+      "score": 0.7710000276565552
+     },
+     {
+      "id": "https://openalex.org/keywords/building-information-modeling",
+      "display_name": "building information modeling",
+      "score": 0.9769999980926514
+     },
+     {
+      "id": "https://openalex.org/keywords/robot-navigation",
+      "display_name": "robot navigation",
+      "score": 0.777999997138977
+     },
+     {
+      "id": "https://openalex.org/keywords/robotic-inspection",
+      "display_name": "robotic inspection",
+      "score": 0.8970000147819519
+     },
+     {
+      "id": "https://openalex.org/keywords/inspection-robot",
+      "display_name": "inspection robot",
+      "score": 0.7390000224113464
+     },
+     {
+      "id": "https://openalex.org/keywords/construction-robotics",
+      "display_name": "construction robotics",
+      "score": 0.5189999938011169
+     },
+     {
+      "id": "https://openalex.org/keywords/expert-systems",
+      "display_name": "expert systems",
+      "score": 0.503000020980835
+     },
+     {
+      "id": "https://openalex.org/keywords/building-life-cycle",
+      "display_name": "building life cycle",
+      "score": 0.5249999761581421
+     },
+     {
+      "id": "https://openalex.org/keywords/autonomous-robots",
+      "display_name": "autonomous robots",
+      "score": 0.3930000066757202
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C25810664",
+      "wikidata": "https://www.wikidata.org/wiki/Q44325",
+      "display_name": "Ontology",
+      "level": 2,
+      "score": 0.8637629747390747
+     },
+     {
+      "id": "https://openalex.org/C66862320",
+      "wikidata": "https://www.wikidata.org/wiki/Q842017",
+      "display_name": "Building information modeling",
+      "level": 3,
+      "score": 0.6836825013160706
+     },
+     {
+      "id": "https://openalex.org/C2778012447",
+      "wikidata": "https://www.wikidata.org/wiki/Q1034415",
+      "display_name": "Scope (computer science)",
+      "level": 2,
+      "score": 0.5795786380767822
+     },
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.5766127705574036
+     },
+     {
+      "id": "https://openalex.org/C98045186",
+      "wikidata": "https://www.wikidata.org/wiki/Q205663",
+      "display_name": "Process (computing)",
+      "level": 2,
+      "score": 0.5720937252044678
+     },
+     {
+      "id": "https://openalex.org/C201995342",
+      "wikidata": "https://www.wikidata.org/wiki/Q682496",
+      "display_name": "Systems engineering",
+      "level": 1,
+      "score": 0.4844093918800354
+     },
+     {
+      "id": "https://openalex.org/C2780451532",
+      "wikidata": "https://www.wikidata.org/wiki/Q759676",
+      "display_name": "Task (project management)",
+      "level": 2,
+      "score": 0.4817221760749817
+     },
+     {
+      "id": "https://openalex.org/C137003198",
+      "wikidata": "https://www.wikidata.org/wiki/Q7247296",
+      "display_name": "Process ontology",
+      "level": 3,
+      "score": 0.44368964433670044
+     },
+     {
+      "id": "https://openalex.org/C115903868",
+      "wikidata": "https://www.wikidata.org/wiki/Q80993",
+      "display_name": "Software engineering",
+      "level": 1,
+      "score": 0.41362959146499634
+     },
+     {
+      "id": "https://openalex.org/C90509273",
+      "wikidata": "https://www.wikidata.org/wiki/Q11012",
+      "display_name": "Robot",
+      "level": 2,
+      "score": 0.4122553765773773
+     },
+     {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.3245733976364136
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.2908724844455719
+     },
+     {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C111919701",
+      "wikidata": "https://www.wikidata.org/wiki/Q9135",
+      "display_name": "Operating system",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C111472728",
+      "wikidata": "https://www.wikidata.org/wiki/Q9471",
+      "display_name": "Epistemology",
+      "level": 1,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C138885662",
+      "wikidata": "https://www.wikidata.org/wiki/Q5891",
+      "display_name": "Philosophy",
+      "level": 0,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C2778648169",
+      "wikidata": "https://www.wikidata.org/wiki/Q967768",
+      "display_name": "Compatibility (geochemistry)",
+      "level": 2,
+      "score": 0.0
+     },
+     {
+      "id": "https://openalex.org/C42360764",
+      "wikidata": "https://www.wikidata.org/wiki/Q83588",
+      "display_name": "Chemical engineering",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 3,
+    "locations": [
+     {
+      "id": "doi:10.3390/buildings14082274",
+      "doi": "https://doi.org/10.3390/buildings14082274",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3390/buildings14082274",
+      "pdf_url": "https://www.mdpi.com/2075-5309/14/8/2274/pdf?version=1721812488",
+      "source": {
+       "id": "https://openalex.org/S4210191137",
+       "display_name": "Buildings",
+       "issn_l": "2075-5309",
+       "issn": [
+        "2075-5309"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1"
+       ],
+       "host_organization": "https://openalex.org/P4310310987",
+       "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310310987"
+       ],
+       "host_organization_lineage_names": [
+        "Multidisciplinary Digital Publishing Institute"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Buildings",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:https://spectrum.library.concordia.ca:994159",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3390/buildings14082274",
+      "pdf_url": "https://spectrum.library.concordia.ca/id/eprint/994159/1/buildings-14-02274-v2-1.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306400871",
+       "display_name": "Spectrum Research Repository (Concordia University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I60158472",
+       "host_organization_name": "Concordia University",
+       "host_organization_lineage": [
+        "https://openalex.org/I60158472"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "acceptedVersion",
+      "is_accepted": true,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "Article"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:25de439e3eee46f6ad0ea32666ce9310",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/25de439e3eee46f6ad0ea32666ce9310",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Buildings, Vol 14, Iss 8, p 2274 (2024)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.3390/buildings14082274",
+     "doi": "https://doi.org/10.3390/buildings14082274",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3390/buildings14082274",
+     "pdf_url": "https://www.mdpi.com/2075-5309/14/8/2274/pdf?version=1721812488",
+     "source": {
+      "id": "https://openalex.org/S4210191137",
+      "display_name": "Buildings",
+      "issn_l": "2075-5309",
+      "issn": [
+       "2075-5309"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Buildings",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4400951398.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4400951398.grobid-xml"
+    },
+    "referenced_works_count": 96,
+    "referenced_works": [
+     "https://openalex.org/W11295630",
+     "https://openalex.org/W568171625",
+     "https://openalex.org/W583857049",
+     "https://openalex.org/W1134318187",
+     "https://openalex.org/W1487060125",
+     "https://openalex.org/W1583948418",
+     "https://openalex.org/W1605631627",
+     "https://openalex.org/W1643913537",
+     "https://openalex.org/W1809130274",
+     "https://openalex.org/W1964308118",
+     "https://openalex.org/W1964573040",
+     "https://openalex.org/W1975484613",
+     "https://openalex.org/W1984464190",
+     "https://openalex.org/W1996825304",
+     "https://openalex.org/W2012369902",
+     "https://openalex.org/W2035981208",
+     "https://openalex.org/W2050755999",
+     "https://openalex.org/W2051819074",
+     "https://openalex.org/W2059232157",
+     "https://openalex.org/W2061620193",
+     "https://openalex.org/W2076520888",
+     "https://openalex.org/W2077730979",
+     "https://openalex.org/W2079955238",
+     "https://openalex.org/W2084669237",
+     "https://openalex.org/W2088772747",
+     "https://openalex.org/W2089237690",
+     "https://openalex.org/W2092794624",
+     "https://openalex.org/W2102802363",
+     "https://openalex.org/W2104409884",
+     "https://openalex.org/W2133109597",
+     "https://openalex.org/W2139591342",
+     "https://openalex.org/W2150263345",
+     "https://openalex.org/W2156173173",
+     "https://openalex.org/W2265661972",
+     "https://openalex.org/W2296228853",
+     "https://openalex.org/W2312372683",
+     "https://openalex.org/W2408729801",
+     "https://openalex.org/W2508349095",
+     "https://openalex.org/W2588727045",
+     "https://openalex.org/W2588941666",
+     "https://openalex.org/W2597761627",
+     "https://openalex.org/W2615618043",
+     "https://openalex.org/W2620253406",
+     "https://openalex.org/W2626097300",
+     "https://openalex.org/W2726120960",
+     "https://openalex.org/W2729512362",
+     "https://openalex.org/W2731227976",
+     "https://openalex.org/W2739524926",
+     "https://openalex.org/W2741295899",
+     "https://openalex.org/W2751620987",
+     "https://openalex.org/W2770929639",
+     "https://openalex.org/W2774823974",
+     "https://openalex.org/W2794021125",
+     "https://openalex.org/W2885262813",
+     "https://openalex.org/W2897650065",
+     "https://openalex.org/W2897813768",
+     "https://openalex.org/W2898244770",
+     "https://openalex.org/W2910629888",
+     "https://openalex.org/W2915903202",
+     "https://openalex.org/W2942877906",
+     "https://openalex.org/W2962897816",
+     "https://openalex.org/W2964024452",
+     "https://openalex.org/W2980445785",
+     "https://openalex.org/W2998897833",
+     "https://openalex.org/W2998943974",
+     "https://openalex.org/W2999100237",
+     "https://openalex.org/W2999415408",
+     "https://openalex.org/W3016882567",
+     "https://openalex.org/W3026393200",
+     "https://openalex.org/W3089558719",
+     "https://openalex.org/W3093255633",
+     "https://openalex.org/W3153271932",
+     "https://openalex.org/W3208664386",
+     "https://openalex.org/W3216806283",
+     "https://openalex.org/W4206214887",
+     "https://openalex.org/W4313518591",
+     "https://openalex.org/W4319231372",
+     "https://openalex.org/W4320493621",
+     "https://openalex.org/W4327624012",
+     "https://openalex.org/W4384518390",
+     "https://openalex.org/W4385671465",
+     "https://openalex.org/W4386297329",
+     "https://openalex.org/W4386375554",
+     "https://openalex.org/W4387020352",
+     "https://openalex.org/W4387635063",
+     "https://openalex.org/W4388032852",
+     "https://openalex.org/W4389666179",
+     "https://openalex.org/W4390848504",
+     "https://openalex.org/W4391531785",
+     "https://openalex.org/W4391797688",
+     "https://openalex.org/W4392767829",
+     "https://openalex.org/W4396654549",
+     "https://openalex.org/W4400532043",
+     "https://openalex.org/W7006269052",
+     "https://openalex.org/W7055875226",
+     "https://openalex.org/W7097231733"
+    ],
+    "related_works": [
+     "https://openalex.org/W3216806283",
+     "https://openalex.org/W4413863141",
+     "https://openalex.org/W4311446848",
+     "https://openalex.org/W7213265118",
+     "https://openalex.org/W3216041221",
+     "https://openalex.org/W4414974471",
+     "https://openalex.org/W7051733475",
+     "https://openalex.org/W7223249873",
+     "https://openalex.org/W4367145968",
+     "https://openalex.org/W3156421604"
+    ],
+    "abstract_inverted_index": {
+     "The": [
+      0,
+      162,
+      186,
+      192,
+      239,
+      253
+     ],
+     "availability": [
+      1
+     ],
+     "of": [
+      2,
+      11,
+      19,
+      55,
+      58,
+      169,
+      223,
+      242,
+      315,
+      320,
+      339,
+      349
+     ],
+     "inspection": [
+      3,
+      34,
+      40,
+      130,
+      143,
+      154,
+      183,
+      271,
+      290,
+      324,
+      332,
+      343,
+      355
+     ],
+     "robots": [
+      4
+     ],
+     "in": [
+      5,
+      81,
+      90,
+      140,
+      278,
+      292,
+      330
+     ],
+     "the": [
+      6,
+      17,
+      26,
+      39,
+      43,
+      56,
+      88,
+      147,
+      199,
+      202,
+      209,
+      212,
+      220,
+      224,
+      230,
+      236,
+      259,
+      313,
+      318,
+      337,
+      342,
+      347
+     ],
+     "construction": [
+      7
+     ],
+     "and": [
+      8,
+      21,
+      49,
+      96,
+      98,
+      129,
+      150,
+      155,
+      181,
+      228,
+      250,
+      262,
+      264,
+      309,
+      323,
+      334,
+      345,
+      352
+     ],
+     "operation": [
+      9
+     ],
+     "phases": [
+      10,
+      54
+     ],
+     "buildings": [
+      12
+     ],
+     "has": [
+      13
+     ],
+     "led": [
+      14
+     ],
+     "to": [
+      15,
+      37,
+      78,
+      103,
+      108,
+      121,
+      197,
+      207,
+      268,
+      287,
+      294
+     ],
+     "expanding": [
+      16
+     ],
+     "scope": [
+      18
+     ],
+     "applications": [
+      20
+     ],
+     "increasing": [
+      22
+     ],
+     "technological": [
+      23
+     ],
+     "challenges.": [
+      24
+     ],
+     "Furthermore,": [
+      25
+     ],
+     "building": [
+      27,
+      175,
+      280
+     ],
+     "information": [
+      28,
+      51
+     ],
+     "modeling": [
+      29
+     ],
+     "(BIM)-based": [
+      30
+     ],
+     "approach": [
+      31
+     ],
+     "for": [
+      32,
+      66,
+      125,
+      214,
+      235,
+      317
+     ],
+     "robotic": [
+      33,
+      83,
+      127,
+      142,
+      153,
+      270,
+      321,
+      354
+     ],
+     "is": [
+      35,
+      93,
+      100,
+      188,
+      205,
+      233
+     ],
+     "expected": [
+      36
+     ],
+     "improve": [
+      38
+     ],
+     "process": [
+      41,
+      232
+     ],
+     "as": [
+      42,
+      111
+     ],
+     "BIM": [
+      44,
+      65,
+      160
+     ],
+     "models": [
+      45
+     ],
+     "contain": [
+      46
+     ],
+     "accurate": [
+      47
+     ],
+     "geometry": [
+      48
+     ],
+     "relevant": [
+      50
+     ],
+     "at": [
+      52,
+      281
+     ],
+     "different": [
+      53,
+      148
+     ],
+     "lifecycle": [
+      57
+     ],
+     "a": [
+      59,
+      75,
+      82,
+      101,
+      112,
+      247,
+      251,
+      274,
+      279,
+      296
+     ],
+     "building.": [
+      60
+     ],
+     "Several": [
+      61
+     ],
+     "studies": [
+      62,
+      71
+     ],
+     "have": [
+      63
+     ],
+     "used": [
+      64,
+      110,
+      286
+     ],
+     "navigation": [
+      67,
+      128,
+      156,
+      178,
+      322
+     ],
+     "purposes.": [
+      68
+     ],
+     "Also,": [
+      69
+     ],
+     "some": [
+      70
+     ],
+     "focused": [
+      72
+     ],
+     "on": [
+      73,
+      159,
+      312
+     ],
+     "developing": [
+      74,
+      141,
+      215
+     ],
+     "knowledge-based": [
+      76
+     ],
+     "ontology": [
+      77,
+      107,
+      124,
+      134,
+      164,
+      187,
+      225
+     ],
+     "perform": [
+      79
+     ],
+     "activities": [
+      80
+     ],
+     "environment": [
+      84
+     ],
+     "(e.g.,": [
+      85
+     ],
+     "CRAM).": [
+      86
+     ],
+     "However,": [
+      87
+     ],
+     "research": [
+      89
+     ],
+     "this": [
+      91
+     ],
+     "area": [
+      92
+     ],
+     "still": [
+      94
+     ],
+     "limited": [
+      95
+     ],
+     "fragmented,": [
+      97
+     ],
+     "there": [
+      99
+     ],
+     "need": [
+      102
+     ],
+     "develop": [
+      104,
+      122,
+      269
+     ],
+     "an": [
+      105,
+      123,
+      289
+     ],
+     "integrated": [
+      106
+     ],
+     "be": [
+      109,
+      266
+     ],
+     "first": [
+      113
+     ],
+     "step": [
+      114
+     ],
+     "towards": [
+      115
+     ],
+     "logic-based": [
+      116
+     ],
+     "inspection.": [
+      117
+     ],
+     "This": [
+      118,
+      133,
+      326
+     ],
+     "paper": [
+      119
+     ],
+     "aims": [
+      120
+     ],
+     "BIM-based": [
+      126
+     ],
+     "tasks": [
+      131,
+      157
+     ],
+     "(OBRNIT).": [
+      132
+     ],
+     "can": [
+      135,
+      265
+     ],
+     "help": [
+      136
+     ],
+     "system": [
+      137
+     ],
+     "engineers": [
+      138
+     ],
+     "involved": [
+      139
+     ],
+     "systems": [
+      144
+     ],
+     "by": [
+      145
+     ],
+     "identifying": [
+      146
+     ],
+     "concepts": [
+      149,
+      261
+     ],
+     "relationships": [
+      151
+     ],
+     "between": [
+      152
+     ],
+     "based": [
+      158
+     ],
+     "information.": [
+      161
+     ],
+     "developed": [
+      163,
+      189,
+      237
+     ],
+     "covers": [
+      165,
+      258
+     ],
+     "four": [
+      166
+     ],
+     "main": [
+      167
+     ],
+     "types": [
+      168
+     ],
+     "concepts:": [
+      170
+     ],
+     "(1)": [
+      171,
+      201
+     ],
+     "robot": [
+      172,
+      291
+     ],
+     "concepts,": [
+      173,
+      176,
+      180,
+      210
+     ],
+     "(2)": [
+      174,
+      211
+     ],
+     "(3)": [
+      177,
+      219
+     ],
+     "task": [
+      179,
+      184
+     ],
+     "(4)": [
+      182,
+      229
+     ],
+     "concepts.": [
+      185
+     ],
+     "using": [
+      190
+     ],
+     "Protégé.": [
+      191
+     ],
+     "following": [
+      193
+     ],
+     "steps": [
+      194,
+      213
+     ],
+     "are": [
+      195,
+      217,
+      226
+     ],
+     "taken": [
+      196
+     ],
+     "reach": [
+      198
+     ],
+     "objectives:": [
+      200
+     ],
+     "available": [
+      203
+     ],
+     "literature": [
+      204
+     ],
+     "reviewed": [
+      206
+     ],
+     "identify": [
+      208,
+      295
+     ],
+     "OBRNIT": [
+      216,
+      243,
+      257,
+      284,
+      316
+     ],
+     "identified,": [
+      218
+     ],
+     "basic": [
+      221
+     ],
+     "components": [
+      222
+     ],
+     "developed,": [
+      227
+     ],
+     "evaluation": [
+      231,
+      254
+     ],
+     "performed": [
+      234
+     ],
+     "ontology.": [
+      238
+     ],
+     "semantic": [
+      240
+     ],
+     "representation": [
+      241
+     ],
+     "was": [
+      244,
+      285
+     ],
+     "evaluated": [
+      245
+     ],
+     "through": [
+      246
+     ],
+     "case": [
+      248,
+      275
+     ],
+     "study": [
+      249,
+      276
+     ],
+     "survey.": [
+      252
+     ],
+     "confirms": [
+      255
+     ],
+     "that": [
+      256,
+      305
+     ],
+     "domain’s": [
+      260
+     ],
+     "relationships,": [
+      263
+     ],
+     "applied": [
+      267
+     ],
+     "systems.": [
+      272,
+      325,
+      356
+     ],
+     "In": [
+      273
+     ],
+     "conducted": [
+      277
+     ],
+     "Concordia": [
+      282
+     ],
+     "University,": [
+      283
+     ],
+     "support": [
+      288
+     ],
+     "navigating": [
+      293
+     ],
+     "ceiling": [
+      297
+     ],
+     "leakage.": [
+      298
+     ],
+     "Survey": [
+      299
+     ],
+     "results": [
+      300
+     ],
+     "from": [
+      301
+     ],
+     "33": [
+      302
+     ],
+     "experts": [
+      303
+     ],
+     "indicate": [
+      304
+     ],
+     "28.13%": [
+      306
+     ],
+     "strongly": [
+      307
+     ],
+     "agreed": [
+      308,
+      311
+     ],
+     "65.63%": [
+      310
+     ],
+     "usage": [
+      314
+     ],
+     "development": [
+      319,
+      348
+     ],
+     "highlights": [
+      327
+     ],
+     "its": [
+      328
+     ],
+     "potential": [
+      329
+     ],
+     "enhancing": [
+      331
+     ],
+     "reliability": [
+      333
+     ],
+     "repeatability,": [
+      335
+     ],
+     "addressing": [
+      336
+     ],
+     "complexity": [
+      338
+     ],
+     "interactions": [
+      340
+     ],
+     "within": [
+      341
+     ],
+     "environment,": [
+      344
+     ],
+     "supporting": [
+      346
+     ],
+     "more": [
+      350
+     ],
+     "autonomous": [
+      351
+     ],
+     "efficient": [
+      353
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4400951398",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 11
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 7
+     },
+     {
+      "year": 2024,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-12T07:42:16.572039",
+    "created_date": "2024-07-25T00:00:00"
+   },
+   {
+    "id": "https://openalex.org/W4408838854",
+    "doi": "https://doi.org/10.3389/frobt.2025.1548684",
+    "title": "Intuitive BIM-aided robotic navigation and assets localization with semantic user interfaces",
+    "display_name": "Intuitive BIM-aided robotic navigation and assets localization with semantic user interfaces",
+    "alternate_titles": [],
+    "relevance_score": 87.970825,
+    "publication_year": 2025,
+    "publication_date": "2025-03-26",
+    "publication_date_precision": "day",
+    "ids": {
+     "openalex": "https://openalex.org/W4408838854",
+     "doi": "https://doi.org/10.3389/frobt.2025.1548684",
+     "pmid": "https://pubmed.ncbi.nlm.nih.gov/40206541",
+     "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11978619"
+    },
+    "language": "en",
+    "primary_location": {
+     "id": "doi:10.3389/frobt.2025.1548684",
+     "doi": "https://doi.org/10.3389/frobt.2025.1548684",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3389/frobt.2025.1548684",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2595095599",
+      "display_name": "Frontiers in Robotics and AI",
+      "issn_l": "2296-9144",
+      "issn": [
+       "2296-9144"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320527",
+      "host_organization_name": "Frontiers Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320527"
+      ],
+      "host_organization_lineage_names": [
+       "Frontiers Media"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Frontiers in Robotics and AI",
+     "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+     "https://openalex.org/W4408838854"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+     "crossref",
+     "doaj",
+     "pubmed"
+    ],
+    "open_access": {
+     "is_oa": true,
+     "oa_status": "gold",
+     "oa_url": "https://doi.org/10.3389/frobt.2025.1548684",
+     "any_repository_has_fulltext": true
+    },
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5035498612",
+       "display_name": "Rafael Gomes Braga",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I9736820",
+        "display_name": "École de Technologie Supérieure",
+        "ror": "https://ror.org/0020snb74",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I49663120",
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/data-curation",
+        "display_name": "Data curation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/funding-acquisition",
+        "display_name": "Funding acquisition"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/software",
+        "display_name": "Software"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Rafael Gomes Braga",
+      "raw_affiliation_strings": [
+       "INIT Robots, Mechanical Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "INIT Robots, Mechanical Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada",
+        "institution_ids": [
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5109708063",
+       "display_name": "Muhammad Owais Tahir",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I9736820",
+        "display_name": "École de Technologie Supérieure",
+        "ror": "https://ror.org/0020snb74",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I49663120",
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/software",
+        "display_name": "Software"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Muhammad Owais Tahir",
+      "raw_affiliation_strings": [
+       "INIT Robots, Mechanical Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "INIT Robots, Mechanical Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada",
+        "institution_ids": [
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5052892712",
+       "display_name": "Sina Karimi",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I9736820",
+        "display_name": "École de Technologie Supérieure",
+        "ror": "https://ror.org/0020snb74",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I49663120",
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/software",
+        "display_name": "Software"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       }
+      ],
+      "raw_author_name": "Sina Karimi",
+      "raw_affiliation_strings": [
+       "GRIDD, Construction Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "GRIDD, Construction Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada",
+        "institution_ids": [
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5077102316",
+       "display_name": "Ulrich Dah-Achinanon",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0179-2949",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0179-2949"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I45683168",
+        "display_name": "Polytechnique Montréal",
+        "ror": "https://ror.org/05f8d4e86",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I45683168"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/formal-analysis",
+        "display_name": "Formal analysis"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/investigation",
+        "display_name": "Investigation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/software",
+        "display_name": "Software"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/validation",
+        "display_name": "Validation"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/visualization",
+        "display_name": "Visualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       }
+      ],
+      "raw_author_name": "Ulrich Dah-Achinanon",
+      "raw_affiliation_strings": [
+       "MISTLab, Computer and Software Engineering Department, Polytechnique Montréal, Montréal, QC, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "MISTLab, Computer and Software Engineering Department, Polytechnique Montréal, Montréal, QC, Canada",
+        "institution_ids": [
+         "https://openalex.org/I45683168"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5065016903",
+       "display_name": "Ivanka Iordanova",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-4596-2604",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-4596-2604"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I9736820",
+        "display_name": "École de Technologie Supérieure",
+        "ror": "https://ror.org/0020snb74",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I49663120",
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/funding-acquisition",
+        "display_name": "Funding acquisition"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "Ivanka Iordanova",
+      "raw_affiliation_strings": [
+       "GRIDD, Construction Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "GRIDD, Construction Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada",
+        "institution_ids": [
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5082797874",
+       "display_name": "David St-Onge",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-0587-8598",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0587-8598"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I9736820",
+        "display_name": "École de Technologie Supérieure",
+        "ror": "https://ror.org/0020snb74",
+        "country_code": "CA",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I49663120",
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ],
+      "countries": [
+       "CA"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [
+       {
+        "id": "https://openalex.org/contributor-roles/conceptualization",
+        "display_name": "Conceptualization"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/funding-acquisition",
+        "display_name": "Funding acquisition"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/methodology",
+        "display_name": "Methodology"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/project-administration",
+        "display_name": "Project administration"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/resources",
+        "display_name": "Resources"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/supervision",
+        "display_name": "Supervision"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-original-draft",
+        "display_name": "Writing – original draft"
+       },
+       {
+        "id": "https://openalex.org/contributor-roles/writing-review-editing",
+        "display_name": "Writing – review & editing"
+       }
+      ],
+      "raw_author_name": "David St-Onge",
+      "raw_affiliation_strings": [
+       "INIT Robots, Mechanical Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "INIT Robots, Mechanical Engineering Department, École de Technologie Supérieure, Montréal, QC, Canada",
+        "institution_ids": [
+         "https://openalex.org/I9736820"
+        ]
+       }
+      ]
+     }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 2,
+    "corresponding_author_ids": [
+     "https://openalex.org/A5035498612"
+    ],
+    "corresponding_institution_ids": [
+     "https://openalex.org/I9736820"
+    ],
+    "apc_list": {
+     "value": 1950,
+     "currency": "CHF",
+     "value_usd": 2352
+    },
+    "apc_paid": {
+     "value": 1950,
+     "currency": "CHF",
+     "value_usd": 2352
+    },
+    "fwci": 3.9074,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 14,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+     "value": 0.9335589,
+     "is_in_top_1_percent": false,
+     "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+     "min": 96,
+     "max": 97
+    },
+    "biblio": {
+     "volume": "12",
+     "issue": null,
+     "first_page": "1548684",
+     "last_page": "1548684"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+     "id": "https://openalex.org/T11006",
+     "display_name": "BIM and Construction Integration",
+     "score": 0.5687999725341797,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2215",
+      "display_name": "Building and Construction"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    "topics": [
+     {
+      "id": "https://openalex.org/T11006",
+      "display_name": "BIM and Construction Integration",
+      "score": 0.5687999725341797,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2215",
+       "display_name": "Building and Construction"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T10191",
+      "display_name": "Robotics and Sensor-Based Localization",
+      "score": 0.3149000108242035,
+      "subfield": {
+       "id": "https://openalex.org/subfields/1707",
+       "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/17",
+       "display_name": "Computer Science"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     },
+     {
+      "id": "https://openalex.org/T13382",
+      "display_name": "Robotics and Automated Systems",
+      "score": 0.06700000166893005,
+      "subfield": {
+       "id": "https://openalex.org/subfields/2207",
+       "display_name": "Control and Systems Engineering"
+      },
+      "field": {
+       "id": "https://openalex.org/fields/22",
+       "display_name": "Engineering"
+      },
+      "domain": {
+       "id": "https://openalex.org/domains/3",
+       "display_name": "Physical Sciences"
+      }
+     }
+    ],
+    "keywords": [
+     {
+      "id": "https://openalex.org/keywords/mobile-robots",
+      "display_name": "mobile robots",
+      "score": 0.8320000171661377
+     },
+     {
+      "id": "https://openalex.org/keywords/building-information-modeling",
+      "display_name": "building information modeling",
+      "score": 0.8199999928474426
+     },
+     {
+      "id": "https://openalex.org/keywords/semantic-navigation",
+      "display_name": "semantic navigation",
+      "score": 0.9049999713897705
+     },
+     {
+      "id": "https://openalex.org/keywords/ultra-wideband-positioning",
+      "display_name": "ultra-wideband positioning",
+      "score": 0.722000002861023
+     },
+     {
+      "id": "https://openalex.org/keywords/equipment-tracking",
+      "display_name": "equipment tracking",
+      "score": 0.47699999809265137
+     },
+     {
+      "id": "https://openalex.org/keywords/cognitive-load",
+      "display_name": "cognitive load",
+      "score": 0.7490000128746033
+     }
+    ],
+    "concepts": [
+     {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7863726615905762
+     },
+     {
+      "id": "https://openalex.org/C105339364",
+      "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+      "display_name": "Software deployment",
+      "level": 2,
+      "score": 0.5806729793548584
+     },
+     {
+      "id": "https://openalex.org/C101468663",
+      "wikidata": "https://www.wikidata.org/wiki/Q1620158",
+      "display_name": "Modular design",
+      "level": 2,
+      "score": 0.5089097023010254
+     },
+     {
+      "id": "https://openalex.org/C107457646",
+      "wikidata": "https://www.wikidata.org/wiki/Q207434",
+      "display_name": "Human–computer interaction",
+      "level": 1,
+      "score": 0.47958603501319885
+     },
+     {
+      "id": "https://openalex.org/C170130773",
+      "wikidata": "https://www.wikidata.org/wiki/Q216378",
+      "display_name": "Usability",
+      "level": 2,
+      "score": 0.45489639043807983
+     },
+     {
+      "id": "https://openalex.org/C89505385",
+      "wikidata": "https://www.wikidata.org/wiki/Q47146",
+      "display_name": "User interface",
+      "level": 2,
+      "score": 0.4209810197353363
+     },
+     {
+      "id": "https://openalex.org/C201995342",
+      "wikidata": "https://www.wikidata.org/wiki/Q682496",
+      "display_name": "Systems engineering",
+      "level": 1,
+      "score": 0.3962267339229584
+     },
+     {
+      "id": "https://openalex.org/C115903868",
+      "wikidata": "https://www.wikidata.org/wiki/Q80993",
+      "display_name": "Software engineering",
+      "level": 1,
+      "score": 0.29285138845443726
+     },
+     {
+      "id": "https://openalex.org/C127413603",
+      "wikidata": "https://www.wikidata.org/wiki/Q11023",
+      "display_name": "Engineering",
+      "level": 0,
+      "score": 0.12376809120178223
+     },
+     {
+      "id": "https://openalex.org/C111919701",
+      "wikidata": "https://www.wikidata.org/wiki/Q9135",
+      "display_name": "Operating system",
+      "level": 1,
+      "score": 0.0
+     }
+    ],
+    "mesh": [],
+    "locations_count": 6,
+    "locations": [
+     {
+      "id": "doi:10.3389/frobt.2025.1548684",
+      "doi": "https://doi.org/10.3389/frobt.2025.1548684",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3389/frobt.2025.1548684",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2595095599",
+       "display_name": "Frontiers in Robotics and AI",
+       "issn_l": "2296-9144",
+       "issn": [
+        "2296-9144"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "jufo-1",
+        "ki-jl-1",
+        "norway-1",
+        "poland-20",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320527",
+       "host_organization_name": "Frontiers Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320527"
+       ],
+       "host_organization_lineage_names": [
+        "Frontiers Media"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in Robotics and AI",
+      "raw_type": "journal-article"
+     },
+     {
+      "id": "pmh:oai:pubmedcentral.nih.gov:11978619",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11978619/",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11978619/pdf/",
+      "source": {
+       "id": "https://openalex.org/S2764455111",
+       "display_name": "PubMed Central",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Front Robot AI",
+      "raw_type": "Text"
+     },
+     {
+      "id": "pmid:40206541",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40206541",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306525036",
+       "display_name": "PubMed",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I1299303238",
+       "host_organization_name": "National Institutes of Health",
+       "host_organization_lineage": [
+        "https://openalex.org/I1299303238"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in robotics and AI",
+      "raw_type": "Journal Article"
+     },
+     {
+      "id": "pmh:oai:espace2.etsmtl.ca:30705",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://espace2.etsmtl.ca/id/eprint/30705/1/Iordanova-I-2025-30705.pdf",
+      "pdf_url": "https://espace2.etsmtl.ca/id/eprint/30705/1/Iordanova-I-2025-30705.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306402392",
+       "display_name": "Espace ÉTS (ETS)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I9736820",
+       "host_organization_name": "École de Technologie Supérieure",
+       "host_organization_lineage": [
+        "https://openalex.org/I9736820"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Article publié dans une revue, révisé par les pairs"
+     },
+     {
+      "id": "pmh:oai:publications.polymtl.ca:63392",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://publications.polymtl.ca/63392/",
+      "pdf_url": "https://publications.polymtl.ca/63392/1/2025_Gomes-Braga_Intuitive_BIM-aided_Robotic_Navigation_Assets.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306401013",
+       "display_name": "PolyPublie (École Polytechnique de Montréal)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I45683168",
+       "host_organization_name": "Polytechnique Montréal",
+       "host_organization_lineage": [
+        "https://openalex.org/I45683168"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Gomes Braga, R., Tahir, M. O., Karimi, S., Dah-Achinanon, U., Iordanova, I., & St-Onge, D. (2025). Intuitive BIM-aided robotic navigation and assets localization with semantic user interfaces. Frontiers in Robotics and AI, 12, 16 pages.",
+      "raw_type": "http://purl.org/coar/resource_type/c_6501"
+     },
+     {
+      "id": "pmh:oai:doaj.org/article:c92163ca45da485e991e545142fa7b94",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "https://doaj.org/article/c92163ca45da485e991e545142fa7b94",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4306401280",
+       "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Frontiers in Robotics and AI, Vol 12 (2025)",
+      "raw_type": "article"
+     }
+    ],
+    "best_oa_location": {
+     "id": "doi:10.3389/frobt.2025.1548684",
+     "doi": "https://doi.org/10.3389/frobt.2025.1548684",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.3389/frobt.2025.1548684",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S2595095599",
+      "display_name": "Frontiers in Robotics and AI",
+      "issn_l": "2296-9144",
+      "issn": [
+       "2296-9144"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "jufo-1",
+       "ki-jl-1",
+       "norway-1",
+       "poland-20",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320527",
+      "host_organization_name": "Frontiers Media",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320527"
+      ],
+      "host_organization_lineage_names": [
+       "Frontiers Media"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Frontiers in Robotics and AI",
+     "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+     {
+      "id": "https://metadata.un.org/sdg/9",
+      "display_name": "Industry, innovation and infrastructure",
+      "score": 0.8970999717712402
+     },
+     {
+      "id": "https://metadata.un.org/sdg/11",
+      "display_name": "Sustainable cities and communities",
+      "score": 0.5142999887466431
+     }
+    ],
+    "study_designs": [],
+    "awards": [
+     {
+      "id": "https://openalex.org/G2271590008",
+      "display_name": null,
+      "funder_award_id": "RGPIN 2020",
+      "funder_id": "https://openalex.org/F4320334593",
+      "funder_display_name": "Natural Sciences and Engineering Research Council of Canada"
+     }
+    ],
+    "funders": [
+     {
+      "id": "https://openalex.org/F4320322675",
+      "display_name": "Mitacs",
+      "ror": "https://ror.org/00cjrc276"
+     },
+     {
+      "id": "https://openalex.org/F4320334593",
+      "display_name": "Natural Sciences and Engineering Research Council of Canada",
+      "ror": "https://ror.org/01h531d29"
+     }
+    ],
+    "has_content": {
+     "grobid_xml": true,
+     "pdf": true
+    },
+    "content_urls": {
+     "pdf": "https://content.openalex.org/works/W4408838854.pdf",
+     "grobid_xml": "https://content.openalex.org/works/W4408838854.grobid-xml"
+    },
+    "referenced_works_count": 41,
+    "referenced_works": [
+     "https://openalex.org/W333730514",
+     "https://openalex.org/W1546862091",
+     "https://openalex.org/W1969483458",
+     "https://openalex.org/W2038488525",
+     "https://openalex.org/W2039367092",
+     "https://openalex.org/W2129711966",
+     "https://openalex.org/W2157289187",
+     "https://openalex.org/W2336416123",
+     "https://openalex.org/W2470255109",
+     "https://openalex.org/W2531445035",
+     "https://openalex.org/W2581087180",
+     "https://openalex.org/W2612063984",
+     "https://openalex.org/W2613192369",
+     "https://openalex.org/W2624712248",
+     "https://openalex.org/W2770860920",
+     "https://openalex.org/W2775692504",
+     "https://openalex.org/W2788226937",
+     "https://openalex.org/W2947336279",
+     "https://openalex.org/W3007887123",
+     "https://openalex.org/W3093781171",
+     "https://openalex.org/W3095450521",
+     "https://openalex.org/W3133270427",
+     "https://openalex.org/W3156421604",
+     "https://openalex.org/W3176428617",
+     "https://openalex.org/W4200495902",
+     "https://openalex.org/W4211154833",
+     "https://openalex.org/W4226059396",
+     "https://openalex.org/W4226069291",
+     "https://openalex.org/W4281480196",
+     "https://openalex.org/W4281642191",
+     "https://openalex.org/W4285082426",
+     "https://openalex.org/W4310350393",
+     "https://openalex.org/W4315644250",
+     "https://openalex.org/W4362638802",
+     "https://openalex.org/W4366750867",
+     "https://openalex.org/W4367673664",
+     "https://openalex.org/W4386090232",
+     "https://openalex.org/W4386460268",
+     "https://openalex.org/W4392672388",
+     "https://openalex.org/W4395064661",
+     "https://openalex.org/W6891758616"
+    ],
+    "related_works": [
+     "https://openalex.org/W4412788366",
+     "https://openalex.org/W3216041221",
+     "https://openalex.org/W4414974471",
+     "https://openalex.org/W108381838",
+     "https://openalex.org/W2803334270",
+     "https://openalex.org/W4411132569",
+     "https://openalex.org/W4404188420",
+     "https://openalex.org/W7204050116",
+     "https://openalex.org/W2506082365",
+     "https://openalex.org/W7164025614"
+    ],
+    "abstract_inverted_index": {
+     "Introduction:": [
+      0
+     ],
+     "The": [
+      1,
+      80,
+      132,
+      167
+     ],
+     "deployment": [
+      2
+     ],
+     "of": [
+      3,
+      200
+     ],
+     "mobile": [
+      4
+     ],
+     "robots": [
+      5
+     ],
+     "on": [
+      6,
+      47
+     ],
+     "construction": [
+      7,
+      39,
+      74,
+      180,
+      208
+     ],
+     "sites": [
+      8
+     ],
+     "has": [
+      9
+     ],
+     "gained": [
+      10
+     ],
+     "increasing": [
+      11
+     ],
+     "attention": [
+      12
+     ],
+     "from": [
+      13
+     ],
+     "both": [
+      14
+     ],
+     "academic": [
+      15
+     ],
+     "research": [
+      16
+     ],
+     "and": [
+      17,
+      23,
+      37,
+      53,
+      59,
+      77,
+      98,
+      139,
+      147,
+      160,
+      191,
+      203
+     ],
+     "industry": [
+      18
+     ],
+     "due": [
+      19
+     ],
+     "to": [
+      20,
+      121,
+      197
+     ],
+     "labor": [
+      21
+     ],
+     "shortages": [
+      22
+     ],
+     "the": [
+      24,
+      171,
+      185,
+      198
+     ],
+     "demand": [
+      25
+     ],
+     "for": [
+      26,
+      73,
+      94,
+      125,
+      164,
+      179,
+      207
+     ],
+     "more": [
+      27,
+      201
+     ],
+     "efficient": [
+      28
+     ],
+     "project": [
+      29
+     ],
+     "management.": [
+      30
+     ],
+     "However,": [
+      31
+     ],
+     "integrating": [
+      32
+     ],
+     "robotic": [
+      33,
+      70,
+      189,
+      205
+     ],
+     "systems": [
+      34
+     ],
+     "into": [
+      35
+     ],
+     "dynamic": [
+      36
+     ],
+     "hazardous": [
+      38
+     ],
+     "environments": [
+      40
+     ],
+     "remains": [
+      41
+     ],
+     "challenging.": [
+      42
+     ],
+     "Key": [
+      43
+     ],
+     "obstacles": [
+      44
+     ],
+     "include": [
+      45
+     ],
+     "reliance": [
+      46
+     ],
+     "extensive": [
+      48
+     ],
+     "on-site": [
+      49
+     ],
+     "infrastructure,": [
+      50
+     ],
+     "limited": [
+      51
+     ],
+     "adaptability,": [
+      52
+     ],
+     "a": [
+      54,
+      67,
+      99,
+      113,
+      175
+     ],
+     "disconnect": [
+      55
+     ],
+     "between": [
+      56,
+      187
+     ],
+     "system": [
+      57,
+      81,
+      173
+     ],
+     "capabilities": [
+      58
+     ],
+     "field": [
+      60,
+      129
+     ],
+     "operators'": [
+      61
+     ],
+     "needs.": [
+      62
+     ],
+     "Methods:": [
+      63
+     ],
+     "This": [
+      64
+     ],
+     "study": [
+      65,
+      153
+     ],
+     "introduces": [
+      66
+     ],
+     "comprehensive,": [
+      68
+     ],
+     "modular": [
+      69
+     ],
+     "platform": [
+      71,
+      133
+     ],
+     "designed": [
+      72
+     ],
+     "site": [
+      75,
+      181
+     ],
+     "navigation": [
+      76,
+      101,
+      143
+     ],
+     "asset": [
+      78
+     ],
+     "localization.": [
+      79
+     ],
+     "incorporates": [
+      82
+     ],
+     "Building": [
+      83
+     ],
+     "Information": [
+      84
+     ],
+     "Modeling": [
+      85
+     ],
+     "(BIM)-based": [
+      86
+     ],
+     "semantic": [
+      87
+     ],
+     "navigation,": [
+      88
+     ],
+     "active": [
+      89
+     ],
+     "Ultra-Wideband": [
+      90
+     ],
+     "(UWB)": [
+      91
+     ],
+     "beacon": [
+      92
+     ],
+     "tracking": [
+      93
+     ],
+     "precise": [
+      95
+     ],
+     "equipment": [
+      96
+     ],
+     "detection,": [
+      97
+     ],
+     "cascade": [
+      100
+     ],
+     "stack": [
+      102
+     ],
+     "that": [
+      103,
+      170
+     ],
+     "integrates": [
+      104
+     ],
+     "global": [
+      105
+     ],
+     "BIM": [
+      106
+     ],
+     "layouts": [
+      107,
+      146
+     ],
+     "with": [
+      108
+     ],
+     "real-time": [
+      109
+     ],
+     "local": [
+      110
+     ],
+     "sensing.": [
+      111
+     ],
+     "Additionally,": [
+      112
+     ],
+     "user-centric": [
+      114
+     ],
+     "graphical": [
+      115
+     ],
+     "user": [
+      116,
+      152
+     ],
+     "interface": [
+      117
+     ],
+     "(GUI)": [
+      118
+     ],
+     "was": [
+      119,
+      134,
+      154
+     ],
+     "developed": [
+      120
+     ],
+     "enable": [
+      122
+     ],
+     "intuitive": [
+      123
+     ],
+     "control": [
+      124
+     ],
+     "non-expert": [
+      126
+     ],
+     "operators,": [
+      127
+     ],
+     "improving": [
+      128
+     ],
+     "usability.": [
+      130
+     ],
+     "Results:": [
+      131
+     ],
+     "validated": [
+      135
+     ],
+     "through": [
+      136
+     ],
+     "real-world": [
+      137
+     ],
+     "deployments": [
+      138
+     ],
+     "simulations,": [
+      140
+     ],
+     "demonstrating": [
+      141
+     ],
+     "reliable": [
+      142
+     ],
+     "in": [
+      144
+     ],
+     "complex": [
+      145
+     ],
+     "high": [
+      148
+     ],
+     "localization": [
+      149
+     ],
+     "accuracy.": [
+      150
+     ],
+     "A": [
+      151
+     ],
+     "conducted,": [
+      155
+     ],
+     "confirming": [
+      156
+     ],
+     "improved": [
+      157
+     ],
+     "task": [
+      158
+     ],
+     "efficiency": [
+      159
+     ],
+     "reduced": [
+      161
+     ],
+     "cognitive": [
+      162
+     ],
+     "load": [
+      163
+     ],
+     "operators.": [
+      165
+     ],
+     "Discussion:": [
+      166
+     ],
+     "results": [
+      168
+     ],
+     "indicate": [
+      169
+     ],
+     "proposed": [
+      172
+     ],
+     "provides": [
+      174
+     ],
+     "scalable,": [
+      176
+     ],
+     "infrastructure-light": [
+      177
+     ],
+     "solution": [
+      178
+     ],
+     "robotics.": [
+      182
+     ],
+     "By": [
+      183
+     ],
+     "bridging": [
+      184
+     ],
+     "gap": [
+      186
+     ],
+     "advanced": [
+      188
+     ],
+     "technologies": [
+      190
+     ],
+     "practical": [
+      192
+     ],
+     "deployment,": [
+      193
+     ],
+     "this": [
+      194
+     ],
+     "work": [
+      195
+     ],
+     "contributes": [
+      196
+     ],
+     "development": [
+      199
+     ],
+     "adaptable": [
+      202
+     ],
+     "user-friendly": [
+      204
+     ],
+     "solutions": [
+      206
+     ],
+     "environments.": [
+      209
+     ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4408838854",
+    "counts_by_year": [
+     {
+      "year": 2026,
+      "cited_by_count": 12
+     },
+     {
+      "year": 2025,
+      "cited_by_count": 2
+     }
+    ],
+    "updated_date": "2026-12-12T07:42:16.572039",
+    "created_date": "2025-03-26T00:00:00"
+   }
+  ],
+  "group_by": []
+ }
+}
