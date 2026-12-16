@@ -102,10 +102,11 @@ def most_common(values):
     return sorted(counts.items(), key=lambda item: (-item[1], item[0]))[0][0]
 
 
-def simple_counts(rows):
-    """Count a baseline that always gives the most common correct answer per problem."""
+def simple_counts(rows, basis=None):
+    """Count one most-common answer per problem from basis rows, scored on rows."""
+    source_rows = rows if basis is None else basis
     by_problem = {}
-    for row in rows:
+    for row in source_rows:
         by_problem.setdefault(row.get("group_problem") or "", []).append(row.get("correct") or "")
     majority = {problem: most_common(values) for problem, values in by_problem.items()}
     right = 0
@@ -116,10 +117,10 @@ def simple_counts(rows):
     return {"right": right, "not_right": len(rows) - right}
 
 
-def metric_row(label, rows):
-    """Build one report metric row for a named subset."""
+def metric_row(label, rows, basis=None):
+    """Build one metric row for label and rows, using basis for the simple baseline."""
     counts = verdict_counts(rows)
-    baseline = simple_counts(rows)
+    baseline = simple_counts(rows, basis)
     return {
         "label": label,
         "n": len(rows),
@@ -132,17 +133,17 @@ def metric_row(label, rows):
 
 
 def report_groups(mode, rows):
-    """Build all summary metric rows for a report mode."""
-    metrics = [metric_row("All cases", rows)]
+    """Build summary metric rows for mode and rows using all rows as baseline basis."""
+    metrics = [metric_row("All cases", rows, rows)]
     if mode == "practice":
-        metrics.append(metric_row("Practice cases", [r for r in rows if r.get("source") == "practice"]))
+        metrics.append(metric_row("Practice cases", [r for r in rows if r.get("source") == "practice"], rows))
     else:
-        metrics.append(metric_row("Real cases", [r for r in rows if r.get("source") == "real"]))
-        metrics.append(metric_row("Trap cases", [r for r in rows if r.get("source") == "trap"]))
+        metrics.append(metric_row("Real cases", [r for r in rows if r.get("source") == "real"], rows))
+        metrics.append(metric_row("Trap cases", [r for r in rows if r.get("source") == "trap"], rows))
     for problem in ("extra", "missing", "wrong_year"):
         subset = [r for r in rows if r.get("group_problem") == problem]
         if subset:
-            metrics.append(metric_row(problem, subset))
+            metrics.append(metric_row(problem, subset, rows))
     return metrics
 
 

@@ -175,6 +175,8 @@ def ensure_audit_log():
         ("2026-12-16", "More than the planned 3 practice rounds were used before that run.", "the evidence format needed more tries.", "coding agent"),
         ("2026-12-16", "Agent changed after the first result was known: all lookups are now done by code, and a second model was added. The second runs are no longer a blind test.", "the agent judged without looking up the lab list.", "Bharath, AI coding agent"),
         ("2026-12-16", "Name check, one publisher entry and text encoding corrected after a review of the page.", "one paper had the wrong grade.", "Bharath, AI coding agent"),
+        ("2026-12-16", "One extra paper was missing on the page, because the name check did not accept 'K. Berns'. Corrected, and the evidence check was applied again to the saved answers.", "The number of papers did not add up.", "Bharath, AI coding agent"),
+        ("2026-12-16", "Simple comparison on the page corrected: one fixed answer per problem type for all 63 cases, 35 right instead of 47.", "The page and the README showed different numbers.", "Bharath, AI coding agent"),
     ]
     if path.exists():
         return path

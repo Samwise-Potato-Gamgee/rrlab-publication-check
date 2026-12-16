@@ -305,9 +305,9 @@ def wrong_answer_rows(joined_rows):
 
 
 def simple_quality(joined_rows, source):
-    """Return the simple-comparison quality numbers for one source group."""
+    """Return simple-comparison quality for source group using all joined_rows as basis."""
     subset = [row for row in joined_rows if row.get("source") == source]
-    baseline = score.simple_counts(subset)
+    baseline = score.simple_counts(subset, joined_rows)
     total = len(subset)
     return {
         "n": total,
